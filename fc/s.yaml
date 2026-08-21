@@ -1,0 +1,40 @@
+# Serverless Devs 描述文件（可选，一键部署用）
+# 使用：
+#   1) npm i -g @serverless-devs/s
+#   2) s config add            # 配置阿里云 accessKey（别名填 default）
+#   3) export SPIKE_LLM_API_KEY="你的GLM-4-Flash Key"
+#   4) cd fc && s deploy
+#
+# 注意：region / access 需按你的账号修改；API Key 走本地环境变量，不写入仓库。
+
+edition: 3.0.0
+name: spike-fc
+access: 'default'
+
+resources:
+  spike_function:
+    component: fc
+    props:
+      region: cn-hangzhou
+      service:
+        name: spike-service
+        description: 'SpikeNotes Spike AI backend (FC + OSS)'
+      function:
+        name: spike
+        runtime: nodejs20
+        handler: index.handler
+        codeUri: ./spike
+        memorySize: 128
+        timeout: 30
+        environmentVariables:
+          SPIKE_LLM_PROVIDER: zhipu
+          SPIKE_LLM_API_KEY: '${env:SPIKE_LLM_API_KEY}'
+      triggers:
+        - name: spike-http
+          type: http
+          config:
+            authType: anonymous
+            methods:
+              - GET
+              - POST
+              - OPTIONS

@@ -1,0 +1,13 @@
+{
+  "name": "spike-fc",
+  "version": "1.0.0",
+  "description": "Spike AI 助教后端 —— 阿里云函数计算 FC（HTTP 触发器）",
+  "main": "index.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}

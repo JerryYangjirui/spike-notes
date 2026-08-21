@@ -250,4 +250,24 @@ SpikeNotes/
 
 ## 许可证
 
-源码和原创知识内容版权所有 © 2025-2026 SpikeNotes。保留所有权利。
+源码和原创知识内容版权所有 (c) 2025-2026 SpikeNotes。保留所有权利。
+
+注意：Spike 吉祥物视觉形象来源于经典动画角色，商用前需获取授权或替换为原创形象。
+
+---
+
+## Spike AI 后端（静态站也可接真实 LLM / Dify）
+
+纯静态平台（Webify / Pages / Gitee Pages 等）不含 Serverless Functions，Spike 会退化为离线 Mock。前端通过环境变量 `VITE_SPIKE_API_URL` 指向后端 HTTP 地址；未配置则回退 `/api/spike`（Vercel / 本地 dev）。两种后端可选：
+
+**① Cloudflare Pages + Workers（当前推荐 · 免实名免备案）**
+- Pages 托管前端（直接上传 `web/dist/`，`_redirects` 已配 SPA 回退），Workers 跑 Spike 后端
+- Worker 代码：`cloudflare/spike-worker/index.js`（与 `web/api/spike.ts` 等价，自带 CORS）
+- 部署步骤：[cloudflare/DEPLOY.md](cloudflare/DEPLOY.md)
+- 免费：Pages 无限站点 / 500 次构建每月，Workers 10 万请求/天
+
+**② 阿里云 FC + OSS（需实名，可作国内备线）**
+- 函数代码：`fc/spike/index.js`（HTTP 触发器入口，自带 CORS）
+- 部署步骤：[fc/DEPLOY.md](fc/DEPLOY.md)
+- ⚠️ OSS 默认域名强制下载 HTML（安全策略），必须绑定已备案自定义域名才能渲染；FC/OSS 均需实名认证
+- 免费：FC 每月 100 万次调用 + 40 万 CU·秒，OSS 按量极低

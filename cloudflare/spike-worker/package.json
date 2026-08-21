@@ -1,0 +1,8 @@
+{
+  "name": "spike-worker",
+  "version": "1.0.0",
+  "description": "Spike AI 助教后端 —— Cloudflare Worker",
+  "private": true,
+  "type": "module",
+  "main": "index.js"
+}

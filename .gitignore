@@ -37,3 +37,6 @@ web/vite.config.ts.timestamp-*.mjs
 # Build / generated outputs
 output/
 dist/
+
+# Cloudflare Wrangler local cache (may contain account id / auth cache)
+.wrangler/

@@ -1,0 +1,28 @@
+# Spike AI 后端 —— Cloudflare Worker（可选 CLI 部署用）
+# 控制台粘贴代码部署不需要本文件；想用 wrangler CLI 时参考。
+#
+# 使用：
+#   1) npm i -g wrangler && wrangler login
+#   2) wrangler kv namespace create SPIKE_KV        # 建每日配额计数 KV，记下返回的 id
+#   3) 把下面 [[kv_namespaces]] 的 id 改成上一步的 id
+#   4) wrangler secret put SPIKE_LLM_API_KEY         # 机密走 secret，不进仓库
+#   5) wrangler deploy
+#
+# 也可在控制台 Worker「设置 → 变量与机密」直接配环境变量，并在「绑定」里加 KV 命名空间。
+
+name = "spike-api"
+main = "index.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+# 每日配额计数用的 KV 命名空间（控制台也可在「设置 → 绑定」里添加）。
+# 替换下面的 id 为 `wrangler kv namespace create SPIKE_KV` 返回的 id。
+[[kv_namespaces]]
+binding = "SPIKE_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# 非机密变量可写在这里（示例）：
+# [vars]
+# SPIKE_LLM_PROVIDER = "zhipu"
+# SPIKE_LLM_MODEL = "glm-4-flash"
+# SPIKE_BACKEND = "llm"
