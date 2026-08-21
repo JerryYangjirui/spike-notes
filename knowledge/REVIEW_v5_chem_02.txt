@@ -1,0 +1,449 @@
+== 2.3.1.1 周期与族的含义 ==
+  练习题：
+    1. [2 marks] State what is meant by a period and by a group in the periodic table.
+        答：A period is a horizontal row; a group is a vertical column. Elements in the same group have the same number of outer-shell electrons and similar properties.
+    2. [1 mark] Sodium has electron arrangement 2,8,1. State the period and group of sodium.
+        答：Period 3, Group 1.
+    3. [2 marks] Explain why all Group 1 elements have similar chemical properties.
+        答：They each have one electron in their outer shell, so they lose it in the same way to form 1+ ions, giving similar reactivity.
+    4. [2 marks] An element has 3 electron shells and 6 outer electrons. State its period and group.
+        答：Period 3, Group 6.
+    5. [2 marks] State the number of outer-shell electrons of an element in Group 2.
+        答：2 outer-shell electrons.
+    6. [2 marks] Give the period and group of argon (arrangement 2,8,8).
+        答：Period 3, Group 0.
+
+== 2.3.1.2 周期表排布规律 ==
+  练习题：
+    1. [2 marks] State the relationship between the period number and the number of electron shells.
+        答：The period number equals the number of occupied electron shells.
+    2. [2 marks] Chlorine has arrangement 2,8,7. State its period and group.
+        答：Period 3, Group 7.
+    3. [1 mark] State what increases by 1 as you move across a period from left to right.
+        答：The number of outer-shell (valence) electrons increases by 1.
+    4. [2 marks] An element is in Period 4 and Group 3. State the number of shells and outer electrons.
+        答：4 shells, 3 outer electrons.
+    5. [2 marks] Explain why elements in the same group have the same number of outer-shell electrons.
+        答：The group number corresponds to the number of electrons in the outer shell for main-group elements.
+    6. [2 marks] Potassium has atomic number 19 and arrangement 2,8,8,1. State its period and group.
+        答：Period 4, Group 1.
+
+== 2.3.2.1 金属与非金属分布 ==
+  练习题：
+    1. [2 marks] State two physical properties of metals.
+        答：Metals are lustrous (shiny), good conductors of heat and electricity, malleable and ductile.
+    2. [2 marks] State whether sulfur (Group 6) is a metal or non-metal and give its typical state.
+        答：Sulfur is a non-metal; it is a brittle solid (often yellow).
+    3. [2 marks] Explain why hydrogen, placed at the top of Group 1, is not a metal.
+        答：Hydrogen is a gas, a poor conductor, and forms covalent molecules; it has non-metallic properties.
+    4. [2 marks] State where metals are found in the periodic table.
+        答：Metals are on the left and in the central block; non-metals are on the right.
+    5. [1 mark] Name the type of element found along the staircase between metals and non-metals.
+        答：Metalloids.
+    6. [2 marks] Give one use that depends on a metallic property such as conduction.
+        答：Copper is used in electrical wiring because it is a good conductor of electricity.
+
+== 2.3.2.2 类金属与分界 ==
+  练习题：
+    1. [2 marks] Name two metalloids.
+        答：Silicon and germanium (also boron, arsenic, antimony, tellurium).
+    2. [2 marks] Explain why silicon is called a metalloid.
+        答：It has intermediate properties between metals and non-metals and is a semiconductor.
+    3. [1 mark] State the usual electrical behaviour of a metalloid.
+        答：Metalloids are semiconductors (conduct electricity better than non-metals but worse than metals).
+    4. [2 marks] State where metalloids are located in the periodic table.
+        答：Along the zig-zag staircase between the metals (left) and non-metals (right).
+    5. [2 marks] Give a use of silicon that relies on its metalloid property.
+        答：Silicon is used in computer chips / solar cells as a semiconductor.
+    6. [2 marks] State whether arsenic is a metal, non-metal or metalloid.
+        答：Metalloid.
+
+== 2.3.3.1 稀有气体稳定性 ==
+  练习题：
+    1. [2 marks] State the electron arrangement of helium and explain its stability.
+        答：He = 2 electrons (full only shell). A full outer shell makes it very stable and unreactive.
+    2. [1 mark] State the group number of the noble gases.
+        答：Group 0.
+    3. [2 marks] Explain why noble gases are unreactive.
+        答：Their outer electron shells are full, so they have no tendency to gain, lose or share electrons.
+    4. [2 marks] Neon has arrangement 2,8. State how many outer electrons it has and whether it forms molecules.
+        答：8 outer electrons; it exists as single atoms (monoatomic), not molecules.
+    5. [2 marks] State the state of noble gases at room temperature.
+        答：They are gases.
+    6. [2 marks] Explain why argon does not easily form compounds.
+        答：Argon has a full outer shell of 8 electrons, so it is chemically inert.
+
+== 2.3.3.2 稀有气体用途 ==
+  练习题：
+    1. [2 marks] State one use of argon and explain why it is suitable.
+        答：Used in light bulbs / welding shield; it is inert so it does not react with hot filaments or metals.
+    2. [1 mark] State the colour of light produced by neon in a discharge tube.
+        答：Red.
+    3. [2 marks] Explain why helium is used in balloons rather than hydrogen for safety.
+        答：Helium is inert (full shell) and does not burn, unlike flammable hydrogen.
+    4. [2 marks] State a use of helium and explain the property that makes it suitable.
+        答：Filling airships / balloons; helium is inert and less dense than air.
+    5. [2 marks] Explain why noble gases are chosen as protective atmospheres.
+        答：Because they are chemically inert, they prevent unwanted reactions such as oxidation.
+    6. [1 mark] State the colour of light produced by argon.
+        答：Blue-violet.
+
+== 3.1.1.1 文字方程式写法 ==
+  练习题：
+    1. [2 marks] Write a word equation for magnesium burning in oxygen.
+        答：magnesium + oxygen → magnesium oxide.
+    2. [2 marks] Write a word equation for zinc reacting with hydrochloric acid.
+        答：zinc + hydrochloric acid → zinc chloride + hydrogen.
+    3. [2 marks] Write a word equation for the combustion of methane.
+        答：methane + oxygen → carbon dioxide + water.
+    4. [1 mark] State what is written on the left of the arrow in a word equation.
+        答：The reactants.
+    5. [2 marks] Write a word equation for the decomposition of calcium carbonate by heat.
+        答：calcium carbonate → calcium oxide + carbon dioxide.
+    6. [2 marks] State the products when iron reacts with oxygen.
+        答：iron oxide (rust / iron(III) oxide).
+
+== 3.1.1.2 反应物与生成物识别 ==
+  练习题：
+    1. [2 marks] For: zinc + hydrochloric acid → zinc chloride + hydrogen, state the reactants and products.
+        答：Reactants: zinc, hydrochloric acid. Products: zinc chloride, hydrogen.
+    2. [1 mark] Where are products written in a word equation?
+        答：On the right of the arrow.
+    3. [2 marks] In water → hydrogen + oxygen (electrolysis), where is the condition shown and what is it?
+        答：Electricity is written above the arrow.
+    4. [2 marks] State whether a catalyst is a reactant or a product.
+        答：Neither; it is written above the arrow as a condition and is not used up.
+    5. [2 marks] For: magnesium + oxygen → magnesium oxide, state the reactant that is an element and the product that is a compound.
+        答：Reactants that are elements: magnesium and oxygen. Product compound: magnesium oxide.
+    6. [2 marks] Identify reactants and products in: calcium carbonate → calcium oxide + carbon dioxide.
+        答：Reactant: calcium carbonate. Products: calcium oxide, carbon dioxide.
+
+== 3.1.2.1 化学式方程式写法 ==
+  练习题：
+    1. [2 marks] Write a balanced equation for magnesium burning in oxygen.
+        答：2Mg + O₂ → 2MgO.
+    2. [2 marks] Write a balanced equation for zinc + hydrochloric acid.
+        答：Zn + 2HCl → ZnCl₂ + H₂.
+    3. [2 marks] Write a balanced equation for the thermal decomposition of calcium carbonate.
+        答：CaCO₃ → CaO + CO₂.
+    4. [2 marks] Write a balanced equation for hydrogen + oxygen → water.
+        答：2H₂ + O₂ → 2H₂O.
+    5. [2 marks] Write a balanced equation for the reaction of iron with oxygen to form Fe₂O₃.
+        答：4Fe + 3O₂ → 2Fe₂O₃.
+    6. [2 marks] State why a chemical equation must be balanced.
+        答：To obey the conservation of mass; the number of atoms of each element must be equal on both sides.
+
+== 3.1.2.2 反应符号与状态标注 ==
+  练习题：
+    1. [1 mark] State the meaning of the symbol Δ in an equation.
+        答：Heat (the reaction is heated).
+    2. [1 mark] State the symbol used to show a gas is produced.
+        答：↑
+    3. [1 mark] State the symbol used to show a precipitate is formed.
+        答：↓
+    4. [2 marks] Explain when the ↑ symbol is used.
+        答：It is written after a product that is a gas formed in a solution or precipitation reaction.
+    5. [2 marks] State where state symbols are placed and when they are added.
+        答：After each formula, in brackets; they are added after the equation is balanced.
+    6. [2 marks] A reaction is heated and produces a gas. State the two symbols you would use.
+        答：Δ above the arrow and ↑ after the gaseous product.
+
+== 3.1.3.1 状态符号含义 ==
+  练习题：
+    1. [2 marks] Write state symbols for: 2H₂ + O₂ → 2H₂O.
+        答：2H₂(g) + O₂(g) → 2H₂O(l).
+    2. [2 marks] Write state symbols for: Zn + 2HCl → ZnCl₂ + H₂.
+        答：Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g).
+    3. [1 mark] State the meaning of (aq).
+        答：Aqueous — dissolved in water.
+    4. [1 mark] State the meaning of (s), (l), (g).
+        答：(s) solid, (l) liquid, (g) gas.
+    5. [2 marks] Write state symbols for the reaction of sodium with water to give sodium hydroxide solution and hydrogen.
+        答：2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g).
+    6. [2 marks] Explain what (aq) tells you about a substance.
+        答：It is dissolved in water, forming an aqueous solution.
+
+== 3.1.3.2 状态符号应用与易错 ==
+  练习题：
+    1. [2 marks] Write the equation for iron + dilute sulfuric acid with state symbols.
+        答：Fe(s) + H₂SO₄(aq) → FeSO₄(aq) + H₂(g).
+    2. [2 marks] Explain why dilute hydrochloric acid is HCl(aq), not HCl(g).
+        答：Dilute acid is hydrogen chloride dissolved in water, so (aq); HCl(g) is pure gaseous hydrogen chloride.
+    3. [2 marks] Molten lead(II) bromide is electrolysed. Give correct state symbols and explain why not (aq).
+        答：PbBr₂(l); it is molten (liquid), not dissolved in water, so (l) is correct.
+    4. [2 marks] State the correct state symbol for solid copper and for copper in solution as Cu²⁺.
+        答：Cu(s) for solid copper; Cu²⁺(aq) for aqueous copper ions.
+    5. [1 mark] State the state symbol for oxygen gas.
+        答：O₂(g).
+    6. [2 marks] A student writes NaCl(s) for salt dissolved in water. Correct it.
+        答：It should be NaCl(aq) because the salt is dissolved in water.
+
+== 3.1.4.1 配平方法 ==
+  练习题：
+    1. [2 marks] Balance: H₂ + O₂ → H₂O.
+        答：2H₂ + O₂ → 2H₂O.
+    2. [2 marks] Balance: Fe + O₂ → Fe₂O₃.
+        答：4Fe + 3O₂ → 2Fe₂O₃.
+    3. [2 marks] Balance: Na + Cl₂ → NaCl.
+        答：2Na + Cl₂ → 2NaCl.
+    4. [2 marks] Balance: C + O₂ → CO.
+        答：2C + O₂ → 2CO.
+    5. [2 marks] Balance: Al + O₂ → Al₂O₃.
+        答：4Al + 3O₂ → 2Al₂O₃.
+    6. [2 marks] State the rule you must follow when balancing.
+        答：Only change coefficients in front of formulae; never change subscripts.
+
+== 3.1.4.2 配平易错点 ==
+  练习题：
+    1. [2 marks] A student writes H₂O₂ → H₂O + O to balance. Explain the error.
+        答：Changing H₂O to H₂O₂ changes the substance (hydrogen peroxide). Correct: 2H₂O → 2H₂ + O₂.
+    2. [2 marks] State whether you may change a subscript to balance an equation.
+        答：No; changing a subscript changes the compound's identity. Only coefficients may change.
+    3. [2 marks] Balance Al + CuO → Al₂O₃ + Cu and check atom counts.
+        答：2Al + 3CuO → Al₂O₃ + 3Cu. Check: Al 2/2, O 3/3, Cu 3/3. Balanced.
+    4. [2 marks] Explain why 2H₂O is not the same as H₄O₂ for balancing purposes.
+        答：H₄O₂ is not a real separate formula; the coefficient 2 before H₂O means two water molecules, which is allowed.
+    5. [1 mark] What must be equal on both sides after balancing?
+        答：The number of atoms of each element (and total charge for ionic equations).
+    6. [2 marks] Balance Mg + HCl → MgCl₂ + H₂.
+        答：Mg + 2HCl → MgCl₂ + H₂.
+
+== 3.1.5.1 质量守恒原理 ==
+  练习题：
+    1. [2 marks] 12 g of carbon reacts with 32 g of oxygen in a sealed container. Calculate the mass of carbon dioxide formed.
+        答：12 + 32 = 44 g CO₂ (mass conserved).
+    2. [2 marks] Explain, in terms of atoms, why mass is conserved in a chemical reaction.
+        答：Atoms are rearranged but not created or destroyed, so total mass stays the same.
+    3. [2 marks] 8 g magnesium reacts with 5.3 g oxygen. Calculate the mass of magnesium oxide in a sealed tube.
+        答：8 + 5.3 = 13.3 g.
+    4. [1 mark] State the condition needed for mass to be conserved and measurable.
+        答：A closed system (no substances enter or leave).
+    5. [2 marks] 4.0 g of hydrogen reacts with 32 g of oxygen. Calculate the mass of water formed.
+        答：4.0 + 32 = 36 g H₂O.
+    6. [2 marks] State the law of conservation of mass.
+        答：In a closed system, the total mass of reactants equals the total mass of products.
+
+== 3.1.5.2 开放体系误区 ==
+  练习题：
+    1. [2 marks] Magnesium burns in air and the product has greater mass than the ribbon. Explain using conservation of mass.
+        答：Mg reacts with O₂ from the air; the product includes oxygen's mass, so mass increases; in a sealed system it is conserved.
+    2. [2 marks] A burning candle appears to lose mass. Explain why mass is still conserved.
+        答：CO₂ and H₂O vapour escape into the air, so measured mass drops, but all atoms are conserved.
+    3. [2 marks] State how you would show conservation for a reaction that gives off a gas.
+        答：Carry it out in a sealed container so no gas escapes; total mass stays constant.
+    4. [2 marks] Iron rusts and gains mass. Explain.
+        答：Iron reacts with oxygen (and water) from the air; the rust includes oxygen's mass, so total mass increases.
+    5. [1 mark] State why an open beaker may appear to break the law of conservation of mass.
+        答：Gas can enter or leave, changing the measured mass.
+    6. [2 marks] Explain the difference between an open and a closed system.
+        答：In an open system substances can enter or leave; in a closed system nothing enters or leaves, so mass is directly conserved.
+
+== 3.1.6.1 相对式量计算 ==
+  练习题：
+    1. [2 marks] Calculate Mᵣ of H₂O. (Aᵣ: H = 1, O = 16)
+        答：Mᵣ = (1 × 2) + 16 = 18.
+    2. [2 marks] Calculate Mᵣ of CO₂. (Aᵣ: C = 12, O = 16)
+        答：Mᵣ = 12 + (16 × 2) = 44.
+    3. [2 marks] Calculate Mᵣ of NaCl. (Aᵣ: Na = 23, Cl = 35.5)
+        答：Mᵣ = 23 + 35.5 = 58.5.
+    4. [2 marks] Calculate Mᵣ of O₂.
+        答：Mᵣ = 16 × 2 = 32.
+    5. [1 mark] State the units of Mᵣ.
+        答：Mᵣ has no units.
+    6. [2 marks] Calculate Mᵣ of NH₃. (Aᵣ: N = 14, H = 1)
+        答：Mᵣ = 14 + (1 × 3) = 17.
+
+== 3.1.6.2 含括号与多聚体式量 ==
+  练习题：
+    1. [2 marks] Calculate Mᵣ of Ca(OH)₂. (Aᵣ: Ca = 40, O = 16, H = 1)
+        答：Mᵣ = 40 + 2 × (16 + 1) = 40 + 34 = 74.
+    2. [2 marks] Calculate Mᵣ of Al₂(SO₄)₃. (Aᵣ: Al = 27, S = 32, O = 16)
+        答：Mᵣ = (27 × 2) + 3 × (32 + 64) = 54 + 288 = 342.
+    3. [2 marks] Calculate Mᵣ of NH₄NO₃. (Aᵣ: N = 14, H = 1, O = 16)
+        答：Mᵣ = (14 + 4) + (14 + 48) = 18 + 62 = 80.
+    4. [2 marks] Calculate Mᵣ of CuSO₄·5H₂O. (Aᵣ: Cu = 63.5, S = 32, O = 16, H = 1)
+        答：Mᵣ = 63.5 + 32 + 64 + 5 × (2 + 16) = 159.5 + 90 = 249.5.
+    5. [2 marks] Calculate Mᵣ of Mg(OH)₂. (Aᵣ: Mg = 24, O = 16, H = 1)
+        答：Mᵣ = 24 + 2 × (16 + 1) = 24 + 34 = 58.
+    6. [1 mark] State the key rule when a formula has brackets.
+        答：Multiply every atom inside the bracket by the number outside the bracket.
+
+== 3.2.1.1 摩尔定义 ==
+  练习题：
+    1. [2 marks] State how many particles are in 1 mole of a substance.
+        答：6.02 × 10²³ particles (the Avogadro constant).
+    2. [2 marks] Calculate the number of atoms in 2.0 mol of carbon.
+        答：N = 2.0 × 6.02 × 10²³ = 1.204 × 10²⁴ atoms.
+    3. [2 marks] Calculate the moles containing 3.01 × 10²³ molecules.
+        答：n = (3.01 × 10²³) / (6.02 × 10²³) = 0.50 mol.
+    4. [1 mark] State the unit of amount of substance.
+        答：mole, mol.
+    5. [2 marks] State what kind of particles a mole can count.
+        答：Atoms, molecules or ions (any specified particle).
+    6. [2 marks] Calculate the number of molecules in 0.25 mol of O₂.
+        答：N = 0.25 × 6.02 × 10²³ = 1.505 × 10²³ molecules.
+
+== 3.2.1.2 阿伏伽德罗常数与换算 ==
+  练习题：
+    1. [2 marks] Calculate the number of molecules in 0.50 mol of CO₂.
+        答：N = 0.50 × 6.02 × 10²³ = 3.01 × 10²³ molecules.
+    2. [2 marks] A sample has 1.806 × 10²⁴ atoms of He. Calculate the amount in mol.
+        答：n = (1.806 × 10²⁴) / (6.02 × 10²³) = 3.00 mol.
+    3. [1 mark] State the unit of the Avogadro constant.
+        答：mol⁻¹.
+    4. [2 marks] Calculate the number of ions in 1.0 mol of NaCl.
+        答：NaCl has 2 ions per formula unit; 1.0 mol gives 2.0 × 6.02 × 10²³ = 1.204 × 10²⁴ ions.
+    5. [2 marks] State the relationship between N, n and Nₐ.
+        答：N = n × Nₐ.
+    6. [2 marks] Calculate the moles in 9.03 × 10²³ molecules of H₂O.
+        答：n = (9.03 × 10²³) / (6.02 × 10²³) = 1.50 mol.
+
+== 3.2.2.1 摩尔质量定义 ==
+  练习题：
+    1. [2 marks] State the molar mass of H₂O. (Aᵣ: H = 1, O = 16)
+        答：Mᵣ = 18, so M = 18 g/mol.
+    2. [2 marks] Calculate the molar mass of CO₂.
+        答：M = 12 + 32 = 44 g/mol.
+    3. [2 marks] State the molar mass of NaCl and explain why it equals Mᵣ.
+        答：58.5 g/mol; numerically equal to Mᵣ because molar mass in g/mol has the same number as Mᵣ.
+    4. [1 mark] State the unit of molar mass.
+        答：g/mol.
+    5. [2 marks] Calculate the molar mass of O₂.
+        答：M = 16 × 2 = 32 g/mol.
+    6. [2 marks] Calculate the molar mass of CaCO₃. (Aᵣ: Ca = 40, C = 12, O = 16)
+        答：M = 40 + 12 + 48 = 100 g/mol.
+
+== 3.2.2.2 数值与单位区分 ==
+  练习题：
+    1. [2 marks] State the units of Mᵣ and of molar mass M.
+        答：Mᵣ has no units; M is in g/mol.
+    2. [2 marks] A student writes Mᵣ(NaCl) = 58.5 g/mol. Explain the mistake.
+        答：Mᵣ is dimensionless; 58.5 g/mol is the molar mass M. Correct: Mᵣ = 58.5, M = 58.5 g/mol.
+    3. [2 marks] Give Mᵣ and M for O₂.
+        答：Mᵣ = 32, M = 32 g/mol.
+    4. [1 mark] State the unit of relative atomic mass Aᵣ.
+        答：Aᵣ has no units (it is relative).
+    5. [2 marks] Explain why M and Mᵣ have the same number but different units.
+        答：Mᵣ is a ratio (no units); M in g/mol uses the same number because 1 mole of a substance in grams has mass equal to Mᵣ.
+    6. [2 marks] State the molar mass of H₂ and its Mᵣ.
+        答：Mᵣ = 2, M = 2 g/mol.
+
+== 3.2.3.1 质量算摩尔 ==
+  练习题：
+    1. [2 marks] Calculate the amount, in mol, of 36 g of H₂O. (Mᵣ = 18)
+        答：n = 36 / 18 = 2.0 mol.
+    2. [2 marks] Calculate the moles in 11.7 g of NaCl. (Mᵣ = 58.5)
+        答：n = 11.7 / 58.5 = 0.200 mol.
+    3. [2 marks] Calculate the amount of 88 g of CO₂. (Mᵣ = 44)
+        答：n = 88 / 44 = 2.0 mol.
+    4. [2 marks] Calculate the moles in 24 g of C. (Aᵣ = 12)
+        答：n = 24 / 12 = 2.0 mol.
+    5. [1 mark] State the formula linking mass, molar mass and moles.
+        答：n = m / M.
+    6. [2 marks] Calculate the amount of 20 g of NaOH. (Mᵣ = 40)
+        答：n = 20 / 40 = 0.50 mol.
+
+== 3.2.3.2 摩尔算质量 ==
+  练习题：
+    1. [2 marks] Calculate the mass of 0.20 mol of NaCl. (M = 58.5 g/mol)
+        答：m = 0.20 × 58.5 = 11.7 g.
+    2. [2 marks] Calculate the mass of 3.0 mol of H₂O. (M = 18 g/mol)
+        答：m = 3.0 × 18 = 54 g.
+    3. [2 marks] Calculate the mass of 0.50 mol of O₂. (M = 32 g/mol)
+        答：m = 0.50 × 32 = 16 g.
+    4. [2 marks] Calculate the mass of 0.10 mol of CaCO₃. (M = 100 g/mol)
+        答：m = 0.10 × 100 = 10 g.
+    5. [1 mark] State the formula for mass from moles.
+        答：m = n × M.
+    6. [2 marks] Calculate the mass of 2.5 mol of CO₂. (M = 44 g/mol)
+        答：m = 2.5 × 44 = 110 g.
+
+== 3.2.4.1 气体体积算摩尔 ==
+  练习题：
+    1. [2 marks] Calculate the amount, in mol, of 4.8 dm³ of H₂ at rtp.
+        答：n = 4.8 / 24 = 0.20 mol.
+    2. [2 marks] Calculate the moles in 12 dm³ of O₂ at rtp.
+        答：n = 12 / 24 = 0.50 mol.
+    3. [2 marks] 3600 cm³ of CO₂ is measured at rtp. Calculate the amount in mol.
+        答：V = 3.6 dm³; n = 3.6 / 24 = 0.15 mol.
+    4. [1 mark] State the molar gas volume at rtp.
+        答：24 dm³/mol.
+    5. [2 marks] Convert 480 cm³ to dm³ and calculate the moles of gas at rtp.
+        答：0.480 dm³; n = 0.480 / 24 = 0.020 mol.
+    6. [2 marks] Calculate the volume, in dm³, of 2.0 mol of gas at rtp.
+        答：V = 2.0 × 24 = 48 dm³.
+
+== 3.2.4.2 溶液浓度算摩尔 ==
+  练习题：
+    1. [2 marks] Calculate the moles of solute in 25 cm³ of 0.10 mol/dm³ NaCl.
+        答：V = 0.025 dm³; n = 0.10 × 0.025 = 0.0025 mol.
+    2. [2 marks] Calculate the moles in 50.0 cm³ of 2.0 mol/dm³ H₂SO₄.
+        答：V = 0.0500 dm³; n = 2.0 × 0.0500 = 0.10 mol.
+    3. [2 marks] 0.0040 mol of solute is in 20.0 cm³. Calculate concentration.
+        答：V = 0.0200 dm³; c = 0.0040 / 0.0200 = 0.20 mol/dm³.
+    4. [1 mark] State the formula linking concentration, moles and volume.
+        答：n = c × V (with V in dm³).
+    5. [2 marks] Calculate the moles in 100 cm³ of 0.50 mol/dm³ NaOH.
+        答：V = 0.100 dm³; n = 0.50 × 0.100 = 0.050 mol.
+    6. [2 marks] What volume, in cm³, of 0.20 mol/dm³ solution contains 0.010 mol?
+        答：V = n / c = 0.010 / 0.20 = 0.050 dm³ = 50 cm³.
+
+== 3.2.5.1 限量反应物判断 ==
+  练习题：
+    1. [2 marks] 3.0 mol H₂ reacts with 1.0 mol O₂: 2H₂ + O₂ → 2H₂O. State the limiting reactant.
+        答：O₂ is limiting (1.0 mol O₂ needs 2.0 mol H₂; we have 3.0 mol H₂ in excess).
+    2. [2 marks] 4.0 g CaCO₃ (Mᵣ 100) reacts with 0.10 mol HCl: CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O. Find the limiting reactant.
+        答：n(CaCO₃) = 0.040 mol; needs 0.080 mol HCl; HCl = 0.10 mol in excess, so CaCO₃ is limiting.
+    3. [2 marks] State what is meant by the limiting reactant.
+        答：The reactant used up first; it determines the maximum amount of product.
+    4. [2 marks] 2.0 mol N₂ reacts with 3.0 mol H₂: N₂ + 3H₂ → 2NH₃. State the limiting reactant.
+        答：H₂ is limiting (2.0 mol N₂ needs 6.0 mol H₂; only 3.0 mol H₂ present).
+    5. [2 marks] Explain why the limiting reactant is identified using moles, not mass.
+        答：Reactions occur in mole ratios from the equation; comparing masses ignores different Mᵣ values.
+    6. [2 marks] 0.10 mol Mg reacts with excess O₂: 2Mg + O₂ → 2MgO. State the limiting reactant.
+        答：Mg is limiting (O₂ is in excess).
+
+== 3.2.5.2 理论产量计算 ==
+  练习题：
+    1. [2 marks] CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O. 0.040 mol CaCO₃ (limiting). Calculate theoretical yield of CO₂ in mol and g (Mᵣ = 44).
+        答：n(CO₂) = 0.040 mol; mass = 0.040 × 44 = 1.76 g.
+    2. [2 marks] 2Mg + O₂ → 2MgO. 0.20 mol Mg reacts (O₂ excess). Calculate max mass of MgO (Mᵣ = 40).
+        答：0.20 mol MgO; mass = 0.20 × 40 = 8.0 g.
+    3. [2 marks] Zn + 2HCl → ZnCl₂ + H₂. 0.50 mol Zn reacts (HCl excess). Calculate mass of H₂ (Mᵣ = 2).
+        答：0.50 mol H₂; mass = 0.50 × 2 = 1.0 g.
+    4. [2 marks] State the first step in calculating a theoretical yield.
+        答：Convert the mass of the limiting reactant to moles (n = m / M).
+    5. [2 marks] 0.10 mol C reacts with excess O₂: C + O₂ → CO₂. Calculate mass of CO₂ (Mᵣ = 44).
+        答：0.10 mol CO₂; mass = 0.10 × 44 = 4.4 g.
+    6. [2 marks] Explain why you must use the limiting reactant for theoretical yield.
+        答：The limiting reactant is fully used up and determines the maximum product; the excess reactant remains.
+
+== 3.2.6.1 产率计算 ==
+  练习题：
+    1. [2 marks] Theoretical MgO = 8.0 g, actual = 6.4 g. Calculate % yield.
+        答：% yield = (6.4 / 8.0) × 100 = 80%.
+    2. [2 marks] Theoretical CO₂ = 1.76 g, actual = 1.50 g. Calculate % yield.
+        答：% yield = (1.50 / 1.76) × 100 = 85.2%.
+    3. [2 marks] State the formula for percentage yield.
+        答：percentage yield = (actual yield ÷ theoretical yield) × 100%.
+    4. [2 marks] A reaction gives 4.4 g product; theory is 5.0 g. Calculate % yield.
+        答：% yield = (4.4 / 5.0) × 100 = 88%.
+    5. [1 mark] State why actual yield is usually below 100%.
+        答：Because of practical losses (incomplete reaction, side reactions, transfer losses).
+    6. [2 marks] Theoretical yield is 10.0 g and % yield is 70%. Calculate actual yield.
+        答：actual = 0.70 × 10.0 = 7.0 g.
+
+== 3.2.6.2 产率损失原因 ==
+  练习题：
+    1. [2 marks] State two reasons why actual yield < theoretical yield.
+        答：Transfer losses (product left on apparatus) and side reactions consuming reactants.
+    2. [2 marks] A student obtains 110% yield. Explain what this suggests.
+        答：The product is impure (e.g. contains water or unreacted solid), giving a mass that is too high.
+    3. [2 marks] Suggest one way to improve the percentage yield of a precipitate.
+        答：Wash and fully transfer the precipitate, and allow complete filtration / crystallisation.
+    4. [2 marks] Explain how an incomplete reaction lowers the yield.
+        答：Not all limiting reactant converts to product, so less product forms than the maximum.
+    5. [1 mark] Name a loss that happens during filtration.
+        答：Some product stays dissolved in the filtrate or stuck to the filter paper.
+    6. [2 marks] Explain why purification (e.g. recrystallisation) can reduce yield.
+        答：Some desired product is lost in the mother liquor / during washing, lowering the recovered mass.

@@ -1,0 +1,374 @@
+== 3.4.1.1 本质与共性 ==
+  练习题：
+    1. [1 mark] State the speed of an electromagnetic wave in a vacuum.
+        答：c = 3.0 × 10⁸ m/s.
+    2. [1 mark] State whether electromagnetic waves need a material medium to travel.
+        答：No, they do not need a medium; they can travel through a vacuum.
+    3. [2 marks] State one property shared by all electromagnetic waves and one property that differs between regions.
+        答：Shared: all are transverse waves travelling at c in vacuum. Different: they have different frequencies / wavelengths.
+    4. [2 marks] A light signal travels 1.5 × 10⁸ m through space. Calculate the time taken. (Use c = 3.0 × 10⁸ m/s.)
+        答：t = d / c = 1.5 × 10⁸ / 3.0 × 10⁸ = 0.50 s.
+    5. [2 marks] Explain why a radio wave and a gamma ray arriving from the same distant star reach Earth at the same time.
+        答：Both travel through vacuum at the same speed c, so for equal distance they take equal time.
+    6. [2 marks] State the type of wave motion of electromagnetic waves.
+        答：They are transverse waves.
+
+== 3.4.1.2 七波段顺序 ==
+  练习题：
+    1. [2 marks] Write the seven regions of the electromagnetic spectrum in order of increasing frequency.
+        答：radio waves → microwaves → infrared → visible light → ultraviolet → X-rays → gamma rays.
+    2. [1 mark] State which region has the longest wavelength.
+        答：Radio waves.
+    3. [1 mark] State which region has the highest frequency.
+        答：Gamma rays.
+    4. [2 marks] A wave has a higher frequency than visible light but a lower frequency than X-rays. Name the region.
+        答：Ultraviolet.
+    5. [2 marks] Explain why visible light forms only a small part of the whole spectrum.
+        答：Visible light is just one narrow band between infrared and ultraviolet; the rest of the spectrum covers much wider frequency / wavelength ranges.
+    6. [2 marks] State whether wavelength increases or decreases as you move from radio waves to gamma rays.
+        答：Wavelength decreases from radio waves (longest) to gamma rays (shortest).
+
+== 3.4.2.1 特征与用途 ==
+  练习题：
+    1. [2 marks] State two uses of radio waves.
+        答：Broadcasting (radio / TV) and communications (mobile phones / radar).
+    2. [1 mark] State which region of the spectrum has the longest wavelength.
+        答：Radio waves.
+    3. [2 marks] A radio wave has wavelength 600 m. Calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+        答：f = c / λ = 3.0 × 10⁸ / 600 = 5.0 × 10⁵ Hz = 500 kHz.
+    4. [2 marks] Explain why radio waves are suitable for long-distance communication.
+        答：They have long wavelengths, so they diffract around obstacles and can reflect off the ionosphere, travelling far.
+    5. [1 mark] State whether radio waves have higher or lower frequency than microwaves.
+        答：Lower frequency than microwaves.
+    6. [2 marks] State the approximate speed of a radio wave in air and in vacuum.
+        答：≈ 3.0 × 10⁸ m/s in both air and vacuum.
+
+== 3.4.3.1 加热原理 ==
+  练习题：
+    1. [2 marks] Explain how a microwave oven heats food.
+        答：Microwaves make polar water molecules in the food vibrate (resonate), producing heat; food heats from inside.
+    2. [2 marks] Explain why a dry plate stays cool in a microwave oven.
+        答：The plate contains little water, so it absorbs little microwave energy and does not heat much.
+    3. [2 marks] State the type of electromagnetic wave used in a microwave oven and one other use.
+        答：Microwaves; also used for satellite communication and mobile phones.
+    4. [1 mark] State whether microwaves have higher or lower frequency than radio waves.
+        答：Higher frequency than radio waves.
+    5. [2 marks] A microwave has frequency 2.45 GHz and wavelength 0.122 m. Calculate its speed.
+        答：v = f λ = 2.45 × 10⁹ × 0.122 = 2.99 × 10⁸ m/s ≈ 3.0 × 10⁸ m/s.
+    6. [2 marks] Explain why a microwave oven door has a metal mesh screen.
+        答：The metal mesh reflects microwaves (holes smaller than the wavelength) keeping them inside, while letting visible light through.
+
+== 3.4.3.2 通信用途 ==
+  练习题：
+    1. [2 marks] State two communication uses of microwaves.
+        答：Satellite communication and mobile (cell) phones.
+    2. [2 marks] Explain why microwave links often use satellites or tall masts.
+        答：Microwaves travel in straight lines and are not strongly diffracted, so they need relays (satellites / masts) to go over the horizon.
+    3. [1 mark] State whether microwave frequency is higher or lower than that of radio waves.
+        答：Higher than radio waves.
+    4. [2 marks] State one advantage of using high-frequency microwaves for communication.
+        答：High frequency allows a large bandwidth, so more information can be carried.
+    5. [2 marks] A microwave link operates at 10 GHz. State the spectrum region and compare its frequency with infrared.
+        答：It is a microwave; its frequency is lower than that of infrared.
+    6. [2 marks] Explain why microwaves are directed in narrow beams rather than spread out.
+        答：Short wavelength means little diffraction, so the beam stays narrow and can be aimed precisely.
+
+== 3.4.4.1 特征与用途 ==
+  练习题：
+    1. [2 marks] State two uses of infrared radiation.
+        答：Remote controls and thermal imaging (also cooking / heating).
+    2. [2 marks] Explain why a hot object emits more infrared radiation than a cool one.
+        答：The rate of infrared (thermal) radiation emitted increases with temperature.
+    3. [1 mark] State whether infrared frequency is higher or lower than that of visible light.
+        答：Lower than visible light (higher than microwaves).
+    4. [2 marks] A remote control emits infrared of wavelength 9.4 × 10⁻⁷ m. Calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+        答：f = c / λ = 3.0 × 10⁸ / 9.4 × 10⁻⁷ = 3.2 × 10¹⁴ Hz.
+    5. [2 marks] Explain why a remote control uses infrared rather than visible light.
+        答：Infrared is invisible so it does not light the room, and it is cheaply produced by an LED.
+    6. [2 marks] State what property of an object determines how much infrared it emits.
+        答：Its temperature (hotter objects emit more infrared per second).
+
+== 3.4.5.1 波段范围 ==
+  练习题：
+    1. [2 marks] State the approximate wavelength range of visible light and name its seven colours.
+        答：≈ 400 nm to 700 nm; red, orange, yellow, green, blue, indigo, violet.
+    2. [2 marks] White light passes through a prism and forms a spectrum. Explain why.
+        答：Different colours are refracted by different amounts; red bends least, violet bends most, so they spread into a spectrum.
+    3. [2 marks] A green laser has wavelength 532 nm. Calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+        答：λ = 5.32 × 10⁻⁷ m; f = c / λ = 3.0 × 10⁸ / 5.32 × 10⁻⁷ = 5.6 × 10¹⁴ Hz.
+    4. [1 mark] State which visible colour has the longest wavelength.
+        答：Red.
+    5. [2 marks] State whether violet or red light is refracted more by a prism.
+        答：Violet is refracted more because it has the higher frequency / shorter wavelength.
+    6. [2 marks] Explain why white light is described as a mixture of colours.
+        答：White light contains all visible colours combined; a prism separates them by different refraction.
+
+== 3.4.5.2 颜色与频率 ==
+  练习题：
+    1. [1 mark] State which visible colour has the lowest frequency.
+        答：Red.
+    2. [1 mark] State which visible colour has the highest frequency.
+        答：Violet.
+    3. [2 marks] Red light enters water. State whether its colour changes and explain.
+        答：No, colour is unchanged because frequency does not change when light enters a new medium.
+    4. [2 marks] A violet light has wavelength 4.0 × 10⁻⁷ m in air. Calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+        答：f = c / λ = 3.0 × 10⁸ / 4.0 × 10⁻⁷ = 7.5 × 10¹⁴ Hz.
+    5. [2 marks] Explain why the colour of light is determined by its frequency rather than its wavelength.
+        答：Frequency stays constant when light changes medium; wavelength and speed change, so colour (which does not change) must depend on frequency.
+    6. [2 marks] State which changes when light goes from air to glass: frequency, speed, or both.
+        答：Speed changes; frequency stays the same.
+
+== 3.4.6.1 特征与危害 ==
+  练习题：
+    1. [2 marks] State two uses of ultraviolet radiation and one danger.
+        答：Uses: fluorescence and sterilising / killing bacteria. Danger: causes sunburn and skin cancer.
+    2. [2 marks] Explain why UV exposure is harmful even though it is invisible.
+        答：Ultraviolet has more energy than visible light and can damage cell DNA, causing burns / cancer.
+    3. [1 mark] State whether UV frequency is higher or lower than visible light.
+        答：Higher than visible light.
+    4. [2 marks] State the spectrum region just below UV in frequency and just above.
+        答：Below: visible light; above: X-rays.
+    5. [2 marks] Explain how UV is used to sterilise water.
+        答：UV kills microorganisms (bacteria) by damaging their DNA, purifying the water.
+    6. [2 marks] State one safety precaution when using a UV lamp.
+        答：Wear protective glasses / shield skin, and limit exposure time.
+
+== 3.4.7.1 X 射线 ==
+  练习题：
+    1. [2 marks] State two uses of X-rays.
+        答：Medical imaging (e.g. of bones) and airport security scanning.
+    2. [2 marks] Explain why an X-ray image shows bones but not soft tissue clearly.
+        答：X-rays pass through soft tissue but are absorbed by dense bone, so bone appears as a shadow on the image.
+    3. [2 marks] State two precautions to reduce harm from X-rays.
+        答：Limit exposure time, use lead shielding / aprons, and X-ray only when necessary.
+    4. [1 mark] State whether X-rays have higher or lower frequency than ultraviolet.
+        答：Higher frequency than ultraviolet.
+    5. [2 marks] Explain why X-ray machines use lead shielding.
+        答：Lead absorbs X-rays, protecting staff and patients from unnecessary exposure.
+    6. [2 marks] State which part of an atom X-rays come from, compared with gamma rays.
+        答：X-rays come from electron transitions; gamma rays come from the nucleus.
+
+== 3.4.7.2 γ 射线 ==
+  练习题：
+    1. [2 marks] State the source of gamma rays and one medical use.
+        答：From the nuclei of radioactive atoms; used in radiotherapy to kill tumour cells.
+    2. [2 marks] Explain why gamma sources are stored behind thick lead.
+        答：Gamma rays are highly penetrating and harmful; thick lead absorbs them and protects people.
+    3. [1 mark] State whether gamma rays have the highest or lowest frequency in the spectrum.
+        答：Highest frequency (and energy).
+    4. [2 marks] State one use of gamma rays other than medicine.
+        答：Sterilising medical equipment / preserving food.
+    5. [2 marks] Compare the origin of gamma rays and X-rays.
+        答：Gamma rays originate in the nucleus; X-rays originate from electron transitions.
+    6. [2 marks] Explain why gamma rays can be used to kill bacteria in food.
+        答：Gamma rays have very high energy and damage the cells / DNA of microorganisms.
+
+== 4.1.1.1 定义与公式 ==
+  练习题：
+    1. [2 marks] A charge of 10 C passes a point in 2.0 s. Calculate the current.
+        答：I = Q / t = 10 / 2.0 = 5.0 A.
+    2. [2 marks] A current of 3.0 A flows for 5.0 s. Calculate the charge transferred.
+        答：Q = I t = 3.0 × 5.0 = 15 C.
+    3. [1 mark] State the unit of electric current.
+        答：Ampere (A).
+    4. [2 marks] State the relationship between current, charge and time.
+        答：I = Q / t.
+    5. [2 marks] A current of 0.50 A flows for 10 s. Calculate the charge.
+        答：Q = I t = 0.50 × 10 = 5.0 C.
+    6. [2 marks] Explain what 1 ampere means in terms of charge and time.
+        答：1 A = 1 C of charge passing a point each second.
+
+== 4.1.1.2 方向与电子流 ==
+  练习题：
+    1. [2 marks] State the direction of conventional current and the direction of electron flow in the external circuit.
+        答：Conventional current flows from positive to negative terminal; electrons flow from negative to positive.
+    2. [1 mark] Which particles actually move in a metal wire to carry current?
+        答：Electrons.
+    3. [2 marks] Explain why the current arrow is drawn from positive to negative although electrons move the other way.
+        答：Conventional current is defined as the flow of positive charge, a historical convention; electrons (negative) move oppositely.
+    4. [2 marks] State the direction in which you would draw the current arrow around a circuit diagram.
+        答：From the positive battery terminal, through the external circuit, to the negative terminal.
+    5. [1 mark] State whether protons move through the wire to carry current.
+        答：No, protons stay fixed in the nuclei.
+    6. [2 marks] A bulb lights in a circuit. State the actual direction of electron movement through the bulb.
+        答：Electrons move from the negative terminal, through the bulb, to the positive terminal.
+
+== 4.1.2.1 定义与公式 ==
+  练习题：
+    1. [2 marks] Three 1.5 V cells are in series. Calculate the total voltage.
+        答：V = 1.5 + 1.5 + 1.5 = 4.5 V.
+    2. [2 marks] A battery transfers 12 J to every 3.0 C of charge. Calculate the potential difference.
+        答：V = E / Q = 12 / 3.0 = 4.0 V.
+    3. [1 mark] State the unit of potential difference.
+        答：Volt (V).
+    4. [2 marks] State what 1 volt means in terms of energy and charge.
+        答：1 V = 1 J of energy per coulomb of charge (1 V = 1 J/C).
+    5. [2 marks] A 6.0 V battery is used. State the energy given to 2.0 C of charge.
+        答：E = V Q = 6.0 × 2.0 = 12 J.
+    6. [2 marks] Two 2.0 V cells are connected in series. State the total voltage.
+        答：4.0 V.
+
+== 4.1.2.2 串并联电压 ==
+  练习题：
+    1. [2 marks] Two lamps in parallel are connected to a 6.0 V supply. State the voltage across each.
+        答：6.0 V each (parallel branches have equal voltage).
+    2. [2 marks] Two lamps in series have 2.0 V and 4.0 V across them. Calculate the supply voltage.
+        答：V_total = 2.0 + 4.0 = 6.0 V.
+    3. [2 marks] A 9.0 V battery powers two series resistors; one has 3.0 V. Find the other voltage.
+        答：V₂ = 9.0 − 3.0 = 6.0 V.
+    4. [1 mark] State how the voltage compares across branches in a parallel circuit.
+        答：It is the same across each branch.
+    5. [2 marks] State how the total voltage relates to the parts in a series circuit.
+        答：Total voltage = sum of the individual voltages.
+    6. [2 marks] Four 1.5 V cells in series supply a circuit. State the total voltage.
+        答：4 × 1.5 = 6.0 V.
+
+== 4.1.3.1 电阻与欧姆定律 ==
+  练习题：
+    1. [2 marks] A lamp has 6.0 V across it and 2.0 A through it. Calculate its resistance.
+        答：R = V / I = 6.0 / 2.0 = 3.0 Ω.
+    2. [2 marks] A 4.0 Ω resistor carries 3.0 A. Calculate the potential difference.
+        答：V = I R = 3.0 × 4.0 = 12 V.
+    3. [2 marks] A 5.0 Ω resistor is connected to a 10 V supply. Calculate the current.
+        答：I = V / R = 10 / 5.0 = 2.0 A.
+    4. [1 mark] State Ohm's law in symbols.
+        答：V = I R.
+    5. [2 marks] A resistor has 8.0 V across it and 2.0 A through it. Calculate R.
+        答：R = 8.0 / 2.0 = 4.0 Ω.
+    6. [2 marks] For an ohmic conductor at constant temperature, state how current varies with potential difference.
+        答：Current is directly proportional to potential difference (I ∝ V).
+
+== 4.1.3.2 电阻的影响因素 ==
+  练习题：
+    1. [2 marks] A wire is stretched to double its length and halve its cross-sectional area. State the factor by which its resistance changes.
+        答：R ∝ L / A, so resistance increases by 2 ÷ (1/2) = 4 times.
+    2. [2 marks] State what happens to the resistance of a metal wire as its temperature increases.
+        答：Resistance increases (ions vibrate more, opposing electron flow).
+    3. [2 marks] Two copper wires are identical except B is twice as long as A. Compare their resistances.
+        答：R ∝ L, so B has twice the resistance of A.
+    4. [2 marks] State the four factors affecting the resistance of a wire.
+        答：Material (resistivity), length, cross-sectional area, temperature.
+    5. [1 mark] State whether resistance depends on the applied voltage.
+        答：No, resistance is a property of the wire and does not depend on voltage or current.
+    6. [2 marks] A thick wire and a thin wire of the same material and length are compared. Which has lower resistance?
+        答：The thick wire (larger cross-sectional area) has lower resistance.
+
+== 4.1.4.1 电流与电压 ==
+  练习题：
+    1. [2 marks] Resistors 2.0 Ω and 4.0 Ω are in series with a 6.0 V supply. Calculate total resistance and current.
+        答：R_total = 2.0 + 4.0 = 6.0 Ω; I = V / R = 6.0 / 6.0 = 1.0 A.
+    2. [1 mark] In a series circuit, state how the current at different points compares.
+        答：It is the same at every point.
+    3. [2 marks] Two series lamps share 9.0 V; one has 3.0 V. State the other voltage.
+        答：9.0 − 3.0 = 6.0 V.
+    4. [2 marks] Three resistors 1.0 Ω, 2.0 Ω, 3.0 Ω in series. State total resistance.
+        答：R_total = 1.0 + 2.0 + 3.0 = 6.0 Ω.
+    5. [2 marks] In a series circuit the current is 0.40 A at one point. State the current elsewhere.
+        答：0.40 A everywhere (series current is the same).
+    6. [2 marks] State how total resistance relates to individual resistances in series.
+        答：R_total = sum of individual resistances (greater than any one).
+
+== 4.1.4.2 断点影响 ==
+  练习题：
+    1. [2 marks] A series string of lights has one bulb removed. State and explain what happens to the rest.
+        答：All go out because the single path is broken, current = 0.
+    2. [2 marks] Explain why one switch can control all lamps in a series circuit.
+        答：There is one path; opening the switch breaks the whole circuit, stopping all current.
+    3. [2 marks] Two cells, a switch and a lamp are in series. The switch is opened. State current and lamp state.
+        答：Current = 0 A; lamp is off.
+    4. [1 mark] State what happens to current in a series circuit if any component fails.
+        答：Current becomes zero everywhere.
+    5. [2 marks] Explain why series wiring is not used for household lights.
+        答：If one lamp fails, the whole circuit breaks and all lights go out.
+    6. [2 marks] A series circuit has a 1.5 V and a 3.0 V cell and a lamp. State the total voltage available.
+        答：1.5 + 3.0 = 4.5 V.
+
+== 4.1.5.1 电压与电流 ==
+  练习题：
+    1. [2 marks] Two 6.0 Ω resistors in parallel with a 12 V supply. Calculate current in each branch and total current.
+        答：Each: I = 12 / 6.0 = 2.0 A; total = 2.0 + 2.0 = 4.0 A.
+    2. [1 mark] In a parallel circuit, state what is the same across each branch.
+        答：The potential difference (voltage) is the same across each branch.
+    3. [2 marks] Two lamps in parallel draw 0.30 A and 0.50 A. Calculate the total current.
+        答：I_total = 0.30 + 0.50 = 0.80 A.
+    4. [2 marks] State how total current relates to branch currents in parallel.
+        答：Total current = sum of branch currents.
+    5. [2 marks] A 6.0 V supply feeds two parallel branches, each 3.0 Ω. State current in each and total.
+        答：Each I = 6.0 / 3.0 = 2.0 A; total = 4.0 A.
+    6. [2 marks] State whether total resistance in parallel is greater or less than the smallest resistor.
+        答：Less than the smallest individual resistor.
+
+== 4.1.5.2 互不影响 ==
+  练习题：
+    1. [2 marks] In a parallel circuit one lamp is removed. State what happens to the other lamp and explain.
+        答：The other stays on because each branch is independent and still connected to the supply.
+    2. [2 marks] Explain why household lighting uses parallel wiring.
+        答：Each lamp gets full voltage and works independently; one failing does not affect the others.
+    3. [2 marks] Three parallel branches each draw 0.20 A. One branch opens. State the new total current.
+        答：Two branches remain: 0.20 + 0.20 = 0.40 A.
+    4. [1 mark] State whether branches in a parallel circuit affect each other.
+        答：No, they are independent.
+    5. [2 marks] A parallel circuit has two lamps; one is switched off. State the state of the other.
+        答：It remains on.
+    6. [2 marks] Explain why removing one bulb in parallel does not stop the others.
+        答：Current has alternative paths, so the remaining branches still form a complete circuit.
+
+== 4.1.6.1 串联总阻 ==
+  练习题：
+    1. [2 marks] Calculate total resistance of 3.0 Ω and 6.0 Ω in series.
+        答：R_total = 3.0 + 6.0 = 9.0 Ω.
+    2. [2 marks] Resistors 2.0 Ω, 5.0 Ω, 3.0 Ω in series. State total resistance.
+        答：2.0 + 5.0 + 3.0 = 10.0 Ω.
+    3. [2 marks] A 9.0 Ω total is two series resistors; one is 4.0 Ω. Find the other.
+        答：9.0 = 4.0 + R₂ → R₂ = 5.0 Ω.
+    4. [1 mark] State whether series total resistance is greater or less than each resistor.
+        答：Greater than any individual resistor.
+    5. [2 marks] Two 4.0 Ω resistors in series. State total resistance.
+        答：4.0 + 4.0 = 8.0 Ω.
+    6. [2 marks] State the formula for total resistance of resistors in series.
+        答：R_total = R₁ + R₂ + …
+
+== 4.1.6.2 并联总阻 ==
+  练习题：
+    1. [2 marks] Calculate total resistance of 3.0 Ω and 6.0 Ω in parallel.
+        答：1 / R = 1 / 3.0 + 1 / 6.0 = 1/2 → R = 2.0 Ω.
+    2. [2 marks] Two identical 8.0 Ω resistors in parallel. State total resistance.
+        答：R = 8.0 / 2 = 4.0 Ω (or 8 × 8 / (8 + 8) = 4.0 Ω).
+    3. [2 marks] A 2.0 Ω total comes from two equal parallel resistors. Find each.
+        答：R = 2 × 2.0 = 4.0 Ω each.
+    4. [1 mark] State whether parallel total resistance is greater or less than the smallest resistor.
+        答：Less than the smallest individual resistor.
+    5. [2 marks] Two 6.0 Ω resistors in parallel. State total resistance.
+        答：6.0 / 2 = 3.0 Ω.
+    6. [2 marks] State the formula for total resistance of resistors in parallel.
+        答：1 / R_total = 1 / R₁ + 1 / R₂ + …
+
+== 4.1.7.1 符号与画图 ==
+  练习题：
+    1. [2 marks] State the standard symbol order to draw a battery, switch and lamp in series.
+        答：Draw a battery, then a switch, then a lamp, connected in one closed loop with wires.
+    2. [1 mark] State the rule for marking a connection point (junction) in a circuit diagram.
+        答：Draw a solid dot where wires join; crossing wires without a dot are not connected.
+    3. [2 marks] Name the symbol used to measure current and how it is connected.
+        答：An ammeter (circle with A); connected in series.
+    4. [2 marks] State two standard circuit symbols you should recognise.
+        答：Battery (long/short lines) and lamp (cross in circle), among others.
+    5. [2 marks] Explain why a clear circuit diagram uses standard symbols.
+        答：Standard symbols let anyone read the circuit unambiguously and show connections correctly.
+    6. [2 marks] A diagram shows two wires crossing without a dot. State what this means.
+        答：The wires are not connected at the crossing.
+
+== 4.1.7.2 电表接法 ==
+  练习题：
+    1. [2 marks] State how to connect a meter to measure current through a lamp and voltage across it.
+        答：Ammeter in series with the lamp; voltmeter in parallel across the lamp.
+    2. [2 marks] Explain why an ammeter must not be placed directly across a battery.
+        答：It has very low resistance and would draw a huge current, shorting the battery / damaging the meter.
+    3. [1 mark] State the ideal resistance of a voltmeter.
+        答：Very large / infinite resistance.
+    4. [1 mark] State the ideal resistance of an ammeter.
+        答：Zero resistance.
+    5. [2 marks] A voltmeter reads 4.0 V. State how it is connected.
+        答：In parallel across the component.
+    6. [2 marks] Explain why a voltmeter is connected in parallel, not in series.
+        答：In parallel it measures the potential difference between two points without breaking the circuit; in series it would stop current.

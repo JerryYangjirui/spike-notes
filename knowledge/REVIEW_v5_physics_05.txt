@@ -1,0 +1,344 @@
+== 3.2.1.1 定律 ==
+  练习题：
+    1. [1 mark] State the law of reflection.
+        答：The angle of incidence equals the angle of reflection (i = r); the incident ray, the normal and the reflected ray lie in the same plane.
+    2. [1 mark] Write down the value of the angle of reflection when the angle of incidence is 25°.
+        答：25°.
+    3. [2 marks] A ray hits a plane mirror. The angle between the incident ray and the mirror surface is 70°. Calculate the angle of reflection.
+        答：Angle of incidence = 90° − 70° = 20°; by the law of reflection, angle of reflection = 20°.
+    4. [2 marks] Explain how the normal is drawn at the point where a ray strikes a mirror.
+        答：The normal is drawn perpendicular (at 90°) to the mirror surface at the point of incidence.
+    5. [1 mark] State whether the law of reflection applies to diffuse reflection.
+        答：Yes, every individual ray obeys i = r.
+    6. [2 marks] A ray is reflected by a mirror and the angle of reflection is 40°. State the angle between the incident ray and the normal.
+        答：40°, because the angle of incidence equals the angle of reflection.
+
+== 3.2.1.2 漫反射 ==
+  练习题：
+    1. [1 mark] State what is meant by diffuse reflection.
+        答：Reflection of light in many directions from a rough surface.
+    2. [2 marks] Explain why a page of a book can be read from any direction.
+        答：The paper surface is rough, so it diffusely reflects light in all directions; some reflected light reaches the eye from every angle.
+    3. [2 marks] State whether the law of reflection still applies during diffuse reflection. Give a reason.
+        答：Yes; each tiny part of the surface still has i = r, but the normals point in different directions, so rays leave in many directions.
+    4. [1 mark] Give one difference between specular and diffuse reflection.
+        答：Specular reflection sends light in one direction (smooth surface); diffuse reflection sends it in many directions (rough surface).
+    5. [2 marks] Explain why a mirror gives a clear image from only one position while a wall does not.
+        答：A mirror is smooth so reflected rays stay parallel and reach the eye from one direction; a wall is rough and scatters light, so no single reflected direction.
+    6. [2 marks] Describe what is seen if a parallel beam hits a rough surface.
+        答：The beam is reflected in many directions (diffuse reflection), so it spreads rather than staying as one beam.
+
+== 3.2.2.1 偏折规则 ==
+  练习题：
+    1. [1 mark] State what is meant by refraction of light.
+        答：The change in direction of light as it passes from one medium into another of different optical density.
+    2. [2 marks] Light passes from air into glass. State the direction in which it bends relative to the normal.
+        答：Glass is denser than air, so the light slows down and bends towards the normal.
+    3. [2 marks] Light travels from water into air at an angle of incidence of 15°. State the direction of bending and why.
+        答：Air is less dense, so the ray bends away from the normal; the angle of refraction is greater than 15°.
+    4. [1 mark] State one property of light that does NOT change during refraction.
+        答：The frequency of the light.
+    5. [2 marks] Explain why a pencil partly in water appears bent at the surface.
+        答：Light from the underwater part refracts away from the normal as it leaves the water, so the part appears displaced; the eye sees it as bent.
+    6. [2 marks] Compare the speed of light in air and in glass.
+        答：Light travels faster in air than in glass; it slows in the denser glass, causing refraction.
+
+== 3.2.2.2 视深变浅 ==
+  练习题：
+    1. [2 marks] Explain, in terms of refraction, why a swimming pool appears shallower than it really is.
+        答：Light from the bottom bends away from the normal leaving the water, so rays seem to come from higher up; the apparent depth is less than the real depth.
+    2. [1 mark] State whether the apparent depth of an object under water is greater or less than its real depth.
+        答：Less than the real depth.
+    3. [2 marks] A spear fisher sees a fish. Explain why he should aim below the apparent position of the fish.
+        答：The fish's image is shallower than its true position, so aiming at the image misses; aiming lower hits the real fish.
+    4. [2 marks] State why the apparent depth does not equal the real depth when viewed from directly above.
+        答：Refraction at the water-air surface changes the direction of the emerging rays, displacing the apparent position upward.
+    5. [1 mark] Write down one practical situation where apparent depth matters.
+        答：Spear fishing / judging depth of a pool / placing objects under water.
+    6. [2 marks] An object at the bottom of a pool appears 1.2 m deep but is really 1.6 m deep. Explain the difference.
+        答：Refraction makes the rays from the object bend away from the normal at the surface, so the eye traces them back to a shallower apparent position.
+
+== 3.2.3.1 条件 ==
+  练习题：
+    1. [2 marks] State the two conditions needed for total internal reflection.
+        答：(1) Light travels from a denser to a less dense medium. (2) The angle of incidence is greater than the critical angle.
+    2. [2 marks] The critical angle for water-air is 49°. A ray in water strikes the surface at 55°. State and explain what happens.
+        答：55° > 49°, so total internal reflection occurs; the ray is reflected back into the water with no refraction.
+    3. [2 marks] A ray in glass meets a glass-air boundary at 30°. The critical angle is 42°. State what happens.
+        答：30° < 42°, so the ray is refracted away from the normal; no total internal reflection.
+    4. [1 mark] Define the critical angle.
+        答：The angle of incidence in the denser medium at which the refracted ray travels along the boundary.
+    5. [2 marks] Explain why total internal reflection cannot occur when light goes from air into water.
+        答：It requires travel from denser to less dense; air to water is less dense to denser, so the condition is not met.
+    6. [2 marks] State what happens to the refracted ray when the angle of incidence equals the critical angle.
+        答：The refracted ray travels along the boundary between the two media.
+
+== 3.2.3.2 应用 ==
+  练习题：
+    1. [2 marks] Describe how an optical fibre carries light using total internal reflection.
+        答：Light in the dense core hits the core-cladding boundary above the critical angle and is totally internally reflected, bouncing along to the far end.
+    2. [2 marks] State why the cladding of an optical fibre must be less optically dense than the core.
+        答：Total internal reflection needs light to pass from denser to less dense, so the cladding is made less dense than the core.
+    3. [1 mark] Give one use of total internal reflection other than in optical fibres.
+        答：Reflecting prisms in periscopes or camera viewfinders.
+    4. [2 marks] Explain why light does not escape through the side of a well-made optical fibre.
+        答：The angle at the core-cladding boundary exceeds the critical angle everywhere, so all light is reflected back inside.
+    5. [2 marks] State one advantage of using total internal reflection to send signals along fibres.
+        答：Very little light is lost at each bounce, so signals travel long distances with low loss.
+    6. [2 marks] Describe how a periscope uses total internal reflection.
+        答：Two 45° prisms reflect light by total internal reflection so the viewer sees over an obstacle.
+
+== 3.2.4.1 会聚与焦距 ==
+  练习题：
+    1. [1 mark] State what happens to parallel rays after passing through a convex lens.
+        答：They converge at the principal focus on the far side.
+    2. [1 mark] Write down what is meant by the focal length of a lens.
+        答：The distance from the optical centre of the lens to its principal focus.
+    3. [2 marks] A convex lens has focal length 8 cm. Another has focal length 20 cm. State which has the stronger converging power.
+        答：The 8 cm lens; a shorter focal length means stronger converging power.
+    4. [2 marks] Parallel rays travel parallel to the principal axis towards a convex lens of focal length 12 cm. State where they meet.
+        答：At the principal focus, 12 cm from the lens centre on the far side.
+    5. [1 mark] State the direction of a ray that passes through the optical centre of a thin convex lens.
+        答：It continues in a straight line, undeviated.
+    6. [2 marks] Explain, with a ray, how a convex lens focuses sunlight to a point.
+        答：Incoming parallel sun rays are refracted by the lens and converge at the principal focus, concentrating energy at that point.
+
+== 3.2.4.2 成像规律 ==
+  练习题：
+    1. [2 marks] An object is placed 60 cm from a convex lens of focal length 20 cm. State the nature of the image.
+        答：u = 60 cm > 2f = 40 cm, so the image is real, inverted and diminished.
+    2. [2 marks] An object is placed 30 cm from a convex lens with f = 20 cm (2f = 40 cm). State the image nature.
+        答：f = 20 cm < u = 30 cm < 2f = 40 cm, so the image is real, inverted and magnified.
+    3. [2 marks] An object is placed 15 cm from a convex lens of focal length 20 cm. State the image nature.
+        答：u = 15 cm < f = 20 cm, so the image is virtual, upright and magnified.
+    4. [1 mark] State for which object distance a convex lens gives a magnified, upright image that cannot be caught on a screen.
+        答：When the object is closer than the focal length (u < f).
+    5. [2 marks] Explain why a slide projector places the slide just beyond the focal length.
+        答：For f < u < 2f the lens forms a real, inverted, magnified image on the screen; placing it just beyond f gives a large image.
+    6. [2 marks] State and explain what happens to the image size as the object moves from far away towards 2f.
+        答：The image grows from very small (u >> 2f) towards the same size at u = 2f, since it changes from diminished to same-size.
+
+== 3.2.4.3 实像与虚像 ==
+  练习题：
+    1. [1 mark] State the difference between a real image and a virtual image.
+        答：A real image is formed where actual rays meet (can be on a screen); a virtual image is where rays appear to come from (cannot be on a screen).
+    2. [2 marks] A convex lens forms an image that can be caught on a screen. State whether it is real or virtual and why.
+        答：Real, because a screen can only catch an image where actual light rays converge.
+    3. [2 marks] A magnifying glass shows an enlarged upright image of a coin with no screen. State its type and why.
+        答：Virtual, because only the backward extensions of rays meet; no light reaches that point, so it cannot be on a screen.
+    4. [1 mark] State whether a virtual image can be projected onto a screen.
+        答：No.
+    5. [2 marks] Explain, with a ray description, why the image from a cinema projector is real.
+        答：The lens converges actual light rays from the film onto the screen, where they meet to form the image.
+    6. [2 marks] State which of a convex lens image (u > 2f) and a concave lens image is real.
+        答：Only the convex lens image (u > 2f) is real; the concave lens always gives a virtual image.
+
+== 3.2.5.1 成像规律 ==
+  练习题：
+    1. [1 mark] State what a concave lens does to a parallel beam of light.
+        答：It diverges (spreads out) the beam as if from the principal focus on the same side.
+    2. [2 marks] An object is placed in front of a concave lens. State the nature of the image formed.
+        答：Always virtual, upright and diminished, for any object distance.
+    3. [2 marks] State one use of a concave lens and explain why it works.
+        答：Correcting short sight; it diverges light so the image is pushed back onto the retina.
+    4. [1 mark] State whether a concave lens can ever form a real image of a real object.
+        答：No, it always forms a virtual image.
+    5. [2 marks] Compare the image from a concave lens with that from a convex lens when the object is beyond 2f.
+        答：Concave: virtual, upright, diminished. Convex: real, inverted, diminished. Both diminished but one virtual, one real.
+    6. [2 marks] Explain why a short-sighted person sees distant objects blurred without glasses.
+        答：Their eye converges light too strongly, focusing in front of the retina; a diverging lens moves the focus back onto the retina.
+
+== 3.2.5.2 与凸镜对比 ==
+  练习题：
+    1. [2 marks] Describe what each of a convex lens and a concave lens does to a parallel beam.
+        答：Convex lens converges the beam to a real focus; concave lens diverges the beam from a virtual focus.
+    2. [2 marks] State which lens type can form a real image and give the condition.
+        答：A convex (converging) lens, when the object is farther than the focal length (u > f).
+    3. [2 marks] State which lens always forms a virtual image and describe it.
+        答：A concave lens always forms a virtual, upright, diminished image.
+    4. [1 mark] State one everyday use of a concave lens.
+        答：Spectacles to correct short sight (myopia).
+    5. [2 marks] Explain the difference between a lens and a mirror in forming an image.
+        答：A lens forms images by refraction (light passes through); a mirror forms them by reflection (light bounces off).
+    6. [2 marks] A convex lens (f = 10 cm) has an object at 8 cm. State the image type and compare with a concave lens.
+        答：Convex: virtual, upright, magnified (u < f). A concave lens would give virtual, upright, diminished.
+
+== 3.2.6.1 成因 ==
+  练习题：
+    1. [2 marks] Explain, in terms of refractive index, why white light splits into colours in a prism.
+        答：Each colour has a different frequency and refractive index in glass, so each is refracted by a different amount and the colours separate.
+    2. [1 mark] State which colour of visible light is deviated the most by a prism.
+        答：Violet (bent most).
+    3. [1 mark] State which colour is deviated the least.
+        答：Red (bent least).
+    4. [2 marks] State what is meant by dispersion of white light.
+        答：The separation of white light into its constituent colours because the colours refract by different amounts.
+    5. [2 marks] Explain why a prism produces a spectrum but a plain glass slab does not show separate colours clearly.
+        答：A prism's angled faces send the differently refracted colours in clearly different directions; a parallel slab brings them back together.
+    6. [2 marks] State what type of light white light is.
+        答：A mixture of colours (the visible spectrum).
+
+== 3.2.6.2 七色顺序 ==
+  练习题：
+    1. [2 marks] Write the seven colours of the visible spectrum in order from least to most deviated.
+        答：Red, orange, yellow, green, blue, indigo, violet (ROYGBIV).
+    2. [1 mark] In a rainbow, state which colour appears on the outside of the arc.
+        答：Red.
+    3. [1 mark] State which colour has the highest frequency.
+        答：Violet.
+    4. [2 marks] Explain why violet is bent more than red by a prism.
+        答：Violet has a higher frequency and larger refractive index in glass, so it is refracted (bent) more.
+    5. [2 marks] State which colour has the longest wavelength in the visible spectrum.
+        答：Red.
+    6. [2 marks] A student lists the spectrum as VIBGYOR. State whether this is from most to least deviated.
+        答：Yes; violet (most deviated) to red (least deviated).
+
+== 3.3.1.1 产生与传播 ==
+  练习题：
+    1. [1 mark] State how sound is produced.
+        答：By a vibrating object.
+    2. [2 marks] Explain why a bell inside an evacuated jar cannot be heard.
+        答：Sound needs a material medium; a vacuum has no particles, so the wave cannot travel out.
+    3. [1 mark] State through which state of matter sound travels fastest.
+        答：Solids.
+    4. [2 marks] Describe the particle motion in a sound wave travelling through air.
+        答：Particles move back and forth along the direction of travel (longitudinal), forming compressions and rarefactions.
+    5. [2 marks] State whether sound is a longitudinal or transverse wave and why.
+        答：Longitudinal, because particles vibrate parallel to the direction of energy transfer.
+    6. [2 marks] Explain why you can hear a train approaching by putting your ear to the rail sooner than through air.
+        答：Sound travels faster in the solid rail than in air, so the vibration reaches the ear earlier.
+
+== 3.3.1.2 介质速度 ==
+  练习题：
+    1. [1 mark] State the approximate speed of sound in air at 15°C.
+        答：About 340 m/s.
+    2. [2 marks] Rank the speed of sound in air, water and steel from slowest to fastest.
+        答：Air < water < steel.
+    3. [2 marks] Explain why sound travels faster in steel than in air.
+        答：Steel particles are closer together, so vibrations pass more quickly from one to the next.
+    4. [1 mark] State the speed of sound in a vacuum.
+        答：Zero (sound cannot travel in a vacuum).
+    5. [2 marks] State and explain the order of speed in the three states of matter.
+        答：Solid > liquid > gas, because particle spacing decreases from gas to solid.
+    6. [2 marks] A student says sound travels at 340 m/s in all materials. State whether this is correct.
+        答：No; 340 m/s is only for air at 15°C; sound is faster in liquids and solids.
+
+== 3.3.2.1 定义 ==
+  练习题：
+    1. [1 mark] State what property of a sound wave determines its pitch.
+        答：Its frequency.
+    2. [2 marks] A sound wave has frequency 1000 Hz and another 250 Hz. State which has the higher pitch.
+        答：The 1000 Hz wave has the higher pitch.
+    3. [1 mark] Write the unit of frequency.
+        答：Hertz (Hz).
+    4. [2 marks] A mouse squeaks at 10 kHz and a lion roars at 100 Hz. State which has the higher pitch and why.
+        答：The mouse; pitch increases with frequency, and 10 kHz > 100 Hz.
+    5. [2 marks] Explain the difference between pitch and loudness.
+        答：Pitch depends on frequency (high or low); loudness depends on amplitude (loud or quiet).
+    6. [2 marks] State what happens to the pitch of a guitar string when its length is shortened.
+        答：The frequency rises, so the pitch becomes higher.
+
+== 3.3.2.2 影响因素 ==
+  练习题：
+    1. [2 marks] State how the pitch of a stretched string changes when it is made shorter.
+        答：Shorter length gives higher frequency, so pitch rises.
+    2. [2 marks] The tension in a string is increased. State the effect on frequency and pitch.
+        答：Frequency increases, so pitch becomes higher.
+    3. [2 marks] Two strings differ only in thickness. State which gives the lower pitch.
+        答：The thicker string, because it vibrates at a lower frequency.
+    4. [1 mark] State one way a guitarist raises the pitch of a note.
+        答：Press the string shorter / increase tension / use a thinner string.
+    5. [2 marks] Explain, for a wire of fixed length, how tightening it changes the note heard.
+        答：Greater tension raises the natural frequency, so a higher-pitch note is produced.
+    6. [2 marks] A bass string is long and thick; a treble string is short and thin. Explain the difference in pitch.
+        答：Long, thick strings vibrate slowly (low frequency, low pitch); short, thin strings vibrate fast (high frequency, high pitch).
+
+== 3.3.3.1 定义 ==
+  练习题：
+    1. [1 mark] State what property of a sound wave determines its loudness.
+        答：Its amplitude.
+    2. [2 marks] Two waves have the same frequency but amplitudes 3 cm and 6 cm. State which is louder.
+        答：The 6 cm amplitude wave is louder.
+    3. [1 mark] Write the unit used to measure loudness level.
+        答：Decibel (dB).
+    4. [2 marks] A singer sings more loudly without changing pitch. State what changes in the wave.
+        答：The amplitude increases; the frequency (pitch) stays the same.
+    5. [2 marks] Explain the difference between loudness and pitch.
+        答：Loudness depends on amplitude; pitch depends on frequency.
+    6. [2 marks] State whether a louder sound has a higher frequency. Give a reason.
+        答：Not necessarily; loudness is from amplitude, frequency gives pitch, so a quiet high note and a loud low note are both possible.
+
+== 3.3.3.2 分贝与距离 ==
+  练习题：
+    1. [2 marks] A speaker is 80 dB at 1 m. State and explain what happens to the loudness at 3 m.
+        答：It decreases because the sound energy spreads over a larger area, lowering the amplitude.
+    2. [1 mark] State the unit of the loudness scale.
+        答：Decibel (dB).
+    3. [2 marks] Explain why the decibel scale is not an ordinary number scale.
+        答：It is logarithmic, so each step of 10 dB is a tenfold change in intensity, not a simple addition.
+    4. [2 marks] State the effect on loudness as a listener walks away from a ringing phone.
+        答：Loudness decreases with distance from the source.
+    5. [2 marks] Compare a 30 dB whisper and a 90 dB lorry. State which is louder and why the number is not simply three times.
+        答：The lorry is louder; dB is logarithmic, so 90 dB is vastly more intense than 30 dB, not three times.
+    6. [1 mark] State one reason two people at different distances hear the same bell differently.
+        答：Amplitude (and so loudness) falls with distance from the source.
+
+== 3.3.4.1 回声测距 ==
+  练习题：
+    1. [2 marks] A shout at 340 m/s returns as an echo after 0.50 s. Calculate the distance to the cliff.
+        答：Total distance = 340 × 0.50 = 170 m. One-way distance = 170 / 2 = 85 m.
+    2. [3 marks] A sonar pulse travels at 1500 m/s in water and returns after 0.80 s. Calculate the depth of the seabed.
+        答：Total distance = 1500 × 0.80 = 1200 m. Depth = 1200 / 2 = 600 m.
+    3. [2 marks] Explain why the time measured for an echo must be halved when finding distance.
+        答：The time is for the round trip (out and back), so halving gives the one-way time and distance.
+    4. [2 marks] Sound travels at 340 m/s. An echo takes 1.20 s. Calculate the distance to the wall.
+        答：Total = 340 × 1.20 = 408 m; distance = 408 / 2 = 204 m.
+    5. [2 marks] State what else, besides time, must be known to find echo distance.
+        答：The speed of sound in the medium.
+    6. [2 marks] A bat hears an echo 0.10 s after calling, speed of sound 340 m/s. Calculate how far the insect is.
+        答：Total = 340 × 0.10 = 34 m; distance = 34 / 2 = 17 m.
+
+== 3.3.4.2 声速因素 ==
+  练习题：
+    1. [1 mark] State the speed of sound in air at about 15°C.
+        答：About 340 m/s.
+    2. [2 marks] State whether sound is faster in warm air or cold air and why.
+        答：Faster in warm air; particles move quicker and pass the wave on faster, raising the speed slightly.
+    3. [2 marks] State in which of air, water, steel sound is fastest, with a reason.
+        答：Steel; sound is fastest in solids where particles are closest together.
+    4. [1 mark] State the speed of sound in a vacuum.
+        答：Zero.
+    5. [2 marks] Explain why sound travels faster in water than in air.
+        答：Water particles are closer together than air molecules, so vibrations transfer more quickly.
+    6. [2 marks] A student says temperature does not affect sound speed. State whether this is correct.
+        答：Incorrect; in a gas, sound speeds up slightly as temperature rises.
+
+== 3.3.5.1 定义与特点 ==
+  练习题：
+    1. [1 mark] State the frequency above which sound is called ultrasound.
+        答：Above 20 kHz (20 000 Hz).
+    2. [2 marks] A wave has frequency 25 kHz. State whether it is ultrasound and whether a human can hear it.
+        答：25 kHz > 20 kHz, so it is ultrasound and humans cannot hear it.
+    3. [2 marks] State one property of ultrasound that makes it useful for imaging.
+        答：Short wavelength, so it can be focused into a narrow beam and resolve fine detail.
+    4. [1 mark] State the upper limit of human hearing in Hz.
+        答：About 20 000 Hz (20 kHz).
+    5. [2 marks] Explain why ultrasound and not ordinary sound is used to scan soft tissue.
+        答：Its short wavelength gives a narrow beam and good detail, and it penetrates tissue while reflecting from boundaries.
+    6. [2 marks] State whether a 15 kHz sound is ultrasound.
+        答：No; 15 kHz is below 20 kHz, so it is within the audible range for many people.
+
+== 3.3.5.2 应用 ==
+  练习题：
+    1. [1 mark] State one medical use of ultrasound.
+        答：Scanning a foetus / imaging inside the body.
+    2. [2 marks] Explain how ultrasound cleans a delicate object.
+        答：High-frequency ultrasound forms tiny collapsing bubbles (cavitation) that remove dirt without scratching.
+    3. [2 marks] Describe how a bat uses ultrasound to locate a moth.
+        答：It emits ultrasound pulses; the echo returns from the moth, and the bat uses the time and direction to find it (echo location).
+    4. [2 marks] State how sonar uses ultrasound to find depth.
+        答：It sends a pulse and measures the echo time; depth = v t / 2 with the known speed of sound in water.
+    5. [1 mark] Give one industrial use of ultrasound besides cleaning.
+        答：Detecting flaws or cracks inside metal parts.
+    6. [2 marks] Explain why ultrasound gives a clearer image than lower-frequency sound.
+        答：Its shorter wavelength can be focused narrowly and resolves smaller details, so the image is sharper.

@@ -1,0 +1,539 @@
+== 4.3.1.1 分类与性质 ==
+  英文术语：square, rectangle, parallelogram, rhombus, trapezium, kite
+  国际定义：A quadrilateral is a four-sided polygon. A square, rectangle and rhombus are special parallelograms in which opposite sides are equal and parallel. A trapezium has exactly one pair of parallel sides, and a kite has two pairs of adjacent equal sides.
+  例题：
+    例1：State one property that a rectangle and a parallelogram have in common.
+    解：Both have opposite sides equal and parallel.
+    例2：A quadrilateral has four equal sides but its angles are not right angles. Name the quadrilateral.
+    解：It is a rhombus (a rhombus has four equal sides but not necessarily right angles).
+    例3：The two parallel sides of a trapezium are 8 cm and 5 cm, and the perpendicular height is 4 cm. Calculate its area.
+    解：A = ½(a + b)h = ½(8 + 5) × 4 = ½ × 13 × 4 = 26 cm².
+  国内对照：人教版 八上 四边形
+  考点：识别图形；用性质求角/边
+  可视化：GeoGebra「Quadrilaterals」四边形分类
+  实验：无
+  易错点：矩形是平行四边形的特例；正方形兼具矩形与菱形
+  Spike提示词：哪些四边形对边平行且相等？
+  趣味叙事：Spike 叼四家族：方形/矩形/平行四边/菱形/梯形/筝形，各有绝活。
+
+== 4.3.1.2 特殊关系 ==
+  英文术语：special quadrilaterals, hierarchy
+  国际定义：Squares, rectangles and rhombuses are all special parallelograms. A square is both a rectangle (four right angles) and a rhombus (four equal sides); a trapezium has only one pair of parallel sides and is not a parallelogram.
+  例题：
+    例1：State whether every square is a rectangle. Give a reason.
+    解：Yes. A square has four right angles, so it satisfies the definition of a rectangle.
+    例2：Is every rhombus a square? Explain.
+    解：No. A rhombus has four equal sides but its angles need not be 90°, whereas a square requires right angles.
+    例3：A quadrilateral has exactly one pair of parallel sides. Name it and state whether it is a parallelogram.
+    解：It is a trapezium; it is not a parallelogram because a parallelogram needs two pairs of parallel sides.
+  国内对照：人教版 八上 四边形
+  考点：判断包含关系；用对角线性质
+  可视化：GeoGebra「Quadrilaterals」层级
+  实验：无
+  易错点：梯形只有一组对边平行
+  Spike提示词：正方形是不是矩形？是不是菱形？
+  趣味叙事：Spike 画圈：「正方形是矩形+菱形交集，双料冠军！」
+
+== 4.4.1.1 内角与外角 ==
+  英文术语：regular polygon, interior angle, exterior angle
+  国际定义：The sum of the interior angles of an n-sided polygon is (n − 2) × 180°. For a regular n-gon each interior angle = (n − 2) × 180° / n and each exterior angle = 360° / n. The sum of the exterior angles of any polygon is 360°.
+  例题：
+    例1：Calculate the interior angle of a regular pentagon (n = 5).
+    解：Interior angle = (5 − 2) × 180° / 5 = 3 × 180° / 5 = 108°.
+    例2：Find the exterior angle of a regular hexagon (n = 6).
+    解：Exterior angle = 360° / 6 = 60°.
+    例3：The exterior angle of a regular polygon is 24°. Find the number of sides n.
+    解：n = 360° / 24° = 15, so the polygon has 15 sides.
+  国内对照：人教版 八上
+  考点：求正 n 边形每个内角/外角
+  可视化：GeoGebra「Regular Polygon」正多边形
+  实验：无
+  易错点：内角 = (n-2)×180°/n；外角 = 360°/n
+  Spike提示词：正五边形每个外角？
+  趣味叙事：Spike 叼外角和 360°：「每个 360°/5 = 72°」
+
+== 4.4.1.2 对称与对角线 ==
+  英文术语：lines of symmetry, diagonals, rotational symmetry
+  国际定义：A regular n-gon has n lines of symmetry and rotational symmetry of order n. The number of diagonals of an n-sided polygon is n(n − 3) / 2.
+  例题：
+    例1：State the number of lines of symmetry of a regular hexagon.
+    解：A regular hexagon has 6 lines of symmetry.
+    例2：Calculate the number of diagonals of a regular octagon (n = 8).
+    解：Number of diagonals = 8(8 − 3) / 2 = 8 × 5 / 2 = 20.
+    例3：Find the order of rotational symmetry of a square.
+    解：A square coincides with itself 4 times in a full turn, so the order is 4.
+  国内对照：人教版 八上
+  考点：求对称轴数与对角线数
+  可视化：GeoGebra「Regular Polygon」对称
+  实验：无
+  易错点：对称轴数 = 边数
+  Spike提示词：正六边形有几条对称轴？几条对角线？
+  趣味叙事：Spike 数轴：「六边形 6 条对称、9 条对角，密密麻麻！」
+
+== 4.5.1.1 轴对称 ==
+  英文术语：line symmetry, mirror line
+  国际定义：A shape has line symmetry if it can be folded along a line (the mirror line) so that the two halves coincide exactly. The number of lines of symmetry equals the number of such mirror lines.
+  例题：
+    例1：State the number of lines of symmetry of an equilateral triangle.
+    解：An equilateral triangle has 3 lines of symmetry.
+    例2：How many lines of symmetry does a square have?
+    解：A square has 4 lines of symmetry (two diagonals and two through the midpoints of opposite sides).
+    例3：A rectangle is not a square. State how many lines of symmetry it has.
+    解：A rectangle has 2 lines of symmetry (through the midpoints of opposite sides).
+  国内对照：人教版 八上 轴对称
+  考点：识别对称轴数量
+  可视化：GeoGebra「Symmetry」对称动画
+  实验：无
+  易错点：等边三角形 3 条、正方形 4 条
+  Spike提示词：正方形有几条对称轴？
+  趣味叙事：Spike 叼镜子：正方形镜子照 4 条边都重合。
+
+== 4.5.1.2 旋转对称 ==
+  英文术语：rotational symmetry, order
+  国际定义：A shape has rotational symmetry if it fits exactly onto itself when rotated about a centre through an angle less than 360°. The order of rotational symmetry is the number of times it coincides with itself in one full turn.
+  例题：
+    例1：State the order of rotational symmetry of a square.
+    解：A square fits onto itself 4 times in a full turn, so the order is 4.
+    例2：What is the order of rotational symmetry of an equilateral triangle?
+    解：It coincides 3 times in a turn, so the order is 3.
+    例3：Does a scalene triangle have rotational symmetry (other than the full turn)? Explain.
+    解：No. It only fits onto itself after a full 360° turn, so its order is 1 (no rotational symmetry other than the full turn).
+  国内对照：人教版 八上 轴对称
+  考点：识别旋转对称阶数
+  可视化：GeoGebra「Symmetry」旋转
+  实验：无
+  易错点：正方形旋转对称阶 4（不是 8）；圆阶无限
+  Spike提示词：正方形的旋转对称阶？等边三角形？
+  趣味叙事：Spike 转方块：「每 90° 重合一次，阶 4，转 4 回原样！」
+
+== 4.6.1.1 尺规作图 ==
+  英文术语：compass, bisector, perpendicular bisector
+  国际定义：Constructions use only a straight edge and a pair of compasses. Common constructions include the perpendicular bisector of a line segment and the bisector of an angle.
+  例题：
+    例1：Describe how to construct the perpendicular bisector of a line segment AB.
+    解：With centre A and radius greater than half AB, draw arcs above and below the line. Repeat with centre B using the same radius. Join the two crossing points; this line is the perpendicular bisector.
+    例2：How do you construct the bisector of an angle ABC?
+    解：Put the compass at B and draw an arc cutting BA and BC. From those two points draw equal arcs that cross. Join B to the crossing point; this is the angle bisector.
+    例3：State one use of the perpendicular bisector in loci.
+    解：It is the locus of points equidistant from A and B.
+  国内对照：人教版 七下 尺规作图
+  考点：作角平分线；作垂直平分线
+  可视化：H5「Construction」尺规作图模拟
+  实验：无
+  易错点：尺规作图步骤要完整
+  Spike提示词：用尺规作图平分一段线段
+  趣味叙事：Spike 叼圆规：「两弧交点连线就是垂直平分线」
+
+== 4.6.1.2 轨迹 ==
+  英文术语：locus, set of points
+  国际定义：A locus (plural loci) is a set of points that all satisfy a given condition. For example, the locus of points at a fixed distance from a fixed point is a circle, and the locus of points equidistant from two points is the perpendicular bisector of the segment joining them.
+  例题：
+    例1：Write down the locus of points that are always 3 cm from a fixed point P.
+    解：A circle of radius 3 cm centred at P.
+    例2：State the locus of points equidistant from two points A and B.
+    解：The perpendicular bisector of the line segment AB.
+    例3：A point moves so that it is always 2 cm from a line L. Describe its locus.
+    解：Two lines parallel to L, each 2 cm from it (one on each side).
+  国内对照：人教版 七下 尺规作图
+  考点：描述简单轨迹
+  可视化：H5「Locus」轨迹模拟
+  实验：无
+  易错点：轨迹是「所有点」的集合
+  Spike提示词：到定点距离等于 3cm 的轨迹是什么？
+  趣味叙事：Spike 绕桩跑圈：「固定绳长 3cm，跑出个圆！」
+
+== 4.7.1.1 各部分名称 ==
+  英文术语：radius, diameter, chord, arc, sector, segment, tangent
+  国际定义：The radius r is the distance from the centre to any point on the circle; the diameter d = 2r is a chord through the centre. A chord joins two points on the circle, an arc is part of the circumference, a sector is bounded by two radii and an arc, a segment is bounded by a chord and an arc, and a tangent touches the circle at exactly one point.
+  例题：
+    例1：A circle has radius 7 cm. State its diameter.
+    解：d = 2r = 2 × 7 = 14 cm.
+    例2：Name the region bounded by a chord and an arc.
+    解：A segment.
+    例3：State the part of the circle bounded by two radii and an arc.
+    解：A sector.
+  国内对照：人教版 九上 圆
+  考点：识别各部分；diameter = 2 × radius
+  可视化：GeoGebra「Circle Parts」圆部分标注
+  实验：无
+  易错点：弧和弦是两回事；弦不一定是直径
+  Spike提示词：画一个圆，标出半径、直径、弦、扇形
+  趣味叙事：Spike 叼圆规画圆，标各部分给 Tom 看。
+
+== 4.7.1.2 切线性质 ==
+  英文术语：tangent perpendicular to radius
+  国际定义：A tangent to a circle is perpendicular to the radius drawn to the point of contact. Also, tangents drawn from an external point to a circle are equal in length.
+  例题：
+    例1：A tangent touches a circle at T and the radius OT = 5 cm. State the angle between the tangent and OT.
+    解：The tangent is perpendicular to the radius, so the angle is 90°.
+    例2：An external point P is 13 cm from the centre O of a circle of radius 5 cm. A tangent from P touches the circle at T. Calculate PT.
+    解：Triangle OPT is right-angled at T, so PT = √(OP² − OT²) = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.
+    例3：Two tangents are drawn from P to a circle and touch at A and B. State the lengths PA and PB if PA = 8 cm.
+    解：Tangents from an external point are equal, so PB = 8 cm.
+  国内对照：人教版 九上 圆
+  考点：用切线性质求角/长度
+  可视化：GeoGebra「Circle Parts」切线
+  实验：无
+  易错点：切线与半径垂直（关键性质）
+  Spike提示词：半径 5，切线长如何求（已知外部点到圆心距离）？
+  趣味叙事：Spike 叼切线：「切线贴圆只碰一点，还和半径直角握手！」
+
+== 4.7.2.1 圆心角与圆周角 ==
+  英文术语：angle at centre, angle in semicircle
+  国际定义：The angle subtended by an arc at the centre of a circle is twice the angle subtended at any point on the circumference. The angle in a semicircle (standing on the diameter) is always 90°.
+  例题：
+    例1：An arc subtends an angle of 80° at the centre of a circle. Find the angle it subtends at the circumference.
+    解：Angle at circumference = 80° / 2 = 40°.
+    例2：A triangle is drawn inside a semicircle with the diameter as one side. State the angle opposite the diameter.
+    解：The angle in a semicircle is 90°.
+    例3：An angle at the circumference standing on an arc is 25°. What is the angle at the centre on the same arc?
+    解：Angle at centre = 2 × 25° = 50°.
+  国内对照：人教版 九上 圆周角定理
+  考点：用定理求角
+  可视化：GeoGebra「Circle Theorems」圆定理动画
+  实验：无
+  易错点：同弧上的圆周角相等
+  Spike提示词：圆心角 80°，同弧上的圆周角？
+  趣味叙事：Spike 叼定理：圆周角是圆心角的一半 → 40°。
+
+== 4.7.2.2 切线弦角 ==
+  英文术语：tangent-chord angle, alternate segment
+  国际定义：The angle between a tangent and a chord through the point of contact equals the angle in the alternate segment (the angle subtended by the chord in the opposite segment of the circle).
+  例题：
+    例1：A tangent and a chord meet at a point on a circle, forming an angle of 35° with the chord. State the angle in the alternate segment.
+    解：By the alternate segment theorem, the angle in the alternate segment is 35°.
+    例2：The angle between a tangent and a chord is 50°. Find the angle subtended by the same chord at the centre.
+    解：The angle in the alternate segment is 50°, so the angle at the centre = 2 × 50° = 100°.
+    例3：A chord AB subtends an angle of 30° in the alternate segment. State the tangent-chord angle at A.
+    解：The tangent-chord angle equals the angle in the alternate segment, so it is 30°.
+  国内对照：人教版 九上 圆周角定理
+  考点：用切线弦角解题（Extended）
+  可视化：GeoGebra「Circle Theorems」切线弦角
+  实验：无
+  易错点：切线弦角等于其对侧圆周角
+  Spike提示词：切线与弦夹 35°，弦所对圆周角？
+  趣味叙事：Spike 叼切角：「切线弦角 35，对面圆周角也是 35，镜像呼应！」
+
+== 4.8.1.1 比例绘图 ==
+  英文术语：scale drawing, linear scale
+  国际定义：A scale drawing represents an object with all lengths in proportion to the real lengths according to a linear scale such as 1 : n. A length on the drawing is multiplied by n to give the actual length; areas are multiplied by n².
+  例题：
+    例1：A map has scale 1 : 200. A line on the map is 4 cm long. Find the actual length.
+    解：Actual length = 4 × 200 = 800 cm = 8 m.
+    例2：A scale drawing uses 1 : 50. A room is 6 m long in reality. What is its length on the drawing?
+    解：Drawing length = 600 cm / 50 = 12 cm.
+    例3：A rectangle is 3 cm by 2 cm on a 1 : 100 drawing. Find its actual area in m².
+    解：Actual sides = 300 cm × 200 cm = 3 m × 2 m; area = 3 × 2 = 6 m².
+  国内对照：人教版 七下 比例尺/方向
+  考点：按 1:n 画图；量图上距离反推实际
+  可视化：GeoGebra「Scale Drawing」比例绘图
+  实验：无
+  易错点：长度按比例尺，面积按平方比
+  Spike提示词：比例 1:200，图上 4cm 实际多少 m？
+  趣味叙事：Spike 叼尺：「4cm×200=800cm=8m，放大真相！」
+
+== 4.8.1.2 方位角 ==
+  英文术语：bearing, 3-figure bearing
+  国际定义：A bearing measures the direction of one point from another, written as a three-figure angle measured clockwise from north. For example, 060° means 60° clockwise from north.
+  例题：
+    例1：Write the bearing of a point that is due east of the observer.
+    解：Due east is 90° clockwise from north, so the bearing is 090°.
+    例2：A point B is on a bearing of 060° from A at a distance of 5 km. On what bearing is A from B?
+    解：The back bearing = 060° + 180° = 240°.
+    例3：State the three-figure bearing for a direction 30° west of north.
+    解：30° west of north = 360° − 30° = 330°.
+  国内对照：人教版 七下 比例尺/方向
+  考点：标 3 位数方位角；从方位角和距离定位置
+  可视化：GeoGebra「Compass」罗盘方位
+  实验：无
+  易错点：方位角是 3 位数（060° 不是 60°）；从北顺时针
+  Spike提示词：B 在 A 的方位 060°，距离 5km，标 B 位置
+  趣味叙事：Spike 叼指南针：方位 060° 是东北偏北，5km 处。
+
+== 5.1.1.1 定义与求法 ==
+  英文术语：perimeter, sum of sides
+  国际定义：The perimeter of a 2D shape is the total distance around its boundary, found by adding the lengths of all its sides.
+  例题：
+    例1：Find the perimeter of a rectangle of length 5 cm and width 3 cm.
+    解：P = 5 + 3 + 5 + 3 = 16 cm.
+    例2：A triangle has sides 6 cm, 8 cm and 10 cm. Calculate its perimeter.
+    解：P = 6 + 8 + 10 = 24 cm.
+    例3：A square has side 7 cm. State its perimeter.
+    解：P = 4 × 7 = 28 cm.
+  国内对照：人教版 五上 长度
+  考点：求矩形/三角形周长
+  可视化：无
+  实验：无
+  易错点：单位要一致；曲线图形用弧长公式
+  Spike提示词：矩形 5×3 的周长？
+  趣味叙事：Spike 叼绳子绕 Tom 的猫粮盒一圈：「5+3+5+3 = 16」
+
+== 5.1.1.2 应用注意 ==
+  英文术语：perimeter of composite shape, outer boundary
+  国际定义：For a composite (combined) shape, the perimeter is the sum of the lengths of the outer boundary only; any internal dividing lines are not counted. All lengths must be in the same unit before adding.
+  例题：
+    例1：A rectangle measures 6 cm by 4 cm. A 2 cm × 2 cm square is cut from one corner. Find the perimeter of the remaining shape.
+    解：The original perimeter is 2(6 + 4) = 20 cm. Cutting a corner removes two edges of 2 cm but exposes two new edges of 2 cm, so the perimeter is unchanged: P = 20 cm.
+    例2：A 6 cm × 3 cm rectangle has a 2 cm × 2 cm square fixed to the middle of its top side so it sticks out. Find the perimeter.
+    解：Going round the outside: bottom 6, right 3, top-right part 2, up 2, top of square 2, down 2, top-left part 2, left 3. P = 6 + 3 + 2 + 2 + 2 + 2 + 2 + 3 = 22 cm.
+    例3：State why you must not add an internal dividing line when finding a perimeter.
+    解：The perimeter is only the outer boundary; an internal line is not part of the distance around the shape.
+  国内对照：人教版 五上 长度
+  考点：组合图形周长；篱笆问题
+  可视化：无
+  实验：无
+  易错点：内部线段不算周长
+  Spike提示词：L 形由 3×3 和 3×1 拼成，周长？
+  趣味叙事：Spike 沿外缘走：「只数外框，中间界不算！」
+
+== 5.2.1.1 矩形面积 ==
+  英文术语：area, rectangle A = lw
+  国际定义：The area of a rectangle is the product of its length and width: A = l × w.
+  例题：
+    例1：Find the area of a rectangle of length 8 cm and width 5 cm.
+    解：A = 8 × 5 = 40 cm².
+    例2：A rectangle has area 36 cm² and width 4 cm. Find its length.
+    解：l = A / w = 36 / 4 = 9 cm.
+    例3：A square has side 6 cm. Find its area.
+    解：A = 6 × 6 = 36 cm².
+  国内对照：人教版 五下 面积
+  考点：求矩形面积
+  可视化：GeoGebra「Area」面积演示
+  实验：无
+  易错点：长宽是相邻边
+  Spike提示词：长 8 宽 5 的矩形面积？
+  趣味叙事：Spike 铺砖：「8×5=40 块，铺满！」
+
+== 5.2.1.2 三角形面积 ==
+  英文术语：triangle A = ½bh
+  国际定义：The area of a triangle is half the product of its base and perpendicular height: A = ½ × base × height, where the height is the perpendicular distance from the base to the opposite vertex.
+  例题：
+    例1：Find the area of a triangle with base 6 cm and perpendicular height 4 cm.
+    解：A = ½ × 6 × 4 = 12 cm².
+    例2：A triangle has area 20 cm² and base 8 cm. Find its perpendicular height.
+    解：20 = ½ × 8 × h → 20 = 4h → h = 5 cm.
+    例3：A right-angled triangle has perpendicular sides 3 cm and 4 cm. Find its area.
+    解：Taking base 3 and height 4: A = ½ × 3 × 4 = 6 cm².
+  国内对照：人教版 五下 面积
+  考点：求三角形面积
+  可视化：GeoGebra「Area」三角面积
+  实验：无
+  易错点：高是垂直高度（不是斜边）
+  Spike提示词：底 6 高 4 的三角形面积？
+  趣味叙事：Spike 叼两个直角三角拼成长方形：「½×6×4 = 12」
+
+== 5.3.1.1 平行四边形 ==
+  英文术语：parallelogram A = bh
+  国际定义：The area of a parallelogram is the product of its base and perpendicular height: A = base × perpendicular height, where the height is the perpendicular distance between the parallel sides.
+  例题：
+    例1：Find the area of a parallelogram with base 7 cm and perpendicular height 4 cm.
+    解：A = 7 × 4 = 28 cm².
+    例2：A parallelogram has area 30 cm² and base 6 cm. Find its perpendicular height.
+    解：h = A / b = 30 / 6 = 5 cm.
+    例3：A parallelogram has base 10 cm and perpendicular height 3 cm. State its area.
+    解：A = 10 × 3 = 30 cm².
+  国内对照：人教版 八下 面积
+  考点：求平行四边形面积
+  可视化：GeoGebra「Area」平行四边形
+  实验：无
+  易错点：高是垂直高度，不是斜边
+  Spike提示词：底 7 高 4 的平行四边形面积？
+  趣味叙事：Spike 切拼：「沿高剪下补成矩形，7×4=28！」
+
+== 5.3.1.2 梯形 ==
+  英文术语：trapezium A = ½(a+b)h
+  国际定义：The area of a trapezium is A = ½(a + b)h, where a and b are the lengths of the two parallel sides and h is the perpendicular distance between them.
+  例题：
+    例1：Find the area of a trapezium with parallel sides 4 cm and 6 cm and perpendicular height 3 cm.
+    解：A = ½(4 + 6) × 3 = ½ × 10 × 3 = 15 cm².
+    例2：A trapezium has parallel sides 8 cm and 12 cm and area 50 cm². Find its perpendicular height.
+    解：50 = ½(8 + 12)h = 10h → h = 5 cm.
+    例3：A trapezium has parallel sides 5 cm and 9 cm, and height 4 cm. State its area.
+    解：A = ½(5 + 9) × 4 = ½ × 14 × 4 = 28 cm².
+  国内对照：人教版 八下 面积
+  考点：求梯形面积
+  可视化：GeoGebra「Area」梯形面积
+  实验：无
+  易错点：高是垂直高度；a、b 是两底
+  Spike提示词：上底 4 下底 6 高 3 的梯形面积？
+  趣味叙事：Spike 叼梯形：½×(4+6)×3 = 15。
+
+== 5.4.1.1 分解法 ==
+  英文术语：compound shape, split into simple
+  国际定义：To find the area of a compound shape, divide it into simpler shapes (rectangles, triangles, etc.), find the area of each, then add the areas together.
+  例题：
+    例1：An L-shape is a 5 cm × 5 cm square with a 3 cm × 3 cm corner square removed. Split it into two rectangles to find the area.
+    解：Split into a top rectangle 5 × 2 = 10 cm² and a left rectangle 3 × 2 = 6 cm². Total A = 10 + 6 = 16 cm². (Or 25 − 9 = 16 cm².)
+    例2：A compound shape is a rectangle 8 cm × 5 cm with a triangle on top of base 8 cm and height 3 cm. Find the area.
+    解：Rectangle = 8 × 5 = 40 cm²; triangle = ½ × 8 × 3 = 12 cm²; total = 40 + 12 = 52 cm².
+    例3：State why the split parts must not overlap.
+    解：Overlapping regions would be counted twice, giving a total larger than the true area.
+  国内对照：人教版 八下 组合图形
+  考点：分解求面积
+  可视化：GeoGebra「Compound」组合
+  实验：无
+  易错点：合理切分；不重不漏
+  Spike提示词：L 形面积怎么求？
+  趣味叙事：Spike 叼 L 形：拆成两个矩形，各算再加。
+
+== 5.4.1.2 加减法 ==
+  英文术语：subtract to find area, big minus small
+  国际定义：For a shape with a cut-out, the area equals the area of the large enclosing shape minus the area of the missing piece: A = A_large − A_small.
+  例题：
+    例1：A 10 cm × 8 cm rectangle has a 4 cm × 4 cm square removed from its centre. Find the remaining area.
+    解：A_large = 10 × 8 = 80; A_small = 4 × 4 = 16; remaining = 80 − 16 = 64 cm².
+    例2：A 12 cm × 10 cm rectangle has a 3 cm × 5 cm rectangle cut from it. Find the remaining area.
+    解：A_large = 12 × 10 = 120; A_small = 3 × 5 = 15; remaining = 120 − 15 = 105 cm².
+    例3：A square of side 9 cm has a circle of radius 3 cm cut out (use π = 3.14). Find the shaded area.
+    解：A_square = 9² = 81; A_circle = 3.14 × 3² = 28.26; shaded = 81 − 28.26 = 52.74 cm².
+  国内对照：人教版 八下 组合图形
+  考点：用大减小求面积（如框形）
+  可视化：GeoGebra「Compound」
+  实验：无
+  易错点：减去的部分要完整
+  Spike提示词：外 10×8 内挖 4×4，剩余面积？
+  趣味叙事：Spike 算：「80−16=64，框形剩余到手！」
+
+== 5.5.1.1 周长 ==
+  英文术语：C = 2πr = πd
+  国际定义：The circumference (perimeter) of a circle is C = 2πr = πd, where r is the radius and d = 2r the diameter.
+  例题：
+    例1：Find the circumference of a circle of radius 5 cm. Give your answer in terms of π and as a decimal (π = 3.14).
+    解：C = 2πr = 2 × π × 5 = 10π cm ≈ 31.4 cm.
+    例2：A circle has diameter 14 cm. Calculate its circumference (take π = 22/7).
+    解：C = πd = (22/7) × 14 = 44 cm.
+    例3：A circle has circumference 44 cm. Find its radius (take π = 22/7).
+    解：44 = 2 × (22/7) × r → r = 44 × 7 / 44 = 7 cm.
+  国内对照：人教版 九上 圆
+  考点：求圆的周长
+  可视化：GeoGebra「Circle」圆周长动画
+  实验：无
+  易错点：r 不是 d；π 取 3.142 或 π 键
+  Spike提示词：r=5 的圆周长？
+  趣味叙事：Spike 叼圆规画圆：「周长 10π ≈ 31.42」
+
+== 5.5.1.2 面积 ==
+  英文术语：A = πr²
+  国际定义：The area of a circle is A = πr², where r is the radius.
+  例题：
+    例1：Find the area of a circle of radius 5 cm (π = 3.14).
+    解：A = πr² = 3.14 × 5² = 3.14 × 25 = 78.5 cm².
+    例2：A circle has diameter 10 cm. Calculate its area.
+    解：r = 5 cm; A = π × 5² = 25π ≈ 78.5 cm².
+    例3：A circle has area 50.24 cm². Find its radius (π = 3.14).
+    解：3.14 r² = 50.24 → r² = 16 → r = 4 cm.
+  国内对照：人教版 九上 圆
+  考点：求圆的面积；用 π 近似
+  可视化：GeoGebra「Circle」圆面积动画
+  实验：无
+  易错点：用 r² 不是 2r；别与周长混
+  Spike提示词：r=5 的圆面积？
+  趣味叙事：Spike 叼圆：「面积 25π ≈ 78.54，大饼到手！」
+
+== 5.6.1.1 弧长 ==
+  英文术语：arc = (θ/360)×2πr
+  国际定义：The length of an arc is a fraction of the circle's circumference: arc length = (θ / 360°) × 2πr, where θ is the sector angle at the centre in degrees.
+  例题：
+    例1：Find the length of an arc of a circle radius 10 cm and angle 60° at the centre. Give your answer in terms of π.
+    解：Arc = (60/360) × 2π × 10 = (1/6) × 20π = 10π/3 cm.
+    例2：A circle has radius 7 cm. Find the arc length for a sector angle of 90° (take π = 22/7).
+    解：Arc = (90/360) × 2 × (22/7) × 7 = ¼ × 44 = 11 cm.
+    例3：An arc is one quarter of a circle of radius 8 cm. Find its length (π = 3.14).
+    解：Arc = (1/4) × 2 × 3.14 × 8 = 0.25 × 50.24 = 12.56 cm.
+  国内对照：人教版 九上 扇形
+  考点：求弧长（Extended）
+  可视化：GeoGebra「Sector」扇形
+  实验：无
+  易错点：θ 单位是度
+  Spike提示词：r=10, θ=60° 的弧长？
+  趣味叙事：Spike 叼扇形饼：「整圆 1/6 = 60/360，弧长 10π/3」
+
+== 5.6.1.2 扇形面积 ==
+  英文术语：sector = (θ/360)×πr²
+  国际定义：The area of a sector is a fraction of the circle's area: sector area = (θ / 360°) × πr², where θ is the sector angle at the centre in degrees.
+  例题：
+    例1：Find the area of a sector of radius 10 cm and angle 60° at the centre. Give your answer in terms of π.
+    解：Sector = (60/360) × π × 10² = (1/6) × 100π = 50π/3 cm².
+    例2：A sector has radius 7 cm and angle 90°. Find its area (take π = 22/7).
+    解：Sector = (90/360) × (22/7) × 7² = ¼ × 154 = 38.5 cm².
+    例3：A semicircle has radius 6 cm. Find its area (π = 3.14).
+    解：Sector with θ = 180°: A = ½ × π × 6² = ½ × 3.14 × 36 = 56.52 cm².
+  国内对照：人教版 九上 扇形
+  考点：求扇形面积（Extended）
+  可视化：GeoGebra「Sector」扇形面积
+  实验：无
+  易错点：弧长不是面积；公式差一个 r/2
+  Spike提示词：r=10, θ=60° 的扇形面积？
+  趣味叙事：Spike 叼饼：「扇形 50π/3，比弧长多乘个 r/2！」
+
+== 5.7.1.1 公式与展开 ==
+  英文术语：SA = 2(lw + lh + wh)
+  国际定义：The surface area of a cuboid is the sum of the areas of its six rectangular faces: SA = 2(lw + lh + wh).
+  例题：
+    例1：Find the surface area of a cuboid measuring 4 cm by 3 cm by 2 cm.
+    解：SA = 2(4×3 + 4×2 + 3×2) = 2(12 + 8 + 6) = 2 × 26 = 52 cm².
+    例2：A cube has side 5 cm. Find its surface area.
+    解：SA = 6 × 5² = 6 × 25 = 150 cm².
+    例3：A cuboid is 6 cm × 4 cm × 3 cm. State its surface area.
+    解：SA = 2(6×4 + 6×3 + 4×3) = 2(24 + 18 + 12) = 2 × 54 = 108 cm².
+  国内对照：人教版 八下 长方体表面积
+  考点：求长方体表面积
+  可视化：GeoGebra「Cuboid Net」长方体展开
+  实验：无
+  易错点：上下、左右、前后各 2 个面
+  Spike提示词：4×3×2 的长方体表面积？
+  趣味叙事：Spike 叼盒子：2(4×3 + 4×2 + 3×2) = 2(12+8+6) = 52。
+
+== 5.7.1.2 应用注意 ==
+  英文术语：open box, missing face
+  国际定义：For an open cuboid (e.g. an open box) one or more faces are missing, so the surface area is the sum of only the faces that are present.
+  例题：
+    例1：An open-top box measures 4 cm by 3 cm by 2 cm (no top face). Find its surface area.
+    解：Only base + 2 long sides + 2 short sides: SA = 4×3 + 2(4×2) + 2(3×2) = 12 + 16 + 12 = 40 cm².
+    例2：A closed box 4 × 3 × 2 has surface area 52 cm². State the surface area of the same box with the top removed.
+    解：Remove one 4 × 3 face (12 cm²), so SA = 52 − 12 = 40 cm².
+    例3：An open cuboid has no top and no bottom (a tube) with l = 5 cm, w = 3 cm, h = 2 cm. Find its surface area.
+    解：Only the four side faces remain: 2(5×2) + 2(3×2) = 20 + 12 = 32 cm².
+  国内对照：人教版 八下 长方体表面积
+  考点：无盖/开窗情形
+  可视化：GeoGebra「Cuboid Net」
+  实验：无
+  易错点：审题是否无盖
+  Spike提示词：无盖 4×3×2 盒子（无顶面）表面积？
+  趣味叙事：Spike 掀盖：「少一个 4×3，省 12！」
+
+== 5.7.2.1 公式 ==
+  英文术语：SA = 2πr² + 2πrh
+  国际定义：The surface area of a closed cylinder is SA = 2πr² + 2πrh, made of two circular ends (each area πr²) and a curved surface that, when unfolded, is a rectangle of length 2πr and height h.
+  例题：
+    例1：Find the surface area of a closed cylinder of radius 3 cm and height 10 cm. Give your answer in terms of π.
+    解：SA = 2π×3² + 2π×3×10 = 18π + 60π = 78π cm².
+    例2：A cylinder has radius 2 cm and height 7 cm. Find its surface area (π = 3.14).
+    解：SA = 2×3.14×4 + 2×3.14×2×7 = 25.12 + 87.92 = 113.04 cm².
+    例3：State the area of the curved surface only of a cylinder radius 4 cm, height 5 cm.
+    解：Curved area = 2πrh = 2π × 4 × 5 = 40π cm².
+  国内对照：人教版 九上 圆柱
+  考点：求圆柱表面积
+  可视化：GeoGebra「Cylinder Net」圆柱展开
+  实验：无
+  易错点：侧面展开是 2πr × h
+  Spike提示词：r=3, h=10 的圆柱表面积？
+  趣味叙事：Spike 叼罐头：2π×9 + 2π×3×10 = 18π + 60π = 78π。
+
+== 5.7.2.2 无盖/开口 ==
+  英文术语：open cylinder, one base
+  国际定义：For an open cylinder (with one or both circular ends missing) the surface area is reduced by the area of each missing end, e.g. one end only: SA = πr² + 2πrh.
+  例题：
+    例1：A cylinder of radius 3 cm and height 10 cm is open at the top only (one base present). Give its surface area in terms of π.
+    解：SA = πr² + 2πrh = π×9 + 60π = 69π cm².
+    例2：A cylinder radius 2 cm, height 7 cm is open at both ends. Find its surface area (π = 3.14).
+    解：Only the curved surface remains: SA = 2πrh = 2×3.14×2×7 = 87.92 cm².
+    例3：An open-top cylinder has r = 5 cm, h = 8 cm. State its surface area (π = 3.14).
+    解：SA = πr² + 2πrh = 3.14×25 + 2×3.14×5×8 = 78.5 + 251.2 = 329.7 cm².
+  国内对照：人教版 九上 圆柱
+  考点：开口圆柱表面积
+  可视化：GeoGebra「Cylinder Net」
+  实验：无
+  易错点：少算底面数量
+  Spike提示词：无盖圆柱（只底无顶）r=3, h=10 表面积？
+  趣味叙事：Spike 揭顶：「只留一个底，π×9 + 60π = 69π！」

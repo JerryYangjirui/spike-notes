@@ -1,0 +1,3005 @@
+1. accuracy
+   中文：精确度（描述结果接近真实值的程度，如到小数点后几位）
+   释义：The degree to which a measurement or calculation is correct.
+   例句：Round your answer to three significant figures for accuracy.
+
+2. acute
+   中文：锐角（小于 90° 的角）
+   释义：An angle between 0° and 90°.
+   例句：An acute angle is smaller than a right angle.
+
+3. add
+   中文：加（把两个或多个数合并成一个总和）
+   释义：To combine two or more numbers to find their total.
+   例句：Add 5 and 3 to get 8.
+
+4. addition
+   中文：加法（求和的运算）
+   释义：The operation of finding the total of two or more numbers.
+   例句：Addition is the opposite of subtraction.
+
+5. additive inverse
+   中文：加法逆元（与某数相加得零的数，即相反数）
+   释义：A number that adds to another number to give zero, such as −5 for 5.
+   例句：The additive inverse of 7 is −7.
+
+6. adjacent angles
+   中文：邻角（共有一条公共边且顶点相同的两个角）
+   释义：Two angles that share a common vertex and a common arm.
+   例句：Adjacent angles on a straight line sum to 180°.
+
+7. adjacent side
+   中文：邻边（直角三角形中，与给定锐角相邻且不是斜边的边）
+   释义：In a right-angled triangle, the side next to a given angle, not the hypotenuse.
+   例句：Use the adjacent side to find the cosine of the angle.
+
+8. algebraic expression
+   中文：代数式（含字母与数字组合的式子，如 3x + 2）
+   释义：A combination of numbers, variables and operations, such as 3x + 2.
+   例句：Simplify the algebraic expression 2x + 3x.
+
+9. algebraic fraction
+   中文：代数分式（分子或分母含字母的分数）
+   释义：A fraction whose numerator or denominator contains variables.
+   例句：Simplify the algebraic fraction (x² − 1)/(x + 1).
+
+10. algebraic notation
+   中文：代数记号（用字母和符号表示数学关系的写法）
+   释义：The use of letters and symbols to represent mathematical relationships.
+   例句：In algebraic notation, 5a means 5 × a.
+
+11. all possible outcomes
+   中文：所有可能结果（某试验可能出现的一切情形）
+   释义：The complete set of results that can occur in an experiment.
+   例句：Heads and tails are all possible outcomes of tossing a coin.
+
+12. alternate angles
+   中文：内错角（两直线被横截线所截，位于内部且交错相对的角）
+   释义：Equal angles inside parallel lines on opposite sides of a transversal.
+   例句：Alternate angles are equal when the lines are parallel.
+
+13. alternate segment
+   中文：弦切角定理中的交替段（切线与弦所夹的角等于对弧所对的圆周角）
+   释义：The segment of the circle opposite the angle between a tangent and a chord.
+   例句：The tangent-chord angle equals the angle in the alternate segment.
+
+14. ambiguous case
+   中文：模糊情形（已知两边及一对角时，正弦定理可能给出两个解）
+   释义：A situation in the sine rule where two triangles fit the given data.
+   例句：The ambiguous case occurs when two sides and a non-included angle are given.
+
+15. amplitude
+   中文：振幅（三角函数图像中偏离平衡位置的最大距离）
+   释义：The maximum distance of a wave or trig graph from its middle position.
+   例句：The amplitude of y = 3 sin x is 3.
+
+16. angle
+   中文：角（由两条射线从同一端点出发所夹的空间大小）
+   释义：The space between two rays meeting at a common endpoint.
+   例句：The angle at each corner of a square is 90°.
+
+17. angle at centre
+   中文：圆心角（顶点在圆心的角，是对应弧所对圆周角的两倍）
+   释义：An angle whose vertex is the centre of the circle.
+   例句：The angle at the centre is twice the angle at the circumference.
+
+18. angle bisector
+   中文：角平分线（把一个角分成两个相等角的射线）
+   释义：A line that divides an angle into two equal parts.
+   例句：The angle bisector cuts the 60° angle into two 30° angles.
+
+19. angle in semicircle
+   中文：半圆内的角（半圆直径所对的圆周角为直角）
+   释义：An angle subtended by a diameter at the circumference is a right angle.
+   例句：The angle in a semicircle is always 90°.
+
+20. angle of depression
+   中文：俯角（水平线向下到视线的角）
+   释义：The angle between the horizontal and the line of sight downwards.
+   例句：From the cliff, the angle of depression to the boat is 25°.
+
+21. angle of elevation
+   中文：仰角（水平线向上到视线的角）
+   释义：The angle between the horizontal and the line of sight upwards.
+   例句：The angle of elevation of the top of the tower is 40°.
+
+22. anticlockwise
+   中文：逆时针（与时针转动方向相反的方向）
+   释义：Turning in the direction opposite to the hands of a clock.
+   例句：Rotate the shape 90° anticlockwise about the origin.
+
+23. apex
+   中文：顶点/锥顶（棱锥或圆锥最高处的一个点）
+   释义：The highest point of a pyramid or cone.
+   例句：The apex of the pyramid is directly above the centre of the base.
+
+24. approximation
+   中文：近似值（不精确但足够接近的结果）
+   释义：A value close to the exact value, used when accuracy is not needed.
+   例句：Use 3.14 as an approximation for π.
+
+25. arc
+   中文：弧（圆周的一部分）
+   释义：Part of the circumference of a circle.
+   例句：The arc of the sector measures 10 cm.
+
+26. arc length
+   中文：弧长（圆上弧的曲线长度）
+   释义：The distance along the curved part of a circle.
+   例句：Find the arc length of a sector of radius 5 cm and angle 60°.
+
+27. area
+   中文：面积（平面图形表面覆盖的大小）
+   释义：The amount of space inside a two-dimensional shape.
+   例句：The area of a rectangle is length × width.
+
+28. area ratio
+   中文：面积比（相似图形面积之比，等于对应边之比的平方）
+   释义：The ratio of areas of similar shapes, equal to the square of the length ratio.
+   例句：If lengths are in the ratio 2:3, the area ratio is 4:9.
+
+29. arithmetic sequence
+   中文：等差数列（相邻两项之差恒定的数列）
+   释义：A sequence where each term is found by adding a constant difference.
+   例句：In the arithmetic sequence 3, 7, 11, the common difference is 4.
+
+30. ascending order
+   中文：升序（从小到大排列）
+   释义：Arranged from smallest to largest value.
+   例句：Write the numbers 7, 2, 9 in ascending order.
+
+31. asymptote
+   中文：渐近线（曲线无限接近但永不相交的直线）
+   释义：A line that a curve approaches but never touches.
+   例句：The x-axis is an asymptote of y = 1/x.
+
+32. average
+   中文：平均数（一组数据的代表值，通常指算术平均）
+   释义：A typical value of a set of data, usually the mean.
+   例句：The average of 4, 6 and 8 is 6.
+
+33. axes
+   中文：坐标轴（平面直角坐标系中的 x 轴和 y 轴）
+   释义：The horizontal and vertical reference lines in a coordinate grid.
+   例句：Plot the point (2, 3) on the axes.
+
+34. axis of symmetry
+   中文：对称轴（图形沿其折叠后两边完全重合的直线）
+   释义：A line about which a shape can be folded to match exactly.
+   例句：A parabola has a vertical axis of symmetry.
+
+35. bar chart
+   中文：条形图（用矩形条高度表示频数的统计图）
+   释义：A diagram using bars of different heights to show data.
+   例句：Draw a bar chart to show the favourite colours of the class.
+
+36. base
+   中文：底边/底数/基底（图形的底边、幂的底数或数制的基数）
+   释义：The bottom side of a shape, or the number raised to a power.
+   例句：In 2³, the base is 2 and the power is 3.
+
+37. base angles
+   中文：底角（等腰三角形两腰所对的角，相等）
+   释义：The two equal angles at the base of an isosceles triangle.
+   例句：The base angles of an isosceles triangle are equal.
+
+38. base area
+   中文：底面积（棱柱或棱锥底面的面积）
+   释义：The area of the base face of a solid.
+   例句：Volume of a prism = base area × height.
+
+39. bearing
+   中文：方位角（从正北方向顺时针量到目标方向的角，用三位数表示）
+   释义：An angle measured clockwise from north, written with three digits.
+   例句：The bearing of the ship from the lighthouse is 120°.
+
+40. biased
+   中文：有偏的（样本不公平地偏向某一类，不能代表总体）
+   释义：Unfairly favouring one group, so not representative of the population.
+   例句：A biased survey does not give a true picture of the whole class.
+
+41. bimodal
+   中文：双峰的（数据有两个众数）
+   释义：Having two values that occur with the same greatest frequency.
+   例句：The marks are bimodal because both 6 and 8 occur most often.
+
+42. binomial product
+   中文：二项式乘积（两个二项式相乘的结果）
+   释义：The result of multiplying two expressions that each have two terms.
+   例句：The binomial product (x + 2)(x − 3) equals x² − x − 6.
+
+43. bisector
+   中文：平分线（把角或线段分成两等分的线）
+   释义：A line that divides an angle or a segment into two equal parts.
+   例句：The perpendicular bisector of AB passes through its midpoint.
+
+44. box plot
+   中文：箱线图（显示最小值、四分位数与最大值的统计图）
+   释义：A diagram showing the median, quartiles and extremes of data.
+   例句：Use a box plot to compare the two sets of marks.
+
+45. box-and-whisker plot
+   中文：箱须图（箱线图的另一种叫法，带须线显示数据范围）
+   释义：Another name for a box plot, showing spread and quartiles.
+   例句：The box-and-whisker plot shows the range of the data.
+
+46. brackets
+   中文：括号（改变运算顺序的符号）
+   释义：Symbols used to group terms and change the order of operations.
+   例句：In 3(x + 2), the brackets show that x + 2 is multiplied by 3.
+
+47. branches
+   中文：树枝（树状图中表示每次结果的分支）
+   释义：The lines in a tree diagram representing possible outcomes.
+   例句：Each branch of the tree diagram shows a possible result.
+
+48. capacity
+   中文：容量（容器能容纳的液体量，可用体积表示）
+   释义：The amount of liquid a container can hold.
+   例句：The capacity of the bottle is 1 litre.
+
+49. categorical data
+   中文：分类数据（按类别而非数值描述的信息）
+   释义：Data described by categories or labels rather than numbers.
+   例句：Favourite food is categorical data.
+
+50. centre
+   中文：中心/圆心（圆的圆心或图形的几何中心）
+   释义：The middle point of a circle or shape.
+   例句：Every point on a circle is the same distance from its centre.
+
+51. centre of enlargement
+   中文：放大中心（放大或缩小时所有连线交汇的固定点）
+   释义：The fixed point from which a shape is enlarged.
+   例句：Draw lines from the centre of enlargement to each vertex.
+
+52. centre of rotation
+   中文：旋转中心（图形绕其旋转的固定点）
+   释义：The fixed point about which a shape is rotated.
+   例句：Rotate the triangle 180° about the centre of rotation.
+
+53. certain
+   中文：必然的（一定会发生，概率为 1）
+   释义：Guaranteed to happen, with a probability of 1.
+   例句：The probability of getting a head or tail is certain.
+
+54. centimetre
+   中文：厘米（长度单位，百分之一米）
+   释义：A unit of length equal to one hundredth of a metre.
+   例句：The pencil is 15 centimetres long.
+
+55. change the subject
+   中文：变换主项（重新排列公式，使某字母单独在等号一边）
+   释义：To rearrange a formula so a chosen letter stands alone.
+   例句：Change the subject of v = u + at to make t the subject.
+
+56. chord
+   中文：弦（连接圆上两点的线段）
+   释义：A straight line joining two points on the circumference.
+   例句：The diameter is the longest chord of a circle.
+
+57. circle
+   中文：圆（平面上到定点距离等于定长的所有点）
+   释义：A set of points at a fixed distance from a centre.
+   例句：The radius of the circle is 4 cm.
+
+58. circle theorem
+   中文：圆定理（关于圆内角和线段关系的几何定理）
+   释义：A geometric rule connecting angles and lengths in a circle.
+   例句：This circle theorem states that the angle at the centre is twice the angle at the circumference.
+
+59. circumference
+   中文：圆周/周长（圆的边界及其长度）
+   释义：The distance around the outside of a circle.
+   例句：The circumference of a circle is 2πr.
+
+60. circumcircle
+   中文：外接圆（经过多边形所有顶点的圆）
+   释义：A circle that passes through all the vertices of a polygon.
+   例句：Every triangle has a unique circumcircle.
+
+61. class interval
+   中文：组区间（分组数据中每组数据的范围）
+   释义：A range of values used to group data.
+   例句：The class interval 10–19 contains scores from 10 to 19.
+
+62. class width
+   中文：组距（组区间上限与下限之差）
+   释义：The difference between the upper and lower boundaries of a class.
+   例句：Histogram bars have width equal to the class width.
+
+63. clockwise
+   中文：顺时针（与时针转动方向相同的方向）
+   释义：Turning in the same direction as the hands of a clock.
+   例句：Turn the handle clockwise to close the door.
+
+64. co-interior angles
+   中文：同旁内角（平行线被横截线所截，位于同侧的角，和为 180°）
+   释义：Angles inside parallel lines on the same side of the transversal.
+   例句：Co-interior angles sum to 180°.
+
+65. coefficient
+   中文：系数（代数式中与变量相乘的常数）
+   释义：The number multiplying a variable in an algebraic term.
+   例句：In 5x², the coefficient is 5.
+
+66. collinear
+   中文：共线的（位于同一条直线上）
+   释义：Lying on the same straight line.
+   例句：The three points are collinear because they lie on one line.
+
+67. column vector
+   中文：列向量（用一列数表示的向量，如（3 在上，−2 在下））
+   释义：A vector written as a column of numbers, such as the translation (3, −2).
+   例句：Write the translation as a column vector.
+
+68. combined events
+   中文：组合事件（两个或更多事件同时发生的情形）
+   释义：Events that involve two or more outcomes happening together.
+   例句：Rolling two dice is an example of combined events.
+
+69. combined transformations
+   中文：组合变换（依次进行两次或更多次几何变换）
+   释义：Applying two or more transformations one after another.
+   例句：The combined transformations move the triangle to its final position.
+
+70. common denominator
+   中文：公分母（两个或多个分数共同的分母）
+   释义：A shared multiple of the denominators of two or more fractions.
+   例句：Rewrite 1/2 and 1/3 with a common denominator of 6.
+
+71. common difference
+   中文：公差（等差数列中相邻两项的固定差）
+   释义：The constant difference between consecutive terms of an arithmetic sequence.
+   例句：The common difference of 5, 8, 11 is 3.
+
+72. common factor
+   中文：公因数（能同时整除几个数的数）
+   释义：A number that divides exactly into two or more numbers.
+   例句：3 is a common factor of 6 and 9.
+
+73. common multiple
+   中文：公倍数（几个数共同的倍数）
+   释义：A number that is a multiple of two or more numbers.
+   例句：12 is a common multiple of 3 and 4.
+
+74. common ratio
+   中文：公比（等比数列中相邻两项的固定比）
+   释义：The constant ratio between consecutive terms of a geometric sequence.
+   例句：The common ratio of 2, 6, 18 is 3.
+
+75. compass
+   中文：圆规（画圆和弧的工具）
+   释义：A tool with two arms used to draw circles and arcs.
+   例句：Use a compass to draw a circle of radius 3 cm.
+
+76. complement
+   中文：补集（全集内不属于某集合的所有元素）
+   释义：The elements in the universal set that are not in a given set.
+   例句：The complement of A contains everything outside set A.
+
+77. complementary angles
+   中文：互余角（两个角之和为 90°）
+   释义：Two angles whose sum is 90°.
+   例句：30° and 60° are complementary angles.
+
+78. complementary events
+   中文：互补事件（两个事件概率之和为 1，必有一个发生）
+   释义：Two events whose probabilities add up to 1.
+   例句：Passing and failing the test are complementary events.
+
+79. completing the square
+   中文：配方法（把二次式写成完全平方加常数的方法）
+   释义：A method of rewriting a quadratic expression as a perfect square.
+   例句：Use completing the square to solve x² + 6x + 5 = 0.
+
+80. component
+   中文：分量（向量在坐标方向上的部分）
+   释义：One part of a vector, such as the x or y direction.
+   例句：The horizontal component of the velocity is 4 m/s.
+
+81. composite function
+   中文：复合函数（先做一函数再做另一函数的结果）
+   释义：A function formed by applying one function to the output of another.
+   例句：The composite function fg(x) means apply g first, then f.
+
+82. composite number
+   中文：合数（除 1 和自身外还有其他因数的正整数）
+   释义：A positive integer with more than two different factors.
+   例句：6 is a composite number because it has factors 1, 2, 3 and 6.
+
+83. compound interest
+   中文：复利（利息再计息，本金逐期增加）
+   释义：Interest calculated on the original amount plus previously earned interest.
+   例句：Compound interest grows faster than simple interest.
+
+84. compound shape
+   中文：复合图形（由两个或更多简单图形组成的图形）
+   释义：A shape made by combining two or more simple shapes.
+   例句：Find the area of the compound shape by splitting it into rectangles.
+
+85. concentric circles
+   中文：同心圆（圆心相同、半径不同的圆）
+   释义：Circles that share the same centre but have different radii.
+   例句：Concentric circles do not cross each other.
+
+86. conditional probability
+   中文：条件概率（在某事件已发生的条件下另一事件发生的概率）
+   释义：The probability of an event given that another event has occurred.
+   例句：The conditional probability P(B|A) is read from the two-way table.
+
+87. cone
+   中文：圆锥（底面为圆、侧面收于一个尖点的立体）
+   释义：A solid with a circular base and a curved surface meeting at a point.
+   例句：The volume of a cone is one third of the cylinder's volume.
+
+88. congruent
+   中文：全等的（形状和大小完全相同）
+   释义：Having the same shape and size.
+   例句：Congruent triangles have equal corresponding sides and angles.
+
+89. congruent triangles
+   中文：全等三角形（三边及三角分别相等的三角形）
+   释义：Triangles identical in shape and size.
+   例句：The two triangles are congruent by the SAS rule.
+
+90. constant
+   中文：常数（固定不变的值）
+   释义：A fixed value that does not change.
+   例句：In y = 2x + 5, the constant term is 5.
+
+91. constant of proportionality
+   中文：比例常数（正比例或反比例中的固定系数 k）
+   释义：The fixed value k in a direct or inverse proportion.
+   例句：In y = kx, k is the constant of proportionality.
+
+92. construction
+   中文：尺规作图（只用直尺和圆规精确作图）
+   释义：Drawing an accurate figure using only a ruler and compass.
+   例句：The construction shows how to bisect an angle.
+
+93. continuous
+   中文：连续的（可取任意值的，如长度和时间数据）
+   释义：Able to take any value, such as length or time data.
+   例句：Height is continuous data because it can be any measurement.
+
+94. converse of Pythagoras
+   中文：勾股定理逆定理（若 a² + b² = c²，则三角形为直角三角形）
+   释义：If the square of one side equals the sum of squares of the other two, the triangle is right-angled.
+   例句：Use the converse of Pythagoras to test whether the triangle is right-angled.
+
+95. convex
+   中文：凸的（所有内角都小于 180° 的图形）
+   释义：A polygon where all interior angles are less than 180°.
+   例句：A regular pentagon is a convex polygon.
+
+96. coordinate
+   中文：坐标（确定点在平面上位置的一对数）
+   释义：A pair of numbers giving a point's position on a grid.
+   例句：The coordinates of P are (3, 4).
+
+97. coordinate plane
+   中文：坐标平面（由 x 轴和 y 轴构成的平面）
+   释义：A flat surface with two axes used to plot points.
+   例句：Plot the point (−2, 5) on the coordinate plane.
+
+98. correlation
+   中文：相关性（两组数据之间相互关联的程度）
+   释义：The relationship or link between two sets of data.
+   例句：The scatter diagram shows a strong positive correlation.
+
+99. corresponding angles
+   中文：同位角（平行线被横截线所截，位置相对应的角，相等）
+   释义：Equal angles in matching positions when a transversal crosses parallel lines.
+   例句：Corresponding angles are equal when the lines are parallel.
+
+100. corresponding sides
+   中文：对应边（相似或全等图形中位置对应的边）
+   释义：Sides that are in the same position in similar or congruent shapes.
+   例句：Corresponding sides of similar triangles are proportional.
+
+101. cosine
+   中文：余弦（直角三角形中邻边与斜边之比）
+   释义：The ratio of the adjacent side to the hypotenuse in a right-angled triangle.
+   例句：Cosine of an angle is found by adjacent over hypotenuse.
+
+102. cosine graph
+   中文：余弦图像（y = cos x 的波浪形曲线）
+   释义：The wave-shaped graph of the cosine function.
+   例句：The cosine graph has the same shape as the sine graph but shifted.
+
+103. cosine rule
+   中文：余弦定理（已知两边及其夹角求第三边，或由三边求角）
+   释义：A formula connecting three sides and one angle of any triangle.
+   例句：Use the cosine rule to find the missing side of the triangle.
+
+104. counting numbers
+   中文：计数数（用于数数的正整数 1, 2, 3, …）
+   释义：The positive integers 1, 2, 3, ... used for counting.
+   例句：Counting numbers start at 1.
+
+105. cross multiply
+   中文：交叉相乘（解含分数的比例方程时分子与分母交叉相乘）
+   释义：To multiply across a fraction equation to eliminate denominators.
+   例句：Cross multiply to solve the equation x/3 = 2/5.
+
+106. cross-section
+   中文：横截面（立体被平面切开后看到的截面形状）
+   释义：The shape revealed when a solid is cut straight through.
+   例句：The cross-section of a cylinder is a circle.
+
+107. cube
+   中文：立方体/立方（六个面都是正方形的立体，或三次方）
+   释义：A 3D shape with six square faces, or raising a number to the power 3.
+   例句：The cube of 2 is 8.
+
+108. cube root
+   中文：立方根（立方后等于原数的数）
+   释义：A number that, when cubed, gives the original number.
+   例句：The cube root of 27 is 3.
+
+109. cubic
+   中文：三次的（含 x³ 项的，如三次函数或三次方程）
+   释义：Involving the third power, such as a cubic equation.
+   例句：A cubic graph has at most two turning points.
+
+110. cubic centimetre
+   中文：立方厘米（体积单位，边长为 1 厘米的立方体）
+   释义：A unit of volume equal to the volume of a 1 cm cube.
+   例句：The box holds 500 cubic centimetres.
+
+111. cubic graph
+   中文：三次函数图像（y = ax³ + bx² + cx + d 的图形）
+   释义：The graph of a function containing an x³ term.
+   例句：The cubic graph passes through the origin.
+
+112. cubic metre
+   中文：立方米（体积单位，边长为 1 米的立方体）
+   释义：A unit of volume equal to the volume of a 1 m cube.
+   例句：Concrete is often measured in cubic metres.
+
+113. cuboid
+   中文：长方体（六个面都是长方形的立体）
+   释义：A 3D shape whose six faces are all rectangles.
+   例句：The cuboid has length 5 cm, width 3 cm and height 2 cm.
+
+114. cumulative frequency
+   中文：累积频率（小于或等于某值的频数总和）
+   释义：The running total of frequencies up to a certain value.
+   例句：The cumulative frequency at 60 kg is the number of students up to that weight.
+
+115. cumulative frequency curve
+   中文：累积频率曲线（由累积频率绘成的上升曲线，用于读中位数和四分位数）
+   释义：An S-shaped graph drawn from cumulative frequencies to estimate quartiles.
+   例句：Use the cumulative frequency curve to find the median.
+
+116. cumulative total
+   中文：累积总数（逐项累加得到的和）
+   释义：The running sum obtained by adding values one by one.
+   例句：The cumulative total after the third day was 45.
+
+117. currency conversion
+   中文：货币换算（按汇率把一种货币换成另一种）
+   释义：Changing an amount from one currency to another using an exchange rate.
+   例句：Currency conversion uses the given exchange rate.
+
+118. curved surface area
+   中文：曲面面积（圆柱、圆锥等侧面弯曲部分的面积）
+   释义：The area of the curved side of a cylinder, cone or sphere.
+   例句：The curved surface area of a cylinder is 2πrh.
+
+119. cyclic quadrilateral
+   中文：圆内接四边形（四个顶点都在同一圆上的四边形，对角互补）
+   释义：A quadrilateral whose four vertices lie on a circle.
+   例句：Opposite angles of a cyclic quadrilateral sum to 180°.
+
+120. cylinder
+   中文：圆柱（上下底面为平行圆的立体）
+   释义：A solid with two parallel circular bases joined by a curved surface.
+   例句：The volume of a cylinder is πr²h.
+
+121. data
+   中文：数据（收集到的信息或数值）
+   释义：Facts and figures collected for analysis.
+   例句：The table shows the data collected from the survey.
+
+122. decay
+   中文：衰减（指数函数中数值按固定比例减少）
+   释义：A decrease in value by a fixed percentage over time.
+   例句：The decay of the radioactive substance is exponential.
+
+123. decimal
+   中文：小数（用小数点表示的数，如 3.25）
+   释义：A number written with a decimal point, such as 3.25.
+   例句：Write one half as a decimal, 0.5.
+
+124. decimal places
+   中文：小数位数（四舍五入时保留的小数点后的位数）
+   释义：The number of digits kept after the decimal point when rounding.
+   例句：Give your answer to two decimal places.
+
+125. decrease
+   中文：减少（数值变小）
+   释义：To make or become smaller in value.
+   例句：The price decreased by 10%.
+
+126. degrees
+   中文：度（度量角的大小的单位）
+   释义：The unit used to measure angles, written as °.
+   例句：A right angle measures 90 degrees.
+
+127. denominator
+   中文：分母（分数中横线下的数）
+   释义：The number below the line in a fraction.
+   例句：In the fraction 3/4, the denominator is 4.
+
+128. dependent events
+   中文：相依事件（一个事件的结果影响另一个事件的概率）
+   释义：Events where the outcome of one affects the probability of the other.
+   例句：Drawing two cards without replacement involves dependent events.
+
+129. descending order
+   中文：降序（从大到小排列）
+   释义：Arranged from largest to smallest value.
+   例句：Write the numbers 7, 2, 9 in descending order.
+
+130. diagonal
+   中文：对角线（连接多边形两个不相邻顶点的线段）
+   释义：A line joining two non-adjacent vertices of a polygon.
+   例句：A rectangle has two equal diagonals.
+
+131. diameter
+   中文：直径（过圆心连接圆上两点的线段，为半径的两倍）
+   释义：A chord that passes through the centre of a circle.
+   例句：The diameter is twice the radius.
+
+132. difference
+   中文：差（两数相减的结果）
+   释义：The result of subtracting one number from another.
+   例句：The difference between 9 and 4 is 5.
+
+133. difference of two squares
+   中文：平方差（a² − b² = (a + b)(a − b) 的因式分解形式）
+   释义：The identity a² − b² = (a + b)(a − b).
+   例句：Factorise x² − 9 as the difference of two squares.
+
+134. direct proportion
+   中文：正比例（两量之比恒定，一个增大另一个按比例增大）
+   释义：Two quantities that increase or decrease at the same constant ratio.
+   例句：Cost is in direct proportion to the number of items.
+
+135. directed numbers
+   中文：有向数（带正负号的数，可表示方向）
+   释义：Numbers with a positive or negative sign, showing direction.
+   例句：Temperatures below zero are directed numbers.
+
+136. discriminant
+   中文：判别式（b² − 4ac，判断二次方程根的个数）
+   释义：The value b² − 4ac, which determines the nature of quadratic roots.
+   例句：A positive discriminant means the quadratic has two real roots.
+
+137. discrete
+   中文：离散的（只能取某些固定值的，如人数）
+   释义：Taking only separate values, such as shoe sizes.
+   例句：The number of children in a family is discrete data.
+
+138. disjoint sets
+   中文：不相交集合（没有公共元素的集合）
+   释义：Sets that have no elements in common.
+   例句：The sets {1, 2} and {3, 4} are disjoint sets.
+
+139. distance
+   中文：距离（两点之间的长度）
+   释义：The length between two points.
+   例句：Find the distance between A and B on the grid.
+
+140. distribute
+   中文：展开（用分配律把括号去掉）
+   释义：To multiply each term inside a bracket by the factor outside.
+   例句：Distribute 3 into (x + 4) to get 3x + 12.
+
+141. distribution
+   中文：分布（数据在各取值上出现的频率模式）
+   释义：The way values are spread or arranged in a set of data.
+   例句：The distribution of marks is roughly symmetrical.
+
+142. divide
+   中文：除（把一个数平均分成若干份）
+   释义：To split a number into equal parts.
+   例句：Divide 20 by 4 to get 5.
+
+143. division
+   中文：除法（求一个数包含另一个数多少倍的运算）
+   释义：The operation of finding how many times one number fits into another.
+   例句：Division is the inverse of multiplication.
+
+144. divisor
+   中文：除数（除法中被除的数）
+   释义：The number by which another number is divided.
+   例句：In 20 ÷ 4 = 5, the divisor is 4.
+
+145. domain
+   中文：定义域（函数中自变量可取值的集合）
+   释义：The set of input values for which a function is defined.
+   例句：The domain of the function is all real numbers.
+
+146. dot notation
+   中文：循环点记法（在循环小数上加点表示重复部分）
+   释义：A dot above digits showing the repeating part of a decimal.
+   例句：In dot notation, 0.3 with a dot over 3 means 0.333...
+
+147. edge
+   中文：棱（立体中两条面相交的线段）
+   释义：A line where two faces of a solid meet.
+   例句：A cube has 12 edges.
+
+148. element
+   中文：元素（集合中的成员）
+   释义：A member of a set.
+   例句：3 is an element of the set of odd numbers.
+
+149. empty set
+   中文：空集（没有任何元素的集合）
+   释义：A set with no members, written as ∅.
+   例句：The set of even prime numbers greater than 2 is the empty set.
+
+150. enlargement
+   中文：放大/缩小（按比例因子改变图形大小）
+   释义：A transformation that changes the size of a shape by a scale factor.
+   例句：The enlargement made the picture twice as large.
+
+151. equation
+   中文：方程（含有未知数的等式）
+   释义：A statement that two expressions are equal, containing an unknown.
+   例句：Solve the equation 2x + 3 = 11.
+
+152. equation of a line
+   中文：直线方程（用 y = mx + c 表示一条直线）
+   释义：A formula such as y = mx + c that describes a straight line.
+   例句：The equation of a line can be written as y = mx + c.
+
+153. equilateral
+   中文：等边的（所有边都相等的）
+   释义：Having all sides equal in length.
+   例句：An equilateral triangle has three equal sides.
+
+154. equilateral triangle
+   中文：等边三角形（三边相等、三角均为 60° 的三角形）
+   释义：A triangle with three equal sides and three 60° angles.
+   例句：Every angle of an equilateral triangle is 60°.
+
+155. equally likely
+   中文：等可能的（每个结果发生机会相同）
+   释义：Having the same chance of occurring.
+   例句：When tossing a fair coin, heads and tails are equally likely.
+
+156. equivalent fraction
+   中文：等值分数（值相同但分子分母不同的分数）
+   释义：Fractions that have the same value but different numerators and denominators.
+   例句：1/2 and 2/4 are equivalent fractions.
+
+157. error interval
+   中文：误差区间（因四舍五入，真实值可能落在的范围）
+   释义：The range of values in which the true value must lie.
+   例句：The error interval for 7.5 rounded to one decimal place is 7.45 to 7.55.
+
+158. estimate
+   中文：估算（快速求出近似答案）
+   释义：To find an approximate answer, often by rounding.
+   例句：Estimate 48 × 11 by using 50 × 10.
+
+159. estimated mean
+   中文：估计均值（用组中值近似计算的分组数据均值）
+   释义：An approximate mean found using mid-values of grouped data.
+   例句：The estimated mean of the grouped data is 26.4.
+
+160. estimation
+   中文：估算（求近似值的过程）
+   释义：The process of finding an approximate value.
+   例句：Estimation helps check whether an answer is reasonable.
+
+161. evaluate
+   中文：求值（算出表达式的值）
+   释义：To calculate the value of an expression.
+   例句：Evaluate 3² + 4².
+
+162. even chance
+   中文：均等机会（概率为二分之一）
+   释义：An equal probability of either result, one chance in two.
+   例句：There is an even chance of getting heads.
+
+163. even number
+   中文：偶数（能被 2 整除的数）
+   释义：A number divisible by 2 without a remainder.
+   例句：0, 2, 4 and 6 are even numbers.
+
+164. event
+   中文：事件（试验中可能发生的结果集合）
+   释义：A possible result or group of results of an experiment.
+   例句：Rolling a number greater than 4 is an event.
+
+165. exchange rate
+   中文：汇率（两种货币之间的兑换比例）
+   释义：The value of one currency in terms of another.
+   例句：Use the exchange rate to convert pounds into dollars.
+
+166. exhaustive
+   中文：穷尽的（事件组合覆盖所有可能结果）
+   释义：Covering all possible outcomes of an experiment.
+   例句：The events cover every case, so they are exhaustive.
+
+167. expand
+   中文：展开（去掉括号，把括号内各项相乘）
+   释义：To remove brackets by multiplying out the terms.
+   例句：Expand 2(x + 3) to get 2x + 6.
+
+168. expansion
+   中文：展开式（把括号去掉后得到的表达式）
+   释义：The expression obtained after multiplying out brackets.
+   例句：The expansion of (x + 1)² is x² + 2x + 1.
+
+169. expectation
+   中文：期望（试验重复多次时预期出现的平均结果）
+   释义：The predicted average result of an experiment repeated many times.
+   例句：The expectation of rolling a fair die is 3.5.
+
+170. experimental probability
+   中文：实验概率（由实际试验次数得出的概率）
+   释义：Probability found by carrying out an experiment and recording results.
+   例句：The experimental probability was based on 200 trials.
+
+171. exponent
+   中文：指数（表示一个数自乘次数的数）
+   释义：The number showing how many times a base is multiplied by itself.
+   例句：In 2⁵, the exponent is 5.
+
+172. exponential
+   中文：指数的（以固定底数的指数形式增长或衰减）
+   释义：Growing or decaying at a rate proportional to the current value.
+   例句：Exponential graphs curve upward steeply.
+
+173. exponential growth
+   中文：指数增长（数值按固定百分比快速增长）
+   释义：An increase in value by a fixed percentage each period.
+   例句：Population growth can be modelled as exponential growth.
+
+174. expression
+   中文：表达式（不含等号的数与字母组合）
+   释义：A combination of numbers and variables without an equals sign.
+   例句：The expression 3x + 2 has two terms.
+
+175. exterior angle
+   中文：外角（多边形的边延长后形成的角）
+   释义：An angle formed by one side of a polygon and the extension of the next side.
+   例句：The exterior angles of any polygon sum to 360°.
+
+176. extraneous solution
+   中文：增根（代入原方程不成立的解）
+   释义：A solution obtained in solving but not satisfying the original equation.
+   例句：After squaring both sides, check for an extraneous solution.
+
+177. extrapolation
+   中文：外推（在已知数据范围之外估计数值）
+   释义：Estimating a value beyond the range of the given data.
+   例句：Extrapolation of the graph beyond the data may be unreliable.
+
+178. face
+   中文：面（立体中平坦的表面）
+   释义：A flat surface of a three-dimensional solid.
+   例句：A cube has six square faces.
+
+179. factor
+   中文：因数/因式（能整除某数或组成某表达式的数或式）
+   释义：A number or expression that divides another exactly.
+   例句：3 is a factor of 12.
+
+180. factor pairs
+   中文：因数对（相乘得到原数的两个因数）
+   释义：Two numbers that multiply together to give another number.
+   例句：The factor pairs of 12 are (1, 12), (2, 6) and (3, 4).
+
+181. factor tree
+   中文：因数树（把数分解为质因数所用的一种树形图）
+   释义：A diagram used to break a number down into its prime factors.
+   例句：Use a factor tree to write 36 as a product of primes.
+
+182. factorise
+   中文：因式分解（把表达式写成因数相乘的形式）
+   释义：To write an expression as a product of its factors.
+   例句：Factorise x² + 5x as x(x + 5).
+
+183. factorisation
+   中文：因式分解（分解成因数乘积的过程）
+   释义：The process of writing an expression as a product of factors.
+   例句：The factorisation of x² − 4 is (x − 2)(x + 2).
+
+184. favourable outcome
+   中文：有利结果（符合所需条件的结果）
+   释义：An outcome that satisfies the condition being counted.
+   例句：There are three favourable outcomes for rolling an odd number.
+
+185. five-number summary
+   中文：五数概括（最小值、下四分位数、中位数、上四分位数、最大值）
+   释义：The minimum, lower quartile, median, upper quartile and maximum of data.
+   例句：The five-number summary is used to draw a box plot.
+
+186. formula
+   中文：公式（用符号表示数量关系的规则）
+   释义：A rule written in symbols linking different quantities.
+   例句：The formula for the area of a triangle is half base times height.
+
+187. fraction
+   中文：分数（表示整体一部分的数）
+   释义：A number that represents part of a whole.
+   例句：One quarter is written as the fraction 1/4.
+
+188. fractional index
+   中文：分数指数（形如 x^(1/2) 的指数，表示开方）
+   释义：An exponent written as a fraction, such as x^(1/2) for √x.
+   例句：A fractional index of one half means square root.
+
+189. frequency
+   中文：频数（某数值或类出现的次数）
+   释义：The number of times a value occurs in data.
+   例句：The frequency of the score 6 was five.
+
+190. frequency density
+   中文：频率密度（频数除以组距，用于直方图）
+   释义：Frequency divided by class width, used for histogram bar heights.
+   例句：When class widths are unequal, plot frequency density.
+
+191. frequency polygon
+   中文：频数多边形（连接各组中点绘成的折线图）
+   释义：A line graph joining the midpoints of histogram bars.
+   例句：Draw a frequency polygon for the grouped data.
+
+192. frequency table
+   中文：频数表（列出各类及其频数的表格）
+   释义：A table showing how often each value occurs.
+   例句：Record the results in a frequency table.
+
+193. full turn
+   中文：整圈（旋转 360°）
+   释义：A complete rotation of 360°.
+   例句：A full turn is 360 degrees.
+
+194. function
+   中文：函数（每个输入值恰好对应一个输出值的关系）
+   释义：A rule that maps each input to exactly one output.
+   例句：The function f(x) = 2x doubles the input.
+
+195. geometric sequence
+   中文：等比数列（相邻两项之比恒定的数列）
+   释义：A sequence where each term is found by multiplying by a constant ratio.
+   例句：In the geometric sequence 2, 6, 18, the common ratio is 3.
+
+196. gradient
+   中文：梯度/斜率（直线倾斜程度的度量）
+   释义：The steepness of a line, found by vertical change divided by horizontal change.
+   例句：The gradient of the line y = 2x + 1 is 2.
+
+197. gram
+   中文：克（质量单位）
+   释义：A unit of mass, one thousandth of a kilogram.
+   例句：A paper clip weighs about one gram.
+
+198. graph
+   中文：图像（用曲线或直线表示函数或数据关系的图）
+   释义：A diagram showing the relationship between two variables.
+   例句：Plot the points and join them to form a graph.
+
+199. greatest common divisor
+   中文：最大公约数（能同时整除几个数的最大数）
+   释义：The largest number that divides exactly into two or more numbers.
+   例句：The greatest common divisor of 12 and 18 is 6.
+
+200. grouped data
+   中文：分组数据（按区间分类整理的数据）
+   释义：Data organised into class intervals.
+   例句：Grouped data is easier to display in a histogram.
+
+201. growth
+   中文：增长（数值按一定比例变大）
+   释义：An increase in value over time.
+   例句：The growth of the investment was steady.
+
+202. height
+   中文：高（从底边到顶点的垂直距离）
+   释义：The vertical distance from the base to the top of a shape.
+   例句：Multiply the base by the height to find the area.
+
+203. hemisphere
+   中文：半球（球体的一半）
+   释义：Half of a sphere.
+   例句：A hemisphere has one flat circular face.
+
+204. heptagon
+   中文：七边形（有七条边的多边形）
+   释义：A polygon with seven sides.
+   例句：A heptagon has seven interior angles.
+
+205. hexagon
+   中文：六边形（有六条边的多边形）
+   释义：A polygon with six sides.
+   例句：A regular hexagon has equal sides and angles.
+
+206. highest common factor
+   中文：最大公因数（几个数公因数中最大的一个）
+   释义：The largest number that divides exactly into all given numbers.
+   例句：The highest common factor of 8 and 12 is 4.
+
+207. histogram
+   中文：直方图（用面积表示频数的连续数据图）
+   释义：A bar chart for continuous data where bar area shows frequency.
+   例句：Use a histogram when the class widths are unequal.
+
+208. horizontal
+   中文：水平的（与地面平行的）
+   释义：Parallel to the horizon, going left and right.
+   例句：The x-axis is horizontal.
+
+209. horizontal line
+   中文：水平线（斜率为零的直线）
+   释义：A straight line parallel to the x-axis with zero gradient.
+   例句：A horizontal line has equation y = c.
+
+210. hour
+   中文：小时（时间单位，等于 60 分钟）
+   释义：A unit of time equal to 60 minutes.
+   例句：There are 24 hours in a day.
+
+211. hyperbola
+   中文：双曲线（反比例函数 y = k/x 的图像，有两条分支）
+   释义：The graph of y = k/x, consisting of two separate branches.
+   例句：A hyperbola has two asymptotes.
+
+212. hypotenuse
+   中文：斜边（直角三角形中最长、对着直角的边）
+   释义：The longest side of a right-angled triangle, opposite the right angle.
+   例句：The hypotenuse is opposite the right angle.
+
+213. identity
+   中文：恒等式（对所有变量值都成立的等式）
+   释义：An equation that is true for all values of the variable.
+   例句：a² − b² = (a + b)(a − b) is an identity.
+
+214. identity matrix
+   中文：单位矩阵（对角线上为 1、其余为 0 的方阵，矩阵相乘的恒等元）
+   释义：A square matrix with 1s on the diagonal and 0s elsewhere.
+   例句：Multiplying any matrix by the identity matrix leaves it unchanged.
+
+215. impossible
+   中文：不可能的（绝对不会发生，概率为 0）
+   释义：Cannot happen, with a probability of 0.
+   例句：Rolling a 7 on a single die is impossible.
+
+216. improper fraction
+   中文：假分数（分子大于或等于分母的分数）
+   释义：A fraction where the numerator is greater than or equal to the denominator.
+   例句：7/3 is an improper fraction.
+
+217. increase
+   中文：增加（数值变大）
+   释义：To make or become larger in value.
+   例句：The population increased by 5%.
+
+218. independent
+   中文：独立的（一个事件的发生不影响另一个的概率）
+   释义：Not affected by the outcome of another event.
+   例句：Tossing a coin twice gives independent events.
+
+219. independent events
+   中文：独立事件（彼此结果互不影响的概率事件）
+   释义：Events where the occurrence of one does not change the probability of the other.
+   例句：Rolling a die and tossing a coin are independent events.
+
+220. index
+   中文：指数（表示乘方次数的数）
+   释义：The number showing how many times a base is used as a factor.
+   例句：In 10³, the index is 3.
+
+221. index form
+   中文：指数形式（用幂表示的数，如 2⁴）
+   释义：A number written using a base and an index, such as 2⁴.
+   例句：Write 16 in index form as 2⁴.
+
+222. index laws
+   中文：指数法则（同底数幂相乘相加指数等规则）
+   释义：Rules for working with powers, such as aᵐ × aⁿ = aᵐ⁺ⁿ.
+   例句：Use index laws to simplify 3² × 3³.
+
+223. indices
+   中文：指数（index 的复数形式）
+   释义：The plural of index, meaning exponents or powers.
+   例句：Indices are used to write large numbers compactly.
+
+224. inequality
+   中文：不等式（用 <、>、≤、≥ 表示大小关系的式子）
+   释义：A statement comparing values using symbols such as < or ≥.
+   例句：Solve the inequality 3x + 2 < 11.
+
+225. inequality sign
+   中文：不等号（表示大小关系的符号）
+   释义：A symbol such as <, >, ≤ or ≥ used to compare values.
+   例句：Reverse the inequality sign when multiplying by a negative number.
+
+226. infinite set
+   中文：无限集（元素个数无穷多的集合）
+   释义：A set with an unlimited number of elements.
+   例句：The set of natural numbers is an infinite set.
+
+227. input
+   中文：输入（代入函数中的值）
+   释义：A value that is put into a function.
+   例句：The input 3 gives an output of 9 for f(x) = x².
+
+228. integers
+   中文：整数（包括正整数、零和负整数的全体）
+   释义：The set of whole numbers and their negatives, including zero.
+   例句：−3, 0 and 5 are all integers.
+
+229. intercept
+   中文：截距（直线与坐标轴交点的位置）
+   释义：The point where a line crosses the x-axis or y-axis.
+   例句：Read the y-intercept from where the line crosses the y-axis.
+
+230. interior angle
+   中文：内角（多边形内部的角）
+   释义：An angle inside a polygon.
+   例句：Each interior angle of a regular pentagon is 108°.
+
+231. interpolation
+   中文：内插（在已知数据范围内估计数值）
+   释义：Estimating a value that lies within the range of the given data.
+   例句：Interpolation from the graph gives a reliable estimate.
+
+232. interquartile range
+   中文：四分位距（上四分位数与下四分位数之差，衡量中间 50% 数据的离散度）
+   释义：The difference between the upper and lower quartiles.
+   例句：The interquartile range ignores outliers.
+
+233. intersection
+   中文：交集（两个集合共有的元素组成的集合）
+   释义：The set of elements common to two or more sets.
+   例句：The intersection of A and B is written A ∩ B.
+
+234. inverse
+   中文：逆（使运算回到原状态的操作，如加与减互逆）
+   释义：An operation that undoes another operation.
+   例句：Subtraction is the inverse of addition.
+
+235. inverse function
+   中文：反函数（把函数的输出还原为输入的函数）
+   释义：A function that reverses the effect of another function.
+   例句：To find the inverse function, swap x and y.
+
+236. inverse proportion
+   中文：反比例（一个量增大时另一个量按相同比例减小）
+   释义：Two quantities where one increases as the other decreases at a constant rate.
+   例句：Speed and time are in inverse proportion for a fixed distance.
+
+237. inverse transformation
+   中文：逆变换（把图形还原到原始位置的变换）
+   释义：A transformation that undoes another transformation.
+   例句：The inverse transformation returns the shape to its starting point.
+
+238. inverse trig functions
+   中文：反三角函数（如 sin⁻¹，已知比值求角度）
+   释义：Functions such as sin⁻¹ that find an angle from a trigonometric ratio.
+   例句：Use the inverse trig function to find the angle.
+
+239. irrational numbers
+   中文：无理数（不能写成分数形式的数，如 √2、π）
+   释义：Numbers that cannot be written as fractions, such as √2 and π.
+   例句：Irrational numbers have decimals that never terminate or repeat.
+
+240. isosceles triangle
+   中文：等腰三角形（两条边相等、两底角相等的三角形）
+   释义：A triangle with two equal sides and two equal base angles.
+   例句：The isosceles triangle has one axis of symmetry.
+
+241. key
+   中文：图例（统计图中解释符号含义的说明）
+   释义：An explanation of the symbols used in a diagram.
+   例句：The key shows that one symbol represents five students.
+
+242. kilogram
+   中文：千克（质量单位，等于 1000 克）
+   释义：A unit of mass equal to 1000 grams.
+   例句：The bag of flour weighs one kilogram.
+
+243. kilometre
+   中文：千米（长度单位，等于 1000 米）
+   释义：A unit of length equal to 1000 metres.
+   例句：The race is five kilometres long.
+
+244. kite
+   中文：风筝形（两对相邻边相等的四边形）
+   释义：A quadrilateral with two pairs of equal adjacent sides.
+   例句：One diagonal of a kite bisects the other at a right angle.
+
+245. lateral surface area
+   中文：侧面积（棱柱或圆柱侧面部分的面积，不含底面）
+   释义：The area of the sides of a solid, excluding its bases.
+   例句：The lateral surface area of the cylinder is 2πrh.
+
+246. leaf
+   中文：叶（茎叶图中表示个位数的部分）
+   释义：The last digit of a value in a stem-and-leaf diagram.
+   例句：Write the units digit as the leaf of the diagram.
+
+247. least common multiple
+   中文：最小公倍数（几个数公倍数中最小的一个）
+   释义：The smallest number that is a multiple of two or more numbers.
+   例句：The least common multiple of 4 and 6 is 12.
+
+248. length
+   中文：长度（物体沿最长方向的度量）
+   释义：The measurement of something from end to end.
+   例句：The length of the rectangle is 8 cm.
+
+249. like terms
+   中文：同类项（变量及其指数完全相同的项）
+   释义：Terms with the same variables raised to the same powers.
+   例句：3x and 5x are like terms.
+
+250. likely
+   中文：可能的（发生机会超过一半）
+   释义：Having a probability greater than one half.
+   例句：It is likely to rain because the sky is dark.
+
+251. line of best fit
+   中文：最佳拟合线（散点图中贴近数据点的直线）
+   释义：A straight line drawn through scattered points to show the trend.
+   例句：Draw a line of best fit on the scatter diagram.
+
+252. line segment
+   中文：线段（有确定两端点的直线部分）
+   释义：Part of a straight line between two endpoints.
+   例句：A line segment has a fixed length.
+
+253. line symmetry
+   中文：线对称（图形沿一条直线折叠后两边重合的性质）
+   释义：A property where a shape folds onto itself along a line.
+   例句：The letter A has line symmetry.
+
+254. linear equation
+   中文：线性方程（未知数指数为 1 的方程）
+   释义：An equation where the highest power of the variable is 1.
+   例句：Solve the linear equation 2x + 5 = 17.
+
+255. linear graph
+   中文：线性图像（画成一条直线的图像）
+   释义：A graph that is a straight line.
+   例句：The linear graph has a constant gradient.
+
+256. linear inequality
+   中文：线性不等式（未知数指数为 1 的不等式）
+   释义：An inequality where the highest power of the variable is 1.
+   例句：Show the solution of the linear inequality on a number line.
+
+257. linear scale
+   中文：线性刻度（相邻刻度间隔相等的刻度）
+   释义：A scale where equal intervals represent equal values.
+   例句：A ruler has a linear scale.
+
+258. lines of symmetry
+   中文：对称轴（图形的所有对称轴）
+   释义：The lines along which a shape can be folded onto itself.
+   例句：A square has four lines of symmetry.
+
+259. litre
+   中文：升（容量单位，等于 1000 毫升）
+   释义：A unit of capacity equal to 1000 millilitres.
+   例句：The jug holds two litres of water.
+
+260. locus
+   中文：轨迹（满足给定条件的点的集合）
+   释义：The set of points satisfying a given condition.
+   例句：The locus of points at a fixed distance from a point is a circle.
+
+261. lower bound
+   中文：下界（真值不会低于的最小值）
+   释义：The smallest value that a rounded or measured quantity can be.
+   例句：The lower bound of 20 cm measured to the nearest cm is 19.5 cm.
+
+262. lower quartile
+   中文：下四分位数（有 25% 数据小于它的值）
+   释义：The value below which one quarter of the data lies.
+   例句：The lower quartile of the marks is 12.
+
+263. magnitude
+   中文：模/大小（向量长度，或量的数值大小）
+   释义：The size or length of a vector or quantity.
+   例句：The magnitude of the vector is 5 units.
+
+264. mapping
+   中文：映射（输入与输出之间的对应关系）
+   释义：A relationship showing how each input corresponds to an output.
+   例句：The mapping sends 1 to 2, 2 to 4 and 3 to 6.
+
+265. matrix
+   中文：矩阵（按行和列排列的数的矩形阵列）
+   释义：A rectangular arrangement of numbers in rows and columns.
+   例句：Write the data as a 2 by 3 matrix.
+
+266. matrix addition
+   中文：矩阵加法（两个同阶矩阵对应元素相加）
+   释义：Adding two matrices by adding their corresponding entries.
+   例句：Matrix addition requires the two matrices to have the same order.
+
+267. matrix multiplication
+   中文：矩阵乘法（按行乘列的规则求矩阵之积）
+   释义：A method of multiplying matrices using rows times columns.
+   例句：Matrix multiplication is not always commutative.
+
+268. maximum
+   中文：最大值（一组数或函数中最大的值）
+   释义：The greatest value in a set or on a graph.
+   例句：The maximum value of the function is 9.
+
+269. mean
+   中文：平均数（各数之和除以数的个数）
+   释义：The sum of all values divided by the number of values.
+   例句：The mean of 3, 5 and 7 is 5.
+
+270. median
+   中文：中位数（把数据排序后位于中间的值）
+   释义：The middle value when data is arranged in order.
+   例句：The median of 2, 5, 7, 8, 9 is 7.
+
+271. median class
+   中文：中位数所在组（分组数据中包含中位数的区间）
+   释义：The class interval that contains the middle value of grouped data.
+   例句：Find the median class from the cumulative frequency table.
+
+272. metre
+   中文：米（长度基本单位）
+   释义：The basic unit of length in the metric system.
+   例句：The room is four metres wide.
+
+273. midpoint
+   中文：中点（把线段分成两等分的点）
+   释义：The point exactly halfway along a line segment.
+   例句：The midpoint of (2, 4) and (6, 8) is (4, 6).
+
+274. millilitre
+   中文：毫升（容量单位，千分之一升）
+   释义：A unit of capacity equal to one thousandth of a litre.
+   例句：The medicine bottle holds 5 millilitres.
+
+275. millimetre
+   中文：毫米（长度单位，千分之一米）
+   释义：A unit of length equal to one thousandth of a metre.
+   例句：The thickness of the coin is 2 millimetres.
+
+276. minimum
+   中文：最小值（一组数或函数中最小的值）
+   释义：The smallest value in a set or on a graph.
+   例句：The minimum point of the parabola is at (1, −2).
+
+277. minute
+   中文：分钟（时间单位，等于 60 秒）
+   释义：A unit of time equal to 60 seconds.
+   例句：There are 60 minutes in an hour.
+
+278. mirror line
+   中文：镜线（反射变换中图形折叠的轴线）
+   释义：The line about which a reflection is drawn.
+   例句：Reflect the triangle in the mirror line.
+
+279. mixed number
+   中文：带分数（由整数和真分数组成的数）
+   释义：A number made up of an integer and a proper fraction.
+   例句：2 and a half is a mixed number, written as 2 1/2.
+
+280. modal class
+   中文：众数类（分组数据中出现频率最高的区间）
+   释义：The class interval with the highest frequency.
+   例句：The modal class of the data is 20–29.
+
+281. modal value
+   中文：众数值（出现次数最多的数值）
+   释义：The value that occurs most often in a set of data.
+   例句：The modal value of 3, 4, 4, 5 is 4.
+
+282. mode
+   中文：众数（一组数据中出现次数最多的数）
+   释义：The value that appears most frequently in data.
+   例句：The mode of the scores is 7.
+
+283. multiple
+   中文：倍数（某数与整数相乘所得的积）
+   释义：A number that can be divided exactly by another number.
+   例句：15 is a multiple of 5.
+
+284. multiply
+   中文：乘（重复加同一个数若干次的运算）
+   释义：To find the total of a number added to itself a given number of times.
+   例句：Multiply 6 by 4 to get 24.
+
+285. mutually exclusive
+   中文：互斥的（不能同时发生的两个事件）
+   释义：Events that cannot occur at the same time.
+   例句：Heads and tails are mutually exclusive outcomes.
+
+286. natural numbers
+   中文：自然数（从 1 开始的正整数）
+   释义：The positive integers 1, 2, 3, ... used for counting.
+   例句：Natural numbers include 1, 2 and 3.
+
+287. nearest integer
+   中文：最接近整数（四舍五入到最接近的整数）
+   释义：The whole number closest to a given value.
+   例句：Round 7.6 to the nearest integer, 8.
+
+288. negative
+   中文：负的（小于零的）
+   释义：Less than zero.
+   例句：−4 is a negative number.
+
+289. negative correlation
+   中文：负相关（一个量增大时另一个量减小）
+   释义：A relationship where one variable increases as the other decreases.
+   例句：The scatter diagram shows a negative correlation.
+
+290. negative integers
+   中文：负整数（小于零的整数）
+   释义：The integers less than zero, such as −1, −2, −3.
+   例句：Negative integers are written with a minus sign.
+
+291. negative number
+   中文：负数（小于零的数）
+   释义：A number less than zero, written with a minus sign.
+   例句：The temperature fell to a negative number.
+
+292. negative scale factor
+   中文：负比例因子（放大且方向相反的变换因子）
+   释义：An enlargement factor that flips the image to the opposite side.
+   例句：A negative scale factor produces an image turned through 180°.
+
+293. negative vector
+   中文：负向量（方向相反、长度相同的向量）
+   释义：A vector with the same magnitude but opposite direction.
+   例句：The negative vector of AB is BA.
+
+294. net
+   中文：展开图（立体表面展开成的平面图形）
+   释义：A flat shape that folds up to make a solid.
+   例句：This net folds to make a cube.
+
+295. nonagon
+   中文：九边形（有九条边的多边形）
+   释义：A polygon with nine sides.
+   例句：A regular nonagon has nine equal sides.
+
+296. nonlinear
+   中文：非线性的（图像不是直线的关系）
+   释义：Not forming a straight line on a graph.
+   例句：The quadratic relationship is nonlinear.
+
+297. not an element of
+   中文：不属于（某对象不是某集合的成员）
+   释义：Not being a member of a set.
+   例句：2 is not an element of the set of odd numbers.
+
+298. nth term
+   中文：第 n 项（数列中按位置规律表示的第 n 项）
+   释义：The general term of a sequence, written in terms of n.
+   例句：The nth term of 3, 5, 7, 9 is 2n + 1.
+
+299. number line
+   中文：数轴（标有等距刻度表示数的直线）
+   释义：A straight line with equally spaced marks for numbers.
+   例句：Show the solution on a number line.
+
+300. number system
+   中文：数系（数的全体分类，如自然数、整数、有理数）
+   释义：The complete classification of numbers, such as integers and rationals.
+   例句：The number system includes integers, fractions and decimals.
+
+301. numerator
+   中文：分子（分数中横线上面的数）
+   释义：The number above the line in a fraction.
+   例句：In the fraction 3/4, the numerator is 3.
+
+302. obtuse
+   中文：钝角（大于 90° 且小于 180° 的角）
+   释义：An angle between 90° and 180°.
+   例句：An obtuse angle is larger than a right angle.
+
+303. obtuse-angled triangle
+   中文：钝角三角形（有一个角是钝角的三角形）
+   释义：A triangle that has one angle greater than 90°.
+   例句：In an obtuse-angled triangle, one angle exceeds 90°.
+
+304. octagon
+   中文：八边形（有八条边的多边形）
+   释义：A polygon with eight sides.
+   例句：A stop sign is shaped like an octagon.
+
+305. odd number
+   中文：奇数（不能被 2 整除的整数）
+   释义：An integer that is not divisible by 2.
+   例句：1, 3, 5 and 7 are odd numbers.
+
+306. ogive
+   中文：累积频率曲线图（从累积频率绘制的上升曲线）
+   释义：A graph of cumulative frequency, used to read quartiles.
+   例句：Read the median from the ogive.
+
+307. opposite side
+   中文：对边（直角三角形中对着给定角的边）
+   释义：In a right-angled triangle, the side facing a given angle.
+   例句：Use the opposite side to find the sine of the angle.
+
+308. order
+   中文：次序/排列（事物排列的方式或顺序）
+   释义：The arrangement or sequence in which items are placed.
+   例句：In permutations, the order of selection matters.
+
+309. order of a matrix
+   中文：矩阵的阶（矩阵的行数和列数）
+   释义：The number of rows and columns of a matrix.
+   例句：The order of the matrix is 2 by 3.
+
+310. order of operations
+   中文：运算顺序（先算括号、再算乘方、乘除、加减的规则）
+   释义：The agreed sequence for calculations: brackets, powers, then multiply and divide.
+   例句：Follow the order of operations when calculating the value.
+
+311. ordered data
+   中文：有序数据（按大小顺序排列的数据）
+   释义：Data arranged in order of size.
+   例句：Ordered data makes finding the median easier.
+
+312. origin
+   中文：原点（坐标轴的交点，坐标为 (0, 0)）
+   释义：The point (0, 0) where the x-axis and y-axis meet.
+   例句：The origin is at the centre of the axes.
+
+313. outcome
+   中文：结果（一次试验的可能结果）
+   释义：A possible result of an experiment or event.
+   例句：Each outcome of rolling a die has probability one sixth.
+
+314. outlier
+   中文：离群值（远偏离其他数据点的值）
+   释义：A value that lies far away from the rest of the data.
+   例句：The outlier pulls the mean away from the centre.
+
+315. output
+   中文：输出（函数计算后得到的值）
+   释义：The value produced by a function for a given input.
+   例句：The output of f(x) = 2x is 6 when the input is 3.
+
+316. parabola
+   中文：抛物线（二次函数 y = ax² + bx + c 的 U 形图像）
+   释义：The U-shaped graph of a quadratic function.
+   例句：The parabola opens upward when a is positive.
+
+317. parallel
+   中文：平行的（在同一平面内永不相交的）
+   释义：Lines or planes that stay the same distance apart and never meet.
+   例句：The two tracks are parallel.
+
+318. parallel lines
+   中文：平行线（永不相交且距离恒等的直线）
+   释义：Lines in the same plane that never meet, with equal gradient.
+   例句：Parallel lines have the same gradient.
+
+319. parallel vectors
+   中文：平行向量（方向相同或相反的向量）
+   释义：Vectors that have the same or opposite direction.
+   例句：The two vectors are scalar multiples, so they are parallel vectors.
+
+320. parallelogram
+   中文：平行四边形（两组对边分别平行的四边形）
+   释义：A quadrilateral with two pairs of parallel sides.
+   例句：Opposite sides of a parallelogram are equal.
+
+321. percentage
+   中文：百分比（以百分之几表示的分数）
+   释义：A fraction out of 100, written with the % symbol.
+   例句：Write the fraction as a percentage.
+
+322. percentage change
+   中文：百分变化（以百分比表示的增减量）
+   释义：The change in a quantity written as a percentage of the original.
+   例句：Find the percentage change when the price rises from $20 to $24.
+
+323. percentage decrease
+   中文：百分减少（减少量占原值的百分比）
+   释义：A decrease expressed as a percentage of the original amount.
+   例句：The sale gives a percentage decrease of 25%.
+
+324. percentage increase
+   中文：百分增加（增加量占原值的百分比）
+   释义：An increase expressed as a percentage of the original amount.
+   例句：The salary has a percentage increase of 10%.
+
+325. pentagon
+   中文：五边形（有五条边的多边形）
+   释义：A polygon with five sides.
+   例句：The sum of the interior angles of a pentagon is 540°.
+
+326. perfect square
+   中文：完全平方数（某个整数的平方，如 9 = 3²）
+   释义：An integer that is the square of an integer, such as 9.
+   例句：16 is a perfect square because it equals 4².
+
+327. perimeter
+   中文：周长（图形所有边的总长度）
+   释义：The total distance around the outside of a shape.
+   例句：The perimeter of the rectangle is 24 cm.
+
+328. period
+   中文：周期（函数图像重复一次所需的水平距离）
+   释义：The length over which a periodic graph repeats itself.
+   例句：The period of y = sin x is 360°.
+
+329. perpendicular
+   中文：垂直的（相交成直角）
+   释义：Meeting at a right angle of 90°.
+   例句：The two lines are perpendicular to each other.
+
+330. perpendicular bisector
+   中文：垂直平分线（垂直且平分一条线段的直线）
+   释义：A line that cuts a segment into two equal parts at a right angle.
+   例句：Every point on the perpendicular bisector is equidistant from the endpoints.
+
+331. perpendicular lines
+   中文：垂直线（相交成直角的直线）
+   释义：Lines that meet at an angle of 90°.
+   例句：The product of the gradients of perpendicular lines is −1.
+
+332. pictogram
+   中文：象形图（用图形符号表示数据的统计图）
+   释义：A diagram using pictures or symbols to represent data.
+   例句：The key of the pictogram shows what one symbol represents.
+
+333. pie chart
+   中文：扇形图（用扇形大小表示各类比例的圆形图）
+   释义：A circle divided into sectors to show proportions of data.
+   例句：Each sector of the pie chart represents a category.
+
+334. place value
+   中文：位值（数字在某一位上表示的值）
+   释义：The value of a digit according to its position in a number.
+   例句：In 352, the place value of 5 is 50.
+
+335. plane
+   中文：平面（平坦且无限延伸的表面）
+   释义：A flat surface that extends without end in all directions.
+   例句：The triangle lies in one plane.
+
+336. plot
+   中文：绘图（把点标在坐标平面或图上）
+   释义：To mark points on a graph or coordinate grid.
+   例句：Plot the point (3, 4) on the grid.
+
+337. point
+   中文：点（没有大小、只有位置的对象）
+   释义：A position in space with no size, shown by a dot.
+   例句：Mark the point where the two lines cross.
+
+338. point-slope form
+   中文：点斜式（已知一点和斜率求直线方程的 y − y₁ = m(x − x₁)）
+   释义：A linear equation written using a point and the gradient.
+   例句：Use the point-slope form to write the equation of the line.
+
+339. polygon
+   中文：多边形（由线段围成的平面封闭图形）
+   释义：A closed flat shape made of straight sides.
+   例句：A triangle is a polygon with three sides.
+
+340. population
+   中文：总体（统计中研究的全部对象）
+   释义：The whole group of people or items being studied.
+   例句：A sample is taken from the population to save time.
+
+341. position vector
+   中文：位置向量（从原点指向某点的向量）
+   释义：A vector that gives the position of a point relative to the origin.
+   例句：The position vector of A is the vector from O to A.
+
+342. positive
+   中文：正的（大于零的）
+   释义：Greater than zero.
+   例句：5 is a positive number.
+
+343. positive correlation
+   中文：正相关（一个量增大时另一个量也随之增大）
+   释义：A relationship where both variables increase together.
+   例句：The graph shows a strong positive correlation.
+
+344. positive integers
+   中文：正整数（大于零的整数）
+   释义：The integers greater than zero.
+   例句：Positive integers are 1, 2, 3 and so on.
+
+345. positive number
+   中文：正数（大于零的数）
+   释义：A number greater than zero.
+   例句：A positive number is written without a minus sign.
+
+346. power
+   中文：幂（一个数自乘若干次的积）
+   释义：A number produced by multiplying a base by itself a certain number of times.
+   例句：2 to the power of 3 is 8.
+
+347. power of ten
+   中文：十的幂（10 的整数次方，如 10² = 100）
+   释义：A number written as 10 raised to an exponent.
+   例句：In standard form, the power of ten is the index.
+
+348. predecessor
+   中文：前一个数（某数前面的整数）
+   释义：The integer that comes immediately before a given number.
+   例句：The predecessor of 9 is 8.
+
+349. prime factorisation
+   中文：质因数分解（把数写成质因数乘积）
+   释义：Writing a number as a product of its prime factors.
+   例句：The prime factorisation of 12 is 2² × 3.
+
+350. prime factors
+   中文：质因数（是质数的因数）
+   释义：Factors of a number that are themselves prime numbers.
+   例句：The prime factors of 30 are 2, 3 and 5.
+
+351. prime number
+   中文：质数（只有 1 和它本身两个因数的数）
+   释义：An integer greater than 1 with exactly two factors, 1 and itself.
+   例句：7 is a prime number.
+
+352. prism
+   中文：棱柱（两个全等平行底面、侧面为平行四边形的立体）
+   释义：A solid with two identical parallel bases and parallelogram sides.
+   例句：The volume of a prism is base area × height.
+
+353. probability
+   中文：概率（事件发生的可能性，用 0 到 1 之间的数表示）
+   释义：The chance of an event happening, from 0 to 1.
+   例句：The probability of rolling a 6 is 1/6.
+
+354. probability scale
+   中文：概率刻度（从 0 不可能到 1 必然的刻度）
+   释义：A scale from 0 for impossible to 1 for certain.
+   例句：Place the event on the probability scale.
+
+355. product
+   中文：积（相乘的结果）
+   释义：The result of multiplying two or more numbers.
+   例句：The product of 3 and 4 is 12.
+
+356. proper fraction
+   中文：真分数（分子小于分母的分数）
+   释义：A fraction where the numerator is smaller than the denominator.
+   例句：3/4 is a proper fraction.
+
+357. proper subset
+   中文：真子集（包含于另一集合但不相等的集合）
+   释义：A subset of a set that does not contain every element of it.
+   例句：The set {1, 2} is a proper subset of {1, 2, 3}.
+
+358. proportion
+   中文：比例（两个比相等的关系）
+   释义：A statement that two ratios are equal.
+   例句：Use proportion to find the missing value.
+
+359. proportional
+   中文：成比例的（两量之间保持固定比）
+   释义：Related so that one changes in direct relation to the other.
+   例句：The amount paid is proportional to the hours worked.
+
+360. protractor
+   中文：量角器（测量角度的工具）
+   释义：A semicircular tool used to measure and draw angles.
+   例句：Use a protractor to measure the angle accurately.
+
+361. pyramid
+   中文：棱锥（底面为多边形、侧面收于一点的立体）
+   释义：A solid with a polygonal base and triangular faces meeting at a point.
+   例句：The volume of a pyramid is one third of base area × height.
+
+362. Pythagoras' theorem
+   中文：勾股定理（直角三角形中 a² + b² = c²）
+   释义：In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.
+   例句：Use Pythagoras' theorem to find the missing side.
+
+363. quadrant
+   中文：象限（坐标平面被坐标轴分成的四个区域之一）
+   释义：One of the four regions into which the axes divide the plane.
+   例句：The point (−3, 2) lies in the second quadrant.
+
+364. quadrants
+   中文：象限（四个象限的复数形式）
+   释义：The four regions of the coordinate plane separated by the axes.
+   例句：The quadrants are numbered anticlockwise from the top right.
+
+365. quadratic
+   中文：二次的（含 x² 项的，最高指数为 2）
+   释义：Involving the second power, such as a quadratic expression.
+   例句：A quadratic equation has a term in x².
+
+366. quadratic equation
+   中文：二次方程（形如 ax² + bx + c = 0 的方程）
+   释义：An equation of the form ax² + bx + c = 0, where a is not zero.
+   例句：Solve the quadratic equation x² − 5x + 6 = 0.
+
+367. quadratic formula
+   中文：求根公式（解二次方程所用的公式 x = (−b ± √(b² − 4ac))/(2a)）
+   释义：The formula x = (−b ± √(b² − 4ac))/(2a) for solving quadratics.
+   例句：Use the quadratic formula when factorising is difficult.
+
+368. quadratic graph
+   中文：二次函数图像（y = ax² + bx + c 的抛物线图形）
+   释义：The U-shaped graph of a quadratic function.
+   例句：The quadratic graph has one turning point.
+
+369. quadrilateral
+   中文：四边形（有四条边的多边形）
+   释义：A polygon with four sides.
+   例句：A square is a quadrilateral with four equal sides.
+
+370. quantity
+   中文：数量（可测量或可计数的量）
+   释义：An amount or measurement of something.
+   例句：Find the percentage of the given quantity.
+
+371. quartile
+   中文：四分位数（把有序数据分成四等份的三个分界值）
+   释义：One of three values dividing ordered data into four equal parts.
+   例句：Read the quartiles from the cumulative frequency curve.
+
+372. quotient
+   中文：商（除法的结果）
+   释义：The result of dividing one number by another.
+   例句：The quotient of 20 divided by 4 is 5.
+
+373. radius
+   中文：半径（从圆心到圆周的线段）
+   释义：A line from the centre of a circle to its circumference.
+   例句：The radius of the circle is half the diameter.
+
+374. random
+   中文：随机的（每个结果机会均等、不可预测的）
+   释义：Having outcomes that are equally likely and cannot be predicted.
+   例句：Choose a random sample to avoid bias.
+
+375. random sample
+   中文：随机样本（总体中每个成员被选机会相等的样本）
+   释义：A sample where every member of the population has an equal chance of selection.
+   例句：Take a random sample of twenty students.
+
+376. range
+   中文：极差/值域（最大值减最小值，或函数可取值的集合）
+   释义：The difference between the largest and smallest values, or the output set of a function.
+   例句：The range of the data is 12.
+
+377. rate
+   中文：速率（单位时间内或单位量上的变化量）
+   释义：A quantity compared with another quantity, often per unit time.
+   例句：The rate of increase is 5 items per day.
+
+378. ratio
+   中文：比（两个量之间的大小关系，如 3:4）
+   释义：A comparison of two quantities, written like 3:4.
+   例句：The ratio of boys to girls is 3 to 4.
+
+379. rational numbers
+   中文：有理数（能写成分数形式的数）
+   释义：Numbers that can be written as a fraction of two integers.
+   例句：Rational numbers include fractions and terminating decimals.
+
+380. rationalising the denominator
+   中文：有理化分母（把根式分母化为有理数）
+   释义：Removing a surd from the denominator of a fraction.
+   例句：Rationalising the denominator of 1/√2 gives √2/2.
+
+381. ray
+   中文：射线（有一个端点、向一个方向无限延伸的直线部分）
+   释义：Part of a line with one endpoint, extending forever in one direction.
+   例句：A ray has one endpoint.
+
+382. real numbers
+   中文：实数（有理数与无理数的全体）
+   释义：All rational and irrational numbers together.
+   例句：Every point on the number line represents a real number.
+
+383. rearrange a formula
+   中文：重排公式（改变公式中字母的位置以解出某一字母）
+   释义：To change the order of a formula to make a different letter the subject.
+   例句：Rearrange a formula to make x the subject.
+
+384. reciprocal
+   中文：倒数（两数相乘等于 1 时的另一个数）
+   释义：A number that multiplies with another to give 1.
+   例句：The reciprocal of 4 is 1/4.
+
+385. reciprocal graph
+   中文：反比例图像（y = k/x 的图像，即双曲线）
+   释义：The graph of y = k/x, shaped like a hyperbola.
+   例句：The reciprocal graph has two branches.
+
+386. rectangle
+   中文：长方形（四个角都是直角的四边形）
+   释义：A quadrilateral with four right angles.
+   例句：A rectangle has two pairs of equal sides.
+
+387. recurring decimal
+   中文：循环小数（小数部分无限重复的十进制数）
+   释义：A decimal in which a digit or block of digits repeats forever.
+   例句：One third is the recurring decimal 0.333...
+
+388. reflection
+   中文：反射（图形沿一条线翻折的变换）
+   释义：A transformation that flips a shape over a mirror line.
+   例句：The reflection of the triangle is on the other side of the line.
+
+389. reflex angle
+   中文：优角（大于 180° 且小于 360° 的角）
+   释义：An angle between 180° and 360°.
+   例句：A reflex angle is larger than a straight angle.
+
+390. region
+   中文：区域（平面上被边界围成的部分）
+   释义：An area on a plane enclosed by boundaries.
+   例句：Shade the region satisfying the inequalities.
+
+391. regular polygon
+   中文：正多边形（所有边和所有角都相等的多边形）
+   释义：A polygon with all sides equal and all angles equal.
+   例句：A square is a regular polygon with four sides.
+
+392. relative frequency
+   中文：相对频率（某结果出现次数占总试验次数的比例）
+   释义：The number of times an outcome occurs divided by the total number of trials.
+   例句：The relative frequency approached one sixth after many trials.
+
+393. remainder
+   中文：余数（整除后剩余的部分）
+   释义：The amount left over after division.
+   例句：17 divided by 5 gives a remainder of 2.
+
+394. resultant
+   中文：合向量（两个或更多向量相加得到的向量）
+   释义：A single vector that has the same effect as two or more vectors added.
+   例句：The resultant of the two forces is found by vector addition.
+
+395. reverse percentage
+   中文：反向百分比（已知增加或减少后的值求原值）
+   释义：Finding the original amount before a percentage change.
+   例句：Use reverse percentage to find the price before the discount.
+
+396. rhombus
+   中文：菱形（四条边都相等的四边形）
+   释义：A parallelogram with all four sides equal.
+   例句：The diagonals of a rhombus cross at right angles.
+
+397. right angle
+   中文：直角（正好 90° 的角）
+   释义：An angle of exactly 90°.
+   例句：A square has four right angles.
+
+398. right-angled triangle
+   中文：直角三角形（有一个角为直角的三角形）
+   释义：A triangle that contains one right angle.
+   例句：Pythagoras' theorem only applies to right-angled triangles.
+
+399. rise
+   中文：上升（斜率计算中垂直方向的变化量）
+   释义：The vertical change between two points on a line.
+   例句：Gradient equals rise divided by run.
+
+400. root of an equation
+   中文：方程的根（使方程成立的未知数的值）
+   释义：A value of the variable that makes an equation true.
+   例句：The roots of the quadratic equation are 2 and 3.
+
+401. rotation
+   中文：旋转（图形绕固定点转动一定角度的变换）
+   释义：A transformation that turns a shape about a fixed point.
+   例句：Rotate the shape 90° clockwise.
+
+402. rotational symmetry
+   中文：旋转对称（图形旋转一定角度后与自身重合的性质）
+   释义：A property where a shape looks the same after a rotation.
+   例句：The star has rotational symmetry of order 5.
+
+403. order of rotational symmetry
+   中文：旋转对称阶（图形旋转 360° 时与自身重合的次数）
+   释义：The number of times a shape fits onto itself in one full turn.
+   例句：The square has order of rotational symmetry 4.
+
+404. rounding
+   中文：四舍五入（把数改成指定位数的近似值）
+   释义：Adjusting a number to a required degree of accuracy.
+   例句：Rounding 3.75 to one decimal place gives 3.8.
+
+405. run
+   中文：水平距离（斜率计算中水平方向的变化量）
+   释义：The horizontal change between two points on a line.
+   例句：The run is the distance along the x-axis.
+
+406. sample
+   中文：样本（从总体中选取的一部分用于研究）
+   释义：A part of the population chosen to represent the whole.
+   例句：The sample of 30 students represented the school.
+
+407. sample space
+   中文：样本空间（试验所有可能结果的集合）
+   释义：The set of all possible outcomes of an experiment.
+   例句：The sample space for rolling a die has six outcomes.
+
+408. scalar
+   中文：标量（只有大小、没有方向的量）
+   释义：A quantity that has size but no direction.
+   例句：Distance is a scalar, unlike displacement.
+
+409. scalar multiplication
+   中文：标量乘法（向量乘上一个数，改变其长度）
+   释义：Multiplying a vector by a number to change its magnitude.
+   例句：Scalar multiplication of the vector gives a longer or shorter vector.
+
+410. scale
+   中文：比例尺/刻度（图与实际长度的比，或尺子上的刻度）
+   释义：The ratio between lengths on a drawing and actual lengths.
+   例句：The map is drawn to a scale of 1:10000.
+
+411. scale drawing
+   中文：比例图（按比例缩放的图形）
+   释义：A drawing where all lengths are in the same ratio to the real object.
+   例句：Make a scale drawing of the field.
+
+412. scale factor
+   中文：比例因子（放大或缩小时长度变化的倍数）
+   释义：The number by which lengths are multiplied in an enlargement.
+   例句：The scale factor of the enlargement is 3.
+
+413. scalene
+   中文：不等边的（三条边都不相等）
+   释义：Having no sides equal in length.
+   例句：A scalene triangle has three different side lengths.
+
+414. scatter diagram
+   中文：散点图（用点显示两组数据关系的图）
+   释义：A graph plotting points to show the relationship between two variables.
+   例句：The scatter diagram shows how height and weight are related.
+
+415. scatter graph
+   中文：散点图（scatter diagram 的另一种叫法）
+   释义：Another name for a scatter diagram.
+   例句：Plot the data on a scatter graph.
+
+416. scientific notation
+   中文：科学计数法（把数写成 a × 10ⁿ 的形式，1 ≤ a < 10）
+   释义：Writing a number as a × 10ⁿ where 1 ≤ a < 10.
+   例句：Scientific notation is used for very large numbers.
+
+417. second
+   中文：秒（时间基本单位）
+   释义：The basic unit of time.
+   例句：There are 60 seconds in a minute.
+
+418. secondary data
+   中文：二手数据（从别处收集而非自己调查的数据）
+   释义：Data collected by someone else, not by the researcher.
+   例句：Secondary data from the internet was used in the report.
+
+419. sector
+   中文：扇形（由两条半径和一段弧围成的图形）
+   释义：Part of a circle bounded by two radii and an arc.
+   例句：The sector has an angle of 60°.
+
+420. segment
+   中文：弦段/线段（圆内弦与弧之间的部分，或线段）
+   释义：Part of a circle cut by a chord, or a part of a line.
+   例句：The smaller segment is below the chord.
+
+421. semicircle
+   中文：半圆（直径把圆分成的一半）
+   释义：Half of a circle, cut by a diameter.
+   例句：The angle in a semicircle is 90°.
+
+422. sequence
+   中文：数列（按一定规律排列的一列数）
+   释义：An ordered list of numbers following a rule.
+   例句：The sequence continues by adding 3 each time.
+
+423. set
+   中文：集合（具有共同特征的对象的全体）
+   释义：A collection of objects, called elements, with a common property.
+   例句：Write the set of even numbers between 1 and 10.
+
+424. set notation
+   中文：集合记号（表示集合的符号，如花括号）
+   释义：The symbols used to describe sets, such as braces.
+   例句：Use set notation to show the members of the set.
+
+425. significant figures
+   中文：有效数字（数中从第一个非零数字开始计数的数字）
+   释义：The digits in a number that carry meaning, starting from the first non-zero digit.
+   例句：Round the answer to three significant figures.
+
+426. similar
+   中文：相似的（形状相同、大小不同）
+   释义：Having the same shape but different sizes.
+   例句：The two triangles are similar because their angles match.
+
+427. similar shapes
+   中文：相似图形（对应角相等、对应边成比例的图形）
+   释义：Shapes with equal corresponding angles and proportional sides.
+   例句：Similar shapes have the same shape but different size.
+
+428. similarity
+   中文：相似性（图形形状相同但大小可能不同的性质）
+   释义：The property of shapes being the same shape but different in size.
+   例句：Similarity means corresponding angles are equal.
+
+429. simple interest
+   中文：单利（只按本金计算的利息）
+   释义：Interest calculated only on the original amount invested.
+   例句：Simple interest does not include interest on interest.
+
+430. simplest form
+   中文：最简形式（分数或比已无法再约分的形式）
+   释义：The form of a fraction or ratio with no common factors.
+   例句：Write the fraction in its simplest form.
+
+431. simplify
+   中文：化简（把表达式或分数写成更简单的形式）
+   释义：To write an expression or fraction in a simpler equivalent form.
+   例句：Simplify the expression by collecting like terms.
+
+432. simultaneous equations
+   中文：联立方程（需要同时满足的多个方程）
+   释义：Two or more equations that are solved together for the same unknowns.
+   例句：Solve the simultaneous equations by elimination.
+
+433. sine
+   中文：正弦（直角三角形中对边与斜边之比）
+   释义：The ratio of the opposite side to the hypotenuse in a right-angled triangle.
+   例句：Sine of an angle is opposite over hypotenuse.
+
+434. sine graph
+   中文：正弦图像（y = sin x 的波浪形曲线）
+   释义：The wave-shaped graph of the sine function.
+   例句：The sine graph repeats every 360°.
+
+435. sine rule
+   中文：正弦定理（a/sin A = b/sin B = c/sin C）
+   释义：A formula relating sides to the sines of opposite angles in any triangle.
+   例句：Use the sine rule when given two angles and a side.
+
+436. slope
+   中文：斜率（直线倾斜程度的度量，同 gradient）
+   释义：The measure of steepness of a line, the same as gradient.
+   例句：The slope of the line is negative.
+
+437. slope-intercept form
+   中文：斜截式（y = mx + c 形式的直线方程）
+   释义：A linear equation written as y = mx + c.
+   例句：Write the equation in slope-intercept form.
+
+438. SOHCAHTOA
+   中文：三角函数记忆口诀（正弦=对/斜，余弦=邻/斜，正切=对/邻）
+   释义：A memory aid for sine, cosine and tangent ratios in right-angled triangles.
+   例句：Use SOHCAHTOA to choose the correct ratio.
+
+439. solid
+   中文：立体（三维的物体形状）
+   释义：A three-dimensional object or shape.
+   例句：A sphere is a solid with a curved surface.
+
+440. solve
+   中文：求解（找出使方程成立的值）
+   释义：To find the value of the unknown that satisfies an equation.
+   例句：Solve the equation to find x.
+
+441. speed
+   中文：速率（单位时间内通过的距离）
+   释义：Distance travelled divided by the time taken.
+   例句：Speed equals distance divided by time.
+
+442. sphere
+   中文：球体（所有点与球心等距的立体）
+   释义：A solid where every point on its surface is the same distance from the centre.
+   例句：The volume of a sphere is four thirds πr³.
+
+443. square
+   中文：正方形/平方（四边相等四角为直角，或数自乘一次）
+   释义：A quadrilateral with four equal sides and right angles, or a number multiplied by itself.
+   例句：The square of 5 is 25.
+
+444. square number
+   中文：平方数（某个整数的平方）
+   释义：An integer obtained by squaring another integer.
+   例句：25 is a square number.
+
+445. square root
+   中文：平方根（平方后等于原数的数）
+   释义：A number that, when multiplied by itself, gives the original number.
+   例句：The square root of 81 is 9.
+
+446. standard deviation
+   中文：标准差（衡量数据围绕平均数的离散程度）
+   释义：A measure of how spread out data is about the mean.
+   例句：A small standard deviation means the data is clustered.
+
+447. standard form
+   中文：标准形式（把数写成 a × 10ⁿ 的形式，其中 1 ≤ a < 10）
+   释义：A number written as a × 10ⁿ where 1 ≤ a < 10.
+   例句：Write 4500 in standard form as 4.5 × 10³.
+
+448. statistics
+   中文：统计学（收集、整理和分析数据的学科）
+   释义：The study of collecting, organising and analysing data.
+   例句：Statistics help us make sense of large amounts of data.
+
+449. stem
+   中文：茎（茎叶图中表示十位数的部分）
+   释义：The leading digit or digits of values in a stem-and-leaf diagram.
+   例句：Write the tens digit as the stem of the diagram.
+
+450. stem-and-leaf diagram
+   中文：茎叶图（保留原始数据的一种排序统计图）
+   释义：A diagram that sorts data while keeping the original values.
+   例句：Draw a stem-and-leaf diagram for the marks.
+
+451. straight angle
+   中文：平角（正好 180° 的角）
+   释义：An angle of exactly 180°.
+   例句：Angles on a straight line form a straight angle.
+
+452. straight line
+   中文：直线（不弯曲、沿同一方向无限延伸的线）
+   释义：A line that does not curve and continues in both directions.
+   例句：A linear graph is a straight line.
+
+453. stratified sampling
+   中文：分层抽样（按总体中各层比例抽取样本）
+   释义：Sampling where each group of the population is represented in proportion.
+   例句：Use stratified sampling so each class is represented.
+
+454. subject of a formula
+   中文：公式主项（公式中单独位于等号一边的字母）
+   释义：The letter written alone on one side of a formula.
+   例句：In v = u + at, v is the subject of the formula.
+
+455. substitute
+   中文：代入（把数值或表达式替换进公式）
+   释义：To replace a variable with a number or expression.
+   例句：Substitute x = 2 into the expression.
+
+456. substitution
+   中文：代入法（解联立方程时用一个表达式代替未知数的方法）
+   释义：A method of solving simultaneous equations by replacing one variable.
+   例句：Use substitution to solve the pair of equations.
+
+457. subset
+   中文：子集（完全包含在另一个集合中的集合）
+   释义：A set whose elements all belong to another set.
+   例句：Every set is a subset of itself.
+
+458. subtract
+   中文：减（从一个数中取走另一个数）
+   释义：To take one number away from another.
+   例句：Subtract 3 from 9 to get 6.
+
+459. subtraction
+   中文：减法（取走的运算）
+   释义：The operation of taking one number away from another.
+   例句：Subtraction is the inverse of addition.
+
+460. successive percentage change
+   中文：连续百分比变化（多次依次增减的百分比变化）
+   释义：A series of percentage increases or decreases applied one after another.
+   例句：Calculate the effect of successive percentage change on the price.
+
+461. successor
+   中文：后一个数（某数后面的整数）
+   释义：The integer that comes immediately after a given number.
+   例句：The successor of 7 is 8.
+
+462. sum
+   中文：和（相加的结果）
+   释义：The result of adding two or more numbers.
+   例句：The sum of 4 and 5 is 9.
+
+463. supplementary angles
+   中文：互补角（两个角之和为 180°）
+   释义：Two angles whose sum is 180°.
+   例句：Angles on a straight line are supplementary angles.
+
+464. surface area
+   中文：表面积（立体所有面的总面积）
+   释义：The total area of all the faces of a solid.
+   例句：Find the surface area of the cuboid.
+
+465. surds
+   中文：根式（保留根号的无理数，如 √2）
+   释义：Numbers written with a root sign that cannot be simplified, such as √2.
+   例句：Simplify the surds before adding them.
+
+466. symmetry
+   中文：对称（图形通过反射或旋转保持不变的特性）
+   释义：A property of balance where a shape stays the same after a transformation.
+   例句：The butterfly shows symmetry.
+
+467. systematic listing
+   中文：系统列举（按一定顺序列出所有可能结果）
+   释义：Listing all possible outcomes in a logical order.
+   例句：Use systematic listing to count all the combinations.
+
+468. table of values
+   中文：值表（列出 x 与对应 y 值的表格）
+   释义：A table showing input and output values for a graph.
+   例句：Complete the table of values for the function.
+
+469. tally chart
+   中文：计数表（用竖线记录频数的表格）
+   释义：A table using tally marks to record how often values occur.
+   例句：Record the results in a tally chart.
+
+470. tally marks
+   中文：计数标记（每五笔为一组的记录线）
+   释义：Vertical lines used to count, with every fifth line crossing the group.
+   例句：Group the tally marks in fives.
+
+471. tangent
+   中文：正切/切线（直角三角形中对边与邻边之比，或与圆相切的直线）
+   释义：The ratio of opposite to adjacent sides, or a line touching a circle at one point.
+   例句：The tangent of 45° is 1.
+
+472. tangent graph
+   中文：正切图像（y = tan x 的图像，周期为 180°）
+   释义：The graph of the tangent function, which repeats every 180°.
+   例句：The tangent graph has vertical asymptotes.
+
+473. tangent to a circle
+   中文：圆的切线（与圆只有一个交点的直线）
+   释义：A line that touches a circle at exactly one point.
+   例句：The tangent to a circle is perpendicular to the radius.
+
+474. term
+   中文：项（表达式中的一部分，或数列中的一项）
+   释义：A part of an expression, or one number in a sequence.
+   例句：Each term of the sequence increases by 2.
+
+475. terminating decimal
+   中文：有限小数（小数部分在有限位后结束的十进制数）
+   释义：A decimal that ends after a finite number of digits.
+   例句：0.75 is a terminating decimal.
+
+476. tessellation
+   中文：镶嵌（用图形无缝隙无重叠地铺满平面）
+   释义：Tiling a plane with shapes that fit together without gaps.
+   例句：Regular hexagons form a tessellation.
+
+477. theoretical probability
+   中文：理论概率（由计算而非试验得出的概率）
+   释义：Probability calculated from the sample space, not from experiments.
+   例句：The theoretical probability of rolling a 3 is one sixth.
+
+478. time
+   中文：时间（时刻或时长的度量）
+   释义：A measurement of when or how long an event lasts.
+   例句：The bus took twenty minutes of time.
+
+479. time zone
+   中文：时区（使用同一标准时间的地区）
+   释义：A region of the world using the same standard time.
+   例句：Different time zones have different local times.
+
+480. tonne
+   中文：吨（质量单位，等于 1000 千克）
+   释义：A unit of mass equal to 1000 kilograms.
+   例句：The lorry carries two tonnes of sand.
+
+481. total surface area
+   中文：总表面积（立体全部面的面积之和）
+   释义：The area of all surfaces of a solid, including bases.
+   例句：The total surface area of the cylinder is 2πr² + 2πrh.
+
+482. transformation
+   中文：变换（改变图形位置或大小的操作）
+   释义：An operation that moves or resizes a shape, such as rotation or reflection.
+   例句：A translation is a type of transformation.
+
+483. translation
+   中文：平移（图形沿某一方向移动但形状不变）
+   释义：A transformation that slides a shape without turning or resizing it.
+   例句：The translation moves the shape 3 units right.
+
+484. transpose
+   中文：移项（把等式一边的项移到另一边）
+   释义：To move a term to the other side of an equation, changing its sign.
+   例句：Transpose the equation to make x the subject.
+
+485. trapezium
+   中文：梯形（只有一对对边平行的四边形）
+   释义：A quadrilateral with one pair of parallel sides.
+   例句：The trapezium has two parallel sides.
+
+486. tree diagram
+   中文：树状图（用分支表示概率事件的图）
+   释义：A branching diagram showing all outcomes and their probabilities.
+   例句：Use a tree diagram for the two-stage experiment.
+
+487. trend
+   中文：趋势（数据变化的总体方向）
+   释义：The general direction in which data moves.
+   例句：The scatter graph shows an upward trend.
+
+488. trial
+   中文：试验（一次概率实验）
+   释义：One performance of an experiment.
+   例句：Each trial of rolling the die is independent.
+
+489. triangle
+   中文：三角形（有三条边的多边形，内角和为 180°）
+   释义：A polygon with three sides, with angles summing to 180°.
+   例句：The angles of a triangle add up to 180°.
+
+490. triangular number
+   中文：三角形数（能排列成三角形点的数，如 1, 3, 6, 10）
+   释义：A number that can be arranged as dots in a triangle, such as 1, 3, 6, 10.
+   例句：The fourth triangular number is 10.
+
+491. trigonometric function
+   中文：三角函数（正弦、余弦、正切等函数）
+   释义：Functions such as sine, cosine and tangent of an angle.
+   例句：Graph the trigonometric function y = sin x.
+
+492. trigonometric ratio
+   中文：三角比（直角三角形中的正弦、余弦、正切）
+   释义：A ratio of two sides of a right-angled triangle, such as sine or cosine.
+   例句：Choose the correct trigonometric ratio to find the side.
+
+493. trigonometry
+   中文：三角学（研究三角形边角关系的数学分支）
+   释义：The study of relationships between sides and angles of triangles.
+   例句：Trigonometry is used to find unknown lengths and angles.
+
+494. trinomial
+   中文：三项式（含三项的代数表达式）
+   释义：An algebraic expression with three terms.
+   例句：x² + 5x + 6 is a trinomial.
+
+495. truncation
+   中文：截断（直接舍去后面的数字，不四舍五入）
+   释义：Cutting off digits after a certain point without rounding.
+   例句：Truncation of 7.86 to one decimal place gives 7.8.
+
+496. turning point
+   中文：转向点（曲线由升转降或由降转升的点）
+   释义：A point where a curve changes from increasing to decreasing or vice versa.
+   例句：The quadratic graph has one turning point.
+
+497. two-point form
+   中文：两点式（由直线上两点写直线方程的方法）
+   释义：A method of writing a line's equation using two points on it.
+   例句：Use the two-point form when two points are given.
+
+498. two-way table
+   中文：双向表（按两个变量分类统计数据的表格）
+   释义：A table showing data classified by two variables at once.
+   例句：The two-way table shows gender against subject choice.
+
+499. uniform
+   中文：均匀的（各结果机会均等，或分布一致）
+   释义：Giving every outcome an equal chance, or spread evenly.
+   例句：The data has a uniform distribution.
+
+500. uniform cross-section
+   中文：均匀横截面（各位置横截面相同的立体）
+   释义：A solid whose cross-section is the same all the way along.
+   例句：A prism has a uniform cross-section.
+
+501. union
+   中文：并集（两个集合所有元素合并成的集合）
+   释义：The set of all elements in either of two sets.
+   例句：The union of A and B is written A ∪ B.
+
+502. unit fraction
+   中文：单位分数（分子为 1 的分数）
+   释义：A fraction with a numerator of 1, such as 1/4.
+   例句：Each part is a unit fraction of the whole.
+
+503. units
+   中文：单位（度量标准，如米、千克）
+   释义：Standard amounts used for measuring, such as metres or kilograms.
+   例句：Always write the units with your answer.
+
+504. universal set
+   中文：全集（包含讨论范围内所有元素的集合）
+   释义：The set containing all elements under consideration.
+   例句：The universal set contains every element in the problem.
+
+505. unlike terms
+   中文：异类项（变量或指数不同的项）
+   释义：Terms that do not have the same variables and powers.
+   例句：You cannot add unlike terms together.
+
+506. unlikely
+   中文：不太可能（概率小于二分之一）
+   释义：Having a probability of less than one half.
+   例句：It is unlikely that you will roll a double six.
+
+507. upper bound
+   中文：上界（真值不会超过的最大值）
+   释义：The largest value that a rounded or measured quantity can be.
+   例句：The upper bound of 20 cm measured to the nearest cm is 20.5 cm.
+
+508. upper quartile
+   中文：上四分位数（有 75% 数据小于它的值）
+   释义：The value below which three quarters of the data lies.
+   例句：The upper quartile of the marks is 18.
+
+509. variable
+   中文：变量（可以取不同值的字母或符号）
+   释义：A symbol that can take different values.
+   例句：x is the variable in the equation.
+
+510. variance
+   中文：方差（各数据与平均数之差的平方的平均）
+   释义：The mean of the squared differences from the mean.
+   例句：Variance measures the spread of the data.
+
+511. vector
+   中文：向量（有大小和方向的量）
+   释义：A quantity that has both magnitude and direction.
+   例句：The vector shows both direction and distance.
+
+512. vector addition
+   中文：向量加法（把两个向量合并为一个合向量）
+   释义：Combining two vectors to give a resultant vector.
+   例句：Vector addition can be shown with a diagram.
+
+513. vector subtraction
+   中文：向量减法（一个向量减去另一个向量）
+   释义：Finding the difference of two vectors by adding a negative vector.
+   例句：Vector subtraction gives the displacement between two points.
+
+514. Venn diagram
+   中文：韦恩图（用圆圈表示集合关系的图）
+   释义：A diagram using circles to show sets and their relationships.
+   例句：Shade the intersection on the Venn diagram.
+
+515. vertex
+   中文：顶点（图形中角的端点或立体中多个面交汇的点）
+   释义：A corner point of a shape, or where faces of a solid meet.
+   例句：The vertex of the parabola is its lowest point.
+
+516. vertices
+   中文：顶点（vertex 的复数形式）
+   释义：The plural of vertex, meaning corner points of a shape.
+   例句：A cube has eight vertices.
+
+517. vertical
+   中文：竖直的（与水平方向垂直的）
+   释义：Going straight up and down, at right angles to the horizontal.
+   例句：The y-axis is vertical.
+
+518. vertical line
+   中文：竖直线（平行于 y 轴、斜率无穷大的直线）
+   释义：A line parallel to the y-axis with equation x = a.
+   例句：A vertical line has an undefined gradient.
+
+519. vertically opposite angles
+   中文：对顶角（两条直线相交形成的相对的两个角，相等）
+   释义：The equal angles opposite each other when two lines cross.
+   例句：Vertically opposite angles are equal.
+
+520. volume
+   中文：体积（立体所占空间的大小）
+   释义：The amount of space occupied by a three-dimensional object.
+   例句：The volume of the box is 60 cubic centimetres.
+
+521. whole number
+   中文：整数/自然数（包括零和正整数的数）
+   释义：A number that is 0, 1, 2, 3, ... with no fraction or decimal part.
+   例句：Whole numbers include zero and all positive integers.
+
+522. width
+   中文：宽（物体横向的度量）
+   释义：The measurement of how wide something is.
+   例句：Multiply length, width and height to find the volume.
+
+523. with replacement
+   中文：有放回（抽选后放回，使每次概率不变）
+   释义：Returning an item after selection so probabilities stay the same.
+   例句：Drawing with replacement keeps the events independent.
+
+524. without replacement
+   中文：无放回（抽选后不放回，概率随之改变）
+   释义：Not returning an item after selection, changing later probabilities.
+   例句：Drawing two cards without replacement makes the events dependent.
+
+525. x-axis
+   中文：x 轴（坐标平面上的水平轴）
+   释义：The horizontal axis of a coordinate grid.
+   例句：The x-axis is horizontal.
+
+526. x-coordinate
+   中文：x 坐标（点在 x 轴方向上的位置）
+   释义：The horizontal position of a point, written first in a pair.
+   例句：The x-coordinate of (3, 4) is 3.
+
+527. x-intercept
+   中文：x 截距（直线或曲线与 x 轴的交点）
+   释义：The point where a line or curve crosses the x-axis.
+   例句：Set y = 0 to find the x-intercept.
+
+528. y-axis
+   中文：y 轴（坐标平面上的竖直轴）
+   释义：The vertical axis of a coordinate grid.
+   例句：The y-axis is vertical.
+
+529. y-coordinate
+   中文：y 坐标（点在 y 轴方向上的位置）
+   释义：The vertical position of a point, written second in a pair.
+   例句：The y-coordinate of (3, 4) is 4.
+
+530. y-intercept
+   中文：y 截距（直线或曲线与 y 轴的交点）
+   释义：The point where a line or curve crosses the y-axis.
+   例句：In y = mx + c, c is the y-intercept.
+
+531. zero
+   中文：零（既非正也非负的整数，表示没有）
+   释义：The integer that is neither positive nor negative, meaning nothing.
+   例句：Zero multiplied by any number is zero.
+
+532. zero gradient
+   中文：零斜率（水平直线，斜率为 0）
+   释义：A gradient of zero, meaning the line is horizontal.
+   例句：A horizontal line has zero gradient.
+
+533. zero index
+   中文：零指数（任何非零数的零次幂等于 1）
+   释义：A rule that any non-zero number to the power 0 equals 1.
+   例句：By the zero index rule, 5⁰ = 1.
+
+534. 3D trigonometry
+   中文：三维三角（在立体中运用勾股定理与三角比）
+   释义：Applying Pythagoras and trigonometric ratios to three-dimensional shapes.
+   例句：3D trigonometry helps find angles and lengths in solids.
+
+535. absolute value
+   中文：绝对值（数到零的距离，恒为非负）
+   释义：The distance of a number from zero, always non-negative.
+   例句：The absolute value of −5 is 5.
+
+536. algebraic manipulation
+   中文：代数变形（对表达式进行整理和变换）
+   释义：Rearranging and simplifying expressions using algebraic rules.
+   例句：Careful algebraic manipulation avoids mistakes.
+
+537. approximate
+   中文：近似（接近但不精确的值）
+   释义：Close to the exact value but not exact.
+   例句：The approximate answer is 50.
+
+538. axis
+   中文：轴（坐标平面中的参考直线，如 x 轴或 y 轴）
+   释义：A reference line in a coordinate grid, such as the x-axis.
+   例句：Plot the point on the axis.
+
+539. back-to-back stem-and-leaf
+   中文：背靠背茎叶图（两个茎叶图共用茎、向两侧展开，用于比较两组数据）
+   释义：Two stem-and-leaf diagrams sharing a stem, used to compare data sets.
+   例句：A back-to-back stem-and-leaf compares two groups of data.
+
+540. bias
+   中文：偏差（样本不能代表总体的情况）
+   释义：A tendency that makes a sample unrepresentative of the population.
+   例句：Asking only friends would introduce bias.
+
+541. binary
+   中文：二进制的（以 2 为基数，只用 0 和 1）
+   释义：A number system with base 2, using only the digits 0 and 1.
+   例句：The binary number 101 equals 5 in decimal.
+
+542. boundary
+   中文：边界（图形或区域的边缘）
+   释义：The edge or limit of a shape or region.
+   例句：Shade inside the boundary of the region.
+
+543. Cartesian coordinates
+   中文：笛卡尔坐标（用 x 和 y 值确定点位置）
+   释义：A system locating points by x and y values on a grid.
+   例句：Use Cartesian coordinates to describe the position of the point.
+
+544. convert
+   中文：换算（从一种单位或形式变成另一种）
+   释义：To change a value from one unit or form to another.
+   例句：Convert the fraction to a percentage.
+
+545. cubic equation
+   中文：三次方程（含 x³ 项的最高次数为 3 的方程）
+   释义：An equation with a term in x³ and no higher power.
+   例句：Solve the cubic equation by factorising.
+
+546. cumulative frequency table
+   中文：累积频数表（列出逐项累加频数的表格）
+   释义：A table showing the running total of frequencies.
+   例句：Draw a cumulative frequency table from the data.
+
+547. curve
+   中文：曲线（不平直的图像）
+   释义：A line on a graph that is not straight.
+   例句：The curve rises steeply at first.
+
+548. density
+   中文：密度（单位体积的质量）
+   释义：Mass divided by volume.
+   例句：Density is found by dividing mass by volume.
+
+549. depth
+   中文：深/厚度（物体上下方向的度量）
+   释义：The measurement of how deep or thick something is.
+   例句：The depth of the pool is 2 metres.
+
+550. dice
+   中文：骰子（概率试验中常用的立方体）
+   释义：A small cube with faces numbered 1 to 6, used in probability.
+   例句：Rolling two dice gives 36 possible outcomes.
+
+551. digit
+   中文：数字（组成数的单个符号，如 0–9）
+   释义：A single symbol used to write numbers, from 0 to 9.
+   例句：The number 352 has three digits.
+
+552. equal vectors
+   中文：相等向量（大小和方向都相同的向量）
+   释义：Vectors with the same magnitude and the same direction.
+   例句：Equal vectors are always parallel and have equal length.
+
+553. exact trig values
+   中文：精确三角值（如 sin 30° = 1/2 等特殊角度的精确值）
+   释义：Known exact values of trigonometric ratios for special angles.
+   例句：Learn the exact trig values for 30°, 45° and 60°.
+
+554. fair
+   中文：公平的（每个结果机会均等）
+   释义：Giving each outcome an equal chance of occurring.
+   例句：A fair die has each face equally likely.
+
+555. finite set
+   中文：有限集（元素个数有限的集合）
+   释义：A set with a limited number of elements.
+   例句：The set of months in a year is a finite set.
+
+556. front elevation
+   中文：正视图（从正前方看到的立体图形）
+   释义：A drawing of a solid seen from directly in front.
+   例句：Draw the front elevation of the house.
+
+557. general term
+   中文：通项（数列第 n 项的表达式）
+   释义：The expression for the nth term of a sequence.
+   例句：The general term of the sequence is 2n + 1.
+
+558. grid
+   中文：网格（画坐标图用的方格）
+   释义：A network of evenly spaced lines used for plotting.
+   例句：Plot the points on the grid.
+
+559. inscribed circle
+   中文：内切圆（与多边形各边都相切的圆）
+   释义：A circle inside a polygon touching every side.
+   例句：The inscribed circle touches all three sides of the triangle.
+
+560. integer
+   中文：整数（无小数部分的数，包括正负和零）
+   释义：A whole number with no fractional part, positive, negative or zero.
+   例句：−2, 0 and 5 are integers.
+
+561. interval
+   中文：区间（两个值之间的范围）
+   释义：A range of values between two numbers.
+   例句：The data falls within the interval 10 to 20.
+
+562. inverse operations
+   中文：逆运算（能互相抵消的运算，如加减、乘除）
+   释义：Operations that undo each other, such as addition and subtraction.
+   例句：Use inverse operations to solve the equation.
+
+563. leading zero
+   中文：前导零（数前面的零，不增加有效数字）
+   释义：A zero at the start of a number that does not count as significant.
+   例句：Leading zeros in 0.02 are not significant figures.
+
+564. linear function
+   中文：线性函数（图像为直线的函数）
+   释义：A function whose graph is a straight line.
+   例句：The linear function has equation y = 2x + 1.
+
+565. linear sequence
+   中文：线性数列（相邻两项差恒定的数列）
+   释义：A sequence with a constant difference between terms.
+   例句：A linear sequence can be described by a straight line formula.
+
+566. lowest terms
+   中文：最简分数（无法再约分的分数）
+   释义：A fraction in its simplest form with no common factors.
+   例句：Write 6/8 in lowest terms as 3/4.
+
+567. mass
+   中文：质量（物体所含物质的量）
+   释义：The amount of matter in an object.
+   例句：Mass is measured in kilograms.
+
+568. measure
+   中文：度量（确定大小、数量或程度）
+   释义：To find the size or amount of something.
+   例句：Measure the angle with a protractor.
+
+569. metric
+   中文：公制的（基于米和千克的度量系统）
+   释义：Relating to the metric system of measurement.
+   例句：The metric system uses metres and kilograms.
+
+570. negative gradient
+   中文：负斜率（直线向左上方倾斜，斜率为负）
+   释义：A line sloping down from left to right, with a negative gradient.
+   例句：The line with equation y = −2x has a negative gradient.
+
+571. no correlation
+   中文：无相关（两组数据之间没有明显关系）
+   释义：No visible relationship between two sets of data.
+   例句：The scatter diagram shows no correlation.
+
+572. number
+   中文：数（表示数量或次序的符号）
+   释义：A symbol or word used to count or measure.
+   例句：Seven is a lucky number.
+
+573. pattern
+   中文：规律（数列或图形中的重复规则）
+   释义：A repeated rule or arrangement in numbers or shapes.
+   例句：Find the pattern in the sequence.
+
+574. plan view
+   中文：俯视图（从正上方看到的立体图形）
+   释义：A drawing of a solid seen from directly above.
+   例句：The plan view shows the shape of the roof from above.
+
+575. point of intersection
+   中文：交点（两条线或曲线相交的点）
+   释义：The point where two lines or curves cross.
+   例句：The point of intersection of the two lines is (2, 5).
+
+576. primary data
+   中文：一手数据（自己收集的调查数据）
+   释义：Data collected directly by the researcher.
+   例句：The survey produced primary data from the class.
+
+577. qualitative data
+   中文：定性数据（按类别描述的数据）
+   释义：Data described by qualities or categories.
+   例句：Hair colour is qualitative data.
+
+578. quantitative data
+   中文：定量数据（用数值表示的数据）
+   释义：Data that can be measured in numbers.
+   例句：Quantitative data can be averaged.
+
+579. relationship
+   中文：关系（两组量之间的关联）
+   释义：A connection between two sets of values.
+   例句：The graph shows a relationship between time and distance.
+
+580. repeating decimal
+   中文：循环小数（数字无限重复的小数）
+   释义：A decimal whose digits repeat in a pattern forever.
+   例句：2/3 is a repeating decimal.
+
+581. result
+   中文：结果（计算或试验得出的答案）
+   释义：The answer or outcome of a calculation or experiment.
+   例句：The result of the calculation was 42.
+
+582. Sieve of Eratosthenes
+   中文：埃拉托斯特尼筛法（找出一定范围内所有质数的方法）
+   释义：A method of finding all prime numbers up to a given limit.
+   例句：The Sieve of Eratosthenes removes multiples of each prime.
+
+583. side elevation
+   中文：侧视图（从侧面看到的立体图形）
+   释义：A drawing of a solid seen from the side.
+   例句：Draw the side elevation of the prism.
+
+584. square centimetre
+   中文：平方厘米（面积单位，边长为 1 厘米的正方形）
+   释义：A unit of area equal to a square with sides of 1 cm.
+   例句：The area of the card is 40 square centimetres.
+
+585. square metre
+   中文：平方米（面积单位，边长为 1 米的正方形）
+   释义：A unit of area equal to a square with sides of 1 m.
+   例句：The room has an area of 20 square metres.
+
+586. table
+   中文：表格（按行列排列数据的显示方式）
+   释义：An arrangement of data in rows and columns.
+   例句：Record the results in a table.
+
+587. tangent perpendicular to radius
+   中文：切线与半径垂直（圆的切线垂直于切点处的半径）
+   释义：A circle theorem stating that a tangent meets the radius at a right angle.
+   例句：The tangent perpendicular to radius gives a right angle.
+
+588. tangent-chord angle
+   中文：弦切角（切线与弦所夹的角，等于对弧所对的圆周角）
+   释义：The angle between a tangent and a chord, equal to the angle in the alternate segment.
+   例句：The tangent-chord angle equals the angle in the alternate segment.
+
+589. trailing zero
+   中文：尾随零（小数末尾的零，可能表示精确度）
+   释义：A zero at the end of a number that may be significant.
+   例句：Trailing zeros in 3.00 show the accuracy.
+
+590. value
+   中文：值（变量或表达式取的具体数）
+   释义：A particular number taken by a variable or expression.
+   例句：Find the value of x when y = 10.
+
+591. weight
+   中文：重量（物体所受重力的大小）
+   释义：The force of gravity acting on an object.
+   例句：The weight of the parcel is 2 kilograms.
+
+592. weighted mean
+   中文：加权平均数（按不同权重计算的平均数）
+   释义：A mean where some values count more than others.
+   例句：Find the weighted mean using the given weights.
+
+593. additive identity
+   中文：加法单位元（加 0 不改变数值）
+   释义：A number that can be added without changing the value, which is zero.
+   例句：Zero is the additive identity because a + 0 = a.
+
+594. angle sum of a triangle
+   中文：三角形内角和（三角形三个内角之和为 180°）
+   释义：The rule that the three interior angles of a triangle add up to 180°.
+   例句：The angle sum of a triangle is always 180°.
+
+595. bisect
+   中文：平分（把角或线段分成两等分）
+   释义：To divide an angle or line segment into two equal parts.
+   例句：Bisect the angle using a compass.
+
+596. consecutive
+   中文：连续的（依次排列、相差 1 的，如连续整数）
+   释义：Following one after another in order, differing by 1.
+   例句：The consecutive integers are 5, 6 and 7.
+
+597. decimal point
+   中文：小数点（把整数部分与小数部分分开的点）
+   释义：The dot separating the whole number part from the fractional part.
+   例句：In 3.25, the decimal point separates 3 from 25.
+
+598. interest
+   中文：利息（存钱或借钱产生的额外金额）
+   释义：Money paid for using borrowed or invested money.
+   例句：The bank pays interest on savings.
+
+599. intersect
+   中文：相交（两条线或图形有公共点）
+   释义：To cross or share a common point.
+   例句：The two lines intersect at point P.
+
+600. percent
+   中文：百分比（百分之几，同 percentage 的常见形式）
+   释义：Out of one hundred, another form of percentage.
+   例句：Ten percent means ten out of one hundred.
+
+601. unit
+   中文：单位（用于度量的标准量）
+   释义：A standard amount used for measurement.
+   例句：The metre is a unit of length.
+

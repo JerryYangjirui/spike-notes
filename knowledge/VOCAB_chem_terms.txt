@@ -1,0 +1,3759 @@
+1. particle
+   中文：粒子（构成物质的微小单元，如原子、分子或离子）
+   释义：A tiny piece of matter such as an atom, molecule or ion.
+   例句：Solids, liquids and gases are all made of particles.
+
+2. solid
+   中文：固体（形状和体积固定，粒子紧密排列）
+   释义：A state of matter with a fixed shape and a fixed volume.
+   例句：Ice is a solid made of water particles.
+
+3. liquid
+   中文：液体（体积固定、形状随容器，粒子可流动）
+   释义：A state of matter with a fixed volume but no fixed shape.
+   例句：Water is a liquid at room temperature.
+
+4. gas
+   中文：气体（无固定形状和体积，粒子快速自由运动）
+   释义：A state of matter with no fixed shape or volume.
+   例句：Oxygen is a gas at room temperature.
+
+5. kinetic theory
+   中文：动能理论（用粒子运动解释物质三态及变化的模型）
+   释义：A model that explains the states of matter using moving particles.
+   例句：Kinetic theory explains how gas particles spread out.
+
+6. particle model
+   中文：粒子模型（用微观粒子描述物质结构和状态变化）
+   释义：A way of describing matter using tiny moving particles.
+   例句：The particle model helps explain diffusion and expansion.
+
+7. particle arrangement
+   中文：粒子排列（固态有序、气态无序）
+   释义：The way particles are organised in a substance.
+   例句：Particle arrangement differs greatly between solids and gases.
+
+8. particle spacing
+   中文：粒子间距（固态最小，气态最大）
+   释义：The distance between neighbouring particles in a substance.
+   例句：Particle spacing is largest in gases.
+
+9. continuous motion
+   中文：持续运动（粒子在物质中始终不停地运动）
+   释义：The constant, never-ending movement of particles.
+   例句：Particles in a solid are in continuous motion.
+
+10. random motion
+   中文：无规则运动（粒子朝各方向随意运动）
+   释义：Movement of particles in all directions with no fixed pattern.
+   例句：Gas particles show random motion inside a container.
+
+11. random path
+   中文：随机路径（粒子碰撞后不断改变方向）
+   释义：The changing, unpredictable path followed by a particle.
+   例句：A dye particle takes a random path through water.
+
+12. Brownian motion
+   中文：布朗运动（小颗粒被运动粒子撞击而做无规则运动）
+   释义：The random zig-zag movement of small particles hit by moving molecules.
+   例句：Smoke particles show Brownian motion in air.
+
+13. diffusion
+   中文：扩散（粒子从高浓度向低浓度自发运动）
+   释义：The net movement of particles from high to low concentration.
+   例句：Perfume spreads across a room by diffusion.
+
+14. solid diffusion
+   中文：固体扩散（固体接触时粒子极缓慢地相互移动）
+   释义：The very slow spreading of particles between two solids in contact.
+   例句：Solid diffusion is extremely slow, such as between lead and gold.
+
+15. liquid diffusion
+   中文：液体扩散（液体中粒子缓慢混合）
+   释义：The slow mixing of particles within a liquid.
+   例句：Potassium manganate(VII) spreads through water by liquid diffusion.
+
+16. concentration gradient
+   中文：浓度梯度（高浓度区与低浓度区之间的差异）
+   释义：The difference in concentration between two regions.
+   例句：Diffusion is faster down a steeper concentration gradient.
+
+17. melting
+   中文：熔化（固体受热变成液体）
+   释义：The change of state from solid to liquid.
+   例句：Melting occurs when a solid is heated to its melting point.
+
+18. melting point
+   中文：熔点（固体熔化为液体的温度）
+   释义：The temperature at which a solid changes into a liquid.
+   例句：The melting point of ice is 0 °C.
+
+19. boiling
+   中文：沸腾（液体内部和表面同时变为气体）
+   释义：The change of state from liquid to gas throughout the liquid.
+   例句：Boiling takes place at the boiling point of the liquid.
+
+20. boiling point
+   中文：沸点（液体沸腾变为气体的温度）
+   释义：The temperature at which a liquid boils to form a gas.
+   例句：The boiling point of water is 100 °C.
+
+21. evaporation
+   中文：蒸发（液体表面缓慢变为气体）
+   释义：The slow change of a liquid into a gas at its surface.
+   例句：Evaporation is faster on a warm, windy day.
+
+22. evaporate
+   中文：蒸发/汽化（液体转变为气体）
+   释义：To change from a liquid into a gas.
+   例句：The solvent may evaporate, leaving the solute behind.
+
+23. condensation
+   中文：冷凝（气体冷却变为液体）
+   释义：The change of state from gas to liquid.
+   例句：Condensation forms water droplets on a cold surface.
+
+24. condense
+   中文：凝结（气体变为液体）
+   释义：To change from a gas into a liquid.
+   例句：Steam condenses into water when it is cooled.
+
+25. sublimation
+   中文：升华（固体直接变为气体）
+   释义：The change of state from solid directly to gas.
+   例句：Iodine undergoes sublimation when gently heated.
+
+26. deposition
+   中文：凝华（气体直接变为固体）
+   释义：The change of state from gas directly to solid.
+   例句：Frost forms on leaves by deposition of water vapour.
+
+27. freezing
+   中文：凝固（液体变为固体）
+   释义：The change of state from liquid to solid.
+   例句：Freezing occurs when a liquid is cooled below its freezing point.
+
+28. cooling
+   中文：冷却（物质温度降低，粒子运动减慢）
+   释义：The process of removing heat so that particles move more slowly.
+   例句：Cooling a gas causes it to condense.
+
+29. vaporise
+   中文：汽化（液体变为气体）
+   释义：To change from a liquid into a gas or vapour.
+   例句：Alcohol vaporises easily because its bonds are weak.
+
+30. steam
+   中文：水蒸气（水沸腾产生的气体）
+   释义：Water in the gaseous state, produced by boiling.
+   例句：Steam condenses to water when it touches a cold surface.
+
+31. dry ice
+   中文：干冰（固态二氧化碳，受热直接升华）
+   释义：Solid carbon dioxide, which sublimes at room temperature.
+   例句：Dry ice is used to create smoke in stage shows.
+
+32. dense
+   中文：密度大的（单位体积质量大的）
+   释义：Having a large mass for a small volume.
+   例句：Liquid mercury is dense, so it sinks in water.
+
+33. compressible
+   中文：可压缩的（气体因粒子间距大而可被压缩）
+   释义：Able to be squeezed into a smaller volume.
+   例句：Gases are compressible because their particles are far apart.
+
+34. low density
+   中文：低密度（单位体积质量小）
+   释义：Having a small mass for a given volume.
+   例句：Hydrogen has a low density compared with air.
+
+35. fixed shape
+   中文：固定形状（固体的形状不变，不随容器改变）
+   释义：A shape that does not change, as in a solid.
+   例句：A solid has a fixed shape and a fixed volume.
+
+36. fixed volume
+   中文：固定体积（固体和液体的体积不随容器改变）
+   释义：A volume that does not change, even in a new container.
+   例句：Liquids have a fixed volume but not a fixed shape.
+
+37. state symbol
+   中文：状态符号（表示物质状态的符号，如 (s)、(l)、(g)、(aq)）
+   释义：A letter in brackets that shows the state of a substance, such as (s) or (aq).
+   例句：Write the state symbol (aq) for a solution in water.
+
+38. gas escape
+   中文：气体逸出（气体从开口容器或溶液中离开）
+   释义：Gas leaving a solution or an open container.
+   例句：Carbon dioxide gas escapes when acid reacts with carbonate.
+
+39. gas generator
+   中文：气体发生装置（用于制备和收集气体的装置）
+   释义：Apparatus used to prepare and collect a gas.
+   例句：A gas generator can collect hydrogen over water.
+
+40. Kipp's apparatus
+   中文：启普发生器（通过控制酸液接触持续制气的装置）
+   释义：A device that produces a gas steadily by controlling acid contact.
+   例句：Kipp's apparatus is used to make carbon dioxide on demand.
+
+41. upward delivery
+   中文：向上排空气法（收集比空气轻的气体，如氢气）
+   释义：Collecting a gas that is lighter than air in an upside-down tube.
+   例句：Hydrogen is collected by upward delivery.
+
+42. over water
+   中文：排水集气法（用倒置的水槽收集难溶于水的气体）
+   释义：Collecting an insoluble gas in a tube over water.
+   例句：Oxygen can be collected over water.
+
+43. temperature
+   中文：温度（物质冷热程度的量度，影响粒子运动速度）
+   释义：A measure of how hot or cold a substance is.
+   例句：Raising the temperature increases the speed of particles.
+
+44. kinetic energy
+   中文：动能（物体或粒子因运动而具有的能量）
+   释义：The energy an object or particle has because it is moving.
+   例句：Gas particles have high kinetic energy.
+
+45. latent heat
+   中文：潜热（物质改变状态时吸收或释放的热量）
+   释义：The energy absorbed or released when a substance changes state.
+   例句：Latent heat is needed to melt a solid at its melting point.
+
+46. thermal energy
+   中文：热能（由温度差传递的能量）
+   释义：Energy that flows from a hotter to a colder region.
+   例句：Thermal energy moves into the particles when ice melts.
+
+47. atom
+   中文：原子（化学变化中的最小粒子）
+   释义：The smallest particle of an element that can take part in a chemical reaction.
+   例句：An atom of oxygen has eight protons.
+
+48. element
+   中文：元素（只含一种原子的纯净物）
+   释义：A pure substance made of only one type of atom.
+   例句：Gold is an element containing only gold atoms.
+
+49. element symbol
+   中文：元素符号（代表元素的字母缩写，如 O、Fe）
+   释义：One or two letters used to represent an element, such as O or Fe.
+   例句：The element symbol for sodium is Na.
+
+50. symbol
+   中文：符号（化学中用于表示元素的缩写或方程式记号）
+   释义：A short notation used to represent an element or quantity.
+   例句：The symbol C represents the element carbon.
+
+51. compound
+   中文：化合物（两种或以上元素按固定比例化合而成的纯净物）
+   释义：A pure substance made of two or more elements chemically combined.
+   例句：Water is a compound of hydrogen and oxygen.
+
+52. mixture
+   中文：混合物（两种或以上物质混合但未发生化学变化）
+   释义：Two or more substances mixed together without chemical reaction.
+   例句：Air is a mixture of gases.
+
+53. molecule
+   中文：分子（由两个或以上原子以共价键结合的粒子）
+   释义：A group of two or more atoms joined by covalent bonds.
+   例句：A water molecule contains one oxygen atom and two hydrogen atoms.
+
+54. proton
+   中文：质子（带正电荷的粒子，位于原子核内）
+   释义：A positively charged particle found in the nucleus of an atom.
+   例句：The number of protons determines the atomic number.
+
+55. neutron
+   中文：中子（不带电的粒子，位于原子核内）
+   释义：A neutral particle with no charge, found in the nucleus.
+   例句：Isotopes of an element have different numbers of neutrons.
+
+56. electron
+   中文：电子（带负电荷的粒子，质量极小，在核外运动）
+   释义：A negatively charged particle that moves around the nucleus.
+   例句：Electrons occupy shells around the nucleus.
+
+57. nucleus
+   中文：原子核（原子中心的微小区域，含质子和中子）
+   释义：The tiny, dense centre of an atom containing protons and neutrons.
+   例句：The nucleus carries the positive charge of the atom.
+
+58. atomic number
+   中文：原子序数（质子数，决定元素种类）
+   释义：The number of protons in the nucleus of an atom.
+   例句：The atomic number of carbon is 6.
+
+59. mass number
+   中文：质量数（质子数和中子数之和）
+   释义：The total number of protons and neutrons in an atom.
+   例句：The mass number of carbon-12 is 12.
+
+60. proton number
+   中文：质子数（原子核中质子的数目，即原子序数）
+   释义：The number of protons in the nucleus of an atom.
+   例句：Proton number is the same as atomic number.
+
+61. nucleon number
+   中文：核子数（原子核中质子和中子的总数）
+   释义：The total number of protons and neutrons in the nucleus.
+   例句：Nucleon number equals the mass number.
+
+62. neutron number
+   中文：中子数（原子核中中子的数目）
+   释义：The number of neutrons in the nucleus of an atom.
+   例句：Neutron number equals mass number minus atomic number.
+
+63. isotope
+   中文：同位素（质子数相同而中子数不同的原子）
+   释义：Atoms of the same element with different numbers of neutrons.
+   例句：Carbon-12 and carbon-14 are isotopes of carbon.
+
+64. radioisotope
+   中文：放射性同位素（不稳定、会发出放射线的同位素）
+   释义：An unstable isotope that emits radiation.
+   例句：Radioisotopes are used in medicine and industry.
+
+65. nuclide notation
+   中文：核素符号（标出质量数和原子序数的原子符号，如 ¹²₆C）
+   释义：A symbol showing the mass number and atomic number of an atom.
+   例句：In nuclide notation, carbon-12 is written as ¹²C.
+
+66. electron shell
+   中文：电子层（原子核外电子占据的能量层）
+   释义：A layer or energy level around the nucleus that holds electrons.
+   例句：Sodium has three electron shells.
+
+67. valence electron
+   中文：价电子（最外层电子，决定化学性质）
+   释义：An electron in the outermost shell of an atom.
+   例句：Chlorine has seven valence electrons.
+
+68. outer electron
+   中文：外层电子（原子最外层的电子）
+   释义：An electron in the highest occupied shell of an atom.
+   例句：An outer electron is lost when sodium forms an ion.
+
+69. full shell
+   中文：满电子层（电子层被电子完全填满）
+   释义：An electron shell that contains its maximum number of electrons.
+   例句：Noble gases have full outer shells, making them unreactive.
+
+70. full outer shell
+   中文：满外层（最外层电子达到稳定满数）
+   释义：An outermost electron shell that is completely filled.
+   例句：Atoms react to achieve a full outer shell.
+
+71. ion
+   中文：离子（得到或失去电子而带电荷的原子或原子团）
+   释义：A charged particle formed when an atom gains or loses electrons.
+   例句：A sodium ion has a positive charge.
+
+72. cation
+   中文：阳离子（带正电荷的离子，如 Na⁺）
+   释义：A positively charged ion, formed by losing electrons.
+   例句：Metal atoms usually form cations.
+
+73. anion
+   中文：阴离子（带负电荷的离子，如 Cl⁻）
+   释义：A negatively charged ion, formed by gaining electrons.
+   例句：Non-metal atoms usually form anions.
+
+74. polyatomic ion
+   中文：多原子离子（由多个原子共同构成的带电离子，如 SO₄²⁻）
+   释义：A charged ion made of more than one atom, such as sulfate.
+   例句：The nitrate ion is a polyatomic ion.
+
+75. diatomic
+   中文：双原子的（由两个原子组成，如 H₂、O₂）
+   释义：Consisting of two atoms, such as H₂ or O₂.
+   例句：Oxygen exists as a diatomic molecule, O₂.
+
+76. charge
+   中文：电荷（物体带电的性质，正或负）
+   释义：A property of matter that can be positive or negative.
+   例句：A proton has a positive charge of +1.
+
+77. neutral atom
+   中文：中性原子（质子数与电子数相等的原子）
+   释义：An atom in which the number of protons equals the number of electrons.
+   例句：A neutral atom has no overall charge.
+
+78. atomic radius
+   中文：原子半径（原子大小的量度，指核到最外层电子的距离）
+   释义：The distance from the nucleus to the outermost electron.
+   例句：Atomic radius increases down a group.
+
+79. shielding
+   中文：屏蔽效应（内层电子削弱核对最外层电子的吸引）
+   释义：The effect of inner electrons reducing the pull of the nucleus.
+   例句：Shielding increases as more electron shells are added.
+
+80. effective nuclear charge
+   中文：有效核电荷（最外层电子实际感受到的核吸引强度）
+   释义：The net positive charge felt by an outer electron after shielding.
+   例句：Effective nuclear charge increases across a period.
+
+81. d-electron
+   中文：d 电子（过渡元素中处于 d 亚层的电子）
+   释义：An electron occupying a d sub-shell in an atom.
+   例句：Transition metals have d-electrons that can form coloured ions.
+
+82. electron configuration
+   中文：电子排布（电子在各电子层中的分布方式）
+   释义：The arrangement of electrons in the shells of an atom.
+   例句：The electron configuration of carbon is 2.4.
+
+83. group
+   中文：族（周期表中的纵列，同族元素性质相似）
+   释义：A vertical column of elements in the periodic table.
+   例句：All elements in a group have the same number of outer electrons.
+
+84. period
+   中文：周期（周期表中的横行）
+   释义：A horizontal row of elements in the periodic table.
+   例句：Elements in the same period have the same number of shells.
+
+85. periodic table
+   中文：元素周期表（按原子序数排列元素的表格）
+   释义：A table that arranges all elements in order of atomic number.
+   例句：The periodic table shows trends across groups and periods.
+
+86. periodic table position
+   中文：周期表位置（元素所在的族和周期）
+   释义：The group and period in which an element is found.
+   例句：The periodic table position of an element reveals its properties.
+
+87. metal
+   中文：金属（通常有光泽、可导电导热的元素）
+   释义：An element that conducts electricity and is usually shiny and malleable.
+   例句：Iron is a metal that conducts electricity well.
+
+88. non-metal
+   中文：非金属（通常不导电、性质多样的元素）
+   释义：An element that does not show metallic properties.
+   例句：Oxygen is a non-metal and a poor conductor.
+
+89. metalloid
+   中文：类金属/准金属（性质介于金属和非金属之间的元素）
+   释义：An element with properties between those of metals and non-metals.
+   例句：Silicon is a metalloid used in electronics.
+
+90. group 0
+   中文：第 0 族（稀有气体，最外层电子已满，极不活泼）
+   释义：The noble gases, which have full outer shells and are unreactive.
+   例句：Group 0 elements are chemically unreactive.
+
+91. group 1
+   中文：第 1 族（碱金属，最外层 1 个电子，性质活泼）
+   释义：The alkali metals, each with one outer electron.
+   例句：Group 1 metals react vigorously with water.
+
+92. group 7
+   中文：第 7 族（卤素，最外层 7 个电子，易得电子）
+   释义：The halogens, each with seven outer electrons.
+   例句：Group 7 elements become less reactive down the group.
+
+93. noble gas
+   中文：稀有气体（第 0 族元素，化学性质极稳定）
+   释义：An unreactive element in group 0 with a full outer shell.
+   例句：Helium is a noble gas used in balloons.
+
+94. noble gases
+   中文：稀有气体族（氦、氖、氩等，单原子气体）
+   释义：The group 0 elements, present as single atoms and very unreactive.
+   例句：Noble gases are used in lamps because they are unreactive.
+
+95. alkali metals
+   中文：碱金属（第 1 族金属，与水反应生成碱和氢气）
+   释义：The soft, reactive metals of group 1.
+   例句：Alkali metals react with water to produce hydrogen.
+
+96. halogens
+   中文：卤素（第 7 族元素，如氟、氯、溴、碘）
+   释义：The reactive non-metal elements of group 7.
+   例句：The halogens include fluorine, chlorine and bromine.
+
+97. transition element
+   中文：过渡元素（周期表中间的金属，可形成有色离子和多种价态）
+   释义：A metal that forms coloured compounds and can act as a catalyst.
+   例句：Copper is a transition element with a blue ion.
+
+98. staircase
+   中文：阶梯线（周期表中分隔金属与非金属的斜线）
+   释义：The zig-zag line that separates metals from non-metals.
+   例句：Metalloids are found next to the staircase.
+
+99. energy level
+   中文：能级（原子内电子可占据的固定能量层）
+   释义：A fixed region of energy that an electron can occupy.
+   例句：Electrons jump to higher energy levels when energy is absorbed.
+
+100. chemical bond
+   中文：化学键（原子之间把原子结合在一起的吸引力）
+   释义：The force of attraction that holds atoms together in a substance.
+   例句：Chemical bonds must be broken for a reaction to start.
+
+101. ionic bond
+   中文：离子键（阴阳离子之间由静电引力形成的键）
+   释义：The electrostatic attraction between oppositely charged ions.
+   例句：Sodium chloride is held together by ionic bonds.
+
+102. covalent bond
+   中文：共价键（原子之间共享电子对形成的键）
+   释义：A bond formed by a shared pair of electrons between atoms.
+   例句：Two hydrogen atoms join by a covalent bond.
+
+103. metallic bond
+   中文：金属键（金属原子与自由移动电子之间的吸引力）
+   释义：The attraction between metal ions and delocalised electrons.
+   例句：Metallic bonds make metals strong and good conductors.
+
+104. giant ionic lattice
+   中文：巨型离子晶格（正负离子规则排列形成的三维结构）
+   释义：A regular three-dimensional structure of alternating positive and negative ions.
+   例句：Sodium chloride forms a giant ionic lattice.
+
+105. simple molecule
+   中文：简单分子（由少量原子组成的独立小分子）
+   释义：A small group of atoms held by covalent bonds, with weak forces between molecules.
+   例句：Water is a simple molecule with a low boiling point.
+
+106. macromolecule
+   中文：大分子（含数千原子的巨型共价结构）
+   释义：A very large molecule, such as a polymer or a giant covalent structure.
+   例句：Proteins are macromolecules made of many amino acids.
+
+107. giant covalent structure
+   中文：巨型共价结构（原子以共价键连成的巨型网状结构）
+   释义：A huge network of atoms all joined by covalent bonds.
+   例句：Diamond has a giant covalent structure.
+
+108. intermolecular force
+   中文：分子间作用力（分子之间较弱的吸引力）
+   释义：The weak attractive force between separate molecules.
+   例句：Intermolecular forces are weak in small molecules.
+
+109. shared pair
+   中文：共用电子对（两个原子共用的电子对）
+   释义：A pair of electrons shared between two atoms in a covalent bond.
+   例句：A shared pair of electrons forms a single covalent bond.
+
+110. double bond
+   中文：双键（两个原子共用两对电子形成的键）
+   释义：A covalent bond made of two shared pairs of electrons.
+   例句：Ethene contains a carbon-carbon double bond.
+
+111. single bond
+   中文：单键（两个原子共用一对电子形成的键）
+   释义：A covalent bond consisting of one shared pair of electrons.
+   例句：In ethane, all carbon-carbon bonds are single bonds.
+
+112. dot-and-cross
+   中文：电子点叉图（用点和叉表示电子成键的示意图）
+   释义：A diagram that uses dots and crosses to show shared electrons.
+   例句：Draw a dot-and-cross diagram for a water molecule.
+
+113. electrostatic
+   中文：静电的（由正负电荷相互吸引产生的）
+   释义：Relating to the attraction or repulsion between electric charges.
+   例句：Ionic bonding is an electrostatic attraction.
+
+114. electron transfer
+   中文：电子转移（电子从一个原子转移到另一个原子）
+   释义：The movement of electrons from one atom to another.
+   例句：Ionic compounds form by electron transfer.
+
+115. electron acceptor
+   中文：电子接受体（在反应中获得电子的物质）
+   释义：A species that gains electrons in a reaction.
+   例句：Oxygen is an electron acceptor when it oxidises metals.
+
+116. donor
+   中文：供体/给予体（提供电子的原子或分子）
+   释义：A species that gives or shares electrons with another species.
+   例句：A metal atom is an electron donor when forming an ion.
+
+117. delocalised electron
+   中文：离域电子（可在金属晶格中自由移动的电子）
+   释义：An electron that is free to move through a structure.
+   例句：Delocalised electrons make metals good conductors of electricity.
+
+118. tetrahedral
+   中文：正四面体的（分子中四个键对称分布的形状）
+   释义：Having four bonds arranged symmetrically around a central atom.
+   例句：Methane has a tetrahedral shape.
+
+119. alloy
+   中文：合金（金属与其它金属或非金属熔合而成的混合物）
+   释义：A mixture of a metal with other elements, usually to improve properties.
+   例句：Steel is an alloy of iron and carbon.
+
+120. malleable
+   中文：可锻的/有延展性的（可锤打成薄片的性质）
+   释义：Able to be hammered or pressed into shape without breaking.
+   例句：Pure metals are malleable and can be shaped.
+
+121. ductile
+   中文：可延展的（可拉成细丝的性质）
+   释义：Able to be drawn into a thin wire.
+   例句：Copper is ductile, so it is used for electrical wires.
+
+122. hard
+   中文：坚硬的（不易被刮擦或压陷）
+   释义：Difficult to scratch, dent or cut.
+   例句：Diamond is the hardest natural substance.
+
+123. soft
+   中文：柔软的（容易变形或刮擦）
+   释义：Easy to cut, scratch or shape.
+   例句：Alkali metals are soft and can be cut with a knife.
+
+124. low melting point
+   中文：低熔点（低温即熔化的性质，常见于简单分子）
+   释义：Melting at a relatively low temperature.
+   例句：Small molecules have low melting points.
+
+125. high melting point
+   中文：高熔点（需要高温才熔化的性质，常见于巨型结构）
+   释义：Melting only at a high temperature.
+   例句：Giant covalent structures have high melting points.
+
+126. electrical conductor
+   中文：电导体（能传导电流的物质）
+   释义：A material that allows an electric current to flow through it.
+   例句：Copper is an excellent electrical conductor.
+
+127. conduct
+   中文：传导（允许热或电流通过）
+   释义：To allow heat or electricity to flow through a material.
+   例句：Molten ionic compounds conduct electricity.
+
+128. diamond
+   中文：金刚石（碳的同素异形体，极硬，不导电）
+   释义：A hard form of carbon in which each atom bonds to four others.
+   例句：Diamond is used to make cutting tools.
+
+129. graphite
+   中文：石墨（碳的同素异形体，层状结构，能导电）
+   释义：A soft form of carbon with layers that can slip, and free electrons.
+   例句：Graphite is used in pencil leads and electrodes.
+
+130. fullerene
+   中文：富勒烯（碳的球状或管状同素异形体）
+   释义：A form of carbon arranged in hollow spheres or tubes.
+   例句：Fullerenes can be used to deliver drugs in medicine.
+
+131. allotropes
+   中文：同素异形体（同种元素形成的不同结构形态）
+   释义：Different structural forms of the same element.
+   例句：Diamond and graphite are allotropes of carbon.
+
+132. relative atomic mass
+   中文：相对原子质量（某元素原子质量相对碳-12 的 1/12 的比值）
+   释义：The weighted average mass of an element's atoms relative to one-twelfth of carbon-12.
+   例句：The relative atomic mass of oxygen is 16.
+
+133. relative formula mass
+   中文：相对式量（化合物的相对分子质量或离子式质量）
+   释义：The sum of the relative atomic masses of all atoms in a formula.
+   例句：The relative formula mass of water is 18.
+
+134. mole
+   中文：摩尔（物质的量的单位）
+   释义：The amount of substance containing 6.02 × 10²³ particles.
+   例句：One mole of water contains 6.02 × 10²³ molecules.
+
+135. Avogadro constant
+   中文：阿伏伽德罗常数（1 摩尔物质所含的粒子数，6.02 × 10²³）
+   释义：The number of particles in one mole, equal to 6.02 × 10²³.
+   例句：The Avogadro constant is 6.02 × 10²³ per mole.
+
+136. molar mass
+   中文：摩尔质量（1 摩尔物质的质量，单位 g/mol）
+   释义：The mass of one mole of a substance in grams.
+   例句：The molar mass of carbon is 12 g/mol.
+
+137. molar gas volume
+   中文：摩尔气体体积（标准状况下 1 摩尔气体占的体积，24 dm³）
+   释义：The volume occupied by one mole of gas, 24 dm³ at room temperature.
+   例句：One mole of carbon dioxide occupies 24 dm³.
+
+138. empirical formula
+   中文：最简式（元素原子个数最简整数比的化学式）
+   释义：The simplest whole-number ratio of atoms of each element in a compound.
+   例句：The empirical formula of glucose is CH₂O.
+
+139. molecular formula
+   中文：分子式（分子中每种原子的实际数目）
+   释义：The actual number of atoms of each element in one molecule.
+   例句：The molecular formula of glucose is C₆H₁₂O₆.
+
+140. general formula
+   中文：通式（表示同系列化合物共同组成的式子，如 CₙH₂ₙ₊₂）
+   释义：A formula that describes the composition of a whole homologous series.
+   例句：The general formula of alkanes is CₙH₂ₙ₊₂.
+
+141. formula
+   中文：化学式（用元素符号和数字表示物质的组成）
+   释义：A notation showing the types and numbers of atoms in a substance.
+   例句：The formula of carbon dioxide is CO₂.
+
+142. chemical equation
+   中文：化学方程式（用化学式表示化学反应的式子）
+   释义：A written summary of a reaction using chemical formulae.
+   例句：Write a chemical equation for the reaction of acid with magnesium.
+
+143. word equation
+   中文：文字方程式（用物质名称表示的化学反应式）
+   释义：A reaction summary written using the names of the substances.
+   例句：The word equation shows reactants on the left and products on the right.
+
+144. balanced equation
+   中文：配平方程式（左右两边各原子数目相等的方程式）
+   释义：An equation in which the number of each atom is the same on both sides.
+   例句：A balanced equation obeys the law of conservation of mass.
+
+145. coefficient
+   中文：化学计量数（方程式中表示分子或离子数量的数字）
+   释义：The number written before a formula that shows how many units take part.
+   例句：The coefficient 2 in 2H₂O shows two water molecules.
+
+146. subscript
+   中文：下标（写在符号右下角表示原子数目的数字）
+   释义：A small number written below the line that shows the number of atoms.
+   例句：The subscript 2 in O₂ shows two oxygen atoms.
+
+147. conservation of mass
+   中文：质量守恒（化学反应前后总质量不变）
+   释义：The principle that total mass stays the same during a chemical reaction.
+   例句：Conservation of mass means atoms are neither created nor destroyed.
+
+148. amount of substance
+   中文：物质的量（衡量粒子数量的物理量，单位摩尔）
+   释义：A quantity that measures the number of particles, measured in moles.
+   例句：Amount of substance links mass to the number of particles.
+
+149. amount
+   中文：量/数量（物质的量或数量的统称）
+   释义：How much of a substance is present, often measured in moles.
+   例句：The amount of reactant affects how much product forms.
+
+150. percentage yield
+   中文：百分产率（实际产量占理论产量的百分比）
+   释义：The actual amount of product as a percentage of the theoretical amount.
+   例句：A low percentage yield means the reaction was inefficient.
+
+151. theoretical yield
+   中文：理论产量（根据方程式计算出的最大产物量）
+   释义：The maximum mass of product calculated from the equation.
+   例句：The theoretical yield assumes the reaction goes to completion.
+
+152. percentage composition
+   中文：百分组成（各元素在化合物中的质量百分比）
+   释义：The percentage by mass of each element in a compound.
+   例句：Percentage composition is found from the formula of the compound.
+
+153. limiting reactant
+   中文：限制反应物（最先耗尽、决定产物量的反应物）
+   释义：The reactant that is used up first and limits the amount of product.
+   例句：The limiting reactant controls the quantity of product formed.
+
+154. excess
+   中文：过量的（超过反应所需用量的）
+   释义：Present in more than the amount needed for complete reaction.
+   例句：Add acid to an excess of solid carbonate.
+
+155. concentration
+   中文：浓度（单位体积溶液中所含溶质的量）
+   释义：The amount of solute dissolved in a given volume of solution.
+   例句：Concentration is usually measured in mol/dm³.
+
+156. molar concentration
+   中文：摩尔浓度（每立方分米溶液中的物质的量，单位 mol/dm³）
+   释义：The number of moles of solute in one cubic decimetre of solution.
+   例句：A 1 mol/dm³ solution is a common molar concentration.
+
+157. dilute
+   中文：稀释的/稀释（降低溶液浓度的过程）
+   释义：To make a solution weaker by adding more solvent.
+   例句：Dilute the acid before adding it to the indicator.
+
+158. dilution
+   中文：稀释（加入溶剂使溶液浓度降低）
+   释义：The process of making a solution less concentrated.
+   例句：Dilution does not change the total amount of solute.
+
+159. stoichiometry
+   中文：化学计量学（研究反应物与产物数量关系的分支）
+   释义：The study of the quantitative relationships in chemical reactions.
+   例句：Stoichiometry uses the mole ratios from a balanced equation.
+
+160. stoichiometric ratio
+   中文：化学计量比（方程式中各物质数量的比例）
+   释义：The ratio of amounts of substances given by a balanced equation.
+   例句：The stoichiometric ratio of hydrogen to oxygen in water is 2:1.
+
+161. mole ratio
+   中文：摩尔比（反应中各物质摩尔数的比例）
+   释义：The ratio of moles of substances shown in a balanced equation.
+   例句：Use the mole ratio to calculate the mass of the product.
+
+162. volume ratio
+   中文：体积比（气体反应物与产物的体积比例）
+   释义：The ratio of gas volumes, which matches the mole ratio.
+   例句：Gases combine in simple volume ratios.
+
+163. weighted average
+   中文：加权平均（按丰度计算的平均值）
+   释义：An average in which some values count more than others.
+   例句：Relative atomic mass is a weighted average of isotope masses.
+
+164. simplest ratio
+   中文：最简比（原子个数的最小整数比）
+   释义：The smallest whole-number ratio of elements in a formula.
+   例句：The simplest ratio of the ions gives the empirical formula.
+
+165. product
+   中文：生成物（化学反应中生成的新物质）
+   释义：A substance formed as a result of a chemical reaction.
+   例句：Carbon dioxide is a product of complete combustion.
+
+166. reactant
+   中文：反应物（化学反应中发生变化的初始物质）
+   释义：A substance that takes part in and is changed by a reaction.
+   例句：Reactants are written on the left of an equation.
+
+167. arrow
+   中文：箭头（方程式中指向生成物的符号）
+   释义：The symbol that shows the direction of a reaction.
+   例句：The arrow in an equation points to the products.
+
+168. double arrow
+   中文：双向箭头（表示可逆反应）
+   释义：A symbol showing that a reaction can go in both directions.
+   例句：A double arrow shows a reversible reaction.
+
+169. ratio
+   中文：比（两个数量之间的比例关系）
+   释义：The relationship between two quantities showing how many times one is the other.
+   例句：The ratio of hydrogen to oxygen atoms in water is 2:1.
+
+170. unit
+   中文：单位（用于计量物理量的标准量，如 g、dm³）
+   释义：A standard quantity used to measure a physical amount.
+   例句：Mass is measured in the unit grams.
+
+171. acid
+   中文：酸（溶于水产生 H⁺ 离子的物质，pH 小于 7）
+   释义：A substance that produces hydrogen ions when dissolved in water.
+   例句：Acids turn blue litmus red.
+
+172. base
+   中文：碱（能与酸中和的金属氧化物或氢氧化物）
+   释义：A metal oxide or hydroxide that neutralises an acid.
+   例句：A base reacts with an acid to form a salt and water.
+
+173. alkali
+   中文：可溶性碱（溶于水产生 OH⁻ 离子的碱，pH 大于 7）
+   释义：A soluble base that produces hydroxide ions in water.
+   例句：Sodium hydroxide is a common alkali.
+
+174. neutralisation
+   中文：中和反应（酸与碱反应生成盐和水）
+   释义：The reaction of an acid with a base to form a salt and water.
+   例句：Neutralisation turns an acid solution neutral.
+
+175. neutralise
+   中文：中和（使酸碱度变为中性）
+   释义：To make a solution neutral by adding an acid or base.
+   例句：Add alkali to neutralise the excess acid.
+
+176. pH scale
+   中文：pH 标度（衡量溶液酸碱性的 0–14 标度）
+   释义：A scale from 0 to 14 that measures how acidic or alkaline a solution is.
+   例句：A solution with pH 7 is neutral on the pH scale.
+
+177. indicator
+   中文：指示剂（随溶液酸碱性改变颜色的物质）
+   释义：A substance that changes colour to show if a solution is acidic or alkaline.
+   例句：An indicator shows the acidity of a solution.
+
+178. universal indicator
+   中文：万能指示剂（在不同 pH 下显示不同颜色的指示剂）
+   释义：A mixture of indicators that shows a range of colours across the pH scale.
+   例句：Universal indicator turns red in strong acid.
+
+179. litmus
+   中文：石蕊（天然指示剂，遇酸变红、遇碱变蓝）
+   释义：A natural indicator that is red in acid and blue in alkali.
+   例句：Damp red litmus turns blue in alkaline gases.
+
+180. phenolphthalein
+   中文：酚酞（指示剂，遇碱变粉红色，遇酸无色）
+   释义：An indicator that is colourless in acid and pink in alkali.
+   例句：Phenolphthalein is pink in sodium hydroxide solution.
+
+181. acid rain
+   中文：酸雨（含硫氧化物和氮氧化物，pH 低于正常的雨水）
+   释义：Rain made acidic by dissolved gases such as sulfur dioxide.
+   例句：Acid rain damages buildings and harms aquatic life.
+
+182. strong acid
+   中文：强酸（在水中完全电离的酸，如盐酸）
+   释义：An acid that ionises completely in water.
+   例句：Hydrochloric acid is a strong acid.
+
+183. weak acid
+   中文：弱酸（在水中只部分电离的酸，如乙酸）
+   释义：An acid that only partially ionises in water.
+   例句：Ethanoic acid is a weak acid.
+
+184. strong base
+   中文：强碱（在水中完全电离的碱）
+   释义：A base that completely dissociates into ions in water.
+   例句：Sodium hydroxide is a strong base.
+
+185. salt
+   中文：盐（酸中的氢被金属取代生成的离子化合物）
+   释义：An ionic compound formed when the hydrogen of an acid is replaced by a metal.
+   例句：Sodium chloride is a common salt.
+
+186. insoluble salt
+   中文：难溶盐（不溶于水的盐，常由沉淀反应制得）
+   释义：A salt that does not dissolve in water.
+   例句：Barium sulfate is an insoluble salt formed by precipitation.
+
+187. soluble salt
+   中文：可溶盐（能溶于水的盐）
+   释义：A salt that dissolves in water.
+   例句：Soluble salts can be made by reacting an acid with a metal.
+
+188. soluble base
+   中文：可溶碱（能溶于水的碱，即碱液）
+   释义：A base that dissolves in water to form an alkaline solution.
+   例句：A soluble base such as sodium hydroxide dissolves in water.
+
+189. insoluble base
+   中文：难溶碱（不溶于水的金属氧化物或氢氧化物）
+   释义：A base that does not dissolve in water.
+   例句：Copper(II) oxide is an insoluble base.
+
+190. precipitate
+   中文：沉淀（反应中生成的不溶性固体）
+   释义：An insoluble solid that forms when two solutions are mixed.
+   例句：A white precipitate forms when silver nitrate meets chloride ions.
+
+191. precipitation
+   中文：沉淀反应（两种溶液混合生成不溶性固体的过程）
+   释义：The formation of an insoluble solid from mixing solutions.
+   例句：Precipitation is used to make insoluble salts.
+
+192. filtration
+   中文：过滤（用滤纸分离不溶性固体和液体）
+   释义：A method of separating an insoluble solid from a liquid.
+   例句：Filtration separates sand from water.
+
+193. filtrate
+   中文：滤液（过滤后通过滤纸的液体）
+   释义：The liquid that passes through the filter paper.
+   例句：The filtrate is collected in a beaker.
+
+194. residue
+   中文：滤渣/残余物（过滤后留在滤纸上的固体）
+   释义：The insoluble solid left on the filter paper.
+   例句：Wash the residue with water to remove soluble impurities.
+
+195. crystallisation
+   中文：结晶（蒸发溶剂使晶体析出的过程）
+   释义：The process of forming crystals by evaporating a solvent.
+   例句：Crystallisation produces pure salt crystals.
+
+196. recrystallisation
+   中文：重结晶（溶解后再结晶以提纯固体）
+   释义：Dissolving and re-crystallising a solid to purify it.
+   例句：Recrystallisation removes soluble impurities from a solid.
+
+197. solubility
+   中文：溶解度（一定温度下溶剂中最多溶解的溶质质量）
+   释义：The maximum mass of solute that dissolves in a solvent at a given temperature.
+   例句：Solubility of most solids increases with temperature.
+
+198. solubility curve
+   中文：溶解度曲线（溶解度随温度变化的曲线图）
+   释义：A graph showing how solubility changes with temperature.
+   例句：Use the solubility curve to find how much salt dissolves.
+
+199. saturated solution
+   中文：饱和溶液（在给定温度下不能再溶解更多溶质的溶液）
+   释义：A solution that holds the maximum amount of dissolved solute.
+   例句：No more solid dissolves in a saturated solution.
+
+200. saturated
+   中文：饱和的（不能溶解更多溶质的；有机物中指只含单键）
+   释义：Unable to dissolve more solute, or containing only single bonds.
+   例句：A saturated solution contains as much solute as possible.
+
+201. supersaturated
+   中文：过饱和的（溶液含比饱和点更多的溶质）
+   释义：Containing more dissolved solute than a saturated solution allows.
+   例句：A supersaturated solution crystallises when disturbed.
+
+202. hydrated salt
+   中文：水合盐（含有结晶水的盐晶体）
+   释义：A crystalline salt that contains water of crystallisation.
+   例句：Copper(II) sulfate pentahydrate is a hydrated salt.
+
+203. anhydrous
+   中文：无水的（不含水的）
+   释义：Containing no water, especially no water of crystallisation.
+   例句：Anhydrous copper(II) sulfate is white.
+
+204. water of crystallisation
+   中文：结晶水（盐晶体结构中固定的水分子）
+   释义：Water molecules chemically fixed within a crystal structure.
+   例句：Heating removes the water of crystallisation from a salt.
+
+205. end point
+   中文：滴定终点（指示剂颜色改变，反应恰好完成的点）
+   释义：The point in a titration where the indicator changes colour.
+   例句：Stop the titration at the end point.
+
+206. titration
+   中文：滴定（用已知浓度溶液测定未知浓度的定量方法）
+   释义：A method of finding concentration using a solution of known concentration.
+   例句：Titration shows the exact volume of acid needed to neutralise an alkali.
+
+207. burette
+   中文：滴定管（滴定中准确量取液体体积的细长管）
+   释义：A long graduated tube that delivers measured volumes of liquid.
+   例句：Fill the burette with acid before titrating.
+
+208. pipette
+   中文：移液管（准确量取固定体积液体的器具）
+   释义：A tube used to measure and transfer one fixed volume of liquid.
+   例句：Use a pipette to measure 25 cm³ of alkali.
+
+209. volumetric flask
+   中文：容量瓶（配制准确浓度溶液的玻璃瓶）
+   释义：A flask marked to hold an exact volume of solution.
+   例句：Make up the solution to the mark in a volumetric flask.
+
+210. flask
+   中文：烧瓶（实验室中用于盛装和混合液体的容器）
+   释义：A glass vessel used to hold or mix liquids.
+   例句：Put the reaction mixture into a flask.
+
+211. beaker
+   中文：烧杯（用于盛装和粗略加热液体的宽口容器）
+   释义：A wide glass container used for holding and heating liquids.
+   例句：Pour the solution into a beaker.
+
+212. measuring cylinder
+   中文：量筒（用于量取液体体积的带刻度容器）
+   释义：A graduated cylinder used to measure the volume of a liquid.
+   例句：Measure 50 cm³ of water using a measuring cylinder.
+
+213. ammonium salt
+   中文：铵盐（含铵离子 NH₄⁺ 的盐）
+   释义：A salt containing the ammonium ion, NH₄⁺.
+   例句：Ammonium salts are used as fertilisers.
+
+214. chloride
+   中文：氯化物（含氯离子 Cl⁻ 的化合物）
+   释义：A compound containing chloride ions, Cl⁻.
+   例句：Sodium chloride is a common chloride.
+
+215. nitrate
+   中文：硝酸盐（含硝酸根 NO₃⁻ 的化合物）
+   释义：A compound containing nitrate ions, NO₃⁻.
+   例句：All nitrates are soluble in water.
+
+216. sulfate
+   中文：硫酸盐（含硫酸根 SO₄²⁻ 的化合物）
+   释义：A compound containing sulfate ions, SO₄²⁻.
+   例句：Barium sulfate is a white precipitate.
+
+217. carbonate
+   中文：碳酸盐（含碳酸根 CO₃²⁻ 的化合物）
+   释义：A compound containing carbonate ions, CO₃²⁻.
+   例句：Carbonates fizz when acid is added.
+
+218. neutral
+   中文：中性的（pH 等于 7，既非酸性也非碱性）
+   释义：Neither acidic nor alkaline, with a pH of 7.
+   例句：Pure water is neutral.
+
+219. indigestion
+   中文：消化不良（胃酸过多引起的不适，常用碱中和）
+   释义：Stomach discomfort caused by excess acid.
+   例句：Antacids are taken to relieve indigestion.
+
+220. amphoteric
+   中文：两性的（既能与酸又能与碱反应的，如氧化铝）
+   释义：Able to react with both acids and alkalis.
+   例句：Aluminium oxide is amphoteric.
+
+221. salt naming
+   中文：盐的命名（根据金属离子和酸根给盐命名）
+   释义：The rule-based naming of salts from a metal and an acid radical.
+   例句：Salt naming uses the metal first and the acid radical second.
+
+222. effervescence
+   中文：冒泡/起泡（气体从液体中迅速逸出的现象）
+   释义：The rapid bubbling of gas from a liquid.
+   例句：Effervescence is seen when acid meets a carbonate.
+
+223. oxidation
+   中文：氧化（失去电子或得到氧）
+   释义：Loss of electrons, or gain of oxygen, by a substance.
+   例句：Magnesium undergoes oxidation when it burns in air.
+
+224. reduction
+   中文：还原（得到电子或失去氧）
+   释义：Gain of electrons, or loss of oxygen, by a substance.
+   例句：Reduction of copper(II) oxide gives copper.
+
+225. redox
+   中文：氧化还原（氧化和还原同时发生的反应）
+   释义：A reaction in which oxidation and reduction happen together.
+   例句：Redox reactions involve a transfer of electrons.
+
+226. oxidising agent
+   中文：氧化剂（使其它物质氧化，自身被还原）
+   释义：A substance that oxidises others and is itself reduced.
+   例句：Oxygen is a common oxidising agent.
+
+227. reducing agent
+   中文：还原剂（使其它物质还原，自身被氧化）
+   释义：A substance that reduces others and is itself oxidised.
+   例句：Carbon is a reducing agent in the blast furnace.
+
+228. reactivity series
+   中文：金属活动性顺序（按反应活泼程度排列金属的序列）
+   释义：A list of metals in order of how readily they react.
+   例句：Potassium is at the top of the reactivity series.
+
+229. displacement
+   中文：置换（较活泼元素把较不活泼元素从其化合物中置换出来）
+   释义：A more reactive element replacing a less reactive one in a compound.
+   例句：Iron displaces copper from copper(II) sulfate.
+
+230. displacement reaction
+   中文：置换反应（活泼元素取代化合物中较不活泼元素）
+   释义：A reaction in which a reactive element takes the place of a less reactive one.
+   例句：A displacement reaction occurs when zinc is added to copper(II) sulfate.
+
+231. displacement prediction
+   中文：置换预判（用活动性顺序预测反应能否发生）
+   释义：Using the reactivity series to predict if a displacement will happen.
+   例句：Displacement prediction shows that zinc will displace copper.
+
+232. gain electron
+   中文：得电子（还原过程的本质）
+   释义：To receive an electron during a reaction.
+   例句：Chlorine atoms gain electrons to become chloride ions.
+
+233. lose electron
+   中文：失电子（氧化过程的本质）
+   释义：To give away an electron during a reaction.
+   例句：Metal atoms lose electrons when they form ions.
+
+234. gain oxygen
+   中文：得氧（氧化的一种定义）
+   释义：To combine with oxygen, as in oxidation.
+   例句：A substance that gains oxygen is being oxidised.
+
+235. lose oxygen
+   中文：失氧（还原的一种定义）
+   释义：To have oxygen removed, as in reduction.
+   例句：Copper(II) oxide loses oxygen when reduced by carbon.
+
+236. half-equation
+   中文：半反应方程式（只描述氧化或还原一半的电子方程式）
+   释义：An equation showing only the electron change of oxidation or reduction.
+   例句：Write a half-equation for the formation of chloride ions.
+
+237. oxidation number
+   中文：氧化数（表示元素原子在化合物中得失电子状态的数值）
+   释义：A number that shows how many electrons an atom has lost or gained.
+   例句：Oxidation increases the oxidation number of an element.
+
+238. variable oxidation state
+   中文：可变氧化态（过渡金属能呈现多种氧化态的性质）
+   释义：The ability of an element, especially a transition metal, to show several oxidation numbers.
+   例句：Iron shows variable oxidation states of +2 and +3.
+
+239. redox old view
+   中文：经典氧化还原观（以得氧失氧判断氧化还原）
+   释义：The older definition of redox based on gaining or losing oxygen.
+   例句：The redox old view treats gain of oxygen as oxidation.
+
+240. electrolysis
+   中文：电解（用电流分解熔融或溶液中的离子化合物）
+   释义：The breakdown of an ionic compound using an electric current.
+   例句：Electrolysis splits molten sodium chloride into its elements.
+
+241. electrolyte
+   中文：电解质（熔融态或溶液中能导电的离子化合物）
+   释义：A molten or dissolved ionic compound that conducts electricity.
+   例句：Molten lead(II) bromide is an electrolyte.
+
+242. electrode
+   中文：电极（电流进出电解液所用的导体，如碳棒或金属）
+   释义：A conductor, usually carbon or metal, that carries current into a solution.
+   例句：Two electrodes are placed in the electrolyte.
+
+243. anode
+   中文：阳极（电解中与电源正极相连的电极）
+   释义：The positive electrode where oxidation occurs during electrolysis.
+   例句：Oxygen bubbles form at the anode.
+
+244. cathode
+   中文：阴极（电解中与电源负极相连的电极）
+   释义：The negative electrode where reduction occurs during electrolysis.
+   例句：Copper is deposited at the cathode.
+
+245. molten
+   中文：熔融的（加热熔化呈液态的固体物质）
+   释义：Melted into a liquid by heating.
+   例句：Molten ionic compounds conduct electricity.
+
+246. aqueous
+   中文：水溶液的（溶于水的；在水中的）
+   释义：Dissolved in water, or relating to a solution in water.
+   例句：In aqueous solution, ions are free to move.
+
+247. electroplating
+   中文：电镀（用电解在物体表面镀上一层金属）
+   释义：Coating an object with a thin layer of metal using electrolysis.
+   例句：Electroplating covers a spoon with a layer of silver.
+
+248. inert electrode
+   中文：惰性电极（电解中不参加反应的电极，如石墨）
+   释义：An electrode, such as graphite, that does not react during electrolysis.
+   例句：Inert electrodes are made of carbon.
+
+249. mobile ions
+   中文：可移动离子（能自由移动从而导电的离子）
+   释义：Ions that are free to move and carry charge.
+   例句：Molten salts contain mobile ions.
+
+250. current carrier
+   中文：电流载流子（导电过程中移动并携带电荷的粒子）
+   释义：A charged particle that moves to carry an electric current.
+   例句：In an electrolyte, ions are the current carriers.
+
+251. discharge
+   中文：放电/析出（离子在电极上得失电子变成中性原子或分子）
+   释义：The process of ions gaining or losing electrons at an electrode.
+   例句：Hydrogen ions discharge at the cathode to form hydrogen gas.
+
+252. electrolysis of water
+   中文：水的电解（通电把水分解为氢气和氧气）
+   释义：Splitting water into hydrogen and oxygen using electricity.
+   例句：Electrolysis of water gives twice the volume of hydrogen as oxygen.
+
+253. aqueous electrolysis
+   中文：溶液电解（对水溶液进行电解，涉及水和离子竞争）
+   释义：Electrolysis of a solution where water and ions compete at the electrodes.
+   例句：In aqueous electrolysis, hydrogen may form instead of a metal.
+
+254. electrolysis of molten ore
+   中文：熔融矿石电解（电解熔融氧化物提取活泼金属）
+   释义：Electrolysis of a molten ore to extract a reactive metal.
+   例句：Aluminium is obtained by electrolysis of molten ore.
+
+255. molten lead(II) bromide
+   中文：熔融溴化铅（电解制取铅和溴的典型熔融电解质）
+   释义：Molten lead(II) bromide, an electrolyte that forms lead and bromine on electrolysis.
+   例句：Molten lead(II) bromide decomposes into lead and bromine.
+
+256. molten NaCl
+   中文：熔融氯化钠（电解制取钠和氯气的熔融电解质）
+   释义：Melted sodium chloride, electrolysed to give sodium and chlorine.
+   例句：Molten NaCl produces sodium at the cathode.
+
+257. electrolysis of brine
+   中文：浓盐水电解（工业制氯气、氢气和氢氧化钠）
+   释义：Electrolysis of concentrated sodium chloride solution to give chlorine, hydrogen and sodium hydroxide.
+   例句：Electrolysis of brine is an important industrial process.
+
+258. Hofmann voltameter
+   中文：霍夫曼电解器（用于定量电解水的装置）
+   释义：An apparatus used to electrolyse water and measure the gas volumes.
+   例句：A Hofmann voltameter collects hydrogen and oxygen separately.
+
+259. anode slime
+   中文：阳极泥（电解精炼时阳极不溶解留下的固体）
+   释义：The solid impurities left at the anode during refining.
+   例句：Gold and silver are found in the anode slime.
+
+260. impure anode
+   中文：粗阳极（电解精炼中待提纯的不纯金属阳极）
+   释义：The crude metal anode used in electrolytic refining.
+   例句：In copper refining, an impure anode gradually dissolves.
+
+261. pure cathode
+   中文：纯阴极（电解精炼中纯净金属沉积的阴极）
+   释义：The cathode on which pure metal is deposited during refining.
+   例句：Pure copper collects at the pure cathode.
+
+262. purification of copper
+   中文：铜的电解精炼（电解制取高纯度铜）
+   释义：Using electrolysis to obtain very pure copper.
+   例句：Purification of copper removes impurities from the metal.
+
+263. cryolite
+   中文：冰晶石（电解炼铝中降低熔点的助熔剂）
+   释义：A mineral added to lower the melting point of aluminium oxide.
+   例句：Cryolite makes the extraction of aluminium cheaper.
+
+264. Hall-Héroult process
+   中文：霍尔-埃鲁法（电解熔融氧化铝提取铝的工业方法）
+   释义：The industrial electrolysis of aluminium oxide to extract aluminium.
+   例句：The Hall-Héroult process produces aluminium metal.
+
+265. passivation
+   中文：钝化（金属表面形成致密氧化膜而变不活泼）
+   释义：The formation of a protective oxide layer that stops further corrosion.
+   例句：Passivation makes aluminium resistant to attack.
+
+266. ion flow
+   中文：离子流动（电解质中离子向电极定向移动）
+   释义：The movement of ions towards the electrodes in a solution.
+   例句：Ion flow completes the circuit inside the cell.
+
+267. electron flow
+   中文：电子流动（外电路中电子从负极流向正极）
+   释义：The movement of electrons through an external circuit.
+   例句：Electron flow travels from the anode to the cathode outside the cell.
+
+268. external circuit
+   中文：外电路（电解池或电池外连接两极的导线）
+   释义：The wire path outside the cell that carries electrons.
+   例句：Current in the external circuit is carried by electrons.
+
+269. oxidation at anode
+   中文：阳极氧化（阳极上发生失电子反应）
+   释义：Loss of electrons taking place at the anode.
+   例句：Bromide ions are oxidised at the anode to form bromine.
+
+270. reduction at cathode
+   中文：阴极还原（阴极上发生得电子反应）
+   释义：Gain of electrons taking place at the cathode.
+   例句：Copper ions are reduced at the cathode to copper metal.
+
+271. ion migration
+   中文：离子迁移（离子在电解中向电极移动）
+   释义：The movement of ions towards the electrodes during electrolysis.
+   例句：Cations migrate to the cathode during electrolysis.
+
+272. rate of reaction
+   中文：反应速率（单位时间内反应物或生成物量的变化）
+   释义：How quickly reactants are used up or products are formed.
+   例句：A higher temperature increases the rate of reaction.
+
+273. rate-time graph
+   中文：速率-时间图（反应速率随时间变化的曲线）
+   释义：A graph showing how the rate of reaction changes with time.
+   例句：The rate-time graph starts steep and levels off.
+
+274. collision theory
+   中文：碰撞理论（反应需粒子碰撞且能量充足才发生）
+   释义：The idea that particles must collide with enough energy to react.
+   例句：Collision theory explains why heating speeds up reactions.
+
+275. collision
+   中文：碰撞（粒子之间的相遇和撞击）
+   释义：The coming together of particles in a substance.
+   例句：More collisions mean a faster reaction.
+
+276. successful collision
+   中文：有效碰撞（有足够能量且方向正确的碰撞）
+   释义：A collision with enough energy and the right orientation to react.
+   例句：Only a successful collision leads to a reaction.
+
+277. catalyst
+   中文：催化剂（改变反应速率但自身不被消耗的物质）
+   释义：A substance that speeds up a reaction without being used up.
+   例句：A catalyst lowers the activation energy of a reaction.
+
+278. catalytic
+   中文：催化的（与催化剂作用有关的）
+   释义：Relating to the action of a catalyst.
+   例句：Iron is catalytic in the Haber process.
+
+279. surface area
+   中文：表面积（固体暴露在外的总面积）
+   释义：The total exposed area of a solid.
+   例句：Powdered solids have a larger surface area.
+
+280. pressure
+   中文：压力/压强（气体对容器壁的碰撞作用力）
+   释义：The force exerted by gas particles hitting the container walls.
+   例句：Increasing pressure pushes gas particles closer together.
+
+281. reversible reaction
+   中文：可逆反应（正逆两个方向都能进行的反应）
+   释义：A reaction that can go in both forward and reverse directions.
+   例句：A reversible reaction reaches a point where both directions occur.
+
+282. dynamic equilibrium
+   中文：动态平衡（正逆反应速率相等，浓度不再变化的平衡状态）
+   释义：A state where forward and reverse reactions happen at equal rates.
+   例句：At dynamic equilibrium, concentrations stay constant.
+
+283. equilibrium
+   中文：平衡（正逆反应速率相等的状态）
+   释义：The state of a reversible reaction when rates in both directions are equal.
+   例句：The reaction reaches equilibrium in a closed system.
+
+284. Le Chatelier's principle
+   中文：勒夏特列原理（平衡系统受到改变时会作出抵消改变的反应）
+   释义：A rule stating that a system at equilibrium responds to oppose any change.
+   例句：Le Chatelier's principle predicts how conditions shift equilibrium.
+
+285. activation energy
+   中文：活化能（反应发生所需的最低能量）
+   释义：The minimum energy particles need before a reaction can occur.
+   例句：A catalyst lowers the activation energy.
+
+286. energy barrier
+   中文：能垒（反应物转变为产物必须跨越的能量高峰）
+   释义：The energy hump that must be overcome for a reaction to start.
+   例句：Particles must climb the energy barrier to react.
+
+287. closed system
+   中文：封闭体系（不与外界交换物质的反应体系）
+   释义：A system in which no matter can enter or leave.
+   例句：Equilibrium can only be reached in a closed system.
+
+288. open system
+   中文：开放体系（能与外界交换物质的反应体系）
+   释义：A system in which matter can enter or leave.
+   例句：Gas escapes in an open system, so no equilibrium forms.
+
+289. exothermic
+   中文：放热的（反应放出热量）
+   释义：Releasing heat energy to the surroundings.
+   例句：Combustion is an exothermic reaction.
+
+290. endothermic
+   中文：吸热的（反应吸收热量）
+   释义：Absorbing heat energy from the surroundings.
+   例句：Photosynthesis is an endothermic reaction.
+
+291. shift position
+   中文：平衡移动（条件改变引起平衡位置变化）
+   释义：The movement of equilibrium towards products or reactants.
+   例句：Changing conditions can shift position towards more product.
+
+292. pressure shift
+   中文：压力影响平衡（改变压力使平衡移向气体分子数少的一方）
+   释义：A change in pressure that moves equilibrium towards fewer gas molecules.
+   例句：Higher pressure causes a pressure shift towards fewer moles of gas.
+
+293. temperature shift
+   中文：温度影响平衡（升温使平衡移向吸热方向）
+   释义：A change that moves equilibrium towards the endothermic direction.
+   例句：Raising the temperature causes a temperature shift to the endothermic side.
+
+294. concentration shift
+   中文：浓度影响平衡（改变浓度使平衡移向抵消该变化的方向）
+   释义：A change in concentration that moves equilibrium to oppose it.
+   例句：Adding reactant causes a concentration shift to the product side.
+
+295. equal rates
+   中文：等速率（正逆反应速率相等的状态）
+   释义：When forward and reverse reactions proceed at the same speed.
+   例句：Equal rates of reaction mean the system is at equilibrium.
+
+296. both directions
+   中文：双向进行（正反应和逆反应同时发生）
+   释义：A reaction that proceeds forwards and backwards at the same time.
+   例句：In reversible reactions, change happens in both directions.
+
+297. forward
+   中文：正向（可逆反应中由反应物生成产物的方向）
+   释义：The direction in which reactants turn into products.
+   例句：Conditions can favour the forward reaction.
+
+298. reverse
+   中文：逆向（可逆反应中由产物回到反应物的方向）
+   释义：The direction in which products turn back into reactants.
+   例句：Heating may drive the reverse reaction.
+
+299. equilibrium reached
+   中文：达到平衡（正逆速率相等、浓度稳定的状态）
+   释义：The point at which a reversible reaction has balanced rates and steady concentrations.
+   例句：Equilibrium is reached when concentrations stop changing.
+
+300. yield unchanged
+   中文：产率不变（催化剂不改变平衡产率）
+   释义：A catalyst speeds a reaction but does not change the amount of product at equilibrium.
+   例句：With a catalyst, the yield unchanged at equilibrium.
+
+301. enthalpy change
+   中文：焓变（化学反应中吸收或放出的热量）
+   释义：The heat energy absorbed or released during a reaction.
+   例句：Enthalpy change is negative for exothermic reactions.
+
+302. bond energy
+   中文：键能（断开一摩尔化学键所需的能量）
+   释义：The energy needed to break one mole of a particular bond.
+   例句：Bond energy values help estimate the enthalpy change.
+
+303. bond breaking
+   中文：断键（化学反应中断开化学键，需吸收能量）
+   释义：The breaking of chemical bonds, which absorbs energy.
+   例句：Bond breaking requires energy input.
+
+304. bond forming
+   中文：成键（形成化学键，释放能量）
+   释义：The forming of chemical bonds, which releases energy.
+   例句：Bond forming releases energy to the surroundings.
+
+305. fuel
+   中文：燃料（燃烧时释放能量的物质）
+   释义：A substance that releases energy when burned.
+   例句：Methane is a fuel used for heating.
+
+306. fuel cell
+   中文：燃料电池（把燃料化学能直接转化为电能的装置）
+   释义：A device that converts the energy of a fuel directly into electricity.
+   例句：A fuel cell runs on hydrogen and oxygen.
+
+307. hydrogen fuel cell
+   中文：氢燃料电池（氢气和氧气反应产生电流，只生成水）
+   释义：A cell that uses hydrogen and oxygen to make electricity, producing only water.
+   例句：The hydrogen fuel cell is clean because its only product is water.
+
+308. combustion
+   中文：燃烧（物质与氧气剧烈反应，常伴随火焰）
+   释义：The reaction of a substance with oxygen, releasing energy.
+   例句：Combustion of fuels releases heat and light.
+
+309. complete combustion
+   中文：完全燃烧（氧气充足，碳氢燃料完全变为二氧化碳和水）
+   释义：Burning with enough oxygen to produce carbon dioxide and water.
+   例句：Complete combustion of methane forms carbon dioxide and water.
+
+310. incomplete combustion
+   中文：不完全燃烧（氧气不足，产生一氧化碳和碳粒）
+   释义：Burning with limited oxygen, producing carbon monoxide and soot.
+   例句：Incomplete combustion forms toxic carbon monoxide.
+
+311. energy level diagram
+   中文：能级图（表示反应物与产物能量关系的图）
+   释义：A diagram showing the energy of reactants and products.
+   例句：An energy level diagram shows the activation energy.
+
+312. energy changes
+   中文：能量变化（反应过程中热能的吸收或释放）
+   释义：The heat energy given out or taken in during a reaction.
+   例句：Energy changes can be observed by measuring temperature.
+
+313. exothermic reaction
+   中文：放热反应（释放热量使周围温度升高的反应）
+   释义：A reaction that releases heat, warming the surroundings.
+   例句：Neutralisation is an exothermic reaction.
+
+314. endothermic reaction
+   中文：吸热反应（吸收热量使周围温度降低的反应）
+   释义：A reaction that absorbs heat, cooling the surroundings.
+   例句：Thermal decomposition is often an endothermic reaction.
+
+315. releases heat
+   中文：放热（反应向外释放热能）
+   释义：Giving out heat energy during a change.
+   例句：An exothermic reaction releases heat to its surroundings.
+
+316. absorbs heat
+   中文：吸热（反应从外界吸收热能）
+   释义：Taking in heat energy from the surroundings.
+   例句：An endothermic reaction absorbs heat from the surroundings.
+
+317. renewable energy
+   中文：可再生能源（能持续补充的能源，如太阳能、风能）
+   释义：Energy from sources that can be replaced naturally.
+   例句：Solar and wind power are renewable energy sources.
+
+318. non-renewable energy
+   中文：不可再生能源（用尽后无法快速补充的能源，如煤、石油）
+   释义：Energy from sources that will eventually run out, such as fossil fuels.
+   例句：Coal and oil are non-renewable energy sources.
+
+319. solar energy
+   中文：太阳能（来自太阳的能源）
+   释义：Energy that comes from the Sun.
+   例句：Solar energy can be converted into electricity.
+
+320. wind energy
+   中文：风能（由空气流动产生的能源）
+   释义：Energy generated from the movement of air.
+   例句：Wind energy is used to turn wind turbines.
+
+321. carbon neutral
+   中文：碳中和（排放的二氧化碳与吸收的二氧化碳相抵）
+   释义：Producing no net increase of carbon dioxide in the atmosphere.
+   例句：Burning biofuels can be carbon neutral.
+
+322. carbon footprint
+   中文：碳足迹（个人或活动造成的温室气体排放总量）
+   释义：The total greenhouse gases released by an activity or person.
+   例句：Walking to school reduces your carbon footprint.
+
+323. green chemistry
+   中文：绿色化学（设计不污染环境的化学工艺）
+   释义：Designing processes that cause little or no pollution.
+   例句：Green chemistry aims to reduce waste at the source.
+
+324. energy diagram exothermic
+   中文：放热能图（产物能量低于反应物，ΔH 为负）
+   释义：An energy diagram where products have less energy than reactants.
+   例句：An energy diagram exothermic shows products lower than reactants.
+
+325. energy diagram endothermic
+   中文：吸热能图（产物能量高于反应物，ΔH 为正）
+   释义：An energy diagram where products have more energy than reactants.
+   例句：An energy diagram endothermic shows products higher than reactants.
+
+326. products higher
+   中文：产物能量更高（吸热反应的能图特征）
+   释义：Products having more energy than the reactants.
+   例句：Products higher in energy means the reaction is endothermic.
+
+327. products lower
+   中文：产物能量更低（放热反应的能图特征）
+   释义：Products having less energy than the reactants.
+   例句：Products lower in energy means the reaction is exothermic.
+
+328. organic compound
+   中文：有机化合物（含碳的化合物，通常来自生命体或石油）
+   释义：A compound of carbon, usually found in living things or from petroleum.
+   例句：Methane is a simple organic compound.
+
+329. organic chemistry
+   中文：有机化学（研究含碳化合物的化学分支）
+   释义：The branch of chemistry that studies carbon compounds.
+   例句：Organic chemistry covers fuels, plastics and medicines.
+
+330. hydrocarbon
+   中文：烃（只含碳和氢的化合物）
+   释义：A compound containing only carbon and hydrogen.
+   例句：Alkanes are hydrocarbons found in natural gas.
+
+331. alkane
+   中文：烷烃（只含单键的饱和烃，通式 CₙH₂ₙ₊₂）
+   释义：A saturated hydrocarbon with only single bonds, CₙH₂ₙ₊₂.
+   例句：Methane is the simplest alkane.
+
+332. alkene
+   中文：烯烃（含一个碳碳双键的不饱和烃，通式 CₙH₂ₙ）
+   释义：An unsaturated hydrocarbon containing a carbon-carbon double bond.
+   例句：Ethene is the simplest alkene.
+
+333. alcohol
+   中文：醇（含羟基 −OH 的有机化合物）
+   释义：An organic compound containing the hydroxyl group, −OH.
+   例句：Ethanol is the alcohol in alcoholic drinks.
+
+334. carboxylic acid
+   中文：羧酸（含羧基 −COOH 的有机酸）
+   释义：An organic acid containing the carboxyl group, −COOH.
+   例句：Ethanoic acid is a carboxylic acid found in vinegar.
+
+335. ester
+   中文：酯（由醇和羧酸反应生成的有机物，有水果香味）
+   释义：A sweet-smelling compound made from an alcohol and a carboxylic acid.
+   例句：An ester is formed when ethanol reacts with ethanoic acid.
+
+336. polymer
+   中文：聚合物（由大量重复小单元组成的大分子）
+   释义：A large molecule made of many repeating units.
+   例句：Plastics are polymers with long chains.
+
+337. monomer
+   中文：单体（形成聚合物的重复小分子单元）
+   释义：A small molecule that joins with others to form a polymer.
+   例句：Ethene is the monomer of polythene.
+
+338. addition polymerisation
+   中文：加成聚合（烯烃单体通过打开双键连成长链）
+   释义：Joining alkene monomers by opening their double bonds to form a polymer.
+   例句：Addition polymerisation of ethene gives polythene.
+
+339. condensation polymerisation
+   中文：缩合聚合（单体聚合时脱去小分子如水）
+   释义：Polymer formation in which small molecules, such as water, are lost.
+   例句：Nylon is made by condensation polymerisation.
+
+340. cracking
+   中文：裂解/裂化（把长链烃加热分解成更有用的小分子）
+   释义：Breaking long-chain hydrocarbons into smaller, more useful molecules.
+   例句：Cracking converts large alkanes into ethene and small alkanes.
+
+341. fermentation
+   中文：发酵（酵母把糖分解成乙醇和二氧化碳）
+   释义：The breakdown of sugar by yeast to give ethanol and carbon dioxide.
+   例句：Fermentation produces ethanol from glucose.
+
+342. homologous series
+   中文：同系物系列（结构相似、通式相同的一系列有机化合物）
+   释义：A family of compounds with the same general formula and similar properties.
+   例句：Alkanes form a homologous series.
+
+343. isomer
+   中文：同分异构体（分子式相同而结构不同的化合物）
+   释义：Compounds with the same molecular formula but different structures.
+   例句：Isomers have the same formula but different properties.
+
+344. structural isomerism
+   中文：结构异构（分子式相同但原子连接方式不同）
+   释义：Isomerism caused by atoms being joined in different arrangements.
+   例句：Structural isomerism occurs in butane and 2-methylpropane.
+
+345. functional group
+   中文：官能团（决定有机化合物化学性质的原子团）
+   释义：An atom or group that gives a compound its characteristic reactions.
+   例句：The hydroxyl group is the functional group of alcohols.
+
+346. natural gas
+   中文：天然气（主要含甲烷的化石燃料气体）
+   释义：A fossil fuel gas consisting mainly of methane.
+   例句：Natural gas is used for cooking and heating.
+
+347. petroleum
+   中文：石油（多种烃的天然混合物，经分馏加工）
+   释义：A natural mixture of hydrocarbons separated by fractional distillation.
+   例句：Petroleum is a major source of fuels.
+
+348. crude oil
+   中文：原油（未加工的石油）
+   释义：Unrefined petroleum as found underground.
+   例句：Crude oil is heated in a fractionating column.
+
+349. fractional distillation
+   中文：分馏（利用沸点不同分离石油混合物）
+   释义：Separating a mixture into fractions using differences in boiling point.
+   例句：Fractional distillation of petroleum gives petrol and kerosene.
+
+350. fractionating column
+   中文：分馏塔（分馏石油的竖直装置，上冷下热）
+   释义：A vertical tower, hot at the bottom and cool at the top, used for distillation.
+   例句：Lighter fractions rise higher in the fractionating column.
+
+351. fraction
+   中文：馏分（分馏得到的一段沸点范围的混合物）
+   释义：A group of substances with a similar boiling point from distillation.
+   例句：Each fraction of petroleum is used for a different purpose.
+
+352. fractions
+   中文：馏分（各沸点范围的石油产品组）
+   释义：The separate groups of liquids collected from fractional distillation.
+   例句：The fractions include petrol, diesel and bitumen.
+
+353. distillate
+   中文：馏出物（蒸馏中冷凝收集的液体）
+   释义：The liquid collected after vapour is cooled and condensed.
+   例句：The distillate is collected in a receiving flask.
+
+354. refinery gas
+   中文：炼厂气（石油分馏中最轻、沸点最低的馏分）
+   释义：The lightest fraction of petroleum, containing small alkanes.
+   例句：Refinery gas is used as bottled fuel.
+
+355. gasoline
+   中文：汽油（石油分馏得到的重要燃料馏分）
+   释义：A petroleum fraction used as fuel for cars.
+   例句：Gasoline is collected in the petrol fraction.
+
+356. naphtha
+   中文：石脑油（石油的一种馏分，用作化工原料）
+   释义：A petroleum fraction used to make chemicals and plastics.
+   例句：Naphtha is cracked to produce ethene.
+
+357. kerosene
+   中文：煤油（石油的一种馏分，用于航空燃料）
+   释义：A petroleum fraction used as jet aircraft fuel.
+   例句：Kerosene is used to power aeroplanes.
+
+358. diesel
+   中文：柴油（石油的一种较重馏分）
+   释义：A heavier petroleum fraction used as fuel for lorries and buses.
+   例句：Diesel engines run on the diesel fraction.
+
+359. fuel oil
+   中文：燃料油（石油中较重的馏分，用于大型船舶和发电）
+   释义：A heavy petroleum fraction used in ships and power stations.
+   例句：Fuel oil is the thick liquid left after lighter fractions.
+
+360. bitumen
+   中文：沥青（石油分馏中最重的残余物，用于铺路）
+   释义：The thickest residue from petroleum, used to surface roads.
+   例句：Bitumen is used to make roads.
+
+361. feedstock
+   中文：原料（供化工厂进一步加工的原料）
+   释义：A raw material supplied to a chemical process.
+   例句：Naphtha is a feedstock for making plastics.
+
+362. oil
+   中文：油（石油或其较重的液体馏分）
+   释义：A thick liquid fuel, or the petroleum mixture itself.
+   例句：Oil is pumped from underground and refined.
+
+363. plastics
+   中文：塑料（可成型的高分子合成材料）
+   释义：Synthetic polymers that can be shaped when heated or pressed.
+   例句：Plastics are cheap, strong and easy to shape.
+
+364. polymer recycling
+   中文：塑料回收（回收塑料以减少污染和节约资源）
+   释义：Collecting and reprocessing polymers to reduce waste.
+   例句：Polymer recycling saves energy and raw materials.
+
+365. microplastic
+   中文：微塑料（环境中的微小塑料颗粒，污染严重）
+   释义：Tiny plastic particles that pollute the environment.
+   例句：Microplastics are found in oceans and rivers.
+
+366. non-biodegradable
+   中文：不可生物降解的（不能被微生物分解的）
+   释义：Unable to be broken down by microorganisms.
+   例句：Many plastics are non-biodegradable and remain for centuries.
+
+367. methane
+   中文：甲烷（最简单的烷烃，天然气的成分）
+   释义：The simplest alkane, CH₄, and the main gas in natural gas.
+   例句：Methane burns to form carbon dioxide and water.
+
+368. ethane
+   中文：乙烷（含两个碳原子的烷烃，C₂H₆）
+   释义：The second alkane, C₂H₆.
+   例句：Ethane is a gas obtained from natural gas.
+
+369. propane
+   中文：丙烷（含三个碳原子的烷烃，C₃H₈）
+   释义：An alkane with three carbon atoms, C₃H₈.
+   例句：Propane is sold as bottled gas.
+
+370. butane
+   中文：丁烷（含四个碳原子的烷烃，C₄H₁₀）
+   释义：An alkane with four carbon atoms, C₄H₁₀.
+   例句：Butane is used in lighters and camping stoves.
+
+371. pentane
+   中文：戊烷（含五个碳原子的烷烃，C₅H₁₂）
+   释义：An alkane with five carbon atoms, C₅H₁₂.
+   例句：Pentane is a volatile liquid at room temperature.
+
+372. hexane
+   中文：己烷（含六个碳原子的烷烃，C₆H₁₄）
+   释义：An alkane with six carbon atoms, C₆H₁₄.
+   例句：Hexane is used as a solvent.
+
+373. octane
+   中文：辛烷（含八个碳原子的烷烃，C₈H₁₈）
+   释义：An alkane with eight carbon atoms, C₈H₁₈.
+   例句：Petrol is rated by its octane number.
+
+374. ethene
+   中文：乙烯（最简单的烯烃，含双键，C₂H₄）
+   释义：The simplest alkene, C₂H₄, with a double bond.
+   例句：Ethene is used to make ethanol and polythene.
+
+375. propene
+   中文：丙烯（含三个碳原子的烯烃，C₃H₆）
+   释义：An alkene with three carbon atoms, C₃H₆.
+   例句：Propene is a monomer for polypropene.
+
+376. ethanol
+   中文：乙醇（含两个碳原子的醇，酒精的主要成分）
+   释义：The alcohol C₂H₅OH, found in drinks and used as fuel.
+   例句：Ethanol is produced by fermentation of glucose.
+
+377. ethanoic acid
+   中文：乙酸（含两个碳原子的羧酸，醋的成分）
+   释义：The carboxylic acid CH₃COOH, the main acid in vinegar.
+   例句：Ethanoic acid reacts with ethanol to form an ester.
+
+378. methanol
+   中文：甲醇（最简单的醇，CH₃OH，有毒）
+   释义：The simplest alcohol, CH₃OH.
+   例句：Methanol can be made from natural gas.
+
+379. glucose
+   中文：葡萄糖（发酵制乙醇的六碳糖）
+   释义：A simple sugar, C₆H₁₂O₆, fermented to give ethanol.
+   例句：Yeast converts glucose into ethanol and carbon dioxide.
+
+380. starch
+   中文：淀粉（天然聚合物，由葡萄糖单元构成）
+   释义：A natural polymer made of many glucose units.
+   例句：Starch is found in rice and potatoes.
+
+381. protein
+   中文：蛋白质（由氨基酸构成的天然聚合物）
+   释义：A natural polymer made of amino acid units.
+   例句：Proteins are needed for growth and repair.
+
+382. yeast
+   中文：酵母（把糖发酵成乙醇的微生物）
+   释义：A microorganism that ferments sugar to ethanol.
+   例句：Yeast is added to the glucose solution for fermentation.
+
+383. natural polymer
+   中文：天然聚合物（自然界产生的聚合物，如淀粉、蛋白质）
+   释义：A polymer found in nature, such as starch or protein.
+   例句：Starch and proteins are natural polymers.
+
+384. synthetic polymer
+   中文：合成聚合物（人工制造的高分子，如塑料）
+   释义：A man-made polymer, such as a plastic.
+   例句：Most plastics are synthetic polymers.
+
+385. addition polymer
+   中文：加成聚合物（由加成聚合反应生成的高分子）
+   释义：A polymer formed by addition polymerisation of alkenes.
+   例句：Polythene is an addition polymer of ethene.
+
+386. condensation polymer
+   中文：缩合聚合物（由缩合聚合反应生成的高分子）
+   释义：A polymer formed by condensation polymerisation with loss of small molecules.
+   例句：Nylon is a condensation polymer.
+
+387. repeat unit
+   中文：重复单元（聚合物链中反复出现的最小结构单元）
+   释义：The smallest unit that repeats along a polymer chain.
+   例句：Each repeat unit of polythene contains two carbon atoms.
+
+388. saturated hydrocarbon
+   中文：饱和烃（只含碳碳单键的烃，如烷烃）
+   释义：A hydrocarbon containing only single carbon-carbon bonds.
+   例句：Alkanes are saturated hydrocarbons.
+
+389. unsaturated hydrocarbon
+   中文：不饱和烃（含碳碳双键或三键的烃）
+   释义：A hydrocarbon containing at least one double or triple bond.
+   例句：Alkenes are unsaturated hydrocarbons.
+
+390. addition reaction
+   中文：加成反应（有机物加上其它原子或原子团的反应）
+   释义：A reaction in which a molecule is added across a double bond.
+   例句：Hydrogen adds to ethene in an addition reaction.
+
+391. substitution reaction
+   中文：取代反应（一个原子或原子团被另一个替换）
+   释义：A reaction in which one atom or group is replaced by another.
+   例句：Chlorine replaces hydrogen in a substitution reaction with methane.
+
+392. hydration
+   中文：水合（水与烯烃加成，常用于制取醇）
+   释义：The addition of water to an alkene to form an alcohol.
+   例句：Hydration of ethene produces ethanol.
+
+393. dehydration
+   中文：脱水（从化合物中移去水分子）
+   释义：Removal of water from a compound.
+   例句：Dehydration of ethanol gives ethene.
+
+394. esterification
+   中文：酯化（醇与羧酸在酸催化下生成酯和水）
+   释义：The reaction of an alcohol with a carboxylic acid to form an ester and water.
+   例句：Esterification needs a strong acid catalyst.
+
+395. hydrolysis
+   中文：水解（化合物与水反应分解）
+   释义：A reaction in which water breaks a compound apart.
+   例句：Hydrolysis of an ester gives back an alcohol and an acid.
+
+396. oxidation of ethanol
+   中文：乙醇氧化（乙醇被氧化为乙醛和乙酸）
+   释义：The oxidation of ethanol to ethanal and then ethanoic acid.
+   例句：Oxidation of ethanol turns it into ethanoic acid.
+
+397. combustion of ethanol
+   中文：乙醇燃烧（乙醇完全燃烧生成二氧化碳和水）
+   释义：Burning of ethanol to produce carbon dioxide and water.
+   例句：Combustion of ethanol releases energy and is cleaner than petrol.
+
+398. biogas
+   中文：沼气（微生物分解有机物产生的可燃气体，含甲烷）
+   释义：A flammable gas, mainly methane, made by microorganisms from waste.
+   例句：Biogas is collected from decaying farm waste.
+
+399. bioethanol
+   中文：生物乙醇（由发酵生物质制得的燃料乙醇）
+   释义：Ethanol produced by fermentation of plant materials.
+   例句：Bioethanol can be blended with petrol as a fuel.
+
+400. biodiesel
+   中文：生物柴油（由植物油等制得的柴油替代燃料）
+   释义：A renewable fuel made from vegetable oils.
+   例句：Biodiesel burns more cleanly than ordinary diesel.
+
+401. fossil fuels
+   中文：化石燃料（煤、石油、天然气，由古代生物形成）
+   释义：Fuels such as coal, oil and natural gas formed from ancient organisms.
+   例句：Fossil fuels are non-renewable energy sources.
+
+402. carbon cycle
+   中文：碳循环（碳在自然界各储库之间的循环流动）
+   释义：The movement of carbon between the air, organisms and the ground.
+   例句：Burning fuels releases carbon into the carbon cycle.
+
+403. photosynthesis
+   中文：光合作用（植物用二氧化碳和水合成葡萄糖并放出氧气）
+   释义：Plants making glucose from carbon dioxide and water using light.
+   例句：Photosynthesis absorbs carbon dioxide from the air.
+
+404. respiration
+   中文：呼吸作用（生物分解葡萄糖释放能量）
+   释义：The breakdown of glucose in living cells to release energy.
+   例句：Respiration releases carbon dioxide back into the air.
+
+405. soap
+   中文：肥皂（脂肪酸的钠盐或钾盐，硬水中易生浮渣）
+   释义：A salt of a fatty acid used for cleaning.
+   例句：Soap forms a scum in hard water.
+
+406. detergent
+   中文：洗涤剂（清洁剂，与肥皂不同，硬水中不产生浮渣）
+   释义：A cleaning agent that works well even in hard water.
+   例句：Detergents do not form scum in hard water.
+
+407. structural formula
+   中文：结构式（显示原子连接方式的化学式）
+   释义：A formula showing how the atoms in a molecule are joined.
+   例句：The structural formula of ethanol is CH₃CH₂OH.
+
+408. displayed formula
+   中文：展开式/全结构式（画出所有原子和键的结构式）
+   释义：A formula that shows all the atoms and bonds of a molecule.
+   例句：Draw the displayed formula of methane.
+
+409. position isomerism
+   中文：位置异构（官能团在碳链上位置不同引起的异构）
+   释义：Isomerism in which a group is attached at different positions on a chain.
+   例句：Position isomerism gives different compounds from the same formula.
+
+410. chain isomerism
+   中文：链异构（碳链分支方式不同引起的异构）
+   释义：Isomerism caused by different arrangements of the carbon chain.
+   例句：Chain isomerism explains the two isomers of butane.
+
+411. isomerism
+   中文：同分异构现象（分子式相同而结构不同的现象）
+   释义：The existence of compounds with the same formula but different structures.
+   例句：Isomerism is common in organic compounds.
+
+412. organic acid
+   中文：有机酸（含羧基的有机化合物，如乙酸）
+   释义：An acid based on carbon compounds, such as a carboxylic acid.
+   例句：Vinegar contains the organic acid ethanoic acid.
+
+413. hydrocarbon chain
+   中文：烃链（由碳原子相连形成的碳链骨架）
+   释义：The chain of carbon atoms in a hydrocarbon molecule.
+   例句：Alkanes differ in the length of their hydrocarbon chain.
+
+414. carbon chain
+   中文：碳链（分子中碳原子连接成的链）
+   释义：A series of carbon atoms joined together in a molecule.
+   例句：The carbon chain of butane has four atoms.
+
+415. long-chain hydrocarbon
+   中文：长链烃（碳原子数多的烃，沸点较高）
+   释义：A hydrocarbon with many carbon atoms and a high boiling point.
+   例句：Long-chain hydrocarbons are cracked into smaller molecules.
+
+416. plastic waste
+   中文：塑料垃圾（不能降解、污染环境的废弃塑料）
+   释义：Discarded plastic that pollutes land and sea.
+   例句：Plastic waste can take hundreds of years to break down.
+
+417. LPG
+   中文：液化石油气（加压液化的丙烷和丁烷混合物）
+   释义：Liquefied petroleum gas, mainly propane and butane.
+   例句：LPG is used as a clean fuel for vehicles.
+
+418. thermal decomposition
+   中文：热分解（受热时化合物分解成较简单物质）
+   释义：The breaking down of a compound by heating.
+   例句：Thermal decomposition of limestone gives quicklime.
+
+419. ethene from cracking
+   中文：裂解制乙烯（裂化长链烃得到的烯烃）
+   释义：Ethene produced by cracking long-chain hydrocarbons.
+   例句：Ethene from cracking is used to make polymers.
+
+420. bromine water test
+   中文：溴水检验（溴水褪色说明含碳碳双键）
+   释义：A test using bromine water to detect a double bond, which decolourises it.
+   例句：The bromine water test turns colourless with ethene.
+
+421. decolourise
+   中文：褪色（颜色消失，常因发生了反应）
+   释义：To lose colour, usually because a reaction has occurred.
+   例句：Bromine water will decolourise in the presence of an alkene.
+
+422. soot
+   中文：烟灰/碳粒（不完全燃烧生成的黑色碳颗粒）
+   释义：Black carbon particles produced by incomplete combustion.
+   例句：Soot forms when a fuel burns with a smoky flame.
+
+423. aqueous ethanol
+   中文：乙醇水溶液（发酵制得的含水的乙醇溶液）
+   释义：Ethanol dissolved in water, as produced by fermentation.
+   例句：Aqueous ethanol is separated from the fermentation mixture.
+
+424. ethanol as fuel
+   中文：乙醇燃料（乙醇作为可再生能源燃烧）
+   释义：Using ethanol as a renewable fuel.
+   例句：Ethanol as fuel produces less air pollution than petrol.
+
+425. natural rubber
+   中文：天然橡胶（来自橡胶树的天然高分子）
+   释义：A natural polymer obtained from rubber trees.
+   例句：Natural rubber is used to make tyres.
+
+426. nylon
+   中文：尼龙（一种缩合聚合物纤维）
+   释义：A condensation polymer used to make fibres and fabrics.
+   例句：Nylon is a strong synthetic fibre.
+
+427. polyester
+   中文：聚酯（由缩合聚合制得的一类聚合物）
+   释义：A condensation polymer made from an alcohol and a carboxylic acid.
+   例句：Polyester is used to make clothing and bottles.
+
+428. PVC
+   中文：聚氯乙烯（由氯乙烯单体聚合而成的塑料）
+   释义：A tough plastic made from the monomer chloroethene.
+   例句：PVC is used to make pipes and window frames.
+
+429. polythene
+   中文：聚乙烯（由乙烯加成聚合制得的塑料）
+   释义：A polymer made by addition polymerisation of ethene.
+   例句：Polythene is used for plastic bags and bottles.
+
+430. thermosoftening plastic
+   中文：热塑性塑料（受热软化、可反复塑形的塑料）
+   释义：A plastic that softens on heating and can be reshaped.
+   例句：Thermosoftening plastics can be recycled by remelting.
+
+431. thermosetting plastic
+   中文：热固性塑料（受热固化后不能再塑形的塑料）
+   释义：A plastic that sets permanently and cannot be remelted.
+   例句：Thermosetting plastics are used for electrical fittings.
+
+432. polymerisation
+   中文：聚合反应（单体连接形成聚合物的过程）
+   释义：The process of joining monomers to form a polymer.
+   例句：Polymerisation turns ethene into polythene.
+
+433. terylene
+   中文：涤纶（一种聚酯纤维）
+   释义：A polyester fibre used in clothing.
+   例句：Terylene is made by condensation polymerisation.
+
+434. amino acids
+   中文：氨基酸（构成蛋白质的小分子单元）
+   释义：The small molecules that join together to form proteins.
+   例句：Amino acids link up to make protein molecules.
+
+435. sugars
+   中文：糖类（发酵可制乙醇的可溶性碳水化合物）
+   释义：Sweet soluble carbohydrates that can be fermented to ethanol.
+   例句：Sugars from fruit are fermented to make wine.
+
+436. glycerol
+   中文：甘油（脂肪酸与甘油成酯，可制肥皂和油脂）
+   释义：A three-carbon alcohol found in fats and oils.
+   例句：Fats are esters of glycerol and fatty acids.
+
+437. fatty acid
+   中文：脂肪酸（油脂水解生成的有机酸）
+   释义：A long-chain carboxylic acid found in fats and oils.
+   例句：Soap is made from fatty acids and alkali.
+
+438. metal ore
+   中文：金属矿石（含有可提取金属的岩石）
+   释义：A rock that contains enough metal to be worth extracting.
+   例句：Haematite is an ore of iron.
+
+439. extraction
+   中文：提取/冶炼（从矿石中获得金属的过程）
+   释义：The process of obtaining a metal from its ore.
+   例句：The extraction of aluminium uses electrolysis.
+
+440. blast furnace
+   中文：高炉（炼铁的大型反应装置）
+   释义：A tall furnace used to extract iron from its ore.
+   例句：Iron is extracted in a blast furnace.
+
+441. coke
+   中文：焦炭（高炉炼铁的还原剂和燃料）
+   释义：A form of carbon used in the blast furnace as fuel and reducing agent.
+   例句：Coke reacts with the air to produce carbon monoxide.
+
+442. haematite
+   中文：赤铁矿（主要含氧化铁(III)的铁矿石）
+   释义：An iron ore consisting mainly of iron(III) oxide.
+   例句：Haematite is fed into the blast furnace.
+
+443. bauxite
+   中文：铝土矿（主要含氧化铝的铝矿石）
+   释义：The main ore of aluminium, containing aluminium oxide.
+   例句：Bauxite is purified to aluminium oxide before electrolysis.
+
+444. limestone
+   中文：石灰石（主要含碳酸钙的岩石，高炉中除杂质）
+   释义：A rock of calcium carbonate, used to remove impurities in the furnace.
+   例句：Limestone reacts with sand in the furnace to form slag.
+
+445. slag
+   中文：炉渣（高炉中杂质与石灰石反应生成的浮渣）
+   释义：The molten waste formed when impurities react with limestone.
+   例句：Slag floats on the molten iron and is removed.
+
+446. molten iron
+   中文：铁水（高炉中熔融状态的铁）
+   释义：Iron in the molten state at the bottom of the blast furnace.
+   例句：Molten iron is tapped from the furnace.
+
+447. pig iron
+   中文：生铁（高炉炼出的含杂质的粗铁）
+   释义：Impure iron tapped from the blast furnace.
+   例句：Pig iron is converted into steel.
+
+448. reduction by carbon monoxide
+   中文：一氧化碳还原（CO 把氧化铁还原成铁）
+   释义：Carbon monoxide removing oxygen from iron oxide in the furnace.
+   例句：Reduction by carbon monoxide produces molten iron.
+
+449. extract by reduction
+   中文：还原法提取（用碳等还原剂提取中等活泼金属）
+   释义：Obtaining a metal by removing oxygen from its oxide.
+   例句：Zinc is extracted by reduction with carbon.
+
+450. native metal
+   中文：天然金属（自然界以单质形式存在的金属，如金）
+   释义：A metal found uncombined in the Earth's crust.
+   例句：Gold and silver occur as native metals.
+
+451. reactive metal
+   中文：活泼金属（易反应的金属，常用电解法提取）
+   释义：A metal that reacts readily and is usually extracted by electrolysis.
+   例句：Reactive metals are extracted by electrolysis.
+
+452. unreactive metal
+   中文：不活泼金属（反应性低，常以单质存在）
+   释义：A metal that does not react easily.
+   例句：Copper is a fairly unreactive metal.
+
+453. metal + water
+   中文：金属与水反应（活泼金属与水反应生成碱和氢气）
+   释义：The reaction of a metal with water to give an alkali and hydrogen.
+   例句：Sodium reacts violently in the metal + water reaction.
+
+454. metal + acid
+   中文：金属与酸反应（金属与酸反应生成盐和氢气）
+   释义：The reaction of a metal with an acid to give a salt and hydrogen.
+   例句：Magnesium fizzes in the metal + acid reaction.
+
+455. potassium to gold
+   中文：钾到金（金属活动性从高到低的大致顺序）
+   释义：The general order of metals from most to least reactive.
+   例句：The reactivity series runs from potassium to gold.
+
+456. reactivity trend
+   中文：活泼性变化规律（金属活动性随条件的变化）
+   释义：The pattern of how metal reactivity changes.
+   例句：The reactivity trend helps predict displacement reactions.
+
+457. more reactive down
+   中文：向下更活泼（指第 1 族金属向下活动性增大）
+   释义：Metals becoming more reactive as you go down group 1.
+   例句：Potassium is more reactive down the group than sodium.
+
+458. reactive increases down
+   中文：向下反应性增强（碱金属越往下越活泼）
+   释义：Reactivity rising as you move down the alkali metals.
+   例句：Reactive increases down group 1 from lithium to caesium.
+
+459. corrosion
+   中文：腐蚀（金属与周围环境反应而损坏）
+   释义：The gradual destruction of a metal by reaction with its surroundings.
+   例句：Corrosion of iron is called rusting.
+
+460. rusting
+   中文：生锈（铁在氧气和水存在下被氧化）
+   释义：The corrosion of iron needing both oxygen and water.
+   例句：Rusting is faster in salty conditions.
+
+461. flaky rust
+   中文：片状铁锈（易剥落、使金属不断损坏的铁锈）
+   释义：Brittle, flaking iron oxide that exposes fresh metal.
+   例句：Flaky rust lets more oxygen reach the iron.
+
+462. hydrated iron(III) oxide
+   中文：水合氧化铁(III)（铁锈的主要成分）
+   释义：The orange compound, rust, formed when iron corrodes.
+   例句：Hydrated iron(III) oxide is the chemical name for rust.
+
+463. tarnish in air
+   中文：空气中失去光泽（金属表面与空气反应变暗）
+   释义：The dulling of a metal surface by reaction with the air.
+   例句：Sodium tarnishes in air within seconds.
+
+464. tarnishing
+   中文：失泽/变暗（金属表面形成氧化层而失去光泽）
+   释义：The loss of shine when a metal reacts with the air.
+   例句：Tarnishing of copper gives a green layer.
+
+465. protective layer
+   中文：保护层（阻止金属进一步腐蚀的覆盖膜）
+   释义：A coating that stops a metal reacting further.
+   例句：Aluminium forms a protective layer of oxide.
+
+466. oxide layer
+   中文：氧化层（金属表面形成的氧化物薄膜）
+   释义：A thin film of metal oxide on a metal surface.
+   例句：The oxide layer protects aluminium from rusting.
+
+467. aluminium oxide layer
+   中文：氧化铝层（铝表面致密的氧化铝保护膜）
+   释义：The thin, tough aluminium oxide coating on aluminium.
+   例句：The aluminium oxide layer stops the metal reacting with water.
+
+468. chromium oxide layer
+   中文：氧化铬层（铬表面的保护性氧化膜）
+   释义：The protective oxide film that makes chromium shiny and rust-free.
+   例句：A chromium oxide layer keeps the metal bright.
+
+469. painting
+   中文：涂漆（用油漆隔绝金属与空气和水）
+   释义：Coating metal with paint to exclude oxygen and water.
+   例句：Painting iron gates prevents rusting.
+
+470. greasing
+   中文：涂油（用油或油脂保护金属部件）
+   释义：Coating metal with oil or grease to stop corrosion.
+   例句：Greasing keeps moving parts of machinery from rusting.
+
+471. galvanising
+   中文：镀锌（给铁镀上锌以保护铁）
+   释义：Coating iron with zinc to protect it from rusting.
+   例句：Galvanising protects iron even if the zinc is scratched.
+
+472. sacrificial protection
+   中文：牺牲保护（用更活泼金属保护较不活泼金属）
+   释义：Using a more reactive metal to corrode instead of the protected metal.
+   例句：Sacrificial protection keeps ship hulls from rusting.
+
+473. coat object
+   中文：给物体镀层（在物体表面覆盖保护性金属）
+   释义：Covering an object with a protective metal layer.
+   例句：We can coat object with zinc to prevent corrosion.
+
+474. even coat
+   中文：均匀镀层（电镀时均匀覆盖的金属层）
+   释义：A uniform, complete metal coating on a surface.
+   例句：An even coat of chromium gives a shiny finish.
+
+475. store under oil
+   中文：油中保存（活泼金属存放在油下以隔绝空气和水）
+   释义：Keeping reactive metals in oil to exclude air and water.
+   例句：Lithium is stored under oil in the lab.
+
+476. cost of corrosion
+   中文：腐蚀成本（金属腐蚀带来的经济损失）
+   释义：The economic loss caused by metal corrosion.
+   例句：The cost of corrosion is billions each year.
+
+477. prevention pays
+   中文：预防划算（防腐蚀花费低于腐蚀造成的损失）
+   释义：It is cheaper to prevent corrosion than to repair the damage.
+   例句：Prevention pays when protecting steel structures.
+
+478. conserve ore
+   中文：节约矿石（回收金属以保护资源）
+   释义：Saving metal ores by recycling and reuse.
+   例句：Recycling conserves ore for future generations.
+
+479. recycle metals
+   中文：回收金属（重新利用废旧金属以节约能源和资源）
+   释义：Reprocessing scrap metal instead of extracting new metal.
+   例句：Recycling metals saves energy and reduces pollution.
+
+480. reuse
+   中文：再利用（不加工直接再次使用）
+   释义：Using an item again without processing it.
+   例句：We can reuse glass bottles rather than recycle them.
+
+481. reduce waste
+   中文：减少浪费（减少废物产生以保护环境）
+   释义：Producing less waste material.
+   例句：Using less packaging helps reduce waste.
+
+482. alloying
+   中文：合金化（把金属与其它元素混合制成合金）
+   释义：The process of mixing a metal with other elements to make an alloy.
+   例句：Alloying makes metals harder and more corrosion-resistant.
+
+483. bronze
+   中文：青铜（铜和锡的合金）
+   释义：An alloy of copper and tin.
+   例句：Bronze is used to make statues and medals.
+
+484. brass
+   中文：黄铜（铜和锌的合金）
+   释义：An alloy of copper and zinc.
+   例句：Brass is used for taps and musical instruments.
+
+485. steel
+   中文：钢（铁和碳的合金，硬而强韧）
+   释义：An alloy of iron with a small amount of carbon.
+   例句：Steel is much stronger than pure iron.
+
+486. stainless steel
+   中文：不锈钢（含铬和镍、不易生锈的钢）
+   释义：A corrosion-resistant steel alloy containing chromium.
+   例句：Stainless steel is used for cutlery and sinks.
+
+487. iron-carbon alloy
+   中文：铁碳合金（铁与碳形成的合金，如钢）
+   释义：An alloy made from iron and carbon.
+   例句：Cast iron is an iron-carbon alloy.
+
+488. aluminium alloy
+   中文：铝合金（铝与其它金属的合金，轻而强）
+   释义：An alloy of aluminium, light yet strong.
+   例句：Aluminium alloys are used in aircraft bodies.
+
+489. combined metal
+   中文：复合金属（两种或以上金属的混合）
+   释义：A metal made by combining two or more metals.
+   例句：A combined metal can have better properties than the pure metal.
+
+490. mixture of metals
+   中文：金属混合物（合金，即多种金属的混合物）
+   释义：A combination of metals, such as an alloy.
+   例句：A mixture of metals is often harder than the pure metal.
+
+491. air pollutant
+   中文：空气污染物（污染空气的有害物质）
+   释义：A harmful substance released into the air.
+   例句：Carbon monoxide is a dangerous air pollutant.
+
+492. air pollution
+   中文：空气污染（有害气体和颗粒物进入空气）
+   释义：The contamination of air by harmful gases or particles.
+   例句：Air pollution from traffic harms human health.
+
+493. greenhouse effect
+   中文：温室效应（大气中温室气体留住热量使地球变暖）
+   释义：The trapping of heat in the atmosphere by greenhouse gases.
+   例句：The greenhouse effect keeps the Earth warm enough for life.
+
+494. greenhouse gases
+   中文：温室气体（吸收热量导致温室效应的气体，如 CO₂、甲烷）
+   释义：Gases such as carbon dioxide that trap heat in the atmosphere.
+   例句：Burning fossil fuels increases greenhouse gases.
+
+495. global warming
+   中文：全球变暖（地球平均气温因温室效应上升）
+   释义：The rise in the Earth's average temperature from increased greenhouse gases.
+   例句：Global warming is causing sea levels to rise.
+
+496. climate change
+   中文：气候变化（全球变暖引起的长期天气变化）
+   释义：Long-term changes in weather patterns caused by global warming.
+   例句：Climate change may bring more extreme weather.
+
+497. carbon capture and storage
+   中文：碳捕集与封存（捕捉二氧化碳并储存在地下）
+   释义：Collecting carbon dioxide and storing it to stop it entering the air.
+   例句：Carbon capture and storage reduces emissions from power plants.
+
+498. nitrogen oxides
+   中文：氮氧化物（燃料高温燃烧生成的污染物，致酸雨）
+   释义：Pollutant gases formed when fuels burn at high temperatures.
+   例句：Nitrogen oxides cause acid rain and photochemical smog.
+
+499. sulfur dioxide
+   中文：二氧化硫（含硫燃料燃烧产生的污染物，致酸雨）
+   释义：A pollutant gas from burning sulfur-containing fuels.
+   例句：Sulfur dioxide dissolves in rain to form acid rain.
+
+500. carbon monoxide
+   中文：一氧化碳（不完全燃烧产生的有毒气体）
+   释义：A poisonous gas produced by incomplete combustion.
+   例句：Carbon monoxide is colourless, odourless and very toxic.
+
+501. particulate matter
+   中文：颗粒物（空气中的细小固体颗粒，污染健康）
+   释义：Tiny solid particles in the air that can harm breathing.
+   例句：Particulate matter from diesel engines pollutes cities.
+
+502. photochemical smog
+   中文：光化学烟雾（氮氧化物和烃在阳光作用下形成的烟雾）
+   释义：A hazy pollution formed when nitrogen oxides react in sunlight.
+   例句：Photochemical smog irritates eyes and lungs.
+
+503. catalytic converter
+   中文：催化转化器（把汽车尾气有害气体转化为无害气体）
+   释义：A device that turns harmful exhaust gases into less harmful ones.
+   例句：A catalytic converter removes carbon monoxide from car exhaust.
+
+504. ozone
+   中文：臭氧（高空中保护地球的 O₃；低空时是污染物）
+   释义：A form of oxygen that shields the Earth from ultraviolet light.
+   例句：The ozone layer blocks harmful radiation.
+
+505. ozone layer
+   中文：臭氧层（高层大气中含臭氧、阻挡紫外线的区域）
+   释义：The layer of ozone in the upper atmosphere.
+   例句：The ozone layer protects us from ultraviolet radiation.
+
+506. ozone depletion
+   中文：臭氧层损耗（臭氧层变薄，部分因 CFC 引起）
+   释义：The thinning of the ozone layer, partly caused by CFCs.
+   例句：Ozone depletion allows more ultraviolet light through.
+
+507. fertiliser
+   中文：化肥（为植物提供氮、磷、钾的化合物）
+   释义：A substance added to soil to supply plants with nutrients.
+   例句：Fertiliser increases crop yields.
+
+508. artificial fertiliser
+   中文：人工化肥（工业制造、含氮磷钾的肥料）
+   释义：A man-made fertiliser providing plant nutrients.
+   例句：Artificial fertilisers can wash into rivers and pollute them.
+
+509. water treatment
+   中文：水处理（净化饮用水的一系列步骤）
+   释义：The process of purifying water for drinking.
+   例句：Water treatment removes bacteria and solid particles.
+
+510. sewage treatment
+   中文：污水处理（净化废水以免污染环境）
+   释义：Cleaning waste water before it is released into rivers.
+   例句：Sewage treatment prevents disease and pollution.
+
+511. sedimentation
+   中文：沉降（让水中固体颗粒沉到水底）
+   释义：Letting solid particles settle to the bottom of water.
+   例句：Sedimentation removes large particles from water.
+
+512. chlorination
+   中文：加氯消毒（用氯杀死水中的细菌）
+   释义：Adding chlorine to water to kill bacteria.
+   例句：Chlorination makes drinking water safe.
+
+513. biological treatment
+   中文：生物处理（用微生物分解污水中的有机物）
+   释义：Using microorganisms to break down waste in sewage.
+   例句：Biological treatment cleans sewage before it enters rivers.
+
+514. deionised water
+   中文：去离子水（去除离子的纯净水）
+   释义：Water from which dissolved ions have been removed.
+   例句：Deionised water is used in laboratories.
+
+515. water pollution
+   中文：水污染（有害物质进入水体）
+   释义：The contamination of water by harmful substances.
+   例句：Fertilisers leaking into rivers cause water pollution.
+
+516. soil pollution
+   中文：土壤污染（有害化学物污染土壤）
+   释义：The contamination of soil by harmful chemicals.
+   例句：Heavy metals from industry cause soil pollution.
+
+517. deforestation
+   中文：砍伐森林（减少树木会加重全球变暖）
+   释义：The cutting down of forests, which raises carbon dioxide levels.
+   例句：Deforestation reduces the removal of carbon dioxide from the air.
+
+518. sustainable development
+   中文：可持续发展（满足现在需求而不损害未来）
+   释义：Meeting present needs without harming future generations.
+   例句：Sustainable development balances growth with protecting the environment.
+
+519. biodegradable
+   中文：可生物降解的（能被微生物分解的）
+   释义：Able to be broken down by microorganisms.
+   例句：Paper is biodegradable, but most plastics are not.
+
+520. waste management
+   中文：废物管理（处理垃圾以减少污染）
+   释义：The collection and safe disposal of waste.
+   例句：Good waste management reduces pollution and disease.
+
+521. reduce, reuse, recycle
+   中文：减量、再用、回收（环保的废物处理原则）
+   释义：The three R's of cutting waste and saving resources.
+   例句：We can reduce, reuse, recycle to protect the environment.
+
+522. recycling
+   中文：回收利用（把废旧材料加工再利用）
+   释义：Processing used materials into new products.
+   例句：Recycling aluminium saves 95% of the energy.
+
+523. biofuel
+   中文：生物燃料（来自生物质的可再生燃料）
+   释义：A renewable fuel made from plant or animal material.
+   例句：Ethanol is a biofuel made by fermentation.
+
+524. biomass
+   中文：生物质（植物等可再生有机材料）
+   释义：Organic material from plants, used as a fuel.
+   例句：Biomass can be burned or fermented for energy.
+
+525. renewable fuel
+   中文：可再生燃料（能被持续补充的燃料）
+   释义：A fuel that can be replaced as fast as it is used.
+   例句：Bioethanol is a renewable fuel.
+
+526. lead compounds
+   中文：铅化合物（来自含铅汽油的污染物）
+   释义：Toxic lead compounds once released from petrol.
+   例句：Lead compounds from exhaust fumes harm the brain.
+
+527. environmental impact
+   中文：环境影响（人类活动对环境造成的影响）
+   释义：The effect of an activity on the environment.
+   例句：We must consider the environmental impact of burning fuels.
+
+528. pollution
+   中文：污染（有害物质进入环境）
+   释义：The release of harmful substances into the environment.
+   例句：Pollution damages air, water and soil.
+
+529. sustainability
+   中文：可持续性（长期维持而不耗尽资源）
+   释义：Using resources so they last for future generations.
+   例句：Sustainability means not using up the Earth's resources.
+
+530. crop yield
+   中文：作物产量（化肥提高的单位面积收成）
+   释义：The amount of crop grown, increased by using fertilisers.
+   例句：Fertilisers raise crop yield but can pollute rivers.
+
+531. flame test
+   中文：焰色反应（加热金属盐观察特征火焰颜色）
+   释义：A test using a flame colour to identify a metal ion.
+   例句：A lilac flame in the flame test shows potassium.
+
+532. test for hydrogen
+   中文：氢气检验（点燃有爆鸣声）
+   释义：A test in which hydrogen gives a squeaky pop with a lighted splint.
+   例句：The test for hydrogen uses a burning splint.
+
+533. test for oxygen
+   中文：氧气检验（使余烬木条复燃）
+   释义：A test in which oxygen relights a glowing splint.
+   例句：The test for oxygen relights a glowing splint.
+
+534. test for carbon dioxide
+   中文：二氧化碳检验（使石灰水变浑浊）
+   释义：A test in which carbon dioxide turns limewater milky.
+   例句：The test for carbon dioxide bubbles the gas into limewater.
+
+535. test for ammonia
+   中文：氨气检验（湿润红色石蕊试纸变蓝）
+   释义：A test in which ammonia turns damp red litmus blue.
+   例句：The test for ammonia uses damp red litmus paper.
+
+536. test for water
+   中文：水检验（无水硫酸铜变蓝或氯化钴纸变粉红）
+   释义：A test in which water turns anhydrous copper(II) sulfate blue.
+   例句：The test for water uses cobalt chloride paper.
+
+537. test for cations
+   中文：阳离子检验（用 NaOH 沉淀等鉴定阳离子）
+   释义：A series of tests that identify positive ions.
+   例句：The test for cations uses sodium hydroxide solution.
+
+538. test for anions
+   中文：阴离子检验（用沉淀或气体检验鉴定负离子）
+   释义：A series of tests that identify negative ions.
+   例句：The test for anions checks for chloride, sulfate and carbonate.
+
+539. ion test
+   中文：离子检验（鉴定溶液中特定离子的方法）
+   释义：A chemical test that identifies a particular ion.
+   例句：An ion test tells you which metal is present.
+
+540. limewater
+   中文：石灰水（检验二氧化碳的氢氧化钙溶液）
+   释义：A solution of calcium hydroxide used to test for carbon dioxide.
+   例句：Limewater turns milky with carbon dioxide.
+
+541. limewater turns milky
+   中文：石灰水变浑浊（二氧化碳使石灰水生成碳酸钙）
+   释义：Limewater becoming cloudy as carbon dioxide forms calcium carbonate.
+   例句：Limewater turns milky when carbon dioxide is bubbled through.
+
+542. damp red litmus
+   中文：湿润红色石蕊试纸（检验氨气）
+   释义：Red litmus paper that turns blue in the presence of ammonia.
+   例句：Damp red litmus is held over the test tube for ammonia.
+
+543. ammonium test
+   中文：铵盐检验（加碱加热放出氨气）
+   释义：A test that adds alkali and heat to release ammonia gas from an ammonium salt.
+   例句：The ammonium test gives a gas that turns red litmus blue.
+
+544. carbonate test
+   中文：碳酸盐检验（加酸放出使石灰水变浑的气体）
+   释义：A test where acid releases a gas that turns limewater milky.
+   例句：The carbonate test uses dilute acid and limewater.
+
+545. sulfate test
+   中文：硫酸盐检验（加氯化钡生成白色沉淀）
+   释义：A test where barium chloride gives a white precipitate with sulfate ions.
+   例句：The sulfate test produces insoluble barium sulfate.
+
+546. chloride test
+   中文：氯化物检验（加硝酸银生成白色沉淀）
+   释义：A test where silver nitrate gives a white precipitate with chloride ions.
+   例句：The chloride test gives a white precipitate in nitric acid.
+
+547. nitrate test
+   中文：硝酸盐检验（加铝粉和碱加热放出氨气）
+   释义：A test that warms the nitrate with aluminium and alkali to release ammonia.
+   例句：The nitrate test gives off ammonia gas.
+
+548. halide test
+   中文：卤化物检验（用硝酸银区分氯、溴、碘离子）
+   释义：A test using silver nitrate to identify chloride, bromide or iodide.
+   例句：The halide test gives white, cream or yellow precipitates.
+
+549. sodium hydroxide test
+   中文：氢氧化钠检验法（加 NaOH 观察沉淀颜色鉴定金属离子）
+   释义：A test that uses sodium hydroxide precipitates to identify metal ions.
+   例句：The sodium hydroxide test gives a blue precipitate with copper.
+
+550. silver nitrate test
+   中文：硝酸银检验（检验卤离子的沉淀试验）
+   释义：A test that uses silver nitrate to detect halide ions.
+   例句：The silver nitrate test gives a white precipitate for chloride.
+
+551. barium chloride test
+   中文：氯化钡检验（检验硫酸根离子的沉淀试验）
+   释义：A test that uses barium chloride to detect sulfate ions.
+   例句：The barium chloride test forms a white precipitate with sulfate.
+
+552. cobalt chloride paper
+   中文：氯化钴试纸（检验水，遇水由蓝变粉红）
+   释义：Paper that turns from blue to pink in the presence of water.
+   例句：Cobalt chloride paper goes pink when water is present.
+
+553. anhydrous copper(II) sulfate
+   中文：无水硫酸铜（白色，遇水变蓝，用于检验水）
+   释义：White copper(II) sulfate that turns blue on contact with water.
+   例句：Anhydrous copper(II) sulfate is used to test for water.
+
+554. anhydrous calcium chloride
+   中文：无水氯化钙（常用干燥剂）
+   释义：Calcium chloride with no water, used to dry gases.
+   例句：Anhydrous calcium chloride absorbs water vapour.
+
+555. NaOH precipitate
+   中文：NaOH 沉淀（用氢氧化钠生成沉淀鉴定阳离子）
+   释义：A precipitate formed by adding sodium hydroxide to identify a cation.
+   例句：The NaOH precipitate dissolves in excess for aluminium ions.
+
+556. coloured ion
+   中文：有色离子（呈现特征颜色的离子，常见于过渡金属）
+   释义：An ion with a characteristic colour, often of a transition metal.
+   例句：Copper forms a blue coloured ion in solution.
+
+557. metal ion colour
+   中文：金属离子颜色（用于初步鉴定金属离子的颜色特征）
+   释义：The characteristic colour of a metal ion in solution.
+   例句：Metal ion colour helps identify unknown salts.
+
+558. identification scheme
+   中文：鉴定方案（按流程检验离子或气体的步骤）
+   释义：A planned set of tests used to identify a substance.
+   例句：The identification scheme guides you step by step.
+
+559. systematic test
+   中文：系统检验（按顺序进行的整套测试）
+   释义：A logical series of tests carried out in order.
+   例句：A systematic test identifies both cation and anion.
+
+560. chromatography
+   中文：层析/色谱法（利用不同移动速度分离混合物）
+   释义：A method of separating and identifying substances in a mixture.
+   例句：Chromatography separates the dyes in ink.
+
+561. paper chromatography
+   中文：纸层析（在滤纸上分离可溶物质的色谱法）
+   释义：Chromatography carried out on a sheet of filter paper.
+   例句：Paper chromatography separates food colourings.
+
+562. thin-layer chromatography
+   中文：薄层色谱（在薄板上进行的高效色谱法）
+   释义：Chromatography using a thin layer of adsorbent on a plate.
+   例句：Thin-layer chromatography gives faster separations.
+
+563. Rf value
+   中文：比移值（斑点移动距离与溶剂前沿距离之比）
+   释义：The ratio of the distance moved by a spot to the distance moved by the solvent.
+   例句：Each substance has its own Rf value in a solvent.
+
+564. mobile phase
+   中文：流动相（色谱中携带物质移动的液体或气体）
+   释义：The solvent that carries substances through chromatography.
+   例句：The mobile phase moves up the paper in chromatography.
+
+565. stationary phase
+   中文：固定相（色谱中固定不动的吸附材料）
+   释义：The fixed material, such as paper, through which substances separate.
+   例句：Dyes stick to the stationary phase differently.
+
+566. solvent front
+   中文：溶剂前沿（色谱中溶剂上升到达的最远位置）
+   释义：The furthest point reached by the solvent on the paper.
+   例句：Mark the solvent front before it dries.
+
+567. solubility rules
+   中文：溶解性规则（判断盐类是否溶于水的规律）
+   释义：Guidelines that predict whether a salt is soluble in water.
+   例句：Solubility rules show that all nitrates are soluble.
+
+568. predict precipitate
+   中文：预测沉淀（用溶解性规则判断是否生成沉淀）
+   释义：Using solubility rules to decide if a precipitate forms.
+   例句：Predict precipitate formation before mixing the solutions.
+
+569. salt solution pH
+   中文：盐溶液 pH（盐类溶液可呈酸性、碱性或中性）
+   释义：The acidity or alkalinity of a solution of a salt.
+   例句：Ammonium salts give a salt solution pH below 7.
+
+570. composition of air
+   中文：空气组成（约 78% 氮、21% 氧和少量其它气体）
+   释义：The make-up of air: about 78% nitrogen and 21% oxygen.
+   例句：The composition of air includes a small amount of argon.
+
+571. pop sound
+   中文：爆鸣声（点燃氢气时的响声）
+   释义：The squeaky sound made when hydrogen is ignited.
+   例句：A lighted splint makes a pop sound in hydrogen.
+
+572. relights glowing splint
+   中文：使余烬复燃（氧气的检验现象）
+   释义：A glowing splint bursts into flame in oxygen.
+   例句：Oxygen relights a glowing splint.
+
+573. milky
+   中文：乳白色的（石灰水遇二氧化碳变浑浊的颜色）
+   释义：Cloudy and white, as limewater becomes with carbon dioxide.
+   例句：The solution goes milky when carbon dioxide passes through.
+
+574. hard water
+   中文：硬水（含较多钙、镁离子，不易起泡）
+   释义：Water containing dissolved calcium or magnesium ions.
+   例句：Hard water wastes soap and forms scale in kettles.
+
+575. soft water
+   中文：软水（几乎不含钙、镁离子的水）
+   释义：Water containing very few dissolved calcium or magnesium ions.
+   例句：Soft water lathers easily with soap.
+
+576. temporary hard water
+   中文：暂时硬水（煮沸可除去的硬度，含碳酸氢盐）
+   释义：Hardness that is removed by boiling, caused by hydrogencarbonates.
+   例句：Boiling removes the hardness of temporary hard water.
+
+577. permanent hard water
+   中文：永久硬水（煮沸不能除去的硬度，含硫酸盐）
+   释义：Hardness not removed by boiling, caused by sulfates.
+   例句：Permanent hard water is softened by washing soda.
+
+578. soap scum
+   中文：肥皂浮渣（肥皂与硬水反应生成的不溶物）
+   释义：An insoluble grey solid formed when soap meets hard water.
+   例句：Soap scum leaves a ring around the bath.
+
+579. pure substance
+   中文：纯净物（只含一种元素或化合物的物质）
+   释义：A substance containing only one element or compound.
+   例句：A pure substance has a sharp melting point.
+
+580. purification
+   中文：提纯（除去杂质获得纯净物质）
+   释义：Removing impurities from a substance.
+   例句：Purification of salt involves recrystallisation.
+
+581. purify solid
+   中文：纯化固体（通过溶解和结晶提纯固体）
+   释义：Making a solid pure by dissolving and recrystallising it.
+   例句：Recrystallisation is used to purify solid samples.
+
+582. drying agent
+   中文：干燥剂（吸收水分以干燥气体或液体）
+   释义：A substance that absorbs water to dry gases or liquids.
+   例句：Concentrated sulfuric acid is a drying agent.
+
+583. indicator colour change
+   中文：指示剂变色（指示剂随 pH 变化的颜色变化）
+   释义：The change in colour of an indicator with pH.
+   例句：The indicator colour change marks the end point.
+
+584. colour change
+   中文：颜色变化（反应发生的常见观察现象）
+   释义：A change in colour used to detect a reaction.
+   例句：A colour change shows that a reaction has occurred.
+
+585. crystal
+   中文：晶体（有规则几何形状的固体）
+   释义：A solid with a regular, repeating arrangement of particles.
+   例句：Salt crystals form as the water evaporates.
+
+586. crystals
+   中文：晶体（结晶形成的规则形状固体）
+   释义：Solid particles with regular shapes formed by crystallisation.
+   例句：Blue crystals of copper sulfate form on cooling.
+
+587. iodine
+   中文：碘（第 7 族元素，受热升华成紫色气体）
+   释义：A halogen element that sublimes to a purple vapour.
+   例句：Iodine is used to test for starch.
+
+588. impurity
+   中文：杂质（物质中不需要的少量其它物质）
+   释义：An unwanted substance present in a material.
+   例句：Impurities lower the melting point of a solid.
+
+589. insoluble solid
+   中文：不溶性固体（不能溶于水的固体）
+   释义：A solid that does not dissolve in a liquid.
+   例句：The insoluble solid is removed by filtration.
+
+590. excess solid
+   中文：过量固体（反应中加多、确保酸用完的固体）
+   释义：Solid added in excess to make sure all the acid reacts.
+   例句：Add excess solid carbonate to the acid.
+
+591. filter paper
+   中文：滤纸（过滤时截留不溶性固体的多孔纸）
+   释义：Porous paper used in filtration to trap insoluble solids.
+   例句：Fold the filter paper into a cone.
+
+592. filter
+   中文：过滤（使液体通过滤纸以分离固体）
+   释义：To separate a solid from a liquid using filter paper.
+   例句：Filter the mixture to collect the crystals.
+
+593. filter off
+   中文：滤出（用过滤方法分离出固体）
+   释义：To remove a solid by filtering a mixture.
+   例句：Filter off the precipitate and wash it.
+
+594. wash precipitate
+   中文：洗涤沉淀（用水冲洗沉淀以除去可溶杂质）
+   释义：Rinsing a precipitate with water to remove soluble impurities.
+   例句：Wash the precipitate and then dry it.
+
+595. mix two solutions
+   中文：混合两种溶液（常为制取不溶盐或观察反应）
+   释义：Combining two solutions to make a reaction.
+   例句：Mix two solutions to form an insoluble salt.
+
+596. separating funnel
+   中文：分液漏斗（分离不相溶液体的器具）
+   释义：A funnel used to separate two immiscible liquids.
+   例句：Use a separating funnel to separate oil from water.
+
+597. simple distillation
+   中文：简单蒸馏（分离沸点差异大的液体与固体）
+   释义：Boiling a liquid and condensing it to separate it from dissolved solids.
+   例句：Simple distillation produces pure water from sea water.
+
+598. distillation
+   中文：蒸馏（加热蒸发再冷凝提纯液体）
+   释义：Evaporating a liquid then condensing it to purify it.
+   例句：Distillation separates a solvent from a solution.
+
+599. downward delivery
+   中文：向下排空气法（收集比空气重的气体）
+   释义：Collecting a gas that is denser than air in an upright tube.
+   例句：Carbon dioxide is collected by downward delivery.
+
+600. gas syringe
+   中文：气体注射器（测量气体体积的器具）
+   释义：A syringe used to measure the volume of a gas.
+   例句：A gas syringe measures the gas produced each minute.
+
+601. evaporating basin
+   中文：蒸发皿（加热蒸发溶液的浅容器）
+   释义：A shallow dish used for evaporating solutions.
+   例句：Heat the solution in an evaporating basin.
+
+602. crucible
+   中文：坩埚（高温加热固体样品的容器）
+   释义：A heat-proof pot used for heating solids strongly.
+   例句：Heat the carbonate in a crucible.
+
+603. test tube
+   中文：试管（少量试剂的玻璃管）
+   释义：A small glass tube for holding or heating small amounts.
+   例句：Put a little solution in a test tube.
+
+604. boiling tube
+   中文：沸管（较粗、可安全加热液体的试管）
+   释义：A large test tube used for heating liquids.
+   例句：Heat the water in a boiling tube.
+
+605. electronic balance
+   中文：电子天平（精确测量质量的仪器）
+   释义：A digital device used to measure mass accurately.
+   例句：Measure the powder on an electronic balance.
+
+606. tripod
+   中文：三脚架（支撑加热用容器的支架）
+   释义：A three-legged stand that supports apparatus over a flame.
+   例句：Place the beaker on a tripod.
+
+607. gauze
+   中文：石棉网（放在三脚架上均匀散热的网）
+   释义：A wire mesh that spreads heat evenly under a container.
+   例句：Put a gauze on top of the tripod.
+
+608. Bunsen burner
+   中文：本生灯（实验室常用的煤气加热灯）
+   释义：A laboratory burner that burns gas with a controlled flame.
+   例句：Heat the tube using a Bunsen burner.
+
+609. spatula
+   中文：药匙（取少量固体的器具）
+   释义：A small flat tool for transferring small amounts of solid.
+   例句：Use a spatula to add a small amount of powder.
+
+610. stirring rod
+   中文：玻璃棒（搅拌液体用的细玻璃棒）
+   释义：A thin glass rod used for stirring solutions.
+   例句：Stir the mixture with a stirring rod.
+
+611. clamp stand
+   中文：铁架台（固定实验仪器的支架）
+   释义：A stand with clamps used to hold apparatus.
+   例句：Clamp the burette to a clamp stand.
+
+612. thermometer
+   中文：温度计（测量温度的仪器）
+   释义：An instrument used to measure temperature.
+   例句：Read the thermometer during the experiment.
+
+613. accurate
+   中文：准确的（测量结果接近真实值）
+   释义：Close to the true or correct value.
+   例句：An accurate measurement gives the true answer.
+
+614. exact
+   中文：精确的（不多不少、准确的）
+   释义：Exactly correct, with no error.
+   例句：The pipette measures an exact volume of liquid.
+
+615. practical
+   中文：实验操作的/实用的（涉及动手实验的）
+   释义：Relating to doing experiments in the laboratory.
+   例句：The practical involves collecting a gas.
+
+616. experiment
+   中文：实验（测试假设的可控操作）
+   释义：A controlled procedure carried out to test an idea.
+   例句：Repeat the experiment to check the results.
+
+617. variable
+   中文：变量（实验中可以改变的因素）
+   释义：A factor that can change in an experiment.
+   例句：Change one variable at a time in a fair test.
+
+618. control variable
+   中文：控制变量（实验中保持不变的量）
+   释义：A factor kept the same so it does not affect the results.
+   例句：Temperature is a control variable in this experiment.
+
+619. fair test
+   中文：公平实验（只改变一个变量、其余相同的实验）
+   释义：An experiment in which only one variable is changed.
+   例句：A fair test gives reliable comparisons.
+
+620. repeat readings
+   中文：重复读数（多次测量以提高可靠性）
+   释义：Taking measurements more than once to improve reliability.
+   例句：Repeat readings help reduce experimental error.
+
+621. mean
+   中文：平均值（多次读数的平均数）
+   释义：The average value of a set of readings.
+   例句：Calculate the mean of the three results.
+
+622. anomalous result
+   中文：异常结果（明显偏离其它数据的结果）
+   释义：A reading that does not fit the pattern of the others.
+   例句：Ignore the anomalous result when finding the mean.
+
+623. precision
+   中文：精密度（测量结果彼此接近的程度）
+   释义：How close repeated measurements are to each other.
+   例句：The balance gives high precision readings.
+
+624. reliable
+   中文：可靠的（结果一致、可信的）
+   释义：Consistent and dependable when repeated.
+   例句：Repeating the experiment makes the results reliable.
+
+625. valid
+   中文：有效的（结论有证据支持的）
+   释义：Supported by the evidence collected.
+   例句：A valid conclusion matches the data.
+
+626. observation
+   中文：观察（实验中看到的现象）
+   释义：Something noticed using the senses during an experiment.
+   例句：Record every observation in a table.
+
+627. conclusion
+   中文：结论（根据结果得出的判断）
+   释义：A judgement made from the results of an experiment.
+   例句：The conclusion explains what the data show.
+
+628. evaluate
+   中文：评价（判断方法的优缺点）
+   释义：To judge the strengths and weaknesses of a method.
+   例句：Evaluate the method and suggest improvements.
+
+629. hazard
+   中文：危害（物质潜在的危险）
+   释义：A potential danger posed by a substance.
+   例句：Concentrated acid is a hazard to skin.
+
+630. risk
+   中文：风险（危害发生的可能性及后果）
+   释义：The likelihood that a hazard causes harm.
+   例句：Wearing goggles reduces the risk of eye injury.
+
+631. safety goggles
+   中文：护目镜（保护眼睛的防护用品）
+   释义：Protective glasses worn to shield the eyes.
+   例句：Wear safety goggles when heating chemicals.
+
+632. fume cupboard
+   中文：通风橱（排出有害气体的通风柜）
+   释义：A ventilated cabinet that removes harmful fumes.
+   例句：Do the chlorine reaction in a fume cupboard.
+
+633. laboratory
+   中文：实验室（进行化学实验的房间）
+   释义：A room where scientific experiments are carried out.
+   例句：Follow the safety rules in the laboratory.
+
+634. method
+   中文：实验方法（操作步骤）
+   释义：The set of steps used to carry out an experiment.
+   例句：Write the method clearly before starting.
+
+635. apparatus
+   中文：仪器设备（实验所需器具的统称）
+   释义：The equipment used to carry out an experiment.
+   例句：List the apparatus needed for the experiment.
+
+636. chemical property
+   中文：化学性质（物质发生化学变化时表现的性质）
+   释义：A property shown when a substance undergoes a chemical change.
+   例句：Reactivity is a chemical property of a metal.
+
+637. physical property
+   中文：物理性质（不涉及化学变化的性质，如颜色、沸点）
+   释义：A property such as colour or boiling point that needs no chemical change.
+   例句：Melting point is a physical property.
+
+638. chemical change
+   中文：化学变化（生成新物质的反应）
+   释义：A change in which new substances are formed.
+   例句：Rusting is a chemical change.
+
+639. physical change
+   中文：物理变化（不生成新物质的变化）
+   释义：A change that does not form new substances.
+   例句：Melting ice is a physical change.
+
+640. physical method
+   中文：物理方法（不改变物质组成的分离方法）
+   释义：A separation method that does not change the substances.
+   例句：Filtration is a physical method of separation.
+
+641. one type of atom
+   中文：单一原子（元素中只含一种原子）
+   释义：Containing only atoms of one kind.
+   例句：An element contains one type of atom only.
+
+642. chemically joined
+   中文：化学结合的（原子以化学键结合）
+   释义：Held together by chemical bonds.
+   例句：In a compound the elements are chemically joined.
+
+643. not chemically joined
+   中文：未化学结合的（只混合，无化学键）
+   释义：Mixed together without forming chemical bonds.
+   例句：In a mixture the substances are not chemically joined.
+
+644. fixed composition
+   中文：固定组成（化合物的组成恒定不变）
+   释义：Having a constant ratio of elements.
+   例句：A compound has a fixed composition.
+
+645. fixed ratio
+   中文：固定比例（化合物中各元素原子数之比恒定）
+   释义：A constant ratio of elements in a compound.
+   例句：Water always combines hydrogen and oxygen in a fixed ratio.
+
+646. compound vs mixture
+   中文：化合物与混合物（对比两者组成和性质）
+   释义：A comparison of a compound's fixed composition with a mixture's variable one.
+   例句：Compound vs mixture is a key distinction in chemistry.
+
+647. element identification
+   中文：元素鉴定（通过性质确定元素）
+   释义：Using tests or properties to identify an element.
+   例句：Element identification uses the periodic table position.
+
+648. confirm formula
+   中文：确定化学式（通过实验数据验证化学式）
+   释义：Checking that a calculated formula matches the data.
+   例句：Confirm formula by comparing masses.
+
+649. brackets in formula
+   中文：化学式中的括号（表示原子团）
+   释义：Brackets in a formula that group a polyatomic ion.
+   例句：Brackets in formula show a group repeated, as in Ca(OH)₂.
+
+650. formula from ions
+   中文：由离子写式（根据离子电荷写出化学式）
+   释义：Writing a formula using the charges of the ions.
+   例句：The formula from ions uses the criss-cross rule.
+
+651. criss-cross
+   中文：交叉法（由离子电荷写出化学式的方法）
+   释义：A rule for writing formulae by swapping ion charges.
+   例句：Use criss-cross to write magnesium oxide.
+
+652. charge balance
+   中文：电荷平衡（化合物中正负电荷总数相等）
+   释义：The total positive charge equalling the total negative charge.
+   例句：Charge balance makes a compound neutral.
+
+653. cancel electrons
+   中文：抵消电子（合并半反应时消去电子）
+   释义：Removing equal electrons when combining half-equations.
+   例句：Cancel electrons that appear on both sides.
+
+654. combine half-equations
+   中文：合并半反应（把氧化和还原两个半反应相加）
+   释义：Adding oxidation and reduction half-equations together.
+   例句：Combine half-equations to give the overall redox equation.
+
+655. multiply through
+   中文：整体乘以（为配平而乘系数）
+   释义：Scaling all terms by the same number to balance.
+   例句：Multiply through by two to balance the electrons.
+
+656. divide by smallest
+   中文：除以最小数（把比化成最简整数比）
+   释义：Dividing all values by the smallest to simplify a ratio.
+   例句：Divide by smallest to find the empirical formula.
+
+657. n integer check
+   中文：整数 n 检验（确认倍数 n 为整数）
+   释义：Checking that the multiplier n is a whole number.
+   例句：An n integer check confirms the molecular formula.
+
+658. same formula
+   中文：相同化学式（同分异构体具有相同分子式）
+   释义：Isomers share the same molecular formula.
+   例句：Isomers have the same formula but different structures.
+
+659. same proton
+   中文：相同质子数（同位素具有相同质子数）
+   释义：Isotopes have the same number of protons.
+   例句：Isotopes share the same proton number.
+
+660. different neutron
+   中文：不同中子数（同位素的中子数不同）
+   释义：Isotopes have different numbers of neutrons.
+   例句：Carbon-12 and carbon-14 have different neutron counts.
+
+661. equal protons electrons
+   中文：质子数等于电子数（中性原子）
+   释义：An atom has as many electrons as protons.
+   例句：Equal protons electrons make the atom neutral.
+
+662. atom count
+   中文：原子数目（化学式中原子的总数）
+   释义：The number of atoms shown in a formula.
+   例句：Count the atom count on each side of the equation.
+
+663. atomic identity
+   中文：原子身份（由质子数决定的元素种类）
+   释义：Which element an atom is, decided by its proton number.
+   例句：Atomic identity is fixed by the number of protons.
+
+664. arrangement
+   中文：排列方式（粒子或原子的空间排布）
+   释义：The way particles or atoms are organised.
+   例句：The arrangement of atoms differs in each structure.
+
+665. acidity
+   中文：酸性（溶液酸性的强弱）
+   释义：How acidic a solution is, shown by its pH.
+   例句：Acidity increases as pH falls below 7.
+
+666. alkalinity
+   中文：碱性（溶液碱性的强弱）
+   释义：How alkaline a solution is, shown by its pH.
+   例句：Alkalinity increases as pH rises above 7.
+
+667. hydrogen ion
+   中文：氢离子（H⁺，酸的性质所在）
+   释义：The H⁺ ion produced by acids in water.
+   例句：Hydrogen ions make a solution acidic.
+
+668. hydroxide ion
+   中文：氢氧根离子（OH⁻，碱的性质所在）
+   释义：The OH⁻ ion produced by alkalis in water.
+   例句：Hydroxide ions make a solution alkaline.
+
+669. density
+   中文：密度（单位体积的质量）
+   释义：Mass per unit volume of a substance.
+   例句：Oil floats on water because it has lower density.
+
+670. orientation
+   中文：取向/方向（碰撞时粒子相对方向）
+   释义：The direction in which particles approach each other.
+   例句：Wrong orientation means a collision fails.
+
+671. contact time
+   中文：接触时间（反应物互相接触的时间）
+   释义：How long reactants stay in contact.
+   例句：A longer contact time can increase the yield.
+
+672. quicklime
+   中文：生石灰（氧化钙，由碳酸钙热分解制得）
+   释义：Calcium oxide, made by heating limestone.
+   例句：Quicklime reacts with water to form slaked lime.
+
+673. slaked lime
+   中文：熟石灰/消石灰（氢氧化钙，由生石灰加水制得）
+   释义：Calcium hydroxide, formed when quicklime reacts with water.
+   例句：Slaked lime is used to reduce soil acidity.
+
+674. solubility trend
+   中文：溶解性规律（溶解度随条件变化的趋势）
+   释义：The pattern of how solubility changes with temperature or gas.
+   例句：The solubility trend shows most solids dissolve more when hot.
+
+675. lattice
+   中文：晶格（粒子规则重复排列的结构）
+   释义：A regular, repeating arrangement of particles in a solid.
+   例句：Ions in a salt are arranged in a lattice.
+
+676. crystal lattice
+   中文：晶体晶格（晶体中粒子有规律的排列）
+   释义：The regular three-dimensional structure of a crystal.
+   例句：A crystal lattice holds ions in fixed positions.
+
+677. dissociation
+   中文：离解（离子化合物在水中分离成离子）
+   释义：The splitting of an ionic compound into its ions in water.
+   例句：Dissociation of sodium chloride gives Na⁺ and Cl⁻.
+
+678. ionise
+   中文：电离（原子或分子形成离子）
+   释义：To form ions from atoms or molecules.
+   例句：Acids ionise in water to release hydrogen ions.
+
+679. ionisation
+   中文：电离（形成离子的过程）
+   释义：The process of forming ions.
+   例句：Ionisation of a strong acid is complete in water.
+
+680. ionic dot-and-cross
+   中文：离子点叉图（用点和叉表示离子得失电子）
+   释义：A diagram showing electron transfer between ions.
+   例句：Draw an ionic dot-and-cross diagram for NaCl.
+
+681. oxidation half
+   中文：氧化半反应（只写失电子的那一半）
+   释义：The half-equation showing loss of electrons.
+   例句：The oxidation half shows a metal losing electrons.
+
+682. reduction half
+   中文：还原半反应（只写得电子的那一半）
+   释义：The half-equation showing gain of electrons.
+   例句：The reduction half shows an ion gaining electrons.
+
+683. O₂ at anode
+   中文：阳极产生氧气（水溶液中阳极常放出氧气）
+   释义：Oxygen gas given off at the anode in electrolysis.
+   例句：O₂ at anode forms when hydroxide ions are discharged.
+
+684. H₂ at cathode
+   中文：阴极产生氢气（水溶液中阴极常放出氢气）
+   释义：Hydrogen gas given off at the cathode in electrolysis.
+   例句：H₂ at cathode forms when hydrogen ions are discharged.
+
+685. H⁺ discharge
+   中文：氢离子放电（H⁺ 在阴极得电子成氢气）
+   释义：Hydrogen ions gaining electrons at the cathode to form hydrogen.
+   例句：H⁺ discharge produces hydrogen gas.
+
+686. OH⁻ discharge
+   中文：氢氧根放电（OH⁻ 在阳极失电子生成水和氧气）
+   释义：Hydroxide ions losing electrons at the anode to give oxygen.
+   例句：OH⁻ discharge releases oxygen at the anode.
+
+687. OH⁻ compete
+   中文：氢氧根竞争（OH⁻ 与卤离子竞争在阳极放电）
+   释义：Hydroxide ions competing with other ions at the anode.
+   例句：In dilute brine, OH⁻ compete with chloride ions.
+
+688. discharge order
+   中文：放电顺序（离子在电极上放电的优先次序）
+   释义：The order in which ions are discharged at the electrodes.
+   例句：The discharge order depends on reactivity and concentration.
+
+689. preferential discharge
+   中文：优先放电（较易反应的离子先放电）
+   释义：The discharge of one ion in preference to others.
+   例句：Copper ions show preferential discharge over hydrogen.
+
+690. brine
+   中文：浓食盐水（电解制氯气和氢氧化钠的溶液）
+   释义：Concentrated sodium chloride solution, used in electrolysis.
+   例句：Electrolysis of brine gives chlorine and sodium hydroxide.
+
+691. concentrated solution
+   中文：浓溶液（溶质含量较高的溶液）
+   释义：A solution containing a large amount of solute.
+   例句：A concentrated solution contains much solute per volume.
+
+692. contact process
+   中文：接触法（工业制硫酸的方法）
+   释义：The industrial process used to make sulfuric acid.
+   例句：The contact process uses a vanadium(V) oxide catalyst.
+
+693. Haber process
+   中文：哈伯法（工业合成氨的方法）
+   释义：The industrial process that makes ammonia from nitrogen and hydrogen.
+   例句：The Haber process uses iron as a catalyst.
+
+694. iron catalyst
+   中文：铁催化剂（哈伯法中加快反应速率的铁）
+   释义：Iron used to speed up the Haber process.
+   例句：An iron catalyst makes ammonia faster.
+
+695. acid + metal
+   中文：酸与金属反应（生成盐和氢气）
+   释义：The reaction of an acid with a metal to give a salt and hydrogen.
+   例句：Zinc and dilute acid gives hydrogen gas.
+
+696. acid + carbonate
+   中文：酸与碳酸盐反应（生成盐、水和二氧化碳）
+   释义：The reaction of an acid with a carbonate giving salt, water and carbon dioxide.
+   例句：Acid and carbonate fizz to release carbon dioxide.
+
+697. acid + alkali
+   中文：酸与碱反应（中和生成盐和水）
+   释义：The neutralisation of an acid by an alkali.
+   例句：Acid plus alkali gives a salt and water.
+
+698. ammonia + acid
+   中文：氨与酸反应（生成铵盐）
+   释义：Ammonia reacting with an acid to form an ammonium salt.
+   例句：Ammonia and nitric acid form ammonium nitrate.
+
+699. salt + water
+   中文：盐与水（中和反应的产物）
+   释义：The products of neutralisation of an acid and a base.
+   例句：An acid and alkali form salt and water.
+
+700. salt + CO₂
+   中文：盐与二氧化碳（酸与碳酸盐反应的产物）
+   释义：Salt and carbon dioxide formed from an acid and a carbonate.
+   例句：Acid and carbonate give salt, water and CO₂.
+
+701. alkaline solution
+   中文：碱性溶液（pH 大于 7 的溶液）
+   释义：A solution with a pH greater than 7.
+   例句：Sodium carbonate gives an alkaline solution.
+
+702. acidic solution
+   中文：酸性溶液（pH 小于 7 的溶液）
+   释义：A solution with a pH less than 7.
+   例句：Acidic solution turns universal indicator red.
+
+703. neutral solution
+   中文：中性溶液（pH 等于 7 的溶液）
+   释义：A solution with a pH of 7.
+   例句：Pure water is a neutral solution.
+
+704. based on limiting
+   中文：以限量物质为准（按限制反应物计算）
+   释义：Calculating using the reactant that runs out first.
+   例句：The yield is based on limiting reactant.
+
+705. max product
+   中文：最大产量（理论上能生成的最大产物量）
+   释义：The greatest possible amount of product.
+   例句：Max product is achieved when the limiting reactant is fully used.
+
+706. more particles
+   中文：更多粒子（粒子数多使反应加快）
+   释义：A greater number of particles in a given space.
+   例句：More particles mean more frequent collisions.
+
+707. more collisions
+   中文：更多碰撞（碰撞频繁使反应加快）
+   释义：A higher number of collisions per second.
+   例句：More collisions speed up the reaction.
+
+708. more energetic collisions
+   中文：能量更高的碰撞（更容易成功反应）
+   释义：Collisions carrying enough energy to react.
+   例句：Heating causes more energetic collisions.
+
+709. more exposed
+   中文：更暴露的（表面积更大，反应更快）
+   释义：Having more surface available for reaction.
+   例句：Powder is more exposed than a lump of the same mass.
+
+710. surface area vs concentration
+   中文：表面积与浓度对比（两种影响速率的因素）
+   释义：Comparing how surface area and concentration affect reaction rate.
+   例句：Surface area vs concentration are both rate factors.
+
+711. same as concentration
+   中文：与浓度相同（速率随浓度变化的对应关系）
+   释义：A rate change matching the change in concentration.
+   例句：Doubling the concentration roughly doubles the rate.
+
+712. speed only
+   中文：仅速率（催化剂只改速率不改平衡）
+   释义：A catalyst changes only the speed of a reaction.
+   例句：Speed only is affected by a catalyst, not the yield.
+
+713. energy + orientation
+   中文：能量与取向（有效碰撞的两个条件）
+   释义：The two requirements for a successful collision.
+   例句：Energy and orientation must both be correct to react.
+
+714. lowers Ea
+   中文：降低活化能（催化剂的作用）
+   释义：Reducing the activation energy of a reaction.
+   例句：A catalyst lowers Ea, so more collisions succeed.
+
+715. lower Ea only
+   中文：只降低活化能（催化剂只影响活化能）
+   释义：A catalyst only reduces the activation energy.
+   例句：The catalyst has lower Ea only as its effect.
+
+716. lower melting
+   中文：更低熔点（分子小或间力弱导致熔点低）
+   释义：Having a lower melting temperature.
+   例句：Weak forces give lower melting points.
+
+717. jump on heating
+   中文：加热突变（物质受热时某性质突然变化）
+   释义：A sharp change, such as a rapid rise, when heated.
+   例句：Salts lose mass and show a jump on heating.
+
+718. break needs
+   中文：断键需要能量（断键是吸热的）
+   释义：Energy is required to break a chemical bond.
+   例句：Break needs energy, while bond forming releases it.
+
+719. bonds broken − formed
+   中文：断键减去成键（估算焓变的方法）
+   释义：Energy in minus energy out when estimating enthalpy change.
+   例句：Bonds broken minus bonds formed gives the ΔH estimate.
+
+720. make releases
+   中文：成键释放能量（形成键是放热的）
+   释义：Forming bonds gives out energy.
+   例句：Making bonds releases energy to the surroundings.
+
+721. enthalpy
+   中文：焓（体系的能量含量）
+   释义：The heat content of a substance or system.
+   例句：Enthalpy changes measure the energy of reactions.
+
+722. temperature change
+   中文：温度变化（反应引起溶液温度升降）
+   释义：The rise or fall in temperature during a reaction.
+   例句：Measure the temperature change to compare reactions.
+
+723. temperature rise
+   中文：温度升高（放热反应的现象）
+   释义：An increase in temperature, seen in exothermic reactions.
+   例句：Neutralisation causes a temperature rise.
+
+724. temperature fall
+   中文：温度下降（吸热反应的现象）
+   释义：A decrease in temperature, seen in endothermic reactions.
+   例句：Dissolving ammonium salts causes a temperature fall.
+
+725. both water and oxygen
+   中文：水和氧气都要（铁生锈的两个条件）
+   释义：Iron rusting needs both conditions to be present.
+   例句：Rusting needs both water and oxygen.
+
+726. gas collection
+   中文：气体收集（收集反应生成气体的方法）
+   释义：The methods used to collect a gas produced in a reaction.
+   例句：Gas collection can be over water or by displacement of air.
+
+727. composition use
+   中文：成分与用途（根据物质组成决定用途）
+   释义：Using the composition of a substance to decide its use.
+   例句：Composition use helps choose the right fuel.
+
+728. food
+   中文：食物（人类所需的化学物质，如蛋白质、脂肪、糖）
+   释义：Substances eaten for energy and growth, such as carbohydrates and proteins.
+   例句：Food provides the energy needed for life.
+
+729. soil
+   中文：土壤（植物生长的天然介质，可被化肥改良）
+   释义：The natural surface material in which plants grow.
+   例句：Lime is added to soil to reduce acidity.
+
+730. lighting
+   中文：照明（燃料或电能的用途）
+   释义：Using energy to produce light.
+   例句：Natural gas is used for heating and lighting.
+
+731. heating
+   中文：加热（用能量升高温度）
+   释义：Raising the temperature of a substance.
+   例句：Heating speeds up particles and reactions.
+
+732. constant concentration
+   中文：浓度不变（平衡建立后各物质浓度恒定）
+   释义：Concentrations staying the same at equilibrium.
+   例句：Constant concentration means the reaction has reached equilibrium.
+
+733. equilibrium position
+   中文：平衡位置（平衡时产物与反应物的相对比例）
+   释义：The relative amounts of reactants and products at equilibrium.
+   例句：Changing conditions moves the equilibrium position.
+
+734. side reaction
+   中文：副反应（与主反应同时发生的次要反应）
+   释义：An unwanted reaction that also occurs.
+   例句：A side reaction lowers the percentage yield.
+
+735. evaporation vs cooling
+   中文：蒸发与冷却对比（两种结晶方法）
+   释义：Comparing evaporation of solvent with cooling a hot solution.
+   例句：Evaporation vs cooling both produce crystals.
+
+736. solvent
+   中文：溶剂（溶解其它物质的液体）
+   释义：The liquid that dissolves a solute.
+   例句：Water is the most common solvent.
+
+737. solute
+   中文：溶质（溶解在溶剂中的物质）
+   释义：The substance that dissolves in a solvent.
+   例句：The solute spreads evenly through the solvent.
+
+738. solution
+   中文：溶液（溶质溶解在溶剂中形成的均匀混合物）
+   释义：A uniform mixture of a solute dissolved in a solvent.
+   例句：Salt water is a solution.
+
+739. suspension
+   中文：悬浮液（固体颗粒悬浮在液体中的混合物）
+   释义：A mixture in which solid particles float in a liquid.
+   例句：Chalk in water makes a suspension.
+
+740. emulsion
+   中文：乳浊液（一种液体以小液滴分散在另一种液体中）
+   释义：A mixture of two immiscible liquids, one dispersed in droplets.
+   例句：Milk is an emulsion of oil in water.
+
+741. effluent
+   中文：废水/流出液（工厂排出的废液）
+   释义：Waste liquid discharged from a factory or plant.
+   例句：Effluent must be treated before reaching rivers.
+
+742. recycled water
+   中文：回用水（处理后再次利用的水）
+   释义：Water that is treated and used again.
+   例句：Recycled water saves fresh water supplies.
+
+743. water cycle
+   中文：水循环（水在自然界蒸发、凝结和降水的过程）
+   释义：The continuous movement of water between air, land and sea.
+   例句：The water cycle includes evaporation and condensation.
+
+744. fuel efficiency
+   中文：燃料效率（燃料产生有用能量的比例）
+   释义：How much useful energy a fuel provides.
+   例句：Fuel efficiency reduces pollution and cost.
+
+745. energy efficiency
+   中文：能量效率（有用输出能量占输入能量的比例）
+   释义：The fraction of energy usefully transferred.
+   例句：Better energy efficiency wastes less fuel.
+
+746. thermal conductor
+   中文：导热体（容易传热的材料）
+   释义：A material that transfers heat easily.
+   例句：Metals are good thermal conductors.
+
+747. insulator
+   中文：绝缘体（不导热或不导电的材料）
+   释义：A material that does not transfer heat or electricity well.
+   例句：Plastic is an electrical insulator.
+
+748. heat loss
+   中文：热量损失（能量散失到周围环境）
+   释义：Heat escaping to the surroundings.
+   例句：Insulation reduces heat loss from a house.
+
+749. energy transfer
+   中文：能量转移（能量从一个物体或形式到另一个）
+   释义：The movement of energy from one place or form to another.
+   例句：Energy transfer accompanies every chemical reaction.
+
+750. energy released
+   中文：释放能量（反应放出的能量）
+   释义：Energy given out during a change.
+   例句：Burning fuel has energy released as heat and light.
+
+751. heat energy
+   中文：热能（以热量形式存在的能量）
+   释义：Energy in the form of heat.
+   例句：Exothermic reactions give out heat energy.
+
+752. electron pair
+   中文：电子对（共价键中共享的两个电子）
+   释义：Two electrons shared in a covalent bond.
+   例句：Each covalent bond holds one electron pair.

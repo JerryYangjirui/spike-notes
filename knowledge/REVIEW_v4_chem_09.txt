@@ -1,0 +1,485 @@
+== 11.2.1.1 烯烃通式与双键 ==
+  英文术语：alkene, CₙH₂ₙ, double bond
+  国际定义：Alkenes are unsaturated hydrocarbons that contain one carbon–carbon double bond (C=C). Their general formula is CₙH₂ₙ (n ≥ 2). Compared with the corresponding alkane CₙH₂ₙ₊₂, an alkene has two fewer hydrogen atoms because one C–C single bond is replaced by a C=C double bond.
+  例题：
+    例1：Write the molecular formula of the alkene that contains 5 carbon atoms.
+    解：For an alkene the formula is CₙH₂ₙ. With n = 5, the formula is C₅H₁₀.
+    例2：Explain why propene, C₃H₆, is described as unsaturated.
+    解：An alkane with 3 carbon atoms has formula C₃H₈. Propene has C₃H₆, which is two hydrogens fewer, showing it contains a C=C double bond and is therefore unsaturated.
+    例3：State the general formula of an alkene containing n carbon atoms.
+    解：CₙH₂ₙ.
+  国内对照：人教版 高中 必修二「烯烃」
+  考点：写烯烃分子式；识别双键
+  可视化：3Dmol「乙烯双键」
+  实验：无
+  易错点：双键不可自由旋转；含双键即不饱和
+  Spike提示词：乙烯和乙烷分子式差在哪
+  趣味叙事：Spike 拉键：「乙烯中间两根线，少俩氢还更活泼，双键是活性开关！」
+
+== 11.2.1.2 乙烯 C₂H₄ ==
+  英文术语：ethene, C₂H₄
+  国际定义：Ethene, C₂H₄, is the simplest alkene. Each carbon is bonded to two hydrogens and to the other carbon by a double bond, giving a planar molecule. Ethene is a plant hormone that ripens fruit and is the major industrial feedstock for poly(ethene) and many other chemicals.
+  例题：
+    例1：Write the structural formula of ethene.
+    解：CH₂=CH₂ (or H₂C=CH₂).
+    例2：Ethene burns in air. Write a balanced equation for its complete combustion.
+    解：C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(l).
+    例3：State one everyday use of ethene.
+    解：Ethene is used to ripen fruit such as bananas during storage and transport.
+  国内对照：人教版 高中 必修二「烯烃」
+  考点：乙烯用途；加成反应
+  可视化：3Dmol「乙烯」
+  实验：无
+  易错点：水果催熟用乙烯；结构是平面（双键限制旋转）
+  Spike提示词：乙烯在生活中有什么用途
+  趣味叙事：Spike 催香蕉：「一放乙烯，青蕉眨眼黄，水果界的速度与激情！」
+
+== 11.2.1.3 溴水检验不饱和键 ==
+  英文术语：bromine water test, decolourise
+  国际定义：Bromine water is an orange-brown solution of Br₂. An alkene decolourises bromine water because the C=C double bond opens and adds bromine across it: C=C + Br₂ → C(Br)–C(Br). Alkanes do not react, so the colour remains. This test distinguishes saturated from unsaturated hydrocarbons.
+  例题：
+    例1：Describe the observation when ethene is shaken with bromine water.
+    解：The orange-brown bromine water is decolourised and becomes colourless.
+    例2：Write the equation for the reaction of ethene with bromine.
+    解：C₂H₄(g) + Br₂(aq) → C₂H₄Br₂(l), i.e. CH₂BrCH₂Br.
+    例3：A hydrocarbon does not decolourise bromine water. State what this shows.
+    解：It contains no C=C double bond, so it is saturated (an alkane).
+  国内对照：人教版 高中 必修二「烯烃」
+  考点：用溴水鉴别烷/烯；写加成式
+  可视化：无
+  实验：无
+  易错点：是加成使溴消耗而非萃取；溴水褪色说明不饱和
+  Spike提示词：怎样用溴水区分甲烷和乙烯
+  趣味叙事：Spike 滴溴：「乙烯一搅橙水清，甲烷搅半天还是橙，褪色是不饱和的暗号！」
+
+== 11.2.2.1 同分异构现象 ==
+  英文术语：structural isomerism, same formula
+  国际定义：Structural isomers are compounds that have the same molecular formula but different arrangements of atoms (different structural formulae). Because their structures differ, they have different physical and chemical properties.
+  例题：
+    例1：Butane and 2-methylpropane both have formula C₄H₁₀. Are they isomers? Explain.
+    解：Yes. They have the same molecular formula C₄H₁₀ but different structures (straight chain versus branched chain), so they are structural isomers.
+    例2：Two compounds have formulae CH₃CH₂OH and CH₃OCH₃. State their molecular formula and whether they are isomers.
+    解：Both have molecular formula C₂H₆O. They have different structures, so they are structural isomers.
+    例3：Explain why isomers can have different boiling points.
+    解：Different structures give different strengths of intermolecular force, so the energy needed to separate the molecules differs, giving different boiling points.
+  国内对照：人教版 高中 必修二「同分异构」
+  考点：判断同分异构；书写碳骨架
+  可视化：3Dmol「同分异构」
+  实验：无
+  易错点：分子式相同是前提；支链位置不同即异构
+  Spike提示词：同分异构体分子式相同吗
+  趣味叙事：Spike 拼骨：「同样 C4H10，直链躺平或支起，长得不同脾气也不同！」
+
+== 11.2.2.2 丁烷两种异构体 ==
+  英文术语：butane, 2-methylpropane (isobutane)
+  国际定义：Butane, CH₃CH₂CH₂CH₃ (n-butane), and 2-methylpropane, (CH₃)₃CH (isobutane), are structural isomers with molecular formula C₄H₁₀. The branched isomer has a more compact shape and weaker London forces, so it has a lower boiling point than straight-chain butane.
+  例题：
+    例1：Write the molecular formula of both butane isomers.
+    解：Both are C₄H₁₀.
+    例2：State which has the higher boiling point, butane or 2-methylpropane, and explain why.
+    解：Butane (n-butane) has the higher boiling point because its straight chain allows closer packing and stronger London forces than the branched isomer.
+    例3：State the structural formula of 2-methylpropane.
+    解：(CH₃)₃CH, a central carbon bonded to three CH₃ groups and one H.
+  国内对照：人教版 高中 必修二「同分异构」
+  考点：写出两种丁烷结构；沸点差异
+  可视化：3Dmol「正丁烷与异丁烷」
+  实验：无
+  易错点：异丁烷支链多、沸点更低；别漏写支链异构
+  Spike提示词：正丁烷和异丁烷沸点哪个高
+  趣味叙事：Spike 比沸：「直链抱团紧沸点高，支链散开易挥发，异丁烷先跑掉！」
+
+== 11.3.1.1 石油分馏原理 ==
+  英文术语：fractional distillation, boiling point
+  国际定义：Fractional distillation separates crude oil into fractions based on boiling point. The vapourised oil rises up the fractionating column; components with lower boiling points condense higher up, while higher-boiling fractions condense lower down or remain liquid at the bottom. No chemical bonds are broken, so it is a physical change.
+  例题：
+    例1：State whether fractional distillation of crude oil is a physical or chemical change.
+    解：It is a physical change, because no new substances are formed; the components are separated only by boiling point.
+    例2：Which fraction condenses nearest the top of the column, the one with the lowest or highest boiling point?
+    解：The fraction with the lowest boiling point condenses nearest the top (the coolest region).
+    例3：Explain why bitumen remains at the bottom of the column.
+    解：Bitumen has the highest boiling point and does not vapourise easily, so it stays as a liquid at the hot bottom.
+  国内对照：人教版 高中 必修二「石油炼制」
+  考点：分馏是物理变化；各馏分沸点范围
+  可视化：无
+  实验：无
+  易错点：分馏利用沸点差非分解；属物理变化
+  Spike提示词：石油分馏是物理变化还是化学变化
+  趣味叙事：Spike 爬塔：「轻的乘风先上、重的沉底，塔像分层奶茶，各取所需！」
+
+== 11.3.1.2 馏分与用途 ==
+  英文术语：fractions, gasoline/kerosene
+  国际定义：Crude oil is separated into fractions, each a mixture of hydrocarbons of similar boiling range. From top to bottom: refinery gases (C₁–C₄), gasoline/petrol (C₅–C₁₀), naphtha, kerosene, diesel, fuel oil, and bitumen. Boiling point and carbon-chain length increase down the column.
+  例题：
+    例1：Name the fraction used as petrol and state its approximate carbon range.
+    解：Gasoline (petrol), roughly C₅–C₁₀.
+    例2：State one use of the kerosene fraction.
+    解：Kerosene is used as jet aircraft fuel.
+    例3：Explain why the fractions at the bottom of the column have higher boiling points.
+    解：They contain larger hydrocarbon molecules with stronger London forces, so more energy is needed to vapourise them, giving higher boiling points.
+  国内对照：人教版 高中 必修二「石油炼制」
+  考点：各馏分碳数范围与用途；汽油用于交通
+  可视化：无
+  实验：无
+  易错点：馏分是混合物非纯物质；碳数随沸点升高增大
+  Spike提示词：汽油来自石油哪个馏分
+  趣味叙事：Spike 加油：「塔中段馏出汽油，轻巧易挥发推车跑，重油留底铺马路！」
+
+== 11.3.2.1 裂化反应 ==
+  英文术语：cracking, thermal/ catalytic
+  国际定义：Cracking is a thermal or catalytic process that breaks long-chain alkanes into shorter, more useful molecules, producing an alkane and an alkene: C₁₆H₃₄ → C₈H₁₈ + C₈H₁₆. It increases the yield of petrol and provides alkenes for the chemical industry.
+  例题：
+    例1：Write a balanced equation for the cracking of C₁₆H₃₄ to form octane and an alkene.
+    解：C₁₆H₃₄ → C₈H₁₈ + C₈H₁₆.
+    例2：State the type of hydrocarbon produced in cracking in addition to alkanes.
+    解：Alkenes (unsaturated hydrocarbons) are produced.
+    例3：Explain one reason why cracking is carried out.
+    解：It converts less useful long-chain fractions into shorter-chain petrol and into alkenes used to make plastics.
+  国内对照：人教版 高中 必修二「石油炼制」
+  考点：写裂化方程式；目的
+  可视化：无
+  实验：无
+  易错点：裂化产生烯烃（不饱和）；催化裂化条件较温和
+  Spike提示词：裂化的主要目的是什么
+  趣味叙事：Spike 劈大烃：「长链一刀两断，短的当油、断口当烯，物尽其用！」
+
+== 11.3.2.2 裂化产物（小分子烯烃） ==
+  英文术语：smaller alkene, ethene from cracking
+  国际定义：Cracking of long-chain alkanes produces small alkenes such as ethene (C₂H₄) and propene (C₃H₆). These are key feedstocks: ethene is polymerised to poly(ethene) and used to make many chemicals, so its production is an indicator of a country's petrochemical capacity.
+  例题：
+    例1：Name two alkenes obtained from cracking.
+    解：Ethene (C₂H₄) and propene (C₃H₆).
+    例2：Write the formula of the alkene with three carbon atoms.
+    解：C₃H₆ (propene), CH₃CH=CH₂.
+    例3：State why ethene from cracking is important industrially.
+    解：Ethene is polymerised to poly(ethene) and used to make solvents, plastics and other chemicals.
+  国内对照：人教版 高中 必修二「石油炼制」
+  考点：认识裂化产烯烃；工业意义
+  可视化：无
+  实验：无
+  易错点：裂化既得烷也得烯；乙烯产量常作化工水平指标
+  Spike提示词：裂化得到的烯烃有什么工业价值
+  趣味叙事：Spike 堆料：「乙烯丙烯一出来，塑料袋、水管、纤维全靠它，化工的母乳！」
+
+== 11.4.1.1 醇通式与乙醇 ==
+  英文术语：alcohol, CₙH₂ₙ₊₁OH, ethanol
+  国际定义：Alcohols contain the hydroxyl functional group –OH, giving the general formula CₙH₂ₙ₊₁OH. Ethanol, C₂H₅OH (CH₃CH₂OH), is the alcohol in alcoholic drinks; it is a flammable liquid fuel and an antiseptic. The –OH group is attached to a saturated carbon atom.
+  例题：
+    例1：Write the general formula of an alcohol with n carbon atoms.
+    解：CₙH₂ₙ₊₁OH.
+    例2：Write the structural formula of ethanol.
+    解：CH₃CH₂OH (or C₂H₅OH).
+    例3：State the functional group present in all alcohols.
+    解：The hydroxyl group, –OH.
+  国内对照：人教版 高中 必修二「乙醇」
+  考点：乙醇结构式；与 Na 反应放 H₂
+  可视化：3Dmol「乙醇」
+  实验：无
+  易错点：羟基连在饱和碳上；乙醇与水互溶
+  Spike提示词：乙醇的官能团是什么
+  趣味叙事：Spike 举杯：「乙醇挂个 -OH，既能烧又能消，官能团是灵魂！」
+
+== 11.4.1.2 乙醇燃烧与发酵 ==
+  英文术语：fermentation, combustion of ethanol
+  国际定义：Ethanol is made by anaerobic fermentation of sugars using yeast: C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g). It burns in air: C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l). Because it is made from a renewable crop source, ethanol is a biofuel.
+  例题：
+    例1：Write the balanced equation for fermentation of glucose.
+    解：C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g).
+    例2：Calculate the volume of CO₂ produced at rtp when 1.00 mol of glucose ferments. (1 mol gas ≈ 24 dm³ at rtp)
+    解：1 mol glucose gives 2 mol CO₂. Volume = 2 × 24 = 48 dm³ (to 2 s.f.).
+    例3：Write the equation for complete combustion of ethanol.
+    解：C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l).
+  国内对照：人教版 高中 必修二「乙醇」
+  考点：写发酵与燃烧式；可再生燃料
+  可视化：无
+  实验：无
+  易错点：发酵需酶与无氧；乙醇是可再生能源
+  Spike提示词：葡萄糖发酵生成什么
+  趣味叙事：Spike 酿酒：「糖在酵母里闷出乙醇和气泡，古法酿酒就这招！」
+
+== 11.4.2.1 羧酸通式与乙酸 ==
+  英文术语：carboxylic acid, -COOH, ethanoic acid
+  国际定义：Carboxylic acids contain the carboxyl functional group –COOH, with general formula CₙH₂ₙ₊₁COOH. Ethanoic acid, CH₃COOH, is the acid in vinegar. The –COOH group releases H⁺ in water, so carboxylic acids are weak acids.
+  例题：
+    例1：Write the general formula of a carboxylic acid with n carbon atoms in the alkyl chain.
+    解：CₙH₂ₙ₊₁COOH.
+    例2：Write the formula of ethanoic acid.
+    解：CH₃COOH.
+    例3：State why ethanoic acid is classified as an acid.
+    解：It contains –COOH, which ionises partially in water to release H⁺ ions, so it shows acidic properties.
+  国内对照：人教版 高中 必修二「乙酸」
+  考点：乙酸酸性；与碳酸盐反应放 CO₂
+  可视化：3Dmol「乙酸」
+  实验：无
+  易错点：羧基使显酸性；比碳酸强可制 CO₂
+  Spike提示词：乙酸为什么有酸性
+  趣味叙事：Spike 尝醋：「挂个 -COOH，氢易电离发酸，醋坛子酸溜溜！」
+
+== 11.4.2.2 羧酸与碳酸盐/碱反应 ==
+  英文术语：neutralisation, salt + CO₂
+  国际定义：Carboxylic acids neutralise alkalis to form a salt and water: CH₃COOH + NaOH → CH₃COONa + H₂O. They react with carbonates releasing carbon dioxide: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂ + H₂O. They are weaker than mineral acids but stronger than carbonic acid.
+  例题：
+    例1：Write the equation for ethanoic acid reacting with sodium carbonate.
+    解：2CH₃COOH(aq) + Na₂CO₃(s) → 2CH₃COONa(aq) + CO₂(g) + H₂O(l).
+    例2：State the observation when ethanoic acid is added to sodium carbonate.
+    解：Effervescence (bubbles of CO₂ gas) is seen.
+    例3：Write the salt formed when ethanoic acid reacts with sodium hydroxide.
+    解：Sodium ethanoate, CH₃COONa.
+  国内对照：人教版 高中 必修二「乙酸」
+  考点：写羧酸与碳酸盐反应；判断酸性强弱
+  可视化：无
+  实验：无
+  易错点：羧酸酸性弱于无机强酸但强于碳酸；生成物为羧酸盐
+  Spike提示词：乙酸和小苏打混合会怎样
+  趣味叙事：Spike 倒醋：「乙酸遇小苏打，滋滋冒 CO₂，厨房火山 mini 版！」
+
+== 11.4.3.1 酯的形成（酯化） ==
+  英文术语：esterification, ester, -COO-
+  国际定义：Esterification is the reversible reaction between a carboxylic acid and an alcohol, catalysed by concentrated sulfuric acid, to form an ester and water: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. The acid loses –OH and the alcohol loses –H (the reverse of hydrolysis).
+  例题：
+    例1：Write the equation for forming ethyl ethanoate from ethanoic acid and ethanol.
+    解：CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.
+    例2：State the name and formula of the ester produced.
+    解：Ethyl ethanoate, CH₃COOC₂H₅.
+    例3：Explain how the yield of ester can be increased.
+    解：Remove water as it forms (or use excess reactant), shifting the equilibrium to the right (Le Chatelier).
+  国内对照：人教版 高中 必修二「乙酸」
+  考点：写酯化方程式；可逆反应
+  可视化：无
+  实验：无
+  易错点：酯化是取代（酸脱羟基醇脱氢）；反应可逆需除水促正向
+  Spike提示词：酯化反应中谁脱羟基谁脱氢
+  趣味叙事：Spike 调香：「酸脱 OH 醇脱 H，拼成酯香飘满屋，香水糖果都靠它！」
+
+== 11.4.3.2 酯的性质与用途 ==
+  英文术语：fruity smell, solvent
+  国际定义：Esters contain the functional group –COO– and typically smell fruity. They are used as flavourings, perfumes and solvents. They are hydrolysed back to acid and alcohol by water in the presence of acid or alkali; alkaline hydrolysis (saponification) goes to completion.
+  例题：
+    例1：State the typical smell of esters.
+    解：A sweet, fruity smell.
+    例2：Write the equation for hydrolysis of ethyl ethanoate with alkali (NaOH).
+    解：CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH.
+    例3：Explain why alkaline hydrolysis of an ester goes to completion.
+    解：The acid product is neutralised by the alkali to a salt, removing it from equilibrium, so the reaction goes fully to completion.
+  国内对照：人教版 高中 必修二「酯」
+  考点：酯的气味；皂化（碱水解）
+  可视化：无
+  实验：无
+  易错点：酯难溶于水；碱水解较完全（皂化）
+  Spike提示词：酯通常有什么气味
+  趣味叙事：Spike 闻瓶：「酯一开瓶果香扑鼻，香水糖果香精，鼻子先享福！」
+
+== 11.5.1.1 加聚反应 ==
+  英文术语：addition polymerisation, monomer, repeat unit
+  国际定义：Addition polymerisation joins many alkene monomers, each containing a C=C double bond, into a long saturated chain with no small-molecule by-product: n CH₂=CH₂ → [–CH₂–CH₂–]ₙ. The double bonds open and link the monomers end to end.
+  例题：
+    例1：Write the equation for polymerisation of ethene.
+    解：n CH₂=CH₂ → [–CH₂–CH₂–]ₙ (poly(ethene)).
+    例2：State what happens to the C=C bond during addition polymerisation.
+    解：The double bond opens and becomes a single bond, linking monomers into a chain; no small molecule is lost.
+    例3：Name the polymer formed from propene, CH₃CH=CH₂.
+    解：Poly(propene).
+  国内对照：人教版 高中 必修二「高分子」
+  考点：由单体写聚合物；辨认重复单元
+  可视化：3Dmol「聚乙烯链」
+  实验：无
+  易错点：加聚无副产物；双键变单键
+  Spike提示词：聚乙烯由什么单体聚合而成
+  趣味叙事：Spike 串珠：「乙烯双键一开，手拉手排长龙，塑料袋就这么诞生！」
+
+== 11.5.1.2 单体与重复单元 ==
+  英文术语：monomer, repeat unit, (–CH₂–CH₂–)ₙ
+  国际定义：A repeat unit is the smallest structural fragment that repeats along a polymer chain. For poly(ethene) the repeat unit is –CH₂–CH₂–, written [–CH₂–CH₂–]ₙ. The monomer is recovered by restoring the C=C double bond across the two carbons of the repeat unit.
+  例题：
+    例1：Write the repeat unit of poly(ethene).
+    解：–CH₂–CH₂–, shown as [–CH₂–CH₂–]ₙ.
+    例2：The repeat unit of a polymer is –CH₂–CH(CH₃)–. State its monomer.
+    解：Propene, CH₂=CHCH₃ (or CH₃CH=CH₂).
+    例3：Explain why the repeat unit must be written with brackets and n.
+    解：The brackets show one repeating fragment, and n indicates a very large number of repeats in the chain.
+  国内对照：人教版 高中 必修二「高分子」
+  考点：从聚合物反推单体；书写括号与下标 n
+  可视化：无
+  实验：无
+  易错点：写重复单元要带括号与 n；不可漏主链碳
+  Spike提示词：如何从聚合物结构反推单体
+  趣味叙事：Spike 解码：「看链中重复小块，补回双键就是单体，拼图逆着玩！」
+
+== 11.5.2.1 缩聚反应 ==
+  英文术语：condensation polymerisation, loss of small molecule
+  国际定义：Condensation polymerisation joins monomers with two functional groups, forming a polymer and eliminating a small molecule (H₂O or HCl) at each linkage. Examples include polyamides (nylon) and polyesters, made from two different bifunctional monomers.
+  例题：
+    例1：Name the small molecule eliminated in condensation polymerisation.
+    解：Water (H₂O) or hydrogen chloride (HCl), depending on the monomers.
+    例2：State the type of polymer formed from a diol and a dicarboxylic acid.
+    解：A polyester.
+    例3：Explain how condensation polymerisation differs from addition polymerisation.
+    解：Condensation releases a small molecule (H₂O/HCl) at each bond; addition has no by-product and only uses unsaturated monomers.
+  国内对照：人教版 高中 必修二「高分子」
+  考点：识别缩聚；写出脱出小分子
+  可视化：无
+  实验：无
+  易错点：缩聚有副产物（水/氯化氢）；单体通常双官能团
+  Spike提示词：缩聚和加聚最大区别是什么
+  趣味叙事：Spike 脱水：「缩聚每接一段掉滴水，链长水也多，加聚可舍不得掉！」
+
+== 11.5.2.2 天然大分子（淀粉/蛋白质/DNA） ==
+  英文术语：natural polymer, starch, protein, DNA
+  国际定义：Natural polymers are formed by joining many small monomer units. Starch and cellulose are polymers of glucose; proteins are polymers of amino acids linked by peptide bonds; nucleic acids (DNA) are polymers of nucleotides. These are condensation (biological) polymers essential to life.
+  例题：
+    例1：State the monomer of proteins.
+    解：Amino acids.
+    例2：State the monomer common to both starch and cellulose.
+    解：Glucose.
+    例3：Explain one difference between starch and cellulose despite sharing the same monomer.
+    解：The glucose units are linked by different bonds and 3-D arrangements, giving different structures and properties.
+  国内对照：人教版 高中 必修二「生物大分子」
+  考点：认识天然聚合物单体；联系生命
+  可视化：3Dmol「DNA 双螺旋」
+  实验：无
+  易错点：淀粉与纤维素单体都是葡萄糖但连接不同；蛋白质单体是氨基酸
+  Spike提示词：蛋白质的单体是什么
+  趣味叙事：Spike 串 amino：「氨基酸排队变蛋白质，DNA 双螺旋转密码，生命是超长聚合物！」
+
+== 11.5.3.1 塑料污染与降解 ==
+  英文术语：non-biodegradable, microplastic
+  国际定义：Most addition polymers are non-biodegradable: they resist natural decay and persist for decades, fragmenting into microplastics that enter food chains and oceans. Research continues into biodegradable polymers made from renewable resources.
+  例题：
+    例1：State why most poly(ethene) bags persist in the environment.
+    解：They are non-biodegradable and resist bacterial or enzymatic breakdown, so they remain for a very long time.
+    例2：Explain how microplastics are formed.
+    解：Large plastic items fragment into tiny pieces under sunlight and mechanical action, forming microplastics that spread through soil and water.
+    例3：State one advantage of biodegradable polymers.
+    解：They can be broken down by microorganisms, reducing long-term pollution.
+  国内对照：人教版 高中 必修二「高分子」
+  考点：塑料污染；可降解方向
+  可视化：无
+  实验：无
+  易错点：回收标号≠易降解；生物基也不一定快速降解
+  Spike提示词：为什么塑料难自然降解
+  趣味叙事：Spike 捞海：「塑料袋漂百年不烂，碎成微塑料进鱼虾，海都愁白了头！」
+
+== 11.5.3.2 聚合物回收 ==
+  英文术语：polymer recycling, thermoplastic/thermosetting
+  国际定义：Thermoplastic polymers soften on heating and can be melted and remoulded repeatedly, so they are easy to recycle by remelting. Thermosetting polymers set permanently on heating and cannot be remelted. Chemical recycling can break polymers back to monomers.
+  例题：
+    例1：State whether a thermoplastic bucket can be remelted and reshaped.
+    解：Yes. Thermoplastics soften on heating and can be remelted and remoulded.
+    例2：Explain why thermosetting plastics are hard to recycle by melting.
+    解：They form cross-links on heating and set permanently, so they do not soften again and cannot be remelted.
+    例3：State one method of chemical recycling of polymers.
+    解：Breaking the polymer down into monomers (e.g. by cracking or hydrolysis) for reuse.
+  国内对照：人教版 高中 必修二「高分子」
+  考点：回收方式；热塑/热固区别
+  可视化：无
+  实验：无
+  易错点：热塑性可反复熔融、热固性不可；分类回收是关键
+  Spike提示词：热塑性和热固性塑料回收差别
+  趣味叙事：Spike 熔塑：「热塑像蜡可重熔，热固像烤蛋糕定型难回炉，分清楚再扔！」
+
+== 12.1.1.1 常见玻璃仪器 ==
+  英文术语：beaker, flask, measuring cylinder
+  国际定义：Common glassware includes the beaker (mixing or heating liquids), the conical flask (titrations and reactions, easy to swirl), the measuring cylinder (approximate volume measurement), and the test tube (small-scale reactions). Each item has a specific use and must be used correctly.
+  例题：
+    例1：State the apparatus used to measure approximately 25 cm³ of water.
+    解：A measuring cylinder.
+    例2：State which apparatus is best for swirling during a reaction and why.
+    解：A conical (Erlenmeyer) flask, because its shape allows safe swirling without spillage.
+    例3：Explain why a measuring cylinder should not be heated.
+    解：It is calibrated for measuring only and may crack or give inaccurate readings if heated; use a beaker for heating.
+  国内对照：人教版 九年级 上册「走进化学实验室」
+  考点：识别仪器与用途；量筒不能加热
+  可视化：无
+  实验：无
+  易错点：量筒只量液不配制/加热；烧杯加热需垫石棉网
+  Spike提示词：量筒能不能直接加热
+  趣味叙事：Spike 摆架：「烧杯锥形量筒试管，各司其职；量筒怕烫，加热请绕行！」
+
+== 12.1.1.2 精确量取仪器 ==
+  英文术语：pipette, burette, volumetric flask
+  国际定义：For accurate volumes, a pipette delivers a fixed volume (e.g. 25.0 cm³) and a burette delivers variable volumes readable to 0.05–0.10 cm³. A volumetric flask prepares a solution of one exact volume. Liquids are read at the bottom of the meniscus at eye level.
+  例题：
+    例1：A burette is filled to 0.00 cm³ and the final reading is 18.65 cm³. Calculate the volume delivered.
+    解：Volume = 18.65 − 0.00 = 18.65 cm³.
+    例2：State the apparatus used to prepare exactly 250.0 cm³ of a solution.
+    解：A 250 cm³ volumetric flask.
+    例3：Explain how to read a meniscus correctly.
+    解：Read at eye level, at the bottom of the meniscus, to avoid parallax error.
+  国内对照：人教版 高中 必修一「化学计量」
+  考点：滴定管读数（凹液面）；容量瓶定容
+  可视化：无
+  实验：无
+  易错点：滴定管 0 刻度在上；仰视读数偏大
+  Spike提示词：滴定管刻度是从上还是从下增大
+  趣味叙事：Spike 读刻：「滴定管头重脚轻，0 在上往下数；读数平视才准，斜看翻车！」
+
+== 12.1.1.3 分液漏斗与滴定管 ==
+  英文术语：separating funnel, burette
+  国际定义：A separating funnel separates immiscible liquids: after they form two layers, the lower layer is run out through the tap and the upper layer is poured from the top. A burette controls the drop-by-drop addition of a solution in a titration.
+  例题：
+    例1：Describe how to separate oil from a mixture of oil and water using a separating funnel.
+    解：Allow the layers to separate; open the tap to run out the lower (aqueous) layer, then pour the upper (oil) layer from the top.
+    例2：State which layer is run out first in a separating funnel.
+    解：The lower (denser) layer is run out first through the tap.
+    例3：Explain the use of a burette in a titration.
+    解：It delivers the titrant drop by drop so the end point can be found accurately.
+  国内对照：人教版 高中 必修一「物质的分离」
+  考点：分液操作；滴定时逐滴加入
+  可视化：无
+  实验：无
+  易错点：分液先放下层再倒上层；分液漏斗不用于加热反应
+  Spike提示词：分液漏斗怎么分离两层液体
+  趣味叙事：Spike 拧阀：「下层从阀溜走，上层从上口倒，油水各回各家不串门！」
+
+== 12.1.2.1 过滤 ==
+  英文术语：filtration, residue/filtrate
+  国际定义：Filtration separates an insoluble solid from a liquid. The mixture is poured through filter paper in a funnel; the solid remains as the residue on the paper and the liquid passes through as the filtrate.
+  例题：
+    例1：A mixture of sand and water is filtered. State the name of what stays on the paper and what passes through.
+    解：The residue (sand) stays on the paper; the filtrate (water) passes through.
+    例2：State the purpose of folding and wetting the filter paper.
+    解：It seals the paper against the funnel wall so no liquid can bypass it.
+    例3：Explain why the filter paper must not rise above the funnel rim.
+    解：If it is too high, liquid can flow over the edge and bypass the filtration.
+  国内对照：人教版 九年级 上册「水的净化」
+  考点：一贴二低三靠；操作目的
+  可视化：无
+  实验：无
+  易错点：滤纸低于漏斗缘；液面低于滤纸缘
+  Spike提示词：过滤操作要注意什么
+  趣味叙事：Spike 倒液：「滤纸贴壁、液面别漫，渣留纸上水漏下，分离像筛沙！」
+
+== 12.1.2.2 蒸发与结晶 ==
+  英文术语：evaporation, crystallisation
+  国际定义：Evaporation removes solvent by heating to concentrate a solution until crystals start to form. Crystallisation is completed by cooling a hot saturated solution so that pure crystals form as it cools. Evaporation is stopped when a crust of crystals appears, not driven to complete dryness.
+  例题：
+    例1：A salt solution is heated until crystals appear. State what to do next to obtain dry crystals.
+    解：Stop heating when a crust forms, then cool and crystallise, filter off the crystals and dry them.
+    例2：Explain why evaporation should not be taken to complete dryness.
+    解：To avoid splashing, decomposition, or trapping impurities; the crystals are dried separately.
+    例3：State the method used to obtain pure copper(II) sulfate crystals from its solution.
+    解：Crystallisation: heat to saturation, then cool the saturated solution so crystals form.
+  国内对照：人教版 九年级 上册「溶液」
+  考点：蒸发至大量固体出现即停；冷却结晶
+  可视化：无
+  实验：无
+  易错点：蒸发不能蒸干（防迸溅/分解）；结晶靠溶解度随温度变化
+  Spike提示词：蒸发结晶时能不能把水完全蒸干
+  趣味叙事：Spike 收晶：「水快干、晶体冒，赶紧熄火别蒸焦，余温热乎就结晶！」
+
+== 12.1.2.3 重结晶提纯 ==
+  英文术语：recrystallisation, purify solid
+  国际定义：Recrystallisation purifies a solid by dissolving it in the minimum hot solvent, filtering off insoluble impurities while hot, then cooling so pure crystals form. Soluble impurities remain in the mother liquor and are removed by filtration.
+  例题：
+    例1：State the first step in recrystallising an impure solid.
+    解：Dissolve the solid in the minimum volume of hot solvent.
+    例2：Explain why hot filtration is used before cooling.
+    解：It removes insoluble impurities while the solution is hot, so they do not crystallise out with the product.
+    例3：State what happens to soluble impurities during recrystallisation.
+    解：They remain dissolved in the mother liquor and are separated from the crystals by filtration.
+  国内对照：人教版 高中 必修一「物质的分离」
+  考点：提纯原理；趁热过滤除不溶杂质
+  可视化：无
+  实验：无
+  易错点：选择合适溶剂是关键；多次重结晶更纯
+  Spike提示词：重结晶为什么能提纯物质
+  趣味叙事：Spike 洗糖：「热汤溶尽、冷下纯晶，脏东西留在母液，重结晶像给固体洗澡！」

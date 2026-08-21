@@ -1,0 +1,3685 @@
+1. distance
+   中文：路程（物体运动轨迹的总长度，标量）
+   释义：The total length of the path travelled by an object.
+   例句：The distance around the track is 400 metres.
+
+2. displacement
+   中文：位移（由起点指向终点的有向线段，矢量）
+   释义：The distance moved in a particular direction from start to finish.
+   例句：The displacement after a round trip is zero.
+
+3. scalar
+   中文：标量（只有大小、无方向的物理量）
+   释义：A quantity that has magnitude (size) only, not direction.
+   例句：Distance and speed are scalar quantities.
+
+4. vector
+   中文：矢量（既有大小又有方向的物理量）
+   释义：A quantity that has both magnitude and direction.
+   例句：Velocity and force are vector quantities.
+
+5. magnitude
+   中文：大小（矢量的模，即数值）
+   释义：The size or amount of a quantity, without its direction.
+   例句：The magnitude of the force is 10 N.
+
+6. direction
+   中文：方向
+   释义：The line or way in which something moves or points.
+   例句：Velocity includes both speed and direction.
+
+7. position
+   中文：位置（相对参照点的空间坐标）
+   释义：The place where an object is, relative to a reference point.
+   例句：The car's position changed from A to B.
+
+8. reference point
+   中文：参照点（判断运动所依据的标准点）
+   释义：A fixed point used to describe the position of an object.
+   例句：We measure motion relative to a reference point.
+
+9. speed
+   中文：速率（单位时间内通过的路程，标量）
+   释义：The distance travelled per unit time.
+   例句：The speed limit on the road is 30 m/s.
+
+10. velocity
+   中文：速度（单位时间内的位移，矢量）
+   释义：The rate of change of displacement; a vector quantity.
+   例句：The velocity of the car is 20 m/s north.
+
+11. average speed
+   中文：平均速率
+   释义：The total distance travelled divided by the total time taken.
+   例句：Average speed = total distance / total time.
+
+12. average velocity
+   中文：平均速度
+   释义：The total displacement divided by the total time taken.
+   例句：Average velocity is displacement over time.
+
+13. instantaneous speed
+   中文：瞬时速率
+   释义：The speed of an object at a particular instant in time.
+   例句：The speedometer shows the instantaneous speed.
+
+14. uniform speed
+   中文：匀速（速率不变的运动）
+   释义：Motion at a constant speed in a straight line.
+   例句：A car on cruise control moves at uniform speed.
+
+15. non-uniform motion
+   中文：变速运动（速率或方向改变）
+   释义：Motion in which the speed or direction changes.
+   例句：A falling ball shows non-uniform motion.
+
+16. constant velocity
+   中文：匀速直线运动（速度不变）
+   释义：Motion at constant speed in a straight line.
+   例句：Constant velocity means zero acceleration.
+
+17. acceleration
+   中文：加速度（速度变化率，矢量）
+   释义：The rate of change of velocity with time.
+   例句：Acceleration = change in velocity / time.
+
+18. deceleration
+   中文：减速度（速度减小，减速）
+   释义：A decrease in speed; negative acceleration.
+   例句：The brakes cause deceleration of the car.
+
+19. retardation
+   中文：减速（同 deceleration）
+   释义：Another word for deceleration, a negative acceleration.
+   例句：Retardation slows the moving train.
+
+20. uniform acceleration
+   中文：匀加速（加速度恒定）
+   释义：Acceleration that remains constant in magnitude and direction.
+   例句：Free fall is uniform acceleration.
+
+21. variable acceleration
+   中文：变加速（加速度变化）
+   释义：Acceleration that changes with time.
+   例句：A rocket has variable acceleration as fuel burns.
+
+22. gradient
+   中文：斜率（图像中线的倾斜程度）
+   释义：The slope of a line on a graph, rise divided by run.
+   例句：The gradient of a distance-time graph is speed.
+
+23. slope
+   中文：斜率（同 gradient）
+   释义：The steepness of a line on a graph.
+   例句：The slope gives the rate of change.
+
+24. tangent
+   中文：切线（曲线上某点的直线）
+   释义：A straight line that just touches a curve at one point.
+   例句：Draw a tangent to find the instantaneous speed.
+
+25. distance-time graph
+   中文：路程-时间图像
+   释义：A graph of distance against time; gradient equals speed.
+   例句：A straight line shows constant speed.
+
+26. speed-time graph
+   中文：速度-时间图像
+   释义：A graph of speed against time; gradient equals acceleration.
+   例句：The area under it gives the distance.
+
+27. velocity-time graph
+   中文：速度-时间图像（矢量版）
+   释义：A graph of velocity against time; gradient is acceleration.
+   例句：Its area equals the displacement.
+
+28. area under graph
+   中文：图像下面积（表示路程/位移）
+   释义：The region beneath a speed-time graph, equal to distance.
+   例句：Find distance from the area under the graph.
+
+29. free fall
+   中文：自由落体（仅受重力下落）
+   释义：Motion under gravity alone, with no air resistance.
+   例句：In free fall, a = g.
+
+30. acceleration of free fall
+   中文：自由落体加速度（g）
+   释义：The acceleration of an object falling under gravity.
+   例句：Near Earth, g is about 9.8 m/s^2.
+
+31. gravitational acceleration
+   中文：重力加速度
+   释义：Acceleration due to Earth's gravitational pull, about 9.8 m/s^2.
+   例句：g = 9.8 m/s^2 near the surface.
+
+32. g
+   中文：重力加速度符号 g
+   释义：The symbol for acceleration of free fall, about 9.8 m/s^2.
+   例句：Use g = 9.8 or 10 m/s^2.
+
+33. terminal velocity
+   中文：终端速度（受力平衡时的最大速度）
+   释义：The constant speed reached when drag equals weight.
+   例句：A skydiver reaches terminal velocity.
+
+34. air resistance
+   中文：空气阻力
+   释义：The frictional force of air opposing motion through it.
+   例句：Air resistance increases with speed.
+
+35. drag
+   中文：曳力（流体阻力）
+   释义：The resistive force exerted by a fluid on a moving object.
+   例句：Streamlining reduces drag.
+
+36. streamline
+   中文：流线型（减小阻力）
+   释义：A smooth shape that reduces drag in a fluid.
+   例句：Fish have a streamlined shape.
+
+37. projectile
+   中文：抛体（被抛出后只受重力的物体）
+   释义：An object moving under gravity after being projected.
+   例句：A thrown ball is a projectile.
+
+38. projectile motion
+   中文：抛体运动
+   释义：The curved path of a projectile under gravity.
+   例句：Projectile motion has constant horizontal speed.
+
+39. trajectory
+   中文：轨迹（抛体运动的曲线路径）
+   释义：The curved path followed by a projectile.
+   例句：The trajectory is a parabola.
+
+40. range
+   中文：射程（抛体水平飞行距离）
+   释义：The horizontal distance a projectile travels.
+   例句：The range depends on launch speed.
+
+41. momentum
+   中文：动量（质量×速度，矢量）
+   释义：The product of an object's mass and its velocity.
+   例句：Momentum = mass x velocity.
+
+42. linear momentum
+   中文：线动量（同 momentum）
+   释义：Momentum of an object moving along a straight line.
+   例句：Linear momentum is conserved in collisions.
+
+43. conservation of momentum
+   中文：动量守恒
+   释义：Total momentum stays constant in a closed system.
+   例句：Momentum is conserved in collisions.
+
+44. impulse
+   中文：冲量（力×作用时间）
+   释义：The change in momentum; force multiplied by time.
+   例句：Impulse = force x time.
+
+45. force
+   中文：力（使物体形变或变速的作用）
+   释义：A push or pull that can change motion or shape.
+   例句：A force is measured in newtons.
+
+46. resultant force
+   中文：合力（多个力的矢量和）
+   释义：The single force equal to the vector sum of forces.
+   例句：Zero resultant means no acceleration.
+
+47. balanced forces
+   中文：平衡力（合力为零）
+   释义：Forces whose resultant is zero, so motion is unchanged.
+   例句：Balanced forces give constant velocity.
+
+48. unbalanced force
+   中文：非平衡力（合力不为零）
+   释义：Forces whose resultant is not zero, causing acceleration.
+   例句：An unbalanced force changes speed.
+
+49. equilibrium
+   中文：平衡（合力为零的状态）
+   释义：A state where all forces balance, giving no acceleration.
+   例句：The book is in equilibrium on the table.
+
+50. contact force
+   中文：接触力（需接触才作用）
+   释义：A force that acts only when objects touch.
+   例句：Friction is a contact force.
+
+51. non-contact force
+   中文：非接触力（无需接触）
+   释义：A force acting at a distance, like gravity.
+   例句：Gravity is a non-contact force.
+
+52. newton
+   中文：牛顿（力的单位 N）
+   释义：The SI unit of force, symbol N.
+   例句：One newton accelerates 1 kg at 1 m/s^2.
+
+53. Newton's first law
+   中文：牛顿第一定律（惯性定律）
+   释义：An object stays at rest or in uniform motion unless forced.
+   例句：A ball keeps moving without friction.
+
+54. Newton's second law
+   中文：牛顿第二定律
+   释义：Resultant force equals mass times acceleration (F = ma).
+   例句：F = ma links force, mass and acceleration.
+
+55. Newton's third law
+   中文：牛顿第三定律（作用力与反作用力）
+   释义：For every action there is an equal opposite reaction.
+   例句：The wall pushes back on the hand.
+
+56. inertia
+   中文：惯性（保持原有运动状态的属性）
+   释义：The tendency of an object to resist changes in motion.
+   例句：Inertia depends on mass.
+
+57. mass
+   中文：质量（含物质的多少，标量）
+   释义：The amount of matter in an object, measured in kg.
+   例句：Mass does not change with location.
+
+58. weight
+   中文：重量（重力大小，矢量）
+   释义：The gravitational force on an object, W = mg.
+   例句：Weight is measured in newtons.
+
+59. gravitational field strength
+   中文：引力场强度（g）
+   释义：The force per unit mass due to gravity, in N/kg.
+   例句：On Earth, g is about 9.8 N/kg.
+
+60. gravitational field
+   中文：引力场（重力作用的空间）
+   释义：The region where a mass experiences a gravitational force.
+   例句：Earth has a gravitational field.
+
+61. kilogram
+   中文：千克（质量单位 kg）
+   释义：The SI unit of mass.
+   例句：One kilogram equals 1000 grams.
+
+62. linear motion
+   中文：直线运动
+   释义：Motion along a straight line.
+   例句：A train on a track has linear motion.
+
+63. circular motion
+   中文：圆周运动
+   释义：Motion round a circular path.
+   例句：The Moon is in circular motion.
+
+64. centripetal force
+   中文：向心力（指向圆心的合力）
+   释义：The resultant force pulling an object towards the centre.
+   例句：Centripetal force keeps a ball on a string.
+
+65. centripetal acceleration
+   中文：向心加速度
+   释义：Acceleration towards the centre in circular motion.
+   例句：It is perpendicular to the velocity.
+
+66. orbital motion
+   中文：轨道运动
+   释义：Motion of a body along an orbit round another.
+   例句：Planets show orbital motion.
+
+67. orbital speed
+   中文：轨道速度
+   释义：The speed of a body moving in its orbit.
+   例句：Orbital speed depends on radius.
+
+68. satellite
+   中文：卫星（绕行星运行的天体/人造物）
+   释义：An object that orbits a planet.
+   例句：A satellite orbits the Earth.
+
+69. geostationary satellite
+   中文：地球同步卫星
+   释义：A satellite that stays above one point on Earth.
+   例句：It has a 24-hour period.
+
+70. relative motion
+   中文：相对运动
+   释义：Motion described relative to another object.
+   例句：Motion is relative to the observer.
+
+71. relative velocity
+   中文：相对速度
+   释义：The velocity of one object seen from another.
+   例句：Relative velocity = v1 - v2.
+
+72. metre
+   中文：米（长度单位 m）
+   释义：The SI unit of length.
+   例句：One metre is 100 centimetres.
+
+73. kilometre
+   中文：千米（长度单位 km）
+   释义：A unit of length equal to 1000 metres.
+   例句：The journey is 5 km long.
+
+74. centimetre
+   中文：厘米（长度单位 cm）
+   释义：A unit of length equal to 0.01 metre.
+   例句：The ruler is 30 cm long.
+
+75. millimetre
+   中文：毫米（长度单位 mm）
+   释义：A unit of length equal to 0.001 metre.
+   例句：A wire is 2 mm thick.
+
+76. second
+   中文：秒（时间单位 s）
+   释义：The SI unit of time.
+   例句：Light travels far in one second.
+
+77. m/s
+   中文：米每秒（速率单位）
+   释义：The SI unit of speed, metres per second.
+   例句：30 m/s is about 108 km/h.
+
+78. km/h
+   中文：千米每小时（速率单位）
+   释义：A unit of speed, kilometres per hour.
+   例句：50 km/h is a typical speed.
+
+79. stopwatch
+   中文：停表（测时间的仪器）
+   释义：An instrument for measuring time intervals.
+   例句：Use a stopwatch for the sprint.
+
+80. ticker-timer
+   中文：打点计时器
+   释义：A device marking dots on tape to measure speed.
+   例句：It makes 50 dots per second.
+
+81. ticker tape
+   中文：打点纸带
+   释义：The paper tape marked by a ticker-timer.
+   例句：Analyse the tape to find speed.
+
+82. light gate
+   中文：光电门（测瞬时速度）
+   释义：A sensor using a beam to time passing objects.
+   例句：A light gate measures speed.
+
+83. metre rule
+   中文：米尺（测长度的直尺）
+   释义：A straight ruler one metre long.
+   例句：Measure length with a metre rule.
+
+84. axis
+   中文：坐标轴
+   释义：A reference line on a graph (x or y).
+   例句：Label both axes on the graph.
+
+85. origin
+   中文：原点（坐标轴交点）
+   释义：The point where the axes cross, zero value.
+   例句：The curve starts at the origin.
+
+86. scale
+   中文：标度（图像坐标轴的分度）
+   释义：The units shown per division on a graph axis.
+   例句：Choose a suitable scale.
+
+87. data point
+   中文：数据点
+   释义：A plotted value from a measurement.
+   例句：Each data point shows a result.
+
+88. best-fit line
+   中文：最佳拟合线
+   释义：A line drawn closest to all data points.
+   例句：Draw a best-fit line through points.
+
+89. interpolate
+   中文：内插（在已知数据间估读）
+   释义：Estimate a value within the range of data.
+   例句：Interpolate between readings.
+
+90. extrapolate
+   中文：外推（超出数据范围估读）
+   释义：Estimate a value beyond the range of data.
+   例句：Extrapolate the line to find it.
+
+91. frame of reference
+   中文：参照系
+   释义：A set of axes used to describe motion.
+   例句：Motion depends on the frame.
+
+92. speed limit
+   中文：限速
+   释义：The maximum legal speed in a place.
+   例句：The speed limit is 50 km/h.
+
+93. uniform velocity
+   中文：匀速（速度不变）
+   释义：Constant speed in a straight line.
+   例句：Uniform velocity means no acceleration.
+
+94. change in velocity
+   中文：速度变化量
+   释义：The final velocity minus the initial velocity.
+   例句：Delta v = v - u.
+
+95. initial velocity
+   中文：初速度（u）
+   释义：The velocity of an object at the start.
+   例句：Here u = 0 means starting from rest.
+
+96. final velocity
+   中文：末速度（v）
+   释义：The velocity of an object at the end.
+   例句：Find v using v = u + at.
+
+97. u
+   中文：初速度符号 u
+   释义：The symbol for initial velocity.
+   例句：Take u = 0 for a drop.
+
+98. v
+   中文：末速度符号 v
+   释义：The symbol for final velocity.
+   例句：Calculate v from the equation.
+
+99. a
+   中文：加速度符号 a
+   释义：The symbol for acceleration.
+   例句：a = (v - u) / t.
+
+100. s
+   中文：位移符号 s
+   释义：The symbol for displacement or distance.
+   例句：Use s = ut + 1/2 at^2.
+
+101. t
+   中文：时间符号 t
+   释义：The symbol for time.
+   例句：t is measured in seconds.
+
+102. suvat
+   中文：匀加速运动公式族
+   释义：The five equations for constant acceleration.
+   例句：suvat links s, u, v, a, t.
+
+103. measure
+   中文：测量（用仪器获取数值）
+   释义：To find a quantity using an instrument.
+   例句：Measure length with a ruler.
+
+104. estimate
+   中文：估算（粗略估计）
+   释义：To find an approximate value.
+   例句：Estimate the height of the tree.
+
+105. precision
+   中文：精确度（重复测量的一致性）
+   释义：The closeness of repeated measurements to each other.
+   例句：A stopwatch gives good precision.
+
+106. accuracy
+   中文：准确度（接近真值的程度）
+   释义：The closeness of a measurement to the true value.
+   例句：Calibrate for better accuracy.
+
+107. parallax error
+   中文：视差误差
+   释义：Error from reading a scale at an angle.
+   例句：Avoid parallax by looking squarely.
+
+108. rest
+   中文：静止（速度为零）
+   释义：A state of zero velocity.
+   例句：The book is at rest.
+
+109. stationary
+   中文：静止的
+   释义：Not moving; velocity is zero.
+   例句：A stationary object has no speed.
+
+110. gravity
+   中文：重力（地球对物体的吸引力）
+   释义：The force of attraction between masses.
+   例句：Gravity pulls objects to Earth.
+
+111. gravitational force
+   中文：引力（重力）
+   释义：The attractive force between two masses.
+   例句：Gravity is a gravitational force.
+
+112. density
+   中文：密度（质量与体积之比）
+   释义：Mass per unit volume, rho = m / V.
+   例句：Density = mass / volume.
+
+113. volume
+   中文：体积（物体占据的空间）
+   释义：The amount of space an object occupies.
+   例句：Volume is measured in m^3.
+
+114. density formula
+   中文：密度公式 rho=m/V
+   释义：The equation linking density, mass and volume.
+   例句：rho = m / V.
+
+115. floating
+   中文：漂浮
+   释义：Resting on a liquid surface.
+   例句：Wood floats on water.
+
+116. sinking
+   中文：下沉
+   释义：Moving down through a fluid.
+   例句：A stone sinks in water.
+
+117. pressure
+   中文：压强（单位面积上的力）
+   释义：Force per unit area, p = F / A.
+   例句：Pressure = force / area.
+
+118. pressure in liquid
+   中文：液体压强（随深度增大）
+   释义：Pressure in a liquid increases with depth.
+   例句：p = rho g h in a liquid.
+
+119. atmospheric pressure
+   中文：大气压
+   释义：The pressure exerted by the air around us.
+   例句：Atmospheric pressure falls with altitude.
+
+120. barometer
+   中文：气压计（测大气压）
+   释义：An instrument measuring atmospheric pressure.
+   例句：A barometer forecasts weather.
+
+121. manometer
+   中文：压力计（测气体压强）
+   释义：A U-tube device measuring fluid pressure.
+   例句：A manometer compares pressures.
+
+122. hydraulic pressure
+   中文：液压（帕斯卡原理）
+   释义：Pressure transmitted equally in a liquid.
+   例句：Hydraulics use liquid pressure.
+
+123. moment
+   中文：力矩（力使物体转动的趋势）
+   释义：The turning effect of a force, M = F x d.
+   例句：Moment = force x perpendicular distance.
+
+124. moment of a force
+   中文：力矩（同 moment）
+   释义：The product of force and perpendicular distance.
+   例句：It is measured in newton-metres.
+
+125. pivot
+   中文：支点（杠杆转动点）
+   释义：The fixed point on which a lever turns.
+   例句：The seesaw turns on a pivot.
+
+126. fulcrum
+   中文：支点（同 pivot）
+   释义：The support point of a lever.
+   例句：The fulcrum is at the centre.
+
+127. lever
+   中文：杠杆（绕支点转动的硬杆）
+   释义：A rigid bar turning about a pivot.
+   例句：A crowbar is a lever.
+
+128. principle of moments
+   中文：力矩平衡原理
+   释义：For equilibrium, clockwise moments equal anticlockwise.
+   例句：Sum of moments is zero at balance.
+
+129. clockwise moment
+   中文：顺时针力矩
+   释义：A turning effect in the clockwise direction.
+   例句：Clockwise moments act to the right.
+
+130. anticlockwise moment
+   中文：逆时针力矩
+   释义：A turning effect opposite to clockwise.
+   例句：Anticlockwise moments balance them.
+
+131. centre of mass
+   中文：质心（质量集中点）
+   释义：The point where an object's mass seems to act.
+   例句：Balance at the centre of mass.
+
+132. centre of gravity
+   中文：重心（重力作用点）
+   释义：The point where weight appears to act.
+   例句：The centre of gravity is low.
+
+133. stability
+   中文：稳定性（抗翻倒能力）
+   释义：The ability of an object to resist toppling.
+   例句：A wide base improves stability.
+
+134. stable equilibrium
+   中文：稳定平衡
+   释义：Returns to position after a small displacement.
+   例句：A pendulum is in stable equilibrium.
+
+135. unstable equilibrium
+   中文：不稳定平衡
+   释义：Topples after a small displacement.
+   例句：A pencil on its tip is unstable.
+
+136. neutral equilibrium
+   中文：随遇平衡
+   释义：Stays in new position after displacement.
+   例句：A ball on a flat table is neutral.
+
+137. toppling
+   中文：翻倒
+   释义：Falling over when the line of action leaves the base.
+   例句：Toppling occurs if it tilts too far.
+
+138. base area
+   中文：底面积（影响稳定）
+   释义：The area of the support; larger aids stability.
+   例句：A larger base gives more stability.
+
+139. line of action
+   中文：作用线（力的方向延长线）
+   释义：The line along which a force acts.
+   例句：Toppling if it leaves the base.
+
+140. friction
+   中文：摩擦力（阻碍相对运动）
+   释义：The force opposing motion between surfaces.
+   例句：Friction slows a sliding block.
+
+141. frictional force
+   中文：摩擦力（同 friction）
+   释义：A contact force opposing relative motion.
+   例句：Friction acts opposite to motion.
+
+142. limiting friction
+   中文：最大静摩擦力
+   释义：The largest friction before motion starts.
+   例句：Push harder than limiting friction.
+
+143. static friction
+   中文：静摩擦
+   释义：Friction preventing motion from starting.
+   例句：Static friction holds the book.
+
+144. kinetic friction
+   中文：动摩擦
+   释义：Friction between moving surfaces.
+   例句：Kinetic friction is usually lower.
+
+145. viscous force
+   中文：黏滞力（流体内部摩擦）
+   释义：Resistance within a fluid to flow.
+   例句：Honey has a large viscous force.
+
+146. buoyancy
+   中文：浮力（向上的托力）
+   释义：The upward force a fluid exerts on an object.
+   例句：Buoyancy opposes weight.
+
+147. upthrust
+   中文：浮力（同 buoyancy）
+   释义：The upward force on an object in a fluid.
+   例句：Upthrust equals the weight displaced.
+
+148. Archimedes' principle
+   中文：阿基米德原理
+   释义：Upthrust equals the weight of fluid displaced.
+   例句：The lost weight equals upthrust.
+
+149. flotation
+   中文：漂浮条件
+   释义：An object floats if upthrust equals its weight.
+   例句：Ships float by displacing water.
+
+150. float
+   中文：漂浮（动词）
+   释义：To rest on or near the surface of a liquid.
+   例句：A cork will float.
+
+151. sink
+   中文：下沉（动词）
+   释义：To move downwards through a fluid.
+   例句：Iron sinks in water.
+
+152. Hooke's law
+   中文：胡克定律
+   释义：Extension is proportional to load, up to a limit.
+   例句：F = k x for a spring.
+
+153. spring constant
+   中文：劲度系数（k）
+   释义：Force per unit extension of a spring.
+   例句：k = F / x, measured in N/m.
+
+154. elastic
+   中文：弹性的（可恢复原状）
+   释义：Able to return to original shape after stretching.
+   例句：A rubber band is elastic.
+
+155. elastic limit
+   中文：弹性限度
+   释义：The maximum stretch before permanent deformation.
+   例句：Beyond it, the spring stays stretched.
+
+156. extension
+   中文：伸长量
+   释义：The increase in length when stretched.
+   例句：Extension = stretched - original.
+
+157. compression
+   中文：压缩量
+   释义：The decrease in length when squashed.
+   例句：A spring shows compression.
+
+158. deformation
+   中文：形变
+   释义：A change in an object's shape or size.
+   例句：Forces cause deformation.
+
+159. elastic deformation
+   中文：弹性形变
+   释义：Reversible change of shape.
+   例句：It recovers when unloaded.
+
+160. plastic deformation
+   中文：塑性形变（不可逆）
+   释义：Permanent change of shape after the limit.
+   例句：Clay shows plastic deformation.
+
+161. load
+   中文：载荷（施加的力/重物）
+   释义：The weight or force applied to a spring.
+   例句：Add load to stretch the spring.
+
+162. elastic potential energy
+   中文：弹性势能
+   释义：Stored energy in a stretched spring.
+   例句：E = 1/2 k x^2.
+
+163. strain energy
+   中文：应变能（同弹性势能）
+   释义：Energy stored due to deformation.
+   例句：Strain energy returns on release.
+
+164. work
+   中文：功（力×在力方向的位移）
+   释义：Energy transferred when a force moves an object.
+   例句：Work = force x distance.
+
+165. work done
+   中文：做功
+   释义：The energy transferred by a force moving.
+   例句：Work done = F x d.
+
+166. energy
+   中文：能量（做功的本领）
+   释义：The capacity to do work.
+   例句：Energy is measured in joules.
+
+167. kinetic energy
+   中文：动能
+   释义：Energy of a moving object, 1/2 m v^2.
+   例句：Faster objects have more KE.
+
+168. gravitational potential energy
+   中文：重力势能
+   释义：Energy due to height, m g h.
+   例句：Raise it to gain GPE.
+
+169. chemical energy
+   中文：化学能
+   释义：Energy stored in chemical bonds.
+   例句：Batteries store chemical energy.
+
+170. chemical potential energy
+   中文：化学势能
+   释义：Energy in substances available by reaction.
+   例句：Food has chemical potential energy.
+
+171. thermal energy
+   中文：热能（内能的一部分）
+   释义：Energy due to the temperature of a substance.
+   例句：Thermal energy flows from hot to cold.
+
+172. internal energy
+   中文：内能（分子总能量）
+   释义：The total kinetic and potential energy of particles.
+   例句：Heating raises internal energy.
+
+173. nuclear energy
+   中文：核能
+   释义：Energy stored in atomic nuclei.
+   例句：Nuclear energy powers reactors.
+
+174. electrical energy
+   中文：电能
+   释义：Energy carried by electric current.
+   例句：A lamp uses electrical energy.
+
+175. power
+   中文：功率（单位时间做功）
+   释义：The rate of doing work, P = E / t.
+   例句：Power = energy / time.
+
+176. efficiency
+   中文：效率（有用功/总功）
+   释义：Useful output energy divided by input energy.
+   例句：Efficiency is never over 100%.
+
+177. machine
+   中文：机械（省力装置）
+   释义：A device that transfers or changes force.
+   例句：A lever is a simple machine.
+
+178. effort
+   中文：施力（使用机械所施加的力）
+   释义：The force applied to a machine.
+   例句：Push the effort end down.
+
+179. mechanical advantage
+   中文：机械利益（省力倍数）
+   释义：Load divided by effort.
+   例句：MA = load / effort.
+
+180. velocity ratio
+   中文：速度比（位移比）
+   释义：Distance moved by effort over load.
+   例句：VR = effort distance / load distance.
+
+181. pulley
+   中文：滑轮
+   释义：A wheel with a rope to lift loads.
+   例句：A pulley reduces effort.
+
+182. inclined plane
+   中文：斜面（省力的简单机械）
+   释义：A sloping surface that reduces needed force.
+   例句：A ramp is an inclined plane.
+
+183. gear
+   中文：齿轮（改变力/转速）
+   释义：Toothed wheels that transfer rotation.
+   例句：Gears change speed and force.
+
+184. hydraulic system
+   中文：液压系统（帕斯卡原理）
+   释义：A system using liquids to multiply force.
+   例句：Brakes use a hydraulic system.
+
+185. Pascal's principle
+   中文：帕斯卡原理
+   释义：Pressure change in a liquid spreads equally.
+   例句：It lets hydraulics multiply force.
+
+186. pressure transmission
+   中文：压强传递
+   释义：Equal spread of pressure in a fluid.
+   例句：Pressure transmits in all directions.
+
+187. thrust
+   中文：推力（流体/发动机产生）
+   释义：A forward force, e.g. from a rocket.
+   例句：Thrust lifts the rocket.
+
+188. lubrication
+   中文：润滑（减小摩擦）
+   释义：Using oil to reduce friction.
+   例句：Lubrication cuts friction.
+
+189. rolling friction
+   中文：滚动摩擦
+   释义：Friction when an object rolls.
+   例句：Wheels reduce rolling friction.
+
+190. normal reaction
+   中文：支持力（法向反作用力）
+   释义：The perpendicular contact force from a surface.
+   例句：The table gives a normal reaction.
+
+191. tension
+   中文：拉力（绳中的张力）
+   释义：The pulling force in a string or rope.
+   例句：Tension holds the picture up.
+
+192. compression force
+   中文：压力（推/挤压的力）
+   释义：A force that squeezes an object.
+   例句：The pillar feels compression.
+
+193. newton-metre
+   中文：牛米（力矩单位 N·m）
+   释义：The unit of moment or torque.
+   例句：Moment is in newton-metres.
+
+194. joule
+   中文：焦耳（能量/功单位 J）
+   释义：The SI unit of energy and work.
+   例句：One joule is a small amount.
+
+195. watt
+   中文：瓦特（功率单位 W）
+   释义：The SI unit of power, one joule per second.
+   例句：A bulb uses 60 W.
+
+196. spring
+   中文：弹簧
+   释义：A coil that stretches or compresses elastically.
+   例句：A spring obeys Hooke's law.
+
+197. balance
+   中文：天平（测质量）
+   释义：An instrument comparing masses.
+   例句：Use a balance for mass.
+
+198. spring balance
+   中文：弹簧秤（测力）
+   释义：A spring device measuring force in newtons.
+   例句：A spring balance measures weight.
+
+199. newton meter
+   中文：测力计（牛顿计）
+   释义：An instrument measuring force in newtons.
+   例句：A newton meter reads 5 N.
+
+200. Crumple zone
+   中文：溃缩区（吸能缓冲）
+   释义：A car part that absorbs impact energy.
+   例句：Crumple zones improve safety.
+
+201. seat belt
+   中文：安全带（减少撞击伤害）
+   释义：A strap that restrains passengers in a crash.
+   例句：Seat belts reduce injury.
+
+202. air bag
+   中文：安全气囊
+   释义：A bag that inflates to cushion occupants.
+   例句：Air bags protect in collisions.
+
+203. energy transfer
+   中文：能量转移（能量从一个物体到另一个）
+   释义：The movement of energy from one place or form to another.
+   例句：Energy transfers from Sun to Earth.
+
+204. energy resource
+   中文：能源（提供能量的来源）
+   释义：A source from which useful energy is obtained.
+   例句：Coal is an energy resource.
+
+205. renewable
+   中文：可再生的（能源）
+   释义：An energy source that replenishes naturally.
+   例句：Wind is a renewable source.
+
+206. non-renewable
+   中文：不可再生的（能源）
+   释义：An energy source that will run out.
+   例句：Oil is non-renewable.
+
+207. conservation of energy
+   中文：能量守恒
+   释义：Energy cannot be created or destroyed, only transferred.
+   例句：Total energy stays constant.
+
+208. Sankey diagram
+   中文：桑基图（能量流向图）
+   释义：A diagram showing energy flows by arrow width.
+   例句：A Sankey diagram shows losses.
+
+209. energy flow
+   中文：能量流动
+   释义：The path energy takes through a system.
+   例句：Energy flow begins at the source.
+
+210. heat
+   中文：热（thermal energy 的俗称）
+   释义：Energy that flows due to temperature difference.
+   例句：Heat flows from hot to cold.
+
+211. temperature
+   中文：温度（冷热程度）
+   释义：A measure of how hot or cold something is.
+   例句：Temperature is in degrees Celsius.
+
+212. conduction
+   中文：热传导（固体中传热）
+   释义：Heat transfer through a solid by particles.
+   例句：Metals are good conductors.
+
+213. convection
+   中文：对流（流体中传热）
+   释义：Heat transfer by movement of fluids.
+   例句：Convection occurs in a liquid.
+
+214. radiation
+   中文：热辐射（以电磁波传热）
+   释义：Heat transfer by infrared waves, no medium.
+   例句：Radiation needs no medium.
+
+215. thermal conductor
+   中文：热导体
+   释义：A material that conducts heat well.
+   例句：Copper is a thermal conductor.
+
+216. thermal insulator
+   中文：绝热体（隔热材料）
+   释义：A material that slows heat transfer.
+   例句：Wool is a thermal insulator.
+
+217. specific heat capacity
+   中文：比热容（c）
+   释义：Energy to raise 1 kg by 1 degree.
+   例句：c = E / (m x delta T).
+
+218. specific latent heat
+   中文：比潜热（L）
+   释义：Energy to change 1 kg's state without heating.
+   例句：L = E / m during a change.
+
+219. latent heat
+   中文：潜热（相变吸收/放出的热）
+   释义：Heat absorbed or released during a change of state.
+   例句：Latent heat melts the ice.
+
+220. melting
+   中文：熔化（固→液）
+   释义：The change from solid to liquid by heating.
+   例句：Ice melting needs latent heat.
+
+221. boiling
+   中文：沸腾（液→气，内部汽化）
+   释义：Rapid vapourisation throughout a liquid.
+   例句：Water boils at 100 C.
+
+222. evaporation
+   中文：蒸发（液→气，表面汽化）
+   释义：Slow vapourisation from a liquid surface.
+   例句：Puddles evaporate in sun.
+
+223. condensation
+   中文：凝结（气→液）
+   释义：The change from vapour to liquid by cooling.
+   例句：Condensation forms on cold glass.
+
+224. freezing
+   中文：凝固（液→固）
+   释义：The change from liquid to solid by cooling.
+   例句：Water freezes at 0 C.
+
+225. sublimation
+   中文：升华（固→气直接）
+   释义：Direct change from solid to gas.
+   例句：Dry ice sublimes.
+
+226. fusion melting
+   中文：熔化（同 melting）
+   释义：The process of melting; latent heat of fusion.
+   例句：Latent heat of fusion melts ice.
+
+227. vapourisation
+   中文：汽化（液→气）
+   释义：The change from liquid to vapour.
+   例句：Boiling is rapid vapourisation.
+
+228. specific latent heat of fusion
+   中文：熔化比潜热
+   释义：Energy to melt 1 kg at its melting point.
+   例句：L_f for ice is 334 kJ/kg.
+
+229. specific latent heat of vapourisation
+   中文：汽化比潜热
+   释义：Energy to boil 1 kg at its boiling point.
+   例句：L_v for water is large.
+
+230. U-value
+   中文：传热系数 U 值
+   释义：A measure of how fast heat passes through; lower is better.
+   例句：Good walls have low U-value.
+
+231. payback time
+   中文：回收期（节能设备回本时间）
+   释义：Time for savings to repay an investment.
+   例句：Short payback time is better.
+
+232. cost effectiveness
+   中文：性价比（成本效益）
+   释义：Value for money of an energy measure.
+   例句：Compare cost effectiveness.
+
+233. fossil fuel
+   中文：化石燃料
+   释义：Fuel from ancient remains: coal, oil, gas.
+   例句：Fossil fuels are non-renewable.
+
+234. coal
+   中文：煤
+   释义：A solid fossil fuel.
+   例句：Coal burns to release heat.
+
+235. oil
+   中文：石油
+   释义：A liquid fossil fuel.
+   例句：Oil is refined into fuels.
+
+236. natural gas
+   中文：天然气
+   释义：A gaseous fossil fuel, mainly methane.
+   例句：Natural gas heats homes.
+
+237. solar energy
+   中文：太阳能
+   释义：Energy from the Sun's radiation.
+   例句：Solar panels collect sunlight.
+
+238. wind energy
+   中文：风能
+   释义：Energy from moving air.
+   例句：Wind turbines use wind energy.
+
+239. hydroelectric
+   中文：水力发电
+   释义：Electricity from falling water.
+   例句：Dams make hydroelectric power.
+
+240. geothermal
+   中文：地热能
+   释义：Heat energy from inside the Earth.
+   例句：Geothermal heats buildings.
+
+241. tidal energy
+   中文：潮汐能
+   释义：Energy from the rise and fall of tides.
+   例句：Tidal barrages generate power.
+
+242. wave energy
+   中文：波浪能
+   释义：Energy from ocean surface waves.
+   例句：Wave energy is still developing.
+
+243. biomass
+   中文：生物质能
+   释义：Energy from burning plant or animal matter.
+   例句：Biomass is renewable.
+
+244. power station
+   中文：发电站
+   释义：A plant that generates electricity.
+   例句：A power station burns fuel.
+
+245. fuel
+   中文：燃料（燃烧供能的物质）
+   释义：A substance that releases energy when burned.
+   例句：Petrol is a fuel.
+
+246. infrared radiation
+   中文：红外线辐射
+   释义：Heat radiation of longer wavelength than light.
+   例句：Infrared warms objects.
+
+247. greenhouse effect
+   中文：温室效应
+   释义：Trapping of heat by atmospheric gases.
+   例句：The greenhouse effect warms Earth.
+
+248. global warming
+   中文：全球变暖
+   释义：The rise in Earth's average temperature.
+   例句：Global warming melts ice.
+
+249. climate change
+   中文：气候变化
+   释义：Long-term shifts in weather patterns.
+   例句：Climate change affects coasts.
+
+250. carbon footprint
+   中文：碳足迹（碳排放量）
+   释义：The total greenhouse gas emitted by an activity.
+   例句：Cut your carbon footprint.
+
+251. calorimeter
+   中文：量热器（测热量）
+   释义：A device measuring heat transferred.
+   例句：A calorimeter finds specific heat.
+
+252. heat capacity
+   中文：热容
+   释义：Energy needed to raise temperature by 1 degree.
+   例句：Heat capacity = m x c.
+
+253. transition temperature
+   中文：转变温度（相变点）
+   释义：The temperature at which state changes.
+   例句：The boiling point is one.
+
+254. non-renewable resource
+   中文：不可再生资源
+   释义：A resource that cannot be replaced quickly.
+   例句：Uranium is non-renewable.
+
+255. renewable resource
+   中文：可再生资源
+   释义：A resource naturally replenished.
+   例句：Sunlight is renewable.
+
+256. primary energy
+   中文：一次能源（直接取自自然）
+   释义：Energy in its raw natural form.
+   例句：Crude oil is primary energy.
+
+257. secondary energy
+   中文：二次能源（转化后的）
+   释义：Energy converted from a primary source.
+   例句：Electricity is secondary energy.
+
+258. energy saving
+   中文：节能
+   释义：Reducing energy use or loss.
+   例句：Insulation gives energy saving.
+
+259. insulation
+   中文：隔热/绝缘（减少传热）
+   释义：Material slowing heat or charge transfer.
+   例句：Loft insulation saves heat.
+
+260. double glazing
+   中文：双层玻璃（隔热）
+   释义：Two panes with air gap to reduce loss.
+   例句：Double glazing cuts heat loss.
+
+261. cavity wall
+   中文：空心墙（隔热）
+   释义：A wall with an air gap for insulation.
+   例句：Cavity walls trap air.
+
+262. thermal conductivity
+   中文：热导率
+   释义：A material's ability to conduct heat.
+   例句：Low conductivity insulates.
+
+263. heat loss
+   中文：热损失
+   释义：Energy wasted by unwanted transfer.
+   例句：Reduce heat loss from roofs.
+
+264. useful energy
+   中文：有用能量
+   释义：Energy that goes to the intended purpose.
+   例句：Light is useful from a bulb.
+
+265. wasted energy
+   中文：废能（散失的能量）
+   释义：Energy not used for the purpose, often as heat.
+   例句：Sound is wasted energy.
+
+266. energy equation
+   中文：能量方程
+   释义：Input = useful output + wasted.
+   例句：Balance the energy equation.
+
+267. wave
+   中文：波（振动的传播）
+   释义：A disturbance that transfers energy without matter.
+   例句：A wave carries energy.
+
+268. wave motion
+   中文：波动
+   释义：The transfer of energy by oscillations.
+   例句：Wave motion needs a source.
+
+269. transverse wave
+   中文：横波（振动垂直传播方向）
+   释义：A wave with oscillations across the direction.
+   例句：Light is a transverse wave.
+
+270. longitudinal wave
+   中文：纵波（振动平行传播方向）
+   释义：A wave with oscillations along the direction.
+   例句：Sound is longitudinal.
+
+271. wavefront
+   中文：波前（同相点连线）
+   释义：A line joining points of a wave in phase.
+   例句：Wavefronts are perpendicular to rays.
+
+272. ripple tank
+   中文：水波槽（观察水波）
+   释义：A shallow tank to study water waves.
+   例句：A ripple tank shows reflection.
+
+273. amplitude
+   中文：振幅（最大位移）
+   释义：The maximum displacement from the rest position.
+   例句：Loud sound has large amplitude.
+
+274. wavelength
+   中文：波长（相邻同相点间距）
+   释义：The distance between two adjacent crests.
+   例句：Wavelength is shown by lambda.
+
+275. frequency
+   中文：频率（单位时间振动次数）
+   释义：The number of waves passing per second.
+   例句：Frequency is measured in hertz.
+
+276. period
+   中文：周期（一次振动的时间）
+   释义：The time for one complete wave or oscillation.
+   例句：Period = 1 / frequency.
+
+277. wave speed
+   中文：波速
+   释义：How fast a wave travels, v = f x lambda.
+   例句：Wave speed = frequency x wavelength.
+
+278. speed of wave
+   中文：波速（同 wave speed）
+   释义：Distance a wave travels per second.
+   例句：Sound's speed is about 340 m/s.
+
+279. hertz
+   中文：赫兹（频率单位 Hz）
+   释义：The SI unit of frequency.
+   例句：One hertz is one cycle per second.
+
+280. oscillation
+   中文：振动（往复运动）
+   释义：A repeated back-and-forth motion.
+   例句：A pendulum shows oscillation.
+
+281. vibration
+   中文：振动（同 oscillation）
+   释义：Rapid back-and-forth movement.
+   例句：Sound is a vibration.
+
+282. crest
+   中文：波峰（横波最高点）
+   释义：The highest point of a transverse wave.
+   例句：Measure crest to crest.
+
+283. trough
+   中文：波谷（横波最低点）
+   释义：The lowest point of a transverse wave.
+   例句：The trough is below the line.
+
+284. compression
+   中文：密部（纵波密集处）
+   释义：A region of high pressure in a longitudinal wave.
+   例句：Compressions travel in sound.
+
+285. rarefaction
+   中文：疏部（纵波稀疏处）
+   释义：A region of low pressure in a longitudinal wave.
+   例句：Rarefactions follow compressions.
+
+286. reflection
+   中文：反射（波遇界面折回）
+   释义：A wave bouncing back from a surface.
+   例句：Echoes are reflection of sound.
+
+287. refraction
+   中文：折射（波斜入不同介质偏折）
+   释义：Bending of a wave entering a new medium.
+   例句：A straw looks bent by refraction.
+
+288. diffraction
+   中文：衍射（波绕过障碍物）
+   释义：Spreading of waves past an edge or gap.
+   例句：Sound diffracts round corners.
+
+289. law of reflection
+   中文：反射定律
+   释义：Angle of incidence equals angle of reflection.
+   例句：The normal bisects the angles.
+
+290. normal
+   中文：法线（垂直界面的线）
+   释义：A line perpendicular to a surface at a point.
+   例句：Angles are measured from the normal.
+
+291. angle of incidence
+   中文：入射角
+   释义：The angle between the incident ray and normal.
+   例句：It equals the reflection angle.
+
+292. angle of reflection
+   中文：反射角
+   释义：The angle between the reflected ray and normal.
+   例句：It equals the incidence angle.
+
+293. angle of refraction
+   中文：折射角
+   释义：The angle between refracted ray and normal.
+   例句：It changes with the medium.
+
+294. refractive index
+   中文：折射率（n）
+   释义：A measure of how much a medium bends light.
+   例句：n = sin i / sin r.
+
+295. total internal reflection
+   中文：全内反射
+   释义：Reflection inside a dense medium at a steep angle.
+   例句：Fibres use total internal reflection.
+
+296. critical angle
+   中文：临界角
+   释义：The angle above which TIR occurs.
+   例句：Beyond it, light reflects fully.
+
+297. prism
+   中文：棱镜（使光色散）
+   释义：A glass block that bends and disperses light.
+   例句：A prism splits white light.
+
+298. dispersion
+   中文：色散（光分成彩色）
+   释义：Splitting of white light into colours.
+   例句：A prism causes dispersion.
+
+299. spectrum
+   中文：光谱（按波长排列）
+   释义：A band of colours from dispersed light.
+   例句：A rainbow is a spectrum.
+
+300. lens
+   中文：透镜（会聚/发散光的镜片）
+   释义：A curved glass that bends light rays.
+   例句：A lens forms an image.
+
+301. convex lens
+   中文：凸透镜（会聚透镜）
+   释义：A lens that converges parallel rays.
+   例句：A convex lens can burn paper.
+
+302. concave lens
+   中文：凹透镜（发散透镜）
+   释义：A lens that diverges parallel rays.
+   例句：Concave lenses correct short-sight.
+
+303. focal length
+   中文：焦距（f）
+   释义：Distance from lens to its focal point.
+   例句：Shorter focal length bends more.
+
+304. focal point
+   中文：焦点（光线会聚点）
+   释义：The point where rays converge or seem from.
+   例句：The image forms at the focal point.
+
+305. principal axis
+   中文：主光轴（过透镜中心的轴）
+   释义：The line through the centre of a lens.
+   例句：Rays on the axis pass straight.
+
+306. real image
+   中文：实像（可投屏）
+   释义：An image formed by real rays, can be projected.
+   例句：A cinema shows a real image.
+
+307. virtual image
+   中文：虚像（不可投屏）
+   释义：An image from extended rays, not projectable.
+   例句：A mirror gives a virtual image.
+
+308. magnification
+   中文：放大率
+   释义：Image height divided by object height.
+   例句：Magnification = image / object.
+
+309. electromagnetic spectrum
+   中文：电磁波谱
+   释义：The range of electromagnetic waves by wavelength.
+   例句：Radio to gamma are EM waves.
+
+310. electromagnetic wave
+   中文：电磁波
+   释义：A transverse wave of electric and magnetic fields.
+   例句：Light is an electromagnetic wave.
+
+311. radio wave
+   中文：无线电波
+   释义：Longest EM waves, for communication.
+   例句：Radio waves carry broadcasts.
+
+312. microwave
+   中文：微波
+   释义：EM waves used in cooking and phones.
+   例句：Microwaves heat food.
+
+313. infrared
+   中文：红外线
+   释义：EM waves just beyond red light, felt as heat.
+   例句：Infrared remotes control TVs.
+
+314. visible light
+   中文：可见光
+   释义：EM waves the eye can detect.
+   例句：Visible light lets us see.
+
+315. ultraviolet
+   中文：紫外线
+   释义：EM waves beyond violet, cause sunburn.
+   例句：UV sterilises equipment.
+
+316. X-ray
+   中文：X 射线
+   释义：High-energy waves that pass through soft tissue.
+   例句：X-rays image bones.
+
+317. gamma ray
+   中文：伽马射线
+   释义：Highest-energy EM waves from nuclei.
+   例句：Gamma rays treat cancer.
+
+318. speed of light
+   中文：光速（c）
+   释义：The speed of light in a vacuum, 3x10^8 m/s.
+   例句：Nothing exceeds the speed of light.
+
+319. sound wave
+   中文：声波
+   释义：A longitudinal wave travelling through a medium.
+   例句：Sound needs a medium.
+
+320. pitch
+   中文：音高（由频率决定）
+   释义：How high or low a sound is; set by frequency.
+   例句：Higher frequency gives higher pitch.
+
+321. loudness
+   中文：响度（由振幅决定）
+   释义：How loud a sound is; set by amplitude.
+   例句：Bigger amplitude means louder.
+
+322. echo
+   中文：回声（声波反射）
+   释义：A reflected sound heard later.
+   例句：Shout to hear an echo.
+
+323. ultrasound
+   中文：超声波（高于人耳范围）
+   释义：Sound above 20 kHz, used in scanning.
+   例句：Ultrasound images babies.
+
+324. infrasound
+   中文：次声波（低于人耳范围）
+   释义：Sound below 20 Hz.
+   例句：Earthquakes make infrasound.
+
+325. sonar
+   中文：声呐（用回声测距）
+   释义：Uses ultrasound echoes to detect objects.
+   例句：Sonar finds the seabed.
+
+326. noise
+   中文：噪声（杂乱无章的声音）
+   释义：Unwanted or loud sound.
+   例句：Noise can harm hearing.
+
+327. decibel
+   中文：分贝（dB，声音强度单位）
+   释义：The unit of sound level.
+   例句：0 dB is the threshold.
+
+328. Doppler effect
+   中文：多普勒效应
+   释义：Change in frequency from relative motion.
+   例句：Sirens shift by the Doppler effect.
+
+329. polarisation
+   中文：偏振（横波限定振动方向）
+   释义：Restricting vibrations to one plane.
+   例句：Polarised light cuts glare.
+
+330. coherence
+   中文：相干性（同频同相）
+   释义：Waves with constant phase difference.
+   例句：Lasers are coherent.
+
+331. superposition
+   中文：叠加原理
+   释义：Waves add where they meet.
+   例句：Superposition makes interference.
+
+332. interference
+   中文：干涉（波叠加加强/抵消）
+   释义：The combining of waves to reinforce or cancel.
+   例句：Interference colours soap films.
+
+333. constructive interference
+   中文：相长干涉
+   释义：Waves meet in phase and add up.
+   例句：It gives a bright fringe.
+
+334. destructive interference
+   中文：相消干涉
+   释义：Waves meet out of phase and cancel.
+   例句：It gives a dark fringe.
+
+335. node
+   中文：波节（干涉静止点）
+   释义：A point of no displacement in interference.
+   例句：Nodes are still points.
+
+336. antinode
+   中文：波腹（干涉最大点）
+   释义：A point of maximum displacement.
+   例句：Antinodes move most.
+
+337. medium
+   中文：介质（波传播的物质）
+   释义：The substance a wave travels through.
+   例句：Sound needs a medium.
+
+338. vacuum
+   中文：真空（无物质的空间）
+   释义：A space with no matter; light passes, sound not.
+   例句：Sound cannot travel in a vacuum.
+
+339. ray
+   中文：光线（表示传播方向的线）
+   释义：A line showing the direction of a wave.
+   例句：Draw a ray for the beam.
+
+340. incident ray
+   中文：入射线
+   释义：The ray approaching a surface.
+   例句：The incident ray hits the mirror.
+
+341. reflected ray
+   中文：反射线
+   释义：The ray bouncing from a surface.
+   例句：The reflected ray obeys the law.
+
+342. refracted ray
+   中文：折射线
+   释义：The ray bending into a new medium.
+   例句：The refracted ray bends.
+
+343. optical fibre
+   中文：光纤（导光玻璃丝）
+   释义：A thin glass thread guiding light by TIR.
+   例句：Fibres carry internet data.
+
+344. endoscope
+   中文：内窥镜（医用光纤）
+   释义：A medical scope using optical fibres.
+   例句：An endoscope views inside.
+
+345. seismic wave
+   中文：地震波
+   释义：Waves from earthquakes through Earth.
+   例句：Seismic waves reveal structure.
+
+346. path difference
+   中文：波程差
+   释义：The difference in distance travelled by waves.
+   例句：Path difference sets interference.
+
+347. phase
+   中文：相位（振动所处阶段）
+   释义：The stage of an oscillation cycle.
+   例句：In phase means aligned.
+
+348. in phase
+   中文：同相
+   释义：Oscillations at the same stage.
+   例句：In-phase waves reinforce.
+
+349. out of phase
+   中文：反相/异相
+   释义：Oscillations at opposite stages.
+   例句：Out-of-phase waves cancel.
+
+350. monochromatic
+   中文：单色的（单一波长）
+   释义：Light of one wavelength or colour.
+   例句：A laser is monochromatic.
+
+351. refractive index of air
+   中文：空气折射率
+   释义：About 1.0003, near 1.
+   例句：Treat air as n = 1.
+
+352. converging
+   中文：会聚（使光线集中）
+   释义：Causing rays to meet.
+   例句：A converging lens focuses.
+
+353. diverging
+   中文：发散（使光线散开）
+   释义：Causing rays to spread.
+   例句：A diverging lens spreads rays.
+
+354. image
+   中文：像（透镜/镜成的图）
+   释义：The picture formed by rays.
+   例句：The lens forms a real image.
+
+355. object distance
+   中文：物距（u）
+   释义：Distance from object to lens.
+   例句：Use it in the lens equation.
+
+356. image distance
+   中文：像距（v）
+   释义：Distance from image to lens.
+   例句：v is found from the equation.
+
+357. lens equation
+   中文：透镜公式 1/u+1/v=1/f
+   释义：Relates object, image and focal distances.
+   例句：1/u + 1/v = 1/f.
+
+358. sound range
+   中文：听觉范围（20 Hz–20 kHz）
+   释义：The frequencies the human ear detects.
+   例句：Above it is ultrasound.
+
+359. electric current
+   中文：电流（电荷的流动）
+   释义：The flow of electric charge, measured in amperes.
+   例句：Current is the rate of flow.
+
+360. conventional current
+   中文：常规电流（正电荷流向）
+   释义：Current direction from positive to negative.
+   例句：Conventional current leaves +.
+
+361. electron flow
+   中文：电子流（负电荷流向）
+   释义：The actual movement of electrons, negative to positive.
+   例句：Electrons flow opposite to current.
+
+362. circuit
+   中文：电路（电流通路）
+   释义：A complete path for electric current.
+   例句：A circuit must be closed.
+
+363. series circuit
+   中文：串联电路
+   释义：Components in one single loop.
+   例句：In series, current is the same.
+
+364. parallel circuit
+   中文：并联电路
+   释义：Components on separate branches.
+   例句：In parallel, voltage is the same.
+
+365. cell
+   中文：电池（单节）
+   释义：A single source of electrical energy.
+   例句：A cell provides about 1.5 V.
+
+366. battery
+   中文：电池组（多节串联）
+   释义：Two or more cells together.
+   例句：A battery powers the torch.
+
+367. power supply
+   中文：电源
+   释义：A source providing electrical energy.
+   例句：Mains is a power supply.
+
+368. lamp
+   中文：灯泡（用电器）
+   释义：A component that lights when current flows.
+   例句：The lamp glows in the circuit.
+
+369. bulb
+   中文：灯泡（同 lamp）
+   释义：A light-emitting component.
+   例句：The bulb is bright.
+
+370. resistor
+   中文：电阻器（限流元件）
+   释义：A component that opposes current.
+   例句：A resistor limits current.
+
+371. variable resistor
+   中文：可变电阻
+   释义：A resistor whose value can be changed.
+   例句：A variable resistor dims the lamp.
+
+372. rheostat
+   中文：变阻器（同 variable resistor）
+   释义：A coil used to vary resistance.
+   例句：A rheostat controls speed.
+
+373. ammeter
+   中文：电流表（测电流）
+   释义：A meter measuring current in amperes.
+   例句：An ammeter is in series.
+
+374. voltmeter
+   中文：电压表（测电压）
+   释义：A meter measuring potential difference in volts.
+   例句：A voltmeter is in parallel.
+
+375. potential difference
+   中文：电势差（电压）
+   释义：The energy per charge between two points.
+   例句：p.d. drives the current.
+
+376. voltage
+   中文：电压（同 potential difference）
+   释义：The push that moves charge round a circuit.
+   例句：Voltage is measured in volts.
+
+377. electromotive force
+   中文：电动势（e.m.f.）
+   释义：The energy per charge supplied by a source.
+   例句：e.m.f. is in volts.
+
+378. resistance
+   中文：电阻（R）
+   释义：Opposition to current, R = V / I.
+   例句：Resistance is in ohms.
+
+379. ohm
+   中文：欧姆（电阻单位 Ω）
+   释义：The SI unit of resistance.
+   例句：One ohm is small resistance.
+
+380. Ohm's law
+   中文：欧姆定律
+   释义：Current is proportional to voltage at fixed R.
+   例句：V = I x R.
+
+381. fixed resistor
+   中文：固定电阻
+   释义：A resistor of constant value.
+   例句：Use a fixed resistor for bias.
+
+382. light-dependent resistor
+   中文：光敏电阻（LDR）
+   释义：A resistor whose resistance falls with light.
+   例句：An LDR switches on at night.
+
+383. thermistor
+   中文：热敏电阻
+   释义：A resistor whose resistance falls as it warms.
+   例句：A thermistor senses temperature.
+
+384. diode
+   中文：二极管（单向导电）
+   释义：A component allowing current one way only.
+   例句：A diode blocks reverse current.
+
+385. light-emitting diode
+   中文：发光二极管（LED）
+   释义：A diode that emits light when forward-biased.
+   例句：An LED uses little power.
+
+386. LED
+   中文：发光二极管（同 light-emitting diode）
+   释义：A diode that lights up with current.
+   例句：LEDs are efficient lamps.
+
+387. fuse
+   中文：保险丝（过流熔断保护）
+   释义：A wire that melts to break excess current.
+   例句：A fuse protects the circuit.
+
+388. circuit breaker
+   中文：断路器（自动跳闸）
+   释义：A switch that cuts current when overloaded.
+   例句：A breaker resets after tripping.
+
+389. earthing
+   中文：接地（安全接大地）
+   释义：Connecting metal parts to the ground.
+   例句：Earthing prevents shocks.
+
+390. live wire
+   中文：火线（带电导线）
+   释义：The wire carrying the supply voltage.
+   例句：The live wire is dangerous.
+
+391. neutral wire
+   中文：零线（回路导线）
+   释义：The wire completing the circuit at zero V.
+   例句：The neutral wire returns current.
+
+392. earth wire
+   中文：地线（保护导线）
+   释义：A safety wire to earth the casing.
+   例句：The earth wire is green-yellow.
+
+393. double insulation
+   中文：双重绝缘（无地线也可安全）
+   释义：Two layers of insulation, no earth needed.
+   例句：It has the double-square mark.
+
+394. alternating current
+   中文：交流电（AC）
+   释义：Current that reverses direction repeatedly.
+   例句：Mains is alternating current.
+
+395. direct current
+   中文：直流电（DC）
+   释义：Current flowing one way only.
+   例句：A battery gives DC.
+
+396. mains frequency
+   中文：市电频率（50 Hz）
+   释义：The number of AC cycles per second.
+   例句：Mains frequency is 50 Hz.
+
+397. mains electricity
+   中文：市电（家用交流电）
+   释义：The AC supply to homes, about 230 V.
+   例句：Mains electricity is 50 Hz.
+
+398. plug
+   中文：插头（连接市电）
+   释义：A connector linking an appliance to mains.
+   例句：Wire the plug correctly.
+
+399. kilowatt-hour
+   中文：千瓦时（电能单位 kWh）
+   释义：Energy used by 1 kW in one hour.
+   例句：Bills use kilowatt-hours.
+
+400. electrical power
+   中文：电功率
+   释义：The rate of electrical energy transfer, P = VI.
+   例句：Power = voltage x current.
+
+401. electrical energy use
+   中文：电能利用（电做的功）
+   释义：Energy transferred by a current, E = Pt.
+   例句：E = V x I x t.
+
+402. domestic electricity
+   中文：家庭用电
+   释义：Electrical supply and use in the home.
+   例句：Domestic circuits have rings.
+
+403. magnet
+   中文：磁铁
+   释义：An object that attracts magnetic materials.
+   例句：A magnet has two poles.
+
+404. magnetic field
+   中文：磁场
+   释义：The region where a magnetic force acts.
+   例句：Iron filings show the field.
+
+405. magnetic field line
+   中文：磁感线
+   释义：A line showing the field direction.
+   例句：Field lines leave the north pole.
+
+406. north pole
+   中文：北极（N 极）
+   释义：The pole that seeks geographic north.
+   例句：Like poles repel.
+
+407. south pole
+   中文：南极（S 极）
+   释义：The pole that seeks geographic south.
+   例句：Unlike poles attract.
+
+408. magnetic pole
+   中文：磁极
+   释义：The end of a magnet where field is strongest.
+   例句：Poles attract opposites.
+
+409. ferromagnetic
+   中文：铁磁的（易磁化）
+   释义：Strongly attracted to magnets, like iron.
+   例句：Iron is ferromagnetic.
+
+410. magnetic material
+   中文：磁性材料
+   释义：A material a magnet attracts.
+   例句：Steel is a magnetic material.
+
+411. electromagnet
+   中文：电磁铁
+   释义：A magnet made by current in a coil.
+   例句：An electromagnet can be switched.
+
+412. solenoid
+   中文：螺线管（通电线圈）
+   释义：A coil of wire that acts as a magnet.
+   例句：A solenoid makes a field.
+
+413. coil
+   中文：线圈
+   释义：A wound length of wire.
+   例句：More turns strengthen the field.
+
+414. magnetic flux
+   中文：磁通量
+   释义：A measure of the magnetic field through area.
+   例句：Motors use changing flux.
+
+415. motor effect
+   中文：电动机效应
+   释义：A force on a current in a magnetic field.
+   例句：The motor effect spins motors.
+
+416. Fleming's left-hand rule
+   中文：弗莱明左手定则
+   释义：Gives force direction for motor effect.
+   例句：Use it for motors.
+
+417. electric motor
+   中文：电动机
+   释义：A device turning current into rotation.
+   例句：A motor spins the fan.
+
+418. force on a current
+   中文：电流受力（安培力）
+   释义：A wire in a field feels a force.
+   例句：F = B I L.
+
+419. loudspeaker
+   中文：扬声器（电声转换）
+   释义：Uses the motor effect to make sound.
+   例句：A loudspeaker moves a cone.
+
+420. generator
+   中文：发电机（发电）
+   释义：A device turning motion into electricity.
+   例句：A generator powers the grid.
+
+421. dynamo
+   中文：直流发电机
+   释义：A generator producing direct current.
+   例句：A bicycle dynamo lights it.
+
+422. electromagnetic induction
+   中文：电磁感应
+   释义：Voltage induced by a changing magnetic field.
+   例句：Moving a magnet makes a voltage.
+
+423. Fleming's right-hand rule
+   中文：弗莱明右手定则
+   释义：Gives induced current direction.
+   例句：Use it for generators.
+
+424. alternator
+   中文：交流发电机
+   释义：A generator producing alternating current.
+   例句：Car alternators charge batteries.
+
+425. transformer
+   中文：变压器（改变交流电压）
+   释义：Changes AC voltage using two coils.
+   例句：A transformer steps voltage.
+
+426. step-up transformer
+   中文：升压变压器
+   释义：Raises voltage; more secondary turns.
+   例句：Step-up feeds the grid.
+
+427. step-down transformer
+   中文：降压变压器
+   释义：Lowers voltage; fewer secondary turns.
+   例句：Step-down powers homes.
+
+428. primary coil
+   中文：原线圈
+   释义：The input coil of a transformer.
+   例句：AC feeds the primary coil.
+
+429. secondary coil
+   中文：副线圈
+   释义：The output coil of a transformer.
+   例句：The secondary gives output.
+
+430. turns ratio
+   中文：匝数比
+   释义：Secondary turns divided by primary turns.
+   例句：V_s / V_p = N_s / N_p.
+
+431. National Grid
+   中文：国家电网（输电网络）
+   释义：The network distributing electricity.
+   例句：The Grid uses high voltage.
+
+432. power transmission
+   中文：输电（高压减损）
+   释义：Sending electricity, best at high voltage.
+   例句：High V cuts I and loss.
+
+433. cathode ray
+   中文：阴极射线（电子束）
+   释义：A stream of electrons in a vacuum.
+   例句：Cathode rays are electrons.
+
+434. cathode-ray oscilloscope
+   中文：示波器（CRO）
+   释义：A screen displaying voltage against time.
+   例句：A CRO shows waveforms.
+
+435. oscilloscope
+   中文：示波器（同 CRO）
+   释义：An instrument plotting voltage vs time.
+   例句：Use it to measure p.d.
+
+436. time base
+   中文：时基（水平扫描）
+   释义：The horizontal sweep speed of a CRO.
+   例句：Set the time base in ms/div.
+
+437. Y-plate
+   中文：Y 偏转板（控制幅度）
+   释义：Plates deflecting the beam vertically.
+   例句：Y-gain sets the scale.
+
+438. capacitor
+   中文：电容器（储电荷）
+   释义：A component storing charge and energy.
+   例句：A capacitor smooths DC.
+
+439. charge
+   中文：电荷（带电量）
+   释义：A property causing electric forces, in coulombs.
+   例句：Charge is carried by electrons.
+
+440. coulomb
+   中文：库仑（电荷单位 C）
+   释义：The SI unit of electric charge.
+   例句：One coulomb is much charge.
+
+441. electric field
+   中文：电场
+   释义：The region where a charge feels a force.
+   例句：A field acts on charges.
+
+442. potential
+   中文：电势（电位）
+   释义：Energy per unit charge at a point.
+   例句：Potential differs across a cell.
+
+443. short circuit
+   中文：短路（电流绕过用电器）
+   释义：A low-resistance path causing excess current.
+   例句：A short circuit blows the fuse.
+
+444. open circuit
+   中文：开路（断路）
+   释义：A broken path with no current.
+   例句：An open circuit stops flow.
+
+445. closed circuit
+   中文：闭合电路
+   释义：A complete path allowing current.
+   例句：A closed circuit works.
+
+446. component
+   中文：元件（电路部件）
+   释义：A part of an electric circuit.
+   例句：List each component.
+
+447. switch
+   中文：开关（通断电路）
+   释义：A device to open or close a circuit.
+   例句：A switch controls the lamp.
+
+448. terminal
+   中文：接线端（电池/电源极）
+   释义：The point where a source connects.
+   例句：Connect to each terminal.
+
+449. current-potential difference graph
+   中文：I-V 特性曲线
+   释义：A plot of current against voltage.
+   例句：Its slope gives conductance.
+
+450. ohmic conductor
+   中文：欧姆导体
+   释义：A conductor obeying Ohm's law.
+   例句：A wire is ohmic.
+
+451. non-ohmic
+   中文：非欧姆的
+   释义：Not following Ohm's law.
+   例句：A diode is non-ohmic.
+
+452. resistivity
+   中文：电阻率
+   释义：A material's resistance per unit size.
+   例句：Rho = R A / L.
+
+453. length effect on resistance
+   中文：长度影响电阻
+   释义：Longer wires have more resistance.
+   例句：R is proportional to length.
+
+454. area effect on resistance
+   中文：截面积影响电阻
+   释义：Thicker wires have less resistance.
+   例句：R is inversely proportional to area.
+
+455. temperature effect on resistance
+   中文：温度影响电阻
+   释义：Most wires' resistance rises with heat.
+   例句：Metal resistance grows with T.
+
+456. filament lamp
+   中文：白炽灯（灯丝）
+   释义：A lamp with a resistive wire that glows.
+   例句：Its resistance rises when hot.
+
+457. relay
+   中文：继电器（用弱电控强电）
+   释义：A switch operated by an electromagnet.
+   例句：A relay controls a motor.
+
+458. bell
+   中文：电铃（电磁振动）
+   释义：A ringing device using an electromagnet.
+   例句：A bell uses the motor effect.
+
+459. magnetic compass
+   中文：指南针
+   释义：A small magnet showing field direction.
+   例句：A compass points north.
+
+460. induced magnet
+   中文：感应磁体
+   释义：A magnetic material briefly magnetised.
+   例句：Iron becomes an induced magnet.
+
+461. permanent magnet
+   中文：永磁体
+   释义：A magnet that keeps its magnetism.
+   例句：A fridge magnet is permanent.
+
+462. demagnetise
+   中文：退磁
+   释义：To remove a material's magnetism.
+   例句：Heat can demagnetise it.
+
+463. magnetise
+   中文：磁化
+   释义：To make a material magnetic.
+   例句：Stroke it to magnetise.
+
+464. induced current
+   中文：感应电流
+   释义：A current from electromagnetic induction.
+   例句：It opposes the change.
+
+465. induced voltage
+   中文：感应电压
+   释义：A voltage from a changing field.
+   例句：Generators give induced voltage.
+
+466. Lenz's law
+   中文：楞次定律
+   释义：Induced current opposes the change causing it.
+   例句：Lenz's law conserves energy.
+
+467. transformer equation
+   中文：变压器公式
+   释义：Links voltages and turns.
+   例句：V_s/V_p = N_s/N_p.
+
+468. high voltage
+   中文：高压（输电）
+   释义：A large potential difference for transmission.
+   例句：High voltage cuts losses.
+
+469. low voltage
+   中文：低压（用电侧）
+   释义：Reduced voltage safe for use.
+   例句：Homes use low voltage.
+
+470. earthing wire colour
+   中文：地线颜色（黄绿）
+   释义：The earth wire is green and yellow.
+   例句：Spot it by colour.
+
+471. live wire colour
+   中文：火线颜色（棕）
+   释义：The live wire is brown.
+   例句：The live wire is brown.
+
+472. neutral wire colour
+   中文：零线颜色（蓝）
+   释义：The neutral wire is blue.
+   例句：The neutral wire is blue.
+
+473. ring main
+   中文：环形干线（家庭电路）
+   释义：A closed loop feeding sockets.
+   例句：A ring main serves many.
+
+474. fused plug
+   中文：带保险丝的插头
+   释义：A plug containing a fuse.
+   例句：Fit the right fuse.
+
+475. electrical safety
+   中文：用电安全
+   释义：Rules preventing shock and fire.
+   例句：Check wiring for safety.
+
+476. atom
+   中文：原子（物质基本单位）
+   释义：The smallest unit of an element.
+   例句：An atom has a nucleus.
+
+477. atomic structure
+   中文：原子结构
+   释义：The arrangement of particles in an atom.
+   例句：Atomic structure has shells.
+
+478. nucleus
+   中文：原子核（集中质量与正电）
+   释义：The dense centre of an atom, positive.
+   例句：The nucleus holds protons.
+
+479. proton
+   中文：质子（带正电）
+   释义：A positive particle in the nucleus.
+   例句：A proton has +1 charge.
+
+480. neutron
+   中文：中子（电中性）
+   释义：A neutral particle in the nucleus.
+   例句：A neutron has no charge.
+
+481. electron
+   中文：电子（带负电，绕核）
+   释义：A negative particle orbiting the nucleus.
+   例句：Electrons fill shells.
+
+482. nucleon
+   中文：核子（质子或中子）
+   释义：A particle in the nucleus, proton or neutron.
+   例句：Nucleon number is A.
+
+483. isotope
+   中文：同位素（同质子数异中子数）
+   释义：Atoms with same protons, different neutrons.
+   例句：Carbon-14 is an isotope.
+
+484. proton number
+   中文：质子数（原子序数 Z）
+   释义：The number of protons in a nucleus.
+   例句：It defines the element.
+
+485. atomic number
+   中文：原子序数（同 proton number）
+   释义：The number of protons in an atom.
+   例句：Z is the atomic number.
+
+486. nucleon number
+   中文：核子数（质量数 A）
+   释义：The total of protons and neutrons.
+   例句：A = Z + N.
+
+487. mass number
+   中文：质量数（同 nucleon number）
+   释义：The total number of nucleons.
+   例句：Mass number is A.
+
+488. nuclide
+   中文：核素（特定原子核）
+   释义：A species of atom by proton and neutron count.
+   例句：Each isotope is a nuclide.
+
+489. radioactive
+   中文：放射性的（自发衰变）
+   释义：Emitting ionising radiation spontaneously.
+   例句：Uranium is radioactive.
+
+490. radioactivity
+   中文：放射性（放出射线）
+   释义：The emission of radiation from unstable nuclei.
+   例句：Radioactivity is random.
+
+491. alpha particle
+   中文：α 粒子（氦核）
+   释义：A helium nucleus emitted in alpha decay.
+   例句：An alpha particle is He-4.
+
+492. alpha decay
+   中文：α 衰变
+   释义：Emission of an alpha particle by a nucleus.
+   例句：Alpha decay lowers A by 4.
+
+493. beta particle
+   中文：β 粒子（电子）
+   释义：A fast electron emitted in beta decay.
+   例句：A beta particle is an electron.
+
+494. beta decay
+   中文：β 衰变
+   释义：Emission of a beta particle by a nucleus.
+   例句：Beta decay raises Z by 1.
+
+495. gamma radiation
+   中文：伽马辐射（核放出的高能电磁波）
+   释义：High-energy EM radiation emitted by a nucleus.
+   例句：Gamma radiation has no mass.
+
+496. background radiation
+   中文：本底辐射（环境自有）
+   释义：Radiation always present from the environment.
+   例句：Rocks add background radiation.
+
+497. ionising radiation
+   中文：电离辐射
+   释义：Radiation that knocks electrons off atoms.
+   例句：It can damage cells.
+
+498. ionisation
+   中文：电离（失得电子）
+   释义：The process of forming ions.
+   例句：Radiation causes ionisation.
+
+499. half-life
+   中文：半衰期（半数衰变用时）
+   释义：Time for half the nuclei to decay.
+   例句：Half-life is constant.
+
+500. decay curve
+   中文：衰变曲线
+   释义：A graph of activity against time.
+   例句：The curve falls exponentially.
+
+501. radioactive decay
+   中文：放射性衰变
+   释义：The spontaneous breaking down of a nucleus.
+   例句：Decay is random.
+
+502. fission
+   中文：裂变（重核分裂）
+   释义：Splitting of a heavy nucleus.
+   例句：Uranium undergoes fission.
+
+503. nuclear fission
+   中文：核裂变
+   释义：Splitting a nucleus releasing energy.
+   例句：Fission powers reactors.
+
+504. fusion
+   中文：聚变（轻核结合）
+   释义：Joining light nuclei releasing energy.
+   例句：The Sun uses fusion.
+
+505. nuclear fusion
+   中文：核聚变
+   释义：Light nuclei fuse into a heavier one.
+   例句：Fusion needs high heat.
+
+506. chain reaction
+   中文：链式反应
+   释义：Fission triggering further fissions.
+   例句：One split causes many.
+
+507. moderator
+   中文：减速剂（慢化中子）
+   释义：A material slowing neutrons in a reactor.
+   例句：Water is a moderator.
+
+508. control rod
+   中文：控制棒（吸收中子）
+   释义：Rods that absorb neutrons to control rate.
+   例句：Boron rods control the reactor.
+
+509. nuclear reactor
+   中文：核反应堆
+   释义：A device controlling fission to make energy.
+   例句：A reactor heats water.
+
+510. Geiger-Muller tube
+   中文：盖革-米勒管
+   释义：A detector counting ionising particles.
+   例句：It clicks for radiation.
+
+511. Geiger counter
+   中文：盖革计数器
+   释义：An instrument reading radiation counts.
+   例句：A Geiger counter counts clicks.
+
+512. radiation detector
+   中文：辐射探测器
+   释义：A device sensing radioactive emissions.
+   例句：Detectors log activity.
+
+513. uses of radioactivity
+   中文：放射性的应用
+   释义：Medical and industrial uses of radiation.
+   例句：It is used to treat cancer.
+
+514. medical imaging
+   中文：医学成像（用放射性）
+   释义：Using radiation to view inside the body.
+   例句：Tracers image organs.
+
+515. radiotherapy
+   中文：放射疗法
+   释义：Using radiation to kill cancer cells.
+   例句：Radiotherapy targets tumours.
+
+516. radiocarbon dating
+   中文：放射性碳定年
+   释义：Dating by carbon-14 decay.
+   例句：It dates old remains.
+
+517. irradiation
+   中文：辐照（物体被照射）
+   释义：Exposing an object to radiation.
+   例句：Food irradiation kills germs.
+
+518. contamination
+   中文：放射性污染（沾染）
+   释义：Unwanted radioactive material on something.
+   例句：Avoid contamination.
+
+519. radiation safety
+   中文：辐射安全
+   释义：Rules to limit radiation exposure.
+   例句：Use shielding and distance.
+
+520. absorbed dose
+   中文：吸收剂量
+   释义：Energy absorbed per unit mass.
+   例句：It is measured in grays.
+
+521. activity
+   中文：放射性活度（衰变率）
+   释义：The number of decays per second.
+   例句：Activity falls with time.
+
+522. becquerel
+   中文：贝可勒尔（活度单位 Bq）
+   释义：One decay per second.
+   例句：Activity is in becquerels.
+
+523. random decay
+   中文：随机衰变
+   释义：Decay cannot be predicted for one nucleus.
+   例句：Decay is random.
+
+524. spontaneous
+   中文：自发的（无需外界引发）
+   释义：Happening by itself.
+   例句：Decay is spontaneous.
+
+525. penetrating power
+   中文：穿透能力
+   释义：How far radiation passes through matter.
+   例句：Gamma penetrates most.
+
+526. ionising power
+   中文：电离能力
+   释义：How strongly radiation ionises.
+   例句：Alpha ionises most.
+
+527. range in air
+   中文：空气中的射程
+   释义：Distance radiation travels in air.
+   例句：Alpha ranges centimetres.
+
+528. smoke detector
+   中文：烟雾报警器（含 α 源）
+   释义：Uses an alpha source to sense smoke.
+   例句：It contains americium.
+
+529. tracer
+   中文：示踪剂（跟踪路径的放射性）
+   释义：A radioactive substance followed in a system.
+   例句：A tracer finds leaks.
+
+530. sterilisation
+   中文：灭菌（辐射杀菌）
+   释义：Killing microbes by radiation.
+   例句：Radiation sterilises tools.
+
+531. nuclear weapon
+   中文：核武器
+   释义：A device releasing fission or fusion energy.
+   例句：It is extremely destructive.
+
+532. plum pudding model
+   中文：葡萄干布丁模型
+   释义：An early atom model of electrons in positive soup.
+   例句：Thomson proposed it.
+
+533. nuclear model
+   中文：核式模型
+   释义：Rutherford's model with a small nucleus.
+   例句：It replaced the pudding.
+
+534. alpha scattering
+   中文：α 散射实验
+   释义：Rutherford's foil experiment.
+   例句：Most alphas passed through.
+
+535. electron shell
+   中文：电子层（能级壳）
+   释义：A group of electrons at a set energy.
+   例句：Shells hold electrons.
+
+536. atomic model
+   中文：原子模型
+   释义：A theory of atom structure.
+   例句：Models changed over time.
+
+537. radiation type
+   中文：辐射类型
+   释义：Alpha, beta or gamma emission.
+   例句：Identify by penetration.
+
+538. decay equation
+   中文：衰变方程
+   释义：A balanced nuclear reaction.
+   例句：Conserve A and Z.
+
+539. daughter nucleus
+   中文：子核（衰变产物）
+   释义：The nucleus left after decay.
+   例句：It has new Z and A.
+
+540. radioisotope
+   中文：放射性同位素
+   释义：An isotope that is radioactive.
+   例句：Iodine-131 is one.
+
+541. smoke alarm
+   中文：烟雾报警器（同 smoke detector）
+   释义：A safety device using a source.
+   例句：It beeps when smoke blocks.
+
+542. shielding
+   中文：屏蔽（用物质挡辐射）
+   释义：Blocking radiation with material.
+   例句：Lead shields gamma.
+
+543. lead shield
+   中文：铅屏蔽
+   释义：Lead used to block radiation.
+   例句：A lead shield stops gamma.
+
+544. distance rule
+   中文：距离法则（远离减照射）
+   释义：Doubling distance cuts dose by four.
+   例句：Use distance for safety.
+
+545. time rule
+   中文：时间法则（缩短暴露）
+   释义：Less time near source means less dose.
+   例句：Minimise exposure time.
+
+546. displacement-time graph
+   中文：位移-时间图像
+   释义：A graph of displacement against time; gradient is velocity.
+   例句：Its slope gives the velocity.
+
+547. resultant velocity
+   中文：合速度（速度矢量和）
+   释义：The single velocity equal to the vector sum.
+   例句：Find it by vector addition.
+
+548. vector addition
+   中文：矢量加法
+   释义：Combining vectors to find a resultant.
+   例句：Use a scale diagram.
+
+549. parallelogram rule
+   中文：平行四边形法则
+   释义：A method to add two vectors.
+   例句：Draw the parallelogram of forces.
+
+550. free body diagram
+   中文：受力分析图
+   释义：A sketch of all forces on one object.
+   例句：Draw one for each body.
+
+551. force diagram
+   中文：力的示意图（同 free body diagram）
+   释义：A diagram of forces acting on a body.
+   例句：Show all forces with arrows.
+
+552. apparent weight
+   中文：视重（支持力读数）
+   释义：The normal reaction, not true weight.
+   例句：Apparent weight is zero in free fall.
+
+553. weightlessness
+   中文：失重（视重为零）
+   释义：A state where apparent weight is zero.
+   例句：Astronauts feel weightlessness.
+
+554. escape velocity
+   中文：逃逸速度
+   释义：Speed needed to leave a planet's gravity.
+   例句：Earth's is about 11 km/s.
+
+555. orbital period
+   中文：轨道周期
+   释义：Time for one full orbit.
+   例句：The period sets the year.
+
+556. couple
+   中文：力偶（两反向平行力）
+   释义：Two equal opposite forces causing rotation.
+   例句：A couple produces pure torque.
+
+557. torque
+   中文：转矩（力矩）
+   释义：Another term for the turning moment.
+   例句：Torque = force x distance.
+
+558. gear ratio
+   中文：齿轮比
+   释义：Output to input speed ratio of gears.
+   例句：A big gear gives low speed.
+
+559. hydraulic press
+   中文：液压机（帕斯卡原理）
+   释义：A machine multiplying force by fluid pressure.
+   例句：It uses Pascal's principle.
+
+560. hydraulic brake
+   中文：液压刹车
+   释义：Brakes working by fluid pressure.
+   例句：Bikes use hydraulic brakes.
+
+561. hydraulic jack
+   中文：液压千斤顶
+   释义：A lifter using liquid pressure.
+   例句：A jack lifts the car.
+
+562. work done against friction
+   中文：克服摩擦做功
+   释义：Energy lost as heat to friction.
+   例句：It becomes thermal energy.
+
+563. upthrust formula
+   中文：浮力公式 F=rho g V
+   释义：Upthrust equals weight of displaced fluid.
+   例句：U = rho g V.
+
+564. floating condition
+   中文：漂浮条件（密度比较）
+   释义：Floats if density is less than fluid.
+   例句：Compare densities to decide.
+
+565. sinking condition
+   中文：下沉条件（密度比较）
+   释义：Sinks if density exceeds the fluid's.
+   例句：Iron is denser than water.
+
+566. atmospheric pressure measure
+   中文：大气压测量
+   释义：Measured by a barometer.
+   例句：A mercury barometer reads it.
+
+567. Magdeburg hemispheres
+   中文：马德堡半球实验
+   释义：Showed air pressure by joined hemispheres.
+   例句：Horses could not pull them.
+
+568. Bourdon gauge
+   中文：波登管压强计
+   释义：A curved tube measuring pressure.
+   例句：It reads gas pressure.
+
+569. pressure gauge
+   中文：压强计
+   释义：An instrument measuring pressure.
+   例句：A gauge shows tyre pressure.
+
+570. hydrostatic pressure
+   中文：静水压强
+   释义：Pressure in a still fluid, p = rho g h.
+   例句：It grows with depth.
+
+571. centre of mass by suspension
+   中文：悬挂法测质心
+   释义：Finding balance by hanging an object.
+   例句：The plumb line gives it.
+
+572. toppling condition
+   中文：翻倒条件
+   释义：Topples if line of action leaves the base.
+   例句：A high centre topples easily.
+
+573. tensile
+   中文：拉伸的
+   释义：Subject to stretching force.
+   例句：A rope is in tension.
+
+574. compressive
+   中文：受压的
+   释义：Subject to squeezing force.
+   例句：A column is compressive.
+
+575. brittle
+   中文：脆性的（易碎）
+   释义：Breaks suddenly without much stretch.
+   例句：Glass is brittle.
+
+576. ductile
+   中文：延展的（可拉成丝）
+   释义：Can be drawn into a wire.
+   例句：Copper is ductile.
+
+577. stress
+   中文：应力（单位面积受力）
+   释义：Force per unit area in a material.
+   例句：Stress = force / area.
+
+578. strain
+   中文：应变（形变量比原长）
+   释义：Extension divided by original length.
+   例句：Strain has no unit.
+
+579. limit of proportionality
+   中文：比例极限
+   释义：The point beyond which Hooke's law fails.
+   例句：Past it, the graph bends.
+
+580. energy density
+   中文：能量密度
+   释义：Energy per unit mass of a fuel.
+   例句：It compares fuels.
+
+581. calorific value
+   中文：热值（燃料能量）
+   释义：Energy released per kg of fuel.
+   例句：It is in kJ per kg.
+
+582. energy rating
+   中文：能效等级
+   释义：A label grading appliance efficiency.
+   例句：A is the best rating.
+
+583. standby power
+   中文：待机功耗
+   释义：Power used while an appliance is idle.
+   例句：Switch off to save it.
+
+584. loft insulation
+   中文：阁楼隔热
+   释义：Insulation laid in the roof space.
+   例句：It cuts heat loss.
+
+585. draught
+   中文：穿堂风/漏风
+   释义：Unwanted cold air flow indoors.
+   例句：Block draughts to save heat.
+
+586. energy efficient appliance
+   中文：节能电器
+   释义：One using less energy for the same job.
+   例句：Buy efficient appliances.
+
+587. photovoltaic
+   中文：光伏的（光生电）
+   释义：Converting light directly to electricity.
+   例句：A PV cell makes power.
+
+588. solar cell
+   中文：太阳能电池
+   释义：A cell turning sunlight into electricity.
+   例句：Solar cells power calculators.
+
+589. solar panel
+   中文：太阳能板
+   释义：Panels collecting solar energy.
+   例句：Panels heat water or make power.
+
+590. wind turbine
+   中文：风力机（发电）
+   释义：Blades turning wind into electricity.
+   例句：A turbine spins in wind.
+
+591. pumped storage
+   中文：抽水蓄能
+   释义：Storing energy by pumping water uphill.
+   例句：It balances the grid.
+
+592. uranium
+   中文：铀（核燃料）
+   释义：A heavy element used as nuclear fuel.
+   例句：Uranium-235 fissions.
+
+593. Chernobyl
+   中文：切尔诺贝利（核事故）
+   释义：A 1986 nuclear power plant disaster.
+   例句：It showed reactor risks.
+
+594. fossil formation
+   中文：化石燃料形成
+   释义：Formed from ancient plants and animals.
+   例句：It took millions of years.
+
+595. peat
+   中文：泥炭
+   释义：Partly decayed plant matter, a fuel.
+   例句：Peat is young coal.
+
+596. greenhouse gas
+   中文：温室气体
+   释义：A gas trapping heat in the atmosphere.
+   例句：CO2 is a greenhouse gas.
+
+597. carbon dioxide
+   中文：二氧化碳
+   释义：A gas from burning and breathing.
+   例句：CO2 drives warming.
+
+598. methane
+   中文：甲烷（CH4）
+   释义：A potent greenhouse gas.
+   例句：Methane leaks from farms.
+
+599. sea level rise
+   中文：海平面上升
+   释义：Rising oceans from warming and ice melt.
+   例句：It threatens coasts.
+
+600. thermal equilibrium
+   中文：热平衡
+   释义：Equal temperatures; no net heat flow.
+   例句：Objects in contact reach it.
+
+601. thermometer
+   中文：温度计
+   释义：An instrument measuring temperature.
+   例句：Read the thermometer at eye level.
+
+602. mercury thermometer
+   中文：水银温度计
+   释义：A thermometer using expanding mercury.
+   例句：It is precise but toxic.
+
+603. alcohol thermometer
+   中文：酒精温度计
+   释义：A thermometer using coloured alcohol.
+   例句：It works below freezing.
+
+604. digital thermometer
+   中文：数字温度计
+   释义：A thermometer with a numeric display.
+   例句：It is quick to read.
+
+605. Celsius
+   中文：摄氏度（°C）
+   释义：A temperature scale with 0 at ice point.
+   例句：Water boils at 100 C.
+
+606. Kelvin
+   中文：开尔文（K，热力学温标）
+   释义：The SI temperature scale; 0 K is absolute zero.
+   例句：K = C + 273.
+
+607. absolute zero
+   中文：绝对零度（0 K）
+   释义：The lowest possible temperature.
+   例句：At 0 K, particles stop.
+
+608. temperature scale
+   中文：温标
+   释义：A way of numbering temperature.
+   例句：Celsius and Kelvin are scales.
+
+609. specific heat capacity experiment
+   中文：比热容实验
+   释义：Measuring c with a heater and timer.
+   例句：c = V I t / (m delta T).
+
+610. latent heat experiment
+   中文：比潜热实验
+   释义：Measuring L by energy and mass.
+   例句：L = E / m.
+
+611. continuous flow
+   中文：连续流动（测比热）
+   释义：A method measuring c without loss.
+   例句：Water flows steadily.
+
+612. evaporative cooling
+   中文：蒸发制冷
+   释义：Cooling by evaporation of a liquid.
+   例句：Sweat cools the skin.
+
+613. thermal imaging
+   中文：热成像
+   释义：Imaging using infrared radiation.
+   例句：It shows heat leaks.
+
+614. colour filter
+   中文：滤色片
+   释义：A filter passing only some colours.
+   例句：A red filter blocks blue.
+
+615. primary colour
+   中文：原色
+   释义：Colours mixed to make others.
+   例句：Red, green, blue are primary.
+
+616. secondary colour
+   中文：间色（混合色）
+   释义：Made by mixing two primaries.
+   例句：Yellow is secondary.
+
+617. additive colour
+   中文：加色混合（光）
+   释义：Mixing coloured lights adds brightness.
+   例句：Screens use additive mixing.
+
+618. subtractive colour
+   中文：减色混合（颜料）
+   释义：Mixing pigments absorbs more light.
+   例句：Paint uses subtractive mixing.
+
+619. plane mirror
+   中文：平面镜
+   释义：A flat mirror giving a virtual image.
+   例句：It reverses left and right.
+
+620. concave mirror
+   中文：凹面镜（会聚）
+   释义：A mirror that converges parallel rays.
+   例句：It can focus sunlight.
+
+621. convex mirror
+   中文：凸面镜（发散）
+   释义：A mirror that diverges rays, wide view.
+   例句：It is used in cars.
+
+622. mirror equation
+   中文：镜公式 1/u+1/v=1/f
+   释义：Links object and image distances.
+   例句：Use signs carefully.
+
+623. myopia
+   中文：近视
+   释义：Short-sight; distant objects blur.
+   例句：A concave lens corrects it.
+
+624. hypermetropia
+   中文：远视
+   释义：Long-sight; near objects blur.
+   例句：A convex lens corrects it.
+
+625. accommodation
+   中文：调节（眼睛变焦）
+   释义：The eye changing focus for distance.
+   例句：The lens thickens to focus near.
+
+626. range of vision
+   中文：明视范围
+   释义：Nearest to farthest clear distance.
+   例句：It shortens with age.
+
+627. blind spot
+   中文：盲点（视神经处）
+   释义：The point with no receptors.
+   例句：The blind spot misses light.
+
+628. persistence of vision
+   中文：视觉暂留
+   释义：The eye keeps an image briefly.
+   例句：It lets films seem moving.
+
+629. lens power
+   中文：透镜焦度（屈光度）
+   释义：The reciprocal of focal length, 1/f.
+   例句：Power is in dioptres.
+
+630. dioptre
+   中文：屈光度（D）
+   释义：The unit of lens power.
+   例句：A 2 D lens focuses at 0.5 m.
+
+631. two-source interference
+   中文：双源干涉
+   释义：Interference from two coherent sources.
+   例句：Ripple tanks show it.
+
+632. standing wave
+   中文：驻波（stationary wave）
+   释义：A wave that appears not to travel.
+   例句：Strings show standing waves.
+
+633. stationary wave
+   中文：驻波（同 standing wave）
+   释义：A wave fixed in space by interference.
+   例句：Nodes do not move.
+
+634. resonance
+   中文：共振（固有频率被激发）
+   释义：Large vibration at natural frequency.
+   例句：A swing shows resonance.
+
+635. natural frequency
+   中文：固有频率
+   释义：The frequency an object vibrates at.
+   例句：Pushing at it causes resonance.
+
+636. forced vibration
+   中文：受迫振动
+   释义：Vibration driven by an external force.
+   例句：A speaker makes forced vibration.
+
+637. damping
+   中文：阻尼（减幅）
+   释义：Reducing oscillation amplitude over time.
+   例句：Damping quiets the bell.
+
+638. critical damping
+   中文：临界阻尼
+   释义：Just enough damping to stop quickly.
+   例句：Car dampers use it.
+
+639. musical note
+   中文：乐音（有频率的音）
+   释义：A sound with a definite pitch.
+   例句：Notes have frequency.
+
+640. octave
+   中文：八度（频率加倍）
+   释义：A pitch interval doubling frequency.
+   例句：An octave is 2x frequency.
+
+641. reflection of water waves
+   中文：水波反射
+   释义：Water waves bouncing off a barrier.
+   例句：Ripple tanks show it.
+
+642. refraction of water waves
+   中文：水波折射
+   释义：Water waves bending at a depth change.
+   例句：Shallow water bends them.
+
+643. diffraction of water waves
+   中文：水波衍射
+   释义：Water waves spreading at a gap.
+   例句：A small gap spreads most.
+
+644. electromagnetic wave property
+   中文：电磁波特性
+   释义：Travel at c, transverse, no medium.
+   例句：They carry energy.
+
+645. speed in medium
+   中文：介质中波速
+   释义：Waves slow in denser media.
+   例句：Light slows in glass.
+
+646. refractive index relation
+   中文：折射率与光速
+   释义：n = c / speed in medium.
+   例句：Higher n means slower.
+
+647. spectrum colours
+   中文：光谱颜色（红到紫）
+   释义：The order of dispersed colours.
+   例句：ROYGBIV lists them.
+
+648. colour
+   中文：颜色（对光的感知）
+   释义：How we see different wavelengths.
+   例句：Colour depends on wavelength.
+
+649. polaroid
+   中文：偏振片
+   释义：A sheet that polarises light.
+   例句：Two polaroids block light.
+
+650. Malus
+   中文：马吕斯定律（偏振强度）
+   释义：Intensity falls as cos^2 of angle.
+   例句：It governs polarised light.
+
+651. optical instrument
+   中文：光学仪器
+   释义：A device using lenses or mirrors.
+   例句：Microscopes are optical.
+
+652. microscope
+   中文：显微镜（放大微小）
+   释义：Uses two lenses to magnify small objects.
+   例句：It has objective and eyepiece.
+
+653. telescope
+   中文：望远镜（看远处）
+   释义：Uses lenses to view distant objects.
+   例句：It gathers faint light.
+
+654. camera
+   中文：照相机（成像）
+   释义：Uses a lens to record an image.
+   例句：A camera focuses light.
+
+655. eye
+   中文：眼睛（生物透镜）
+   释义：The organ that focuses light on the retina.
+   例句：It acts like a camera.
+
+656. communication
+   中文：通信（用电磁波）
+   释义：Sending information by waves.
+   例句：Fibres carry data fast.
+
+657. dangers of radiation
+   中文：辐射危害
+   释义：Ionising radiation can harm cells.
+   例句：Limit exposure to it.
+
+658. ozone
+   中文：臭氧（吸收紫外线）
+   释义：A gas high up that blocks UV.
+   例句：It protects life.
+
+659. cataracts
+   中文：白内障（晶状体浑浊）
+   释义：Clouding of the eye lens.
+   例句：UV can cause cataracts.
+
+660. circuit symbol
+   中文：电路符号
+   释义：A standard drawing of a component.
+   例句：Learn each symbol.
+
+661. Kirchhoff's first law
+   中文：基尔霍夫第一定律（节点）
+   释义：Sum of currents into a point is zero.
+   例句：Charge is conserved.
+
+662. Kirchhoff's second law
+   中文：基尔霍夫第二定律（回路）
+   释义：Sum of p.d.s around a loop is zero.
+   例句：Energy is conserved.
+
+663. resistors in series
+   中文：串联电阻
+   释义：Total R is the sum of resistances.
+   例句：R_total = R1 + R2.
+
+664. resistors in parallel
+   中文：并联电阻
+   释义：Reciprocal sum gives total R.
+   例句：1/R = 1/R1 + 1/R2.
+
+665. total resistance
+   中文：总电阻
+   释义：The equivalent resistance of a circuit.
+   例句：Find it to get current.
+
+666. potential divider
+   中文：分压器
+   释义：Resistors sharing a voltage.
+   例句：It sets a lower voltage.
+
+667. internal resistance
+   中文：内阻（电源内部）
+   释义：Resistance inside a source.
+   例句：It loses some voltage.
+
+668. lost volts
+   中文：内耗电压
+   释义：Voltage dropped across internal resistance.
+   例句：Lost volts = I r.
+
+669. terminal p.d.
+   中文：端电压（输出）
+   释义：The p.d. across a source's terminals.
+   例句：It is less than e.m.f.
+
+670. power in circuit
+   中文：电路功率
+   释义：P = VI = I^2 R = V^2 / R.
+   例句：Pick the form you need.
+
+671. cost of electricity
+   中文：电费（按 kWh）
+   释义：Energy cost = power x time x price.
+   例句：Pay per kilowatt-hour.
+
+672. plug wiring
+   中文：插头接线
+   释义：Connecting live, neutral, earth correctly.
+   例句：Wire by the colour code.
+
+673. fuse rating
+   中文：保险丝额定值
+   释义：The current a fuse allows before blowing.
+   例句：Choose above normal current.
+
+674. RCCB
+   中文：漏电保护器
+   释义：Cuts current if live and neutral differ.
+   例句：It prevents shocks.
+
+675. residual current device
+   中文：漏电保护（同 RCCB）
+   释义：A safety device sensing current leak.
+   例句：It trips on leakage.
+
+676. peak value
+   中文：峰值（交流最大）
+   释义：The maximum of an AC waveform.
+   例句：Peak is above rms.
+
+677. rms value
+   中文：有效值（交流电）
+   释义：The DC equivalent of an AC value.
+   例句：rms = peak / root 2.
+
+678. thermionic emission
+   中文：热电子发射
+   释义：Electrons emitted by a hot cathode.
+   例句：Old valves used it.
+
+679. cathode ray deflection
+   中文：阴极射线偏转
+   释义：Beam bent by electric or magnetic field.
+   例句：Fields steer the beam.
+
+680. magnetic field of wire
+   中文：通电导线磁场
+   释义：A circular field round a current.
+   例句：Right-hand grip gives direction.
+
+681. right-hand grip rule
+   中文：右手螺旋定则
+   释义：Gives field direction round a wire.
+   例句：Thumb is current.
+
+682. commutator
+   中文：换向器（直流电机）
+   释义：A split ring reversing current direction.
+   例句：It keeps rotation one way.
+
+683. split-ring
+   中文：裂环（换向器）
+   释义：A commutator made of two halves.
+   例句：It reverses the coil current.
+
+684. brush
+   中文：电刷（接触换向器）
+   释义：A carbon block feeding the commutator.
+   例句：Brushes wear slowly.
+
+685. armature
+   中文：电枢（电机转动线圈）
+   释义：The rotating coil of a motor.
+   例句：The armature spins.
+
+686. slip ring
+   中文：滑环（交流发电机）
+   释义：A ring giving AC output.
+   例句：Alternators use slip rings.
+
+687. Faraday's law
+   中文：法拉第定律
+   释义：Induced e.m.f. depends on flux rate.
+   例句：More turns, more e.m.f.
+
+688. capacitor charge
+   中文：电容充电
+   释义：Storing charge on plates, Q = C V.
+   例句：Charge grows with time.
+
+689. capacitor discharge
+   中文：电容放电
+   释义：Releasing stored charge over time.
+   例句：It falls exponentially.
+
+690. time constant
+   中文：时间常数（RC）
+   释义：The time for 63% charge or decay.
+   例句：tau = R x C.
+
+691. capacitor use
+   中文：电容用途
+   释义：Smoothing, timing and tuning circuits.
+   例句：It stabilises DC.
+
+692. resistivity equation
+   中文：电阻率公式
+   释义：R = rho L / A.
+   例句：rho is the resistivity.
+
+693. superconducting
+   中文：超导的（零电阻）
+   释义：Zero resistance below a critical temperature.
+   例句：It carries current loss-free.
+
+694. superconductor
+   中文：超导体
+   释义：A material with zero resistance when cold.
+   例句：It levitates magnets.
+
+695. semiconductor
+   中文：半导体
+   释义：A material between conductor and insulator.
+   例句：Silicon is a semiconductor.
+
+696. conductor
+   中文：导体（导电）
+   释义：A material letting current flow easily.
+   例句：Metals are conductors.
+
+697. electrical insulator
+   中文：绝缘体（不导电）
+   释义：A material resisting current flow.
+   例句：Plastic insulates wires.
+
+698. electroscope
+   中文：验电器
+   释义：A device detecting charge.
+   例句：Leaves diverge with charge.
+
+699. charging by friction
+   中文：摩擦起电
+   释义：Gaining charge by rubbing.
+   例句：Rubbing a balloon charges it.
+
+700. charging by contact
+   中文：接触起电
+   释义：Sharing charge by touching.
+   例句：Touch to transfer charge.
+
+701. charging by induction
+   中文：感应起电
+   释义：Charging without contact.
+   例句：Bring a rod near first.
+
+702. electric field line
+   中文：电场线
+   释义：Lines showing field direction.
+   例句：They start at positive.
+
+703. electron volt
+   中文：电子伏特（eV）
+   释义：Energy gained by one electron per volt.
+   例句：It suits tiny energies.
+
+704. Dalton
+   中文：道尔顿（原子论）
+   释义：Proposed atoms as indivisible spheres.
+   例句：His model was early.
+
+705. Thomson
+   中文：汤姆逊（发现电子）
+   释义：Discovered the electron in 1897.
+   例句：He found the plum pudding.
+
+706. Rutherford
+   中文：卢瑟福（核式模型）
+   释义：Showed the atom has a small nucleus.
+   例句：His foil test proved it.
+
+707. Bohr
+   中文：玻尔（轨道模型）
+   释义：Added electron shells to the model.
+   例句：Electrons orbit in shells.
+
+708. Chadwick
+   中文：查德威克（发现中子）
+   释义：Discovered the neutron in 1932.
+   例句：It explained mass number.
+
+709. nuclear notation
+   中文：核素符号（^A_Z X）
+   释义：Writing element with A and Z.
+   例句：Top is mass, bottom proton.
+
+710. isotope example
+   中文：同位素举例
+   释义：Carbon-12 stable, carbon-14 radioactive.
+   例句：Same Z, different A.
+
+711. iodine-131
+   中文：碘-131（医用同位素）
+   释义：A radioactive isotope used in medicine.
+   例句：It images the thyroid.
+
+712. cobalt-60
+   中文：钴-60（放疗同位素）
+   释义：A gamma source for radiotherapy.
+   例句：It treats tumours.
+
+713. technetium
+   中文：锝（显像同位素）
+   释义：A short-lived medical tracer.
+   例句：It highlights organs.
+
+714. uranium-235
+   中文：铀-235（裂变燃料）
+   释义：The fissile isotope in reactors.
+   例句：It splits with neutrons.
+
+715. uranium-238
+   中文：铀-238（主要同位素）
+   释义：The common, less reactive isotope.
+   例句：It is mostly in ore.
+
+716. half-life calculation
+   中文：半衰期计算
+   释义：Find time for activity to halve.
+   例句：Use the decay curve.
+
+717. count rate
+   中文：计数率（探测数/秒）
+   释义：Detected counts per second.
+   例句：Subtract the background.
+
+718. cloud chamber
+   中文：云室（看径迹）
+   释义：Shows tracks of radiation.
+   例句：Trails reveal the type.
+
+719. scintillation
+   中文：闪烁（射线发光）
+   释义：Brief light from radiation hits.
+   例句：Zinc sulphide scintillates.
+
+720. radiation properties table
+   中文：射线性质表
+   释义：Compare alpha, beta, gamma.
+   例句：Note charge and range.
+
+721. alpha penetration
+   中文：α 穿透力
+   释义：Stopped by paper or skin.
+   例句：Alpha range is short.
+
+722. beta penetration
+   中文：β 穿透力
+   释义：Stopped by aluminium.
+   例句：Beta passes paper.
+
+723. gamma penetration
+   中文：γ 穿透力
+   释义：Stopped only by thick lead.
+   例句：Gamma is most penetrating.
+
+724. thickness gauge
+   中文：厚度计（用 β）
+   释义：Uses beta to measure sheet thickness.
+   例句：Less beta means thicker.
+
+725. nuclear waste
+   中文：核废料
+   释义：Radioactive leftovers needing storage.
+   例句：It must be contained.
+
+726. coolant
+   中文：冷却剂（反应堆）
+   释义：A fluid removing reactor heat.
+   例句：Water cools the core.
+
+727. nuclear pros
+   中文：核能优点
+   释义：Low CO2 and high energy density.
+   例句：It gives steady power.
+
+728. nuclear cons
+   中文：核能缺点
+   释义：Waste and accident risk.
+   例句：Safety is costly.
+
+729. background source
+   中文：本底来源
+   释义：Cosmic rays, rocks, radon, medical.
+   例句：They add to background.
+
+730. radon
+   中文：氡（本底辐射源）
+   释义：A radioactive gas from rocks.
+   例句：It can build in homes.
+
+731. radiation dose
+   中文：辐射剂量
+   释义：Energy absorbed, in gray or sievert.
+   例句：Sievert weights harm.
+
+732. sievert
+   中文：希沃特（剂量当量单位）
+   释义：The unit of radiation risk.
+   例句：Small doses are in mSv.
+
+733. nuclear model building
+   中文：原子核模型
+   释义：How protons and neutrons are arranged.
+   例句：The shell model applies.
+
+734. binding energy
+   中文：结合能
+   释义：Energy holding a nucleus together.
+   例句：Fusion releases it.
+
+735. nuclear energy release
+   中文：核能释放
+   释义：From fission or fusion mass loss.
+   例句：E = mc^2.
+
+736. stars fusion
+   中文：恒星聚变
+   释义：Stars power by hydrogen fusion.
+   例句：It makes helium.
+
+737. hydrogen fusion
+   中文：氢聚变
+   释义：Light nuclei fuse to helium.
+   例句：It powers the Sun.
+

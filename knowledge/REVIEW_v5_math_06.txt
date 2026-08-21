@@ -1,0 +1,449 @@
+== 4.3.1.1 分类与性质 ==
+  练习题：
+    1. [2] Write down the names of two quadrilaterals whose opposite sides are equal and parallel.
+        答：Parallelogram and rectangle (also rhombus and square).
+    2. [1] State the number of pairs of parallel sides in a trapezium.
+        答：One pair.
+    3. [2] A quadrilateral has four equal sides and its diagonals are not equal. Name it.
+        答：A rhombus (four equal sides; diagonals of a rhombus are not equal).
+    4. [2] State one property that a kite has.
+        答：It has two pairs of adjacent equal sides (and one line of symmetry).
+    5. [2] The parallel sides of a trapezium are 10 cm and 6 cm, and the height is 5 cm. Calculate its area.
+        答：A = ½(10 + 6) × 5 = ½ × 16 × 5 = 40 cm².
+    6. [2] Explain why a square is a special type of rectangle.
+        答：A square has four right angles, which is the defining property of a rectangle, and it also has four equal sides.
+
+== 4.3.1.2 特殊关系 ==
+  练习题：
+    1. [1] State whether a square is a parallelogram.
+        答：Yes.
+    2. [2] Explain why every rectangle is a parallelogram but not every parallelogram is a rectangle.
+        答：A rectangle has opposite sides equal and parallel (so it is a parallelogram) but a general parallelogram need not have right angles, so it need not be a rectangle.
+    3. [1] State the number of pairs of parallel sides in a trapezium.
+        答：One pair.
+    4. [2] A square has side 4 cm. State its area and name the two special quadrilaterals it is also a member of.
+        答：Area = 16 cm²; it is both a rectangle and a rhombus.
+    5. [2] Is a kite a parallelogram? Explain.
+        答：No. A kite has two pairs of adjacent equal sides, not two pairs of parallel opposite sides.
+    6. [2] Show that a rhombus with side 5 cm has perimeter 20 cm.
+        答：All four sides are equal, so P = 4 × 5 = 20 cm.
+
+== 4.4.1.1 内角与外角 ==
+  练习题：
+    1. [2] Calculate the sum of the interior angles of a hexagon (n = 6).
+        答：(6 − 2) × 180° = 4 × 180° = 720°.
+    2. [2] Find the interior angle of a regular octagon (n = 8).
+        答：(8 − 2) × 180° / 8 = 6 × 180° / 8 = 135°.
+    3. [1] State the exterior angle of a regular pentagon.
+        答：360° / 5 = 72°.
+    4. [2] The exterior angle of a regular polygon is 30°. Find the number of sides.
+        答：n = 360° / 30° = 12 sides.
+    5. [2] Show that the interior angle of a regular hexagon is 120°.
+        答：Interior = (6 − 2) × 180° / 6 = 4 × 180° / 6 = 120°.
+    6. [2] Explain why the sum of the exterior angles of any polygon is 360°.
+        答：As you walk once round the polygon, you make one full turn of 360°; this equals the sum of the exterior angles.
+
+== 4.4.1.2 对称与对角线 ==
+  练习题：
+    1. [1] State the number of lines of symmetry of a regular pentagon.
+        答：Five.
+    2. [2] Calculate the number of diagonals of a regular pentagon (n = 5).
+        答：5(5 − 3) / 2 = 5 × 2 / 2 = 5 diagonals.
+    3. [1] State the order of rotational symmetry of a regular hexagon.
+        答：Six.
+    4. [2] A regular polygon has 9 diagonals. Find n.
+        答：n(n − 3)/2 = 9 → n(n − 3) = 18 → n = 6 (since 6 × 3 = 18).
+    5. [2] State the number of lines of symmetry and the order of rotational symmetry of a square.
+        答：4 lines of symmetry and order 4.
+    6. [2] Explain why a regular n-gon has n lines of symmetry.
+        答：Each line joins a vertex to the midpoint of the opposite side (or joins opposite vertices), giving one line per vertex, so n in total.
+
+== 4.5.1.1 轴对称 ==
+  练习题：
+    1. [1] State the number of lines of symmetry of a square.
+        答：Four.
+    2. [2] How many lines of symmetry does a rectangle that is not a square have? Explain.
+        答：Two; they pass through the midpoints of opposite sides.
+    3. [1] State the number of lines of symmetry of a circle.
+        答：Infinite (any diameter is a line of symmetry).
+    4. [2] An equilateral triangle and an isosceles triangle are compared. State how many lines of symmetry each has.
+        答：Equilateral: 3; isosceles (non-equilateral): 1.
+    5. [2] Explain how you would test whether a shape has line symmetry.
+        答：Try to fold the shape along a line so the two halves match exactly; if they do, that line is a line of symmetry.
+    6. [1] State the number of lines of symmetry of a regular hexagon.
+        答：Six.
+
+== 4.5.1.2 旋转对称 ==
+  练习题：
+    1. [1] State the order of rotational symmetry of a square.
+        答：Four.
+    2. [2] What is the order of rotational symmetry of an equilateral triangle? Explain.
+        答：Three; it fits onto itself three times during one full turn (at 120°, 240°, 360°).
+    3. [1] State the order of rotational symmetry of a circle.
+        答：Infinite.
+    4. [2] A shape fits onto itself only after a full 360° turn. What is its order of rotational symmetry?
+        答：One (it has no rotational symmetry other than the full turn).
+    5. [2] State the order of rotational symmetry of a rectangle that is not a square.
+        答：Two (it coincides at 180° and 360°).
+    6. [2] Explain the difference between line symmetry and rotational symmetry.
+        答：Line symmetry is about folding along a mirror line; rotational symmetry is about turning the shape about a centre until it fits onto itself.
+
+== 4.6.1.1 尺规作图 ==
+  练习题：
+    1. [2] Describe the first step in constructing the perpendicular bisector of a line segment AB.
+        答：With compass at A and radius greater than half AB, draw arcs above and below the line.
+    2. [2] State what the perpendicular bisector of AB represents as a locus.
+        答：The set of points equidistant from A and B.
+    3. [1] Write down the tools used in a standard construction.
+        答：A straight edge (ruler) and a pair of compasses.
+    4. [2] Describe how to construct the bisector of an angle ABC.
+        答：Draw an arc from B cutting BA and BC; from those two points draw equal arcs that cross; join B to the crossing point.
+    5. [2] Explain why the two arcs drawn from A and B must have the same radius when constructing a perpendicular bisector.
+        答：Equal radii ensure the crossing points are each equidistant from A and B, so the line through them is the perpendicular bisector.
+    6. [1] State the name of the line that divides an angle into two equal parts.
+        答：The angle bisector.
+
+== 4.6.1.2 轨迹 ==
+  练习题：
+    1. [2] Write down the locus of points that are always 5 cm from a fixed point P.
+        答：A circle of radius 5 cm with centre P.
+    2. [2] State the locus of points equidistant from two points A and B.
+        答：The perpendicular bisector of the line segment AB.
+    3. [2] A point moves so that it is always 3 cm from a line L. Describe its locus.
+        答：Two lines parallel to L, each 3 cm from it (one on each side).
+    4. [2] Describe the locus of points that are always 4 cm from a fixed point Q and also 4 cm from a fixed point R (with QR = 6 cm).
+        答：The two intersection points of the circles radius 4 cm centred at Q and at R.
+    5. [1] State the locus of points at a fixed distance from a given line.
+        答：Two lines parallel to the given line.
+    6. [2] Explain why a locus is described as a "set of points".
+        答：It is the complete collection of all points that satisfy one given condition.
+
+== 4.7.1.1 各部分名称 ==
+  练习题：
+    1. [1] State the relationship between the diameter d and the radius r of a circle.
+        答：d = 2r.
+    2. [2] Name the part of a circle bounded by a chord and an arc.
+        答：A segment.
+    3. [1] State the part of a circle bounded by two radii and an arc.
+        答：A sector.
+    4. [2] A circle has radius 9 cm. State its diameter.
+        答：d = 2 × 9 = 18 cm.
+    5. [2] Explain the difference between a chord and a diameter.
+        答：A chord joins any two points on the circle; a diameter is a chord that passes through the centre.
+    6. [1] State the name of a line that touches a circle at exactly one point.
+        答：A tangent.
+
+== 4.7.1.2 切线性质 ==
+  练习题：
+    1. [1] State the angle between a tangent and the radius drawn to the point of contact.
+        答：90° (they are perpendicular).
+    2. [2] An external point P is 13 cm from the centre O of a circle of radius 5 cm. A tangent from P touches the circle at T. Calculate PT.
+        答：PT = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.
+    3. [2] Two tangents are drawn from a point P to a circle and touch at A and B. If PA = 7 cm, state PB. Give a reason.
+        答：PB = 7 cm; tangents drawn from an external point to a circle are equal in length.
+    4. [2] A tangent touches a circle at T. The radius OT = 6 cm and the distance OP = 10 cm. Calculate the tangent length PT.
+        答：PT = √(10² − 6²) = √(100 − 36) = √64 = 8 cm.
+    5. [2] Explain why a tangent meets a circle at only one point.
+        答：A tangent touches the circle without crossing it, so it has exactly one point of contact.
+    6. [1] State the relationship between two tangents drawn from the same external point.
+        答：They are equal in length.
+
+== 4.7.2.1 圆心角与圆周角 ==
+  练习题：
+    1. [2] An arc subtends 70° at the centre of a circle. Find the angle it subtends at the circumference.
+        答：70° / 2 = 35°.
+    2. [1] State the angle in a semicircle.
+        答：90°.
+    3. [2] An angle at the circumference standing on an arc is 45°. What is the angle at the centre on the same arc?
+        答：2 × 45° = 90°.
+    4. [2] Show that the angle in a semicircle is 90° using the angle-at-centre theorem.
+        答：The arc is a semicircle, so the angle at the centre is 180°; the angle at the circumference is half, 180° / 2 = 90°.
+    5. [2] Two angles at the circumference stand on the same arc. What can you say about them?
+        答：They are equal (angles in the same segment are equal).
+    6. [2] A triangle is drawn in a semicircle with the diameter as one side. State the type of triangle and why.
+        答：It is a right-angled triangle because the angle standing on the diameter is 90°.
+
+== 4.7.2.2 切线弦角 ==
+  练习题：
+    1. [2] A tangent and a chord meet at a point on a circle forming an angle of 40° with the chord. State the angle in the alternate segment.
+        答：40° (alternate segment theorem).
+    2. [2] The angle between a tangent and a chord is 55°. Find the angle subtended by the same chord at the centre.
+        答：Angle in alternate segment = 55°, so angle at centre = 2 × 55° = 110°.
+    3. [2] A chord AB subtends an angle of 28° in the alternate segment. State the tangent-chord angle at A.
+        答：28° (equal to the angle in the alternate segment).
+    4. [2] Explain the alternate segment theorem in your own words.
+        答：The angle between a tangent and a chord through the point of contact equals the angle subtended by the chord in the opposite segment of the circle.
+    5. [1] State whether the tangent-chord angle equals the angle in the same segment or the alternate segment.
+        答：The alternate segment.
+    6. [2] A tangent-chord angle is 60°. State the angle in the alternate segment and the angle at the centre on the same chord.
+        答：Alternate segment = 60°; angle at centre = 120°.
+
+== 4.8.1.1 比例绘图 ==
+  练习题：
+    1. [2] A map has scale 1 : 500. A road is 6 cm long on the map. Find its actual length in metres.
+        答：6 × 500 = 3000 cm = 30 m.
+    2. [2] A scale drawing uses 1 : 100. A wall is 4.5 m long in reality. What is its length on the drawing in centimetres?
+        答：450 cm / 100 = 4.5 cm.
+    3. [1] State what a linear scale of 1 : n means.
+        答：1 unit on the drawing represents n units in real life.
+    4. [2] A rectangle is 2 cm by 3 cm on a 1 : 200 drawing. Find its actual area in m².
+        答：Actual sides = 4 m × 6 m; area = 24 m².
+    5. [2] Explain why areas on a scale drawing are multiplied by n², not n.
+        答：Both length and width are multiplied by n, so the area is multiplied by n × n = n².
+    6. [2] A model car is drawn at scale 1 : 20. Its drawing length is 9 cm. Find the real length in cm.
+        答：9 × 20 = 180 cm.
+
+== 4.8.1.2 方位角 ==
+  练习题：
+    1. [1] Write the bearing of a point that is due north of the observer.
+        答：000°.
+    2. [1] Write the three-figure bearing of a point due south.
+        答：180°.
+    3. [2] A point is on a bearing of 045° from the observer. On what bearing is the observer from that point?
+        答：045° + 180° = 225°.
+    4. [2] State the three-figure bearing for a direction 40° east of north.
+        答：040°.
+    5. [2] Town B is on a bearing of 110° from town A and is 8 km away. Describe how you would mark B on a scale drawing.
+        答：Draw a north line at A, measure 110° clockwise from it, then mark B 8 km away using the scale.
+    6. [2] Explain why a bearing must be written with three figures.
+        答：Three figures avoid confusion and keep a fixed format, e.g. 60° is written 060°.
+
+== 5.1.1.1 定义与求法 ==
+  练习题：
+    1. [2] Find the perimeter of a rectangle of length 9 cm and width 4 cm.
+        答：P = 9 + 4 + 9 + 4 = 26 cm.
+    2. [2] A triangle has sides 7 cm, 5 cm and 11 cm. Calculate its perimeter.
+        答：P = 7 + 5 + 11 = 23 cm.
+    3. [1] State the perimeter of a square of side 6 cm.
+        答：P = 4 × 6 = 24 cm.
+    4. [2] A regular pentagon has side 8 cm. Find its perimeter.
+        答：P = 5 × 8 = 40 cm.
+    5. [2] Explain why all lengths must be in the same unit before adding to find a perimeter.
+        答：Adding different units (e.g. cm and m) gives a meaningless total; they must be converted first.
+    6. [2] A rectangle has perimeter 30 cm and length 9 cm. Find its width.
+        答：30 = 2(9 + w) → 15 = 9 + w → w = 6 cm.
+
+== 5.1.1.2 应用注意 ==
+  练习题：
+    1. [2] A 7 cm × 5 cm rectangle has a 2 cm × 2 cm square cut from one corner. Find the perimeter of the remaining shape.
+        答：Original P = 2(7 + 5) = 24 cm; cutting a corner removes 2×2 but adds 2×2, so P = 24 cm.
+    2. [2] A garden is L-shaped: a 5 m × 4 m rectangle with a 2 m × 2 m square added to one end to form an L. Find the perimeter.
+        答：Outline: 5 + 4 + 2 + 2 + 3 + 4 = 20 m (the shared edge is internal and not counted).
+    3. [2] Explain why an internal dividing line is not part of a perimeter.
+        答：The perimeter is the distance around the outside only; an internal line is not on the boundary.
+    4. [1] State whether removing a corner square changes the perimeter of a rectangle.
+        答：No, the perimeter stays the same.
+    5. [2] A fence goes around an L-shaped field made of a 6 m × 3 m and a 3 m × 3 m rectangle joined along a 3 m side to form an L. Find the fence length.
+        答：Joined along the full 3 m side the shape is a 9 m × 3 m rectangle, P = 2(9 + 3) = 24 m.
+    6. [2] A path is 1 m wide and runs around the outside of a 10 m × 8 m rectangle. Find the perimeter of the outer edge of the path.
+        答：Outer rectangle = 12 m × 10 m; P = 2(12 + 10) = 44 m.
+
+== 5.2.1.1 矩形面积 ==
+  练习题：
+    1. [2] Find the area of a rectangle of length 12 cm and width 7 cm.
+        答：A = 12 × 7 = 84 cm².
+    2. [2] A rectangle has area 48 cm² and width 6 cm. Find its length.
+        答：l = 48 / 6 = 8 cm.
+    3. [1] State the area of a square of side 9 cm.
+        答：A = 9 × 9 = 81 cm².
+    4. [2] A rectangle has perimeter 26 cm and length 8 cm. Find its area.
+        答：26 = 2(8 + w) → w = 5 cm; A = 8 × 5 = 40 cm².
+    5. [2] Explain why the two lengths used in A = lw must be adjacent sides.
+        答：The area uses length and the perpendicular width; opposite sides are equal, so only two adjacent sides are needed.
+    6. [2] Show that doubling both sides of a rectangle multiplies its area by 4.
+        答：Original A = lw; new A = (2l)(2w) = 4lw, which is 4 times the original.
+
+== 5.2.1.2 三角形面积 ==
+  练习题：
+    1. [2] Find the area of a triangle with base 10 cm and perpendicular height 6 cm.
+        答：A = ½ × 10 × 6 = 30 cm².
+    2. [2] A triangle has area 24 cm² and base 8 cm. Find its perpendicular height.
+        答：24 = ½ × 8 × h → 24 = 4h → h = 6 cm.
+    3. [2] A right-angled triangle has perpendicular sides 9 cm and 12 cm. Find its area.
+        答：A = ½ × 9 × 12 = 54 cm².
+    4. [1] State the formula for the area of a triangle.
+        答：A = ½ × base × height.
+    5. [2] Explain why the height must be the perpendicular distance, not the length of a sloping side.
+        答：The area formula needs the vertical distance between base and opposite vertex; a sloping side is longer and would overcount.
+    6. [2] A triangle has base 14 cm and area 35 cm². Find its height.
+        答：35 = ½ × 14 × h → 35 = 7h → h = 5 cm.
+
+== 5.3.1.1 平行四边形 ==
+  练习题：
+    1. [2] Find the area of a parallelogram with base 9 cm and perpendicular height 5 cm.
+        答：A = 9 × 5 = 45 cm².
+    2. [2] A parallelogram has area 42 cm² and base 7 cm. Find its perpendicular height.
+        答：h = 42 / 7 = 6 cm.
+    3. [1] State the formula for the area of a parallelogram.
+        答：A = base × perpendicular height.
+    4. [2] A parallelogram has base 12 cm and perpendicular height 4 cm. State its area.
+        答：A = 12 × 4 = 48 cm².
+    5. [2] Explain why the height of a parallelogram is not the length of its sloping side.
+        答：The height is the perpendicular distance between the parallel sides; the sloping side is longer.
+    6. [2] Show that cutting a parallelogram along its height and rearranging gives a rectangle of the same area.
+        答：Moving the triangular end piece to the other side forms a rectangle of length = base and width = height, so area = base × height.
+
+== 5.3.1.2 梯形 ==
+  练习题：
+    1. [2] Find the area of a trapezium with parallel sides 7 cm and 11 cm and height 5 cm.
+        答：A = ½(7 + 11) × 5 = ½ × 18 × 5 = 45 cm².
+    2. [2] A trapezium has parallel sides 10 cm and 14 cm and area 60 cm². Find its height.
+        答：60 = ½(10 + 14)h = 12h → h = 5 cm.
+    3. [1] State the formula for the area of a trapezium.
+        答：A = ½(a + b)h, where a and b are the parallel sides.
+    4. [2] A trapezium has parallel sides 8 cm and 8 cm. What simpler shape is it, and what is its area if h = 6 cm?
+        答：It is a parallelogram (or rectangle if right-angled); A = ½(8 + 8) × 6 = 48 cm².
+    5. [2] Explain why a and b in the formula must be the parallel sides.
+        答：The formula averages the two parallel sides; using non-parallel sides would give the wrong length.
+    6. [2] A trapezium has parallel sides 3 cm and 5 cm and height 4 cm. State its area.
+        答：A = ½(3 + 5) × 4 = ½ × 8 × 4 = 16 cm².
+
+== 5.4.1.1 分解法 ==
+  练习题：
+    1. [2] An L-shape is a 6 cm × 4 cm rectangle with a 2 cm × 2 cm corner square removed. Split it into two rectangles and find the area.
+        答：Top rectangle 6 × 2 = 12; left rectangle 2 × 2 = 4; total = 16 cm² (or 24 − 4 = 16).
+    2. [2] A compound shape is a 5 cm × 4 cm rectangle joined to a 3 cm × 2 cm rectangle. Find the total area if they do not overlap.
+        答：20 + 6 = 26 cm².
+    3. [2] Explain how to find the area of a compound shape made of a rectangle and a triangle.
+        答：Split it into the rectangle and the triangle, find each area, then add them.
+    4. [1] State the first step when using the split method.
+        答：Divide the compound shape into simple shapes (rectangles, triangles, etc.).
+    5. [2] A shape is split into three rectangles of areas 10 cm², 15 cm² and 8 cm² with no overlap. Find the total area.
+        答：10 + 15 + 8 = 33 cm².
+    6. [2] Why must the parts not overlap when using the split method?
+        答：Overlapping regions would be counted twice, making the total too large.
+
+== 5.4.1.2 加减法 ==
+  练习题：
+    1. [2] A 12 cm × 9 cm rectangle has a 5 cm × 4 cm rectangle removed. Find the remaining area.
+        答：108 − 20 = 88 cm².
+    2. [2] A square of side 10 cm has a circle of radius 3 cm cut out (use π = 3.14). Find the shaded area.
+        答：100 − 3.14 × 9 = 100 − 28.26 = 71.74 cm².
+    3. [2] Explain when the "big minus small" method is useful.
+        答：When a shape is a larger simple shape with a smaller piece cut out, subtract the cut-out area from the whole.
+    4. [1] State the formula for the area between two concentric circles of radii R and r.
+        答：πR² − πr² (or π(R² − r²)).
+    5. [2] A 15 cm × 10 cm rectangle has a 6 cm × 6 cm square removed from a corner. Find the remaining area.
+        答：150 − 36 = 114 cm².
+    6. [2] Show that removing a corner square from a rectangle does not change its area by more than the square's area.
+        答：Remaining area = A_rectangle − A_square, so it decreases by exactly the square's area.
+
+== 5.5.1.1 周长 ==
+  练习题：
+    1. [2] Find the circumference of a circle of radius 6 cm. Give your answer in terms of π.
+        答：C = 2πr = 12π cm.
+    2. [2] A circle has diameter 21 cm. Calculate its circumference (take π = 22/7).
+        答：C = πd = (22/7) × 21 = 66 cm.
+    3. [1] State the formula for the circumference of a circle in terms of its diameter.
+        答：C = πd.
+    4. [2] A circle has circumference 31.4 cm. Find its radius (π = 3.14).
+        答：31.4 = 2 × 3.14 × r → r = 31.4 / 6.28 = 5 cm.
+    5. [2] Explain the difference between radius and diameter.
+        答：The radius is from centre to edge; the diameter is across the circle through the centre and equals 2r.
+    6. [2] A semicircle has diameter 14 cm. Find the length of its curved edge (π = 22/7).
+        答：Half the circumference = ½ × (22/7) × 14 = 22 cm.
+
+== 5.5.1.2 面积 ==
+  练习题：
+    1. [2] Find the area of a circle of radius 4 cm (π = 3.14).
+        答：A = 3.14 × 4² = 3.14 × 16 = 50.24 cm².
+    2. [2] A circle has diameter 10 cm. Calculate its area.
+        答：r = 5 cm; A = π × 5² = 25π ≈ 78.5 cm².
+    3. [1] State the formula for the area of a circle.
+        答：A = πr².
+    4. [2] A circle has area 78.5 cm². Find its radius (π = 3.14).
+        答：3.14 r² = 78.5 → r² = 25 → r = 5 cm.
+    5. [2] Explain why you must use r² and not 2r in the area formula.
+        答：Area scales with the square of the radius; using 2r would give 2πr, which is the circumference, not the area.
+    6. [2] A circle has radius 3 cm. Show that doubling the radius makes the area four times larger.
+        答：Original A = 9π; new A = π × 6² = 36π = 4 × 9π.
+
+== 5.6.1.1 弧长 ==
+  练习题：
+    1. [2] Find the arc length of a sector of radius 12 cm and angle 90° at the centre. Leave your answer in terms of π.
+        答：Arc = (90/360) × 2π × 12 = ¼ × 24π = 6π cm.
+    2. [2] A circle has radius 14 cm. Find the arc length for a sector angle of 60° (π = 22/7).
+        答：Arc = (60/360) × 2 × (22/7) × 14 = 1/6 × 88 = 14.67 cm (or 44/3 cm).
+    3. [1] State the formula for the length of an arc.
+        答：Arc length = (θ / 360°) × 2πr.
+    4. [2] An arc is three-quarters of a circle of radius 8 cm. Find its length (π = 3.14).
+        答：Arc = ¾ × 2 × 3.14 × 8 = 0.75 × 50.24 = 37.68 cm.
+    5. [2] Explain why θ must be in degrees in the arc-length formula.
+        答：The fraction θ/360 uses degrees; if θ were in radians a different formula (rθ) would apply.
+    6. [2] A sector has radius 10 cm and arc length 5π cm. Find the angle θ at the centre.
+        答：5π = (θ/360) × 20π → θ/360 = 1/4 → θ = 90°.
+
+== 5.6.1.2 扇形面积 ==
+  练习题：
+    1. [2] Find the area of a sector of radius 8 cm and angle 90° at the centre (π = 3.14).
+        答：Sector = (90/360) × 3.14 × 8² = ¼ × 200.96 = 50.24 cm².
+    2. [2] A sector has radius 7 cm and angle 60°. Find its area (π = 22/7).
+        答：Sector = (60/360) × (22/7) × 49 = 1/6 × 154 = 25.67 cm² (or 77/3).
+    3. [1] State the formula for the area of a sector.
+        答：Sector area = (θ / 360°) × πr².
+    4. [2] A semicircle has radius 5 cm. Find its area (π = 3.14).
+        答：Sector with θ = 180°: A = ½ × 3.14 × 25 = 39.25 cm².
+    5. [2] Explain the difference between arc length and sector area.
+        答：Arc length is the curved boundary (a length); sector area is the region enclosed (an area), and differs by a factor of r/2.
+    6. [2] A sector has radius 6 cm and area 18π cm². Find the angle θ at the centre.
+        答：18π = (θ/360) × π × 36 → 18 = θ/360 × 36 → θ = 180°.
+
+== 5.7.1.1 公式与展开 ==
+  练习题：
+    1. [2] Find the surface area of a cuboid measuring 5 cm by 4 cm by 3 cm.
+        答：SA = 2(5×4 + 5×3 + 4×3) = 2(20 + 15 + 12) = 2 × 47 = 94 cm².
+    2. [2] A cube has side 6 cm. Find its surface area.
+        答：SA = 6 × 6² = 6 × 36 = 216 cm².
+    3. [1] State the surface area formula for a cuboid.
+        答：SA = 2(lw + lh + wh).
+    4. [2] A cuboid is 8 cm × 5 cm × 2 cm. State its surface area.
+        答：SA = 2(8×5 + 8×2 + 5×2) = 2(40 + 16 + 10) = 2 × 66 = 132 cm².
+    5. [2] Explain why a cuboid has six faces in three pairs.
+        答：It has a top and bottom, a front and back, and two ends; each pair has equal area.
+    6. [2] Show that a cube of side s has surface area 6s².
+        答：SA = 2(s·s + s·s + s·s) = 2(3s²) = 6s².
+
+== 5.7.1.2 应用注意 ==
+  练习题：
+    1. [2] An open-top box measures 5 cm by 4 cm by 3 cm (no top). Find its surface area.
+        答：SA = 5×4 + 2(5×3) + 2(4×3) = 20 + 30 + 24 = 74 cm².
+    2. [2] A closed box 5 × 4 × 3 has surface area 94 cm². State the surface area with the top removed.
+        答：Remove one 5 × 4 face (20), so SA = 94 − 20 = 74 cm².
+    3. [1] State what "open box" means for surface area.
+        答：One or more faces are missing, so they are not counted.
+    4. [2] An open cuboid has no top and no bottom (a tube) with l = 6 cm, w = 4 cm, h = 3 cm. Find its surface area.
+        答：Only four side faces: 2(6×3) + 2(4×3) = 36 + 24 = 60 cm².
+    5. [2] Explain why you must read the question carefully to see if a box is open.
+        答：An open box has fewer faces, so its surface area is smaller; missing this changes the answer.
+    6. [2] A closed cube of side 4 cm is opened by removing the top. Find its new surface area.
+        答：Closed SA = 6 × 16 = 96; remove one 4 × 4 = 16 face, so SA = 80 cm².
+
+== 5.7.2.1 公式 ==
+  练习题：
+    1. [2] Find the surface area of a closed cylinder of radius 4 cm and height 7 cm. Give your answer in terms of π.
+        答：SA = 2π×16 + 2π×4×7 = 32π + 56π = 88π cm².
+    2. [2] A cylinder has radius 5 cm and height 10 cm. Find its surface area (π = 3.14).
+        答：SA = 2×3.14×25 + 2×3.14×5×10 = 157 + 314 = 471 cm².
+    3. [1] State the surface area formula for a closed cylinder.
+        答：SA = 2πr² + 2πrh.
+    4. [2] State the curved surface area of a cylinder radius 3 cm and height 8 cm.
+        答：Curved area = 2π × 3 × 8 = 48π cm².
+    5. [2] Explain why the curved surface of a cylinder unfolds to a rectangle of length 2πr.
+        答：The top circle has circumference 2πr, which becomes the length of the rectangle when the curved surface is opened out.
+    6. [2] A cylinder has radius 2 cm and height 9 cm. Show its surface area is 44π cm².
+        答：SA = 2π×4 + 2π×2×9 = 8π + 36π = 44π cm².
+
+== 5.7.2.2 无盖/开口 ==
+  练习题：
+    1. [2] A cylinder of radius 4 cm and height 7 cm is open at the top only. Give its surface area in terms of π.
+        答：SA = πr² + 2πrh = 16π + 56π = 72π cm².
+    2. [2] A cylinder radius 3 cm, height 6 cm is open at both ends. Find its surface area (π = 3.14).
+        答：Only curved surface: 2×3.14×3×6 = 113.04 cm².
+    3. [1] State the surface area formula for a cylinder with one base only.
+        答：SA = πr² + 2πrh.
+    4. [2] An open-top cylinder has r = 5 cm, h = 8 cm. State its surface area (π = 3.14).
+        答：SA = 3.14×25 + 2×3.14×5×8 = 78.5 + 251.2 = 329.7 cm².
+    5. [2] Explain why an open cylinder has less surface area than a closed one.
+        答：One or both circular ends are missing, so their areas are not included.
+    6. [2] A closed cylinder of radius 2 cm and height 5 cm has SA = 28π cm². State the SA of the same cylinder open at both ends.
+        答：Remove both ends (2 × π × 4 = 8π), so SA = 28π − 8π = 20π cm² (curved only).

@@ -1,0 +1,254 @@
+== 12.2.1.1 气体收集方法 ==
+  练习题：
+    1. [2 marks] State how carbon dioxide, which is denser than air and soluble in water, is collected in the laboratory.
+        答：By upward delivery into air using a long delivery tube to the bottom of the gas jar, because CO₂ (Mᵣ ≈ 44) is denser than air and would dissolve if collected over water.
+    2. [2 marks] Hydrogen has Mᵣ = 2 and is insoluble in water. State two suitable methods of collection.
+        答：Over water, or by downward delivery (short tube at the top), because H₂ is less dense than air (Mᵣ 2 < 29).
+    3. [1 mark] Write the relative molecular mass of air used to compare gas densities.
+        答：About 29.
+    4. [2 marks] Explain why a gas of Mᵣ = 30 and low solubility is collected over water rather than by upward delivery.
+        答：Its density (Mᵣ 30 ≈ 29) is close to air, so upward delivery is poor; being insoluble, over-water collection gives a purer sample.
+    5. [2 marks] A gas is less dense than air and very soluble. State the collection method and give a reason.
+        答：Downward delivery (short tube at the top); it cannot be collected over water because it is soluble, and being light it rises and is collected from the top.
+    6. [1 mark] Why is the delivery tube long when collecting a dense gas by upward delivery?
+        答：The long tube reaches the bottom so the dense gas pushes air out upwards from the jar.
+
+== 12.2.1.2 气体发生装置 ==
+  练习题：
+    1. [2 marks] State the apparatus used to prepare carbon dioxide from calcium carbonate and dilute hydrochloric acid, and the condition needed.
+        答：Conical flask with a dropping funnel at room temperature; CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l). No heating.
+    2. [2 marks] Oxygen is prepared by heating potassium manganate(VII). State the apparatus and one safety precaution.
+        答：Heat-resistant test tube with Bunsen burner; tube slightly tilted mouth-down to stop condensation running back and cracking the tube.
+    3. [1 mark] Write the equation for the preparation of hydrogen from zinc and dilute sulfuric acid.
+        答：Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g).
+    4. [2 marks] Explain why a dropping funnel is used instead of a thistle funnel for controlling the reaction rate.
+        答：The dropping funnel adds acid dropwise so the rate of gas evolution can be controlled; closing it can stop the reaction.
+    5. [2 marks] A solid–solid mixture is heated to make a gas. State the type of apparatus used and why heating is needed.
+        答：A test tube (or flask) with a Bunsen burner; both reactants are solids so heat is needed to start the reaction.
+    6. [1 mark] Name the gas made by the reaction of marble chips with dilute acid at room temperature.
+        答：Carbon dioxide, CO₂.
+
+== 12.2.1.3 气体干燥 ==
+  练习题：
+    1. [2 marks] State a suitable drying agent for ammonia and explain why concentrated sulfuric acid cannot be used.
+        答：Use quicklime, CaO (or Ca(OH)₂). Concentrated H₂SO₄ is acidic and reacts with basic NH₃: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄, consuming the gas.
+    2. [2 marks] Hydrogen is dried by passing it through anhydrous calcium chloride. State the type of substance removed and one property of the drying agent.
+        答：Water vapour is removed; anhydrous CaCl₂ is a neutral solid that absorbs water and does not react with H₂.
+    3. [1 mark] Name two common drying agents used in the laboratory.
+        答：Anhydrous calcium chloride and concentrated sulfuric acid (also quicklime, CaO).
+    4. [2 marks] Explain why anhydrous copper(II) sulfate is not chosen as a drying agent for a flowing gas stream.
+        答：It changes colour on absorbing water but is used as a test for water, not in bulk; it holds little water and is not practical for drying streams.
+    5. [2 marks] A basic gas is to be dried. State which of H₂SO₄ or CaO is suitable and give the reason.
+        答：CaO is suitable because it is alkaline and does not react with the basic gas; H₂SO₄ would neutralise it.
+    6. [1 mark] Write the apparatus often used to hold a solid drying agent.
+        答：A U-tube or a drying tower.
+
+== 12.2.2.1 氢气检验 ==
+  练习题：
+    1. [2 marks] Describe the test for hydrogen.
+        答：Hold a lighted splint at the mouth of the tube; hydrogen gives a squeaky 'pop' sound.
+    2. [1 mark] State what is heard when pure hydrogen burns.
+        答：A quiet burn, no pop.
+    3. [2 marks] Explain why hydrogen must be tested for purity before being lit in a larger amount.
+        答：Impure H₂ mixed with air can explode; a small 'pop' test checks it is safe.
+    4. [1 mark] Name the gas that produces a 'pop' with a lighted splint.
+        答：Hydrogen, H₂.
+    5. [2 marks] A student lights a gas directly and it explodes. State the likely cause.
+        答：The gas was impure hydrogen mixed with air and was not tested for purity first.
+    6. [1 mark] Write the product of burning hydrogen in air.
+        答：Water, H₂O(l): 2H₂ + O₂ → 2H₂O.
+
+== 12.2.2.2 氧气检验 ==
+  练习题：
+    1. [2 marks] Describe the test for oxygen.
+        答：Insert a glowing splint into the gas; oxygen relights the splint.
+    2. [1 mark] State the result if a gas is not oxygen in the glowing-splint test.
+        答：The splint does not relight (it goes out or just glows).
+    3. [2 marks] Explain why a glowing splint relights in oxygen but a burning splint is not used.
+        答：O₂ supports combustion strongly, so a glowing splint bursts back into flame; a burning splint would already be alight and give no clear test.
+    4. [1 mark] Write the equation for the combustion that relights the splint.
+        答：C + O₂ → CO₂ (wood, mainly carbon, burns).
+    5. [2 marks] A gas relights a glowing splint only weakly. What does this suggest about the oxygen amount?
+        答：The gas contains some oxygen but not a high concentration, so the relight is weak.
+    6. [1 mark] Name the property of oxygen shown by the test.
+        答：It supports combustion (it is an oxidising supporter of burning).
+
+== 12.2.2.3 二氧化碳检验 ==
+  练习题：
+    1. [2 marks] Describe the test for carbon dioxide.
+        答：Bubble the gas through limewater; it turns milky due to CaCO₃: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O.
+    2. [2 marks] The limewater first turns milky then becomes clear. Explain with equations.
+        答：CO₂ gives CaCO₃ (milky); excess CO₂ forms soluble Ca(HCO₃)₂ which clears the solution: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.
+    3. [2 marks] State why sulfur dioxide can give a false positive and how to remove it first.
+        答：SO₂ also turns limewater milky; pass the gas through acidified KMnO₄ (or water) to oxidise/remove SO₂ before the test.
+    4. [1 mark] Name the precipitate that makes limewater milky with CO₂.
+        答：Calcium carbonate, CaCO₃.
+    5. [2 marks] Write the equation for the reaction of CO₂ with limewater.
+        答：CO₂(g) + Ca(OH)₂(aq) → CaCO₃(s) + H₂O(l).
+    6. [1 mark] Give one property of carbon dioxide shown by this test.
+        答：It is acidic (forms a carbonate precipitate with a base) / it reacts with alkalis.
+
+== 12.2.2.4 氨气检验 ==
+  练习题：
+    1. [2 marks] Describe the test for ammonia gas.
+        答：Hold damp red litmus paper in the gas; it turns blue because NH₃ is alkaline.
+    2. [2 marks] A rod dipped in concentrated hydrochloric acid is held in ammonia gas. State the observation and equation.
+        答：White fumes of NH₄Cl form: NH₃(g) + HCl(g) → NH₄Cl(s).
+    3. [1 mark] Explain why the litmus paper must be damp.
+        答：NH₃ only shows its basic nature when dissolved in water to form OH⁻; dry paper cannot change colour.
+    4. [2 marks] Write the equation for ammonia dissolving in water.
+        答：NH₃ + H₂O ⇌ NH₄⁺ + OH⁻.
+    5. [1 mark] State the colour change of red litmus in ammonia.
+        答：Red litmus turns blue.
+    6. [2 marks] Explain why ammonia is the only common alkaline gas.
+        答：NH₃ reacts with water to give OH⁻ (NH₃ + H₂O ⇌ NH₄⁺ + OH⁻), making the solution alkaline; most other gases are neutral or acidic.
+
+== 12.3.1.1 焰色反应 ==
+  练习题：
+    1. [2 marks] Describe how to carry out a flame test for a metal ion.
+        答：Clean a wire with HCl and rinse; dip it in the sample; place in a blue flame and note the colour.
+    2. [1 mark] State whether a flame test is a chemical or physical change.
+        答：Physical change (no new substance formed).
+    3. [2 marks] Explain why the wire is cleaned with hydrochloric acid before each test.
+        答：HCl dissolves metal residues so they do not contaminate the next sample and give a false colour.
+    4. [1 mark] Name the metal that gives a yellow flame.
+        答：Sodium, Na⁺.
+    5. [2 marks] State one precaution about the flame used in the test.
+        答：Use a non-luminous (blue) Bunsen flame so its own colour does not mask the metal's colour.
+    6. [1 mark] Write the type of wire commonly used.
+        答：Platinum or nichrome wire.
+
+== 12.3.1.2 常见离子焰色 ==
+  练习题：
+    1. [2 marks] State the flame colour for sodium ions and for potassium ions.
+        答：Na⁺ yellow; K⁺ lilac (viewed through blue cobalt glass).
+    2. [2 marks] Explain why cobalt glass is used when testing for potassium.
+        答：Yellow Na⁺ light masks the lilac K⁺; cobalt glass absorbs yellow, so the lilac K⁺ colour is seen.
+    3. [1 mark] Give the flame colour for copper(II) ions.
+        答：Green.
+    4. [1 mark] State the flame colour of calcium ions.
+        答：Brick-red.
+    5. [2 marks] A flame is lilac through cobalt glass. Name the ion and the interfering ion removed.
+        答：K⁺; the interfering Na⁺ yellow is removed by the cobalt glass.
+    6. [1 mark] Name the ion giving a brick-red flame.
+        答：Calcium, Ca²⁺.
+
+== 12.3.2.1 阳离子检验（NaOH） ==
+  练习题：
+    1. [2 marks] NaOH is added to a solution and a blue precipitate forms. Name the ion and write the equation.
+        答：Cu²⁺; Cu²⁺ + 2OH⁻ → Cu(OH)₂(s) (blue).
+    2. [2 marks] A solution containing NH₄⁺ is warmed with NaOH. State the observation and equation.
+        答：NH₃ gas released, turning damp red litmus blue: NH₄⁺ + OH⁻ → NH₃ + H₂O (on warming).
+    3. [1 mark] State the precipitate colour for Fe³⁺ with NaOH.
+        答：Brown (Fe(OH)₃).
+    4. [1 mark] State the precipitate colour for Fe²⁺ with NaOH.
+        答：Green (Fe(OH)₂).
+    5. [2 marks] Explain why the test for NH₄⁺ requires heating.
+        答：Heating drives off NH₃(g) so it can be detected by smell or litmus; at room temperature less gas escapes.
+    6. [2 marks] Two solutions give a brown and a green precipitate with NaOH. Name both ions.
+        答：Brown = Fe³⁺; green = Fe²⁺.
+
+== 12.3.2.2 阴离子检验（碳酸根/硫酸根/卤素离子） ==
+  练习题：
+    1. [2 marks] Describe how to test a solution for sulfate ions.
+        答：Add dilute HCl, then BaCl₂; a white precipitate of BaSO₄ insoluble in acid confirms SO₄²⁻.
+    2. [2 marks] AgNO₃ is added to a solution giving a white precipitate insoluble in HNO₃. Name the ion and write the equation.
+        答：Cl⁻; Ag⁺ + Cl⁻ → AgCl(s) (white, insoluble in HNO₃).
+    3. [2 marks] Explain why dilute HCl is added before BaCl₂ when testing for sulfate.
+        答：HCl removes CO₃²⁻, which would otherwise form BaCO₃ white ppt and give a false positive.
+    4. [2 marks] Describe the test for carbonate ions.
+        答：Add dilute acid; CO₂ is released, turning limewater milky: CO₃²⁻ + 2H⁺ → CO₂ + H₂O.
+    5. [1 mark] State the colour of the silver precipitate with bromide ions.
+        答：Cream (AgBr).
+    6. [2 marks] State the colours of AgCl, AgBr and AgI precipitates.
+        答：AgCl white, AgBr cream, AgI yellow.
+
+== 12.3.2.3 检验步骤设计 ==
+  练习题：
+    1. [2 marks] Plan a sequence of tests to show a solid is ammonium sulfate, (NH₄)₂SO₄.
+        答：Add NaOH and warm → NH₃ (litmus blue) shows NH₄⁺. Separately acidify with HCl then add BaCl₂ → white BaSO₄ shows SO₄²⁻. Both identify (NH₄)₂SO₄.
+    2. [2 marks] A solution may contain CO₃²⁻ and SO₄²⁻. In what order are they tested and why?
+        答：Test/remove CO₃²⁻ first with acid, then test for SO₄²⁻ with BaCl₂, because CO₃²⁻ would give a false BaCO₃ precipitate.
+    3. [2 marks] Explain why a systematic scheme avoids false results.
+        答：Testing in a fixed order removes interfering ions (e.g. carbonate before sulfate) so one test does not mask another.
+    4. [1 mark] State the reagent used to test for chloride ions.
+        答：Acidified silver nitrate, AgNO₃.
+    5. [2 marks] A white ppt with AgNO₃ dissolves in NH₃ but not in HNO₃. Name the ion.
+        答：Cl⁻ (AgCl dissolves in NH₃; it is also insoluble in HNO₃).
+    6. [2 marks] State the first observations to record for an unknown solid.
+        答：Colour and odour (and solubility), which give clues before chemical tests.
+
+== 12.4.1.1 纯度与熔点/沸点 ==
+  练习题：
+    1. [2 marks] A solid melts sharply at 114 °C. State whether it is likely pure and give a reason.
+        答：Likely pure, because a pure substance has a single, sharp melting point.
+    2. [2 marks] A sample melts between 60 °C and 68 °C. Explain what this shows.
+        答：The wide melting range shows it is a mixture; impurities lower and broaden the melting point.
+    3. [1 mark] State one physical property used to judge purity.
+        答：Melting point (or boiling point).
+    4. [2 marks] Pure water boils at 100.0 °C. A sample boils from 98 °C to 102 °C. What does this indicate?
+        答：It is impure (a mixture), because a pure liquid boils at one temperature.
+    5. [1 mark] How do impurities affect the melting point of a solid?
+        答：They lower the melting point and widen the range.
+    6. [2 marks] Explain why a sharp boiling point suggests high purity.
+        答：A pure liquid changes phase at one temperature; impurities raise/lower and broaden the boiling range.
+
+== 12.4.1.2 杂质与提纯 ==
+  练习题：
+    1. [2 marks] Define percentage purity.
+        答：% purity = (mass of pure substance ÷ mass of impure sample) × 100.
+    2. [3 marks] 12.0 g of impure CuCO₃ is 75.0% pure. Calculate the maximum mass of CuO formed. (Aᵣ: Cu 63.5, C 12.0, O 16.0)
+        答：Mass pure CuCO₃ = 12.0 × 0.750 = 9.00 g. Mᵣ CuCO₃ = 123.5, Mᵣ CuO = 79.5. Mass CuO = 9.00 × (79.5 / 123.5) = 5.79 g.
+    3. [2 marks] State one method of purifying a solid.
+        答：Recrystallisation (or distillation for a liquid).
+    4. [2 marks] Explain why an impure product can give a falsely high measured mass.
+        答：The impurity adds extra mass, so the weighed product is heavier than the pure compound alone.
+    5. [1 mark] Write the formula of a common impurity-removing process for a liquid.
+        答：Distillation.
+    6. [2 marks] Why should the theoretical yield in a calculation assume pure reactants?
+        答：The theoretical mass is based on the stoichiometry of the desired reaction; impurities do not take part and would wrongly change the yield.
+
+== 12.4.2.1 纸色谱原理 ==
+  练习题：
+    1. [2 marks] Explain how paper chromatography separates the components of a mixture of dyes.
+        答：Components have different solubilities in the solvent (mobile phase) and attractions to the paper (stationary phase), so they travel at different distances and separate.
+    2. [2 marks] State why the baseline spot must be above the level of the solvent.
+        答：If the spot were in the solvent it would dissolve into the bulk liquid instead of being carried up the paper, so no separation occurs.
+    3. [1 mark] Name the mobile phase in paper chromatography.
+        答：The solvent (e.g. water or ethanol).
+    4. [1 mark] Name the stationary phase in paper chromatography.
+        答：The paper (water held in the cellulose fibres).
+    5. [2 marks] Describe how the separated spots are usually recorded.
+        答：Mark the solvent front and each spot with pencil, then calculate Rf or compare colours with standards.
+    6. [2 marks] Explain the role of capillary action in the process.
+        答：Capillary action draws the solvent up the paper, carrying dissolved components with it at different rates.
+
+== 12.4.2.2 Rf 值 (Extended) ==
+  练习题：
+    1. [2 marks] A spot moves 4.0 cm and the solvent front moves 8.0 cm. Calculate the Rf value.
+        答：Rf = 4.0 / 8.0 = 0.50.
+    2. [2 marks] A substance has Rf = 0.60 and the solvent front is 5.0 cm. Find the distance the substance moved.
+        答：distance = 0.60 × 5.0 = 3.0 cm.
+    3. [1 mark] State the range of possible Rf values.
+        答：Between 0 and 1 (0 < Rf < 1).
+    4. [2 marks] Explain why Rf is used to identify a substance.
+        答：Under fixed conditions a substance has a characteristic Rf, so comparing with standards identifies it.
+    5. [2 marks] Why must conditions (solvent, paper, temperature) be the same when comparing Rf values?
+        答：Rf depends on the conditions; only under identical conditions is the value reproducible and comparable.
+    6. [1 mark] Write the formula for Rf.
+        答：Rf = distance moved by substance ÷ distance moved by solvent front.
+
+== 12.4.3.1 薄层色谱操作 ==
+  练习题：
+    1. [2 marks] Describe one difference between TLC and paper chromatography.
+        答：TLC uses a silica-coated glass plate as the stationary phase instead of paper; it is faster and gives sharper spots.
+    2. [2 marks] State why the baseline on a TLC plate is drawn in pencil above the solvent level.
+        答：Pencil does not dissolve in the solvent, and the line must be above the liquid so spots are carried up, not washed off.
+    3. [1 mark] How are colourless spots located on a TLC plate?
+        答：Under UV light or by spraying with a locating reagent.
+    4. [2 marks] Explain the role of the solvent in a TLC tank.
+        答：The solvent rises by capillary action through the silica, carrying components at different rates to separate them.
+    5. [1 mark] Name the coating on a TLC plate.
+        答：Silica gel (or alumina).
+    6. [2 marks] State two precautions when running a TLC plate.
+        答：Keep the tank covered (to keep the atmosphere saturated) and ensure the baseline is above the solvent level.

@@ -1,0 +1,431 @@
+== 6.2.1.1 可逆反应 ==
+  英文术语：reversible reaction, forward/reverse, both directions
+  国际定义：A reversible reaction is a chemical reaction that can proceed in both the forward and reverse directions. The two half-reactions are written with a double arrow, ⇌. In a closed system neither direction goes to completion, so both reactants and products are present at equilibrium, for example CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(g).
+  例题：
+    例1：Write the symbol equation for the reversible dehydration of blue copper(II) sulfate crystals.
+    解：CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(g). Heating drives the reaction to the right (white anhydrous powder); adding water reverses it to the left (blue crystals).
+    例2：State one observable change that shows CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(g) is reversible.
+    解：The blue hydrate turns white on heating and turns blue again when water is added back, showing the change can be reversed.
+    例3：Explain why N₂(g) + 3H₂(g) ⇌ 2NH₃(g) is described as reversible.
+    解：Ammonia can decompose back into nitrogen and hydrogen, and the reaction does not go fully to completion; both reactants and products remain present.
+  国内对照：人教版 高中 选择性必修1「化学平衡」
+  考点：识别可逆反应；举实例（Extended）
+  可视化：GeoGebra「Reversible」嵌入
+  实验：PhET「Reversible Reactions」
+  易错点：可逆用 ⇌ 不是 =；两向速率都非零
+  Spike提示词：加热胆矾和加水潮解是可逆的吗？用什么符号
+  趣味叙事：Jerry 和 Tom 来回追（可逆），Spike 喊：「两边都能走，用双箭头才地道！」
+
+== 6.2.1.2 符号 ⇌ 含义 ==
+  英文术语：⇌, double arrow, not complete
+  国际定义：The symbol ⇌ is the reversible arrow. It shows that the reaction does not go to completion in either direction and that forward and reverse changes occur at the same time. It differs from the single arrow → (or =) which is used when a reaction proceeds essentially to completion in one direction.
+  例题：
+    例1：State the meaning of the symbol ⇌ in a chemical equation.
+    解：It means the reaction is reversible: it proceeds in both directions and does not go to completion in either direction.
+    例2：Rewrite the following as a reversible equation: nitrogen and hydrogen form ammonia, which can break down again.
+    解：N₂(g) + 3H₂(g) ⇌ 2NH₃(g).
+    例3：Explain why the single arrow → would be wrong for N₂(g) + 3H₂(g) ⇌ 2NH₃(g).
+    解：The → arrow means the reaction goes to completion in one direction only; the Haber process is reversible, so ⇌ is correct.
+  国内对照：人教版 高中 选择性必修1「化学平衡」
+  考点：正确书写可逆符号；理解非完全（Extended）
+  可视化：GeoGebra「Reversible」嵌入
+  实验：PhET「Reversible Reactions」
+  易错点：写 ⇌ 才代表可逆；普通 = 表示进行到底
+  Spike提示词：为什么可逆反应不用等号而用 ⇌？
+  趣味叙事：Spike 画双箭：「等号说一去不回，双箭说来回都行，可逆认双箭！」
+
+== 6.2.2.1 动态平衡 ==
+  英文术语：dynamic equilibrium, equal rates, closed system
+  国际定义：A dynamic equilibrium is reached in a closed system when the rate of the forward reaction equals the rate of the reverse reaction. The concentrations of reactants and products remain constant, but the reactions are still taking place (hence "dynamic").
+  例题：
+    例1：State the two conditions needed for a dynamic equilibrium to be established.
+    解：The system must be closed (no substances enter or leave) and the forward and reverse reactions must occur at the same rate.
+    例2：At equilibrium in N₂O₄(g) ⇌ 2NO₂(g) the colour stops getting darker. Explain what this shows.
+    解：The concentrations of N₂O₄ and NO₂ are no longer changing, so the rates of the forward and reverse reactions are equal — dynamic equilibrium is reached.
+    例3：A student says the reaction has stopped at equilibrium. Explain why this is not correct.
+    解：At equilibrium the reactions continue; forward and reverse rates are equal, not zero, so molecules are still reacting ("dynamic").
+  国内对照：人教版 高中 选择性必修1「化学平衡」
+  考点：平衡特征；浓度不变≠反应停止（Extended）
+  可视化：GeoGebra「Equilibrium」嵌入
+  实验：PhET「Reversible Reactions」
+  易错点：平衡时反应未停只是速率相等；浓度恒定
+  Spike提示词：平衡时反应停止了吗？浓度还变吗
+  趣味叙事：Spike 喊：「两边速度一样就平衡了，谁也没赢但都在动！」
+
+== 6.2.2.2 平衡标志 ==
+  英文术语：equilibrium reached, constant concentration, macroscopic static
+  国际定义：A reversible reaction is at equilibrium when the macroscopic properties no longer change with time, for example the colour, pressure or concentration stays constant. This does not mean the reaction has stopped; on the molecular level forward and reverse reactions continue at equal rates.
+  例题：
+    例1：State one observable sign that a reversible reaction has reached equilibrium.
+    解：A property such as colour, total gas pressure or concentration stays constant with time, for example the brown colour of NO₂ no longer changes.
+    例2：In a sealed tube, I₂(s) ⇌ I₂(g) the purple vapour colour is steady. Has the reaction stopped?
+    解：No. The constant colour means the rates of sublimation and deposition are equal (equilibrium), but both still occur.
+    例3：Explain the difference between macroscopic appearance and microscopic behaviour at equilibrium.
+    解：Macroscopically nothing changes (colour, mass constant); microscopically molecules keep reacting at equal forward and reverse rates.
+  国内对照：人教版 高中 选择性必修1「化学平衡」
+  考点：判断平衡是否到达；区分宏观/微观（Extended）
+  可视化：GeoGebra「Equilibrium」嵌入
+  实验：PhET「Reversible Reactions」
+  易错点：浓度不变即可判平衡；不必反应停止
+  Spike提示词：怎么知道一个可逆反应达到了平衡？
+  趣味叙事：Spike 看表：「浓度不动了就是到了，别管底下粒子还在忙！」
+
+== 6.2.3.1 勒夏特列原理 ==
+  英文术语：Le Chatelier, shift position, stress
+  国际定义：Le Chatelier's principle states that if a system at equilibrium is subjected to a change in concentration, temperature or pressure, the position of equilibrium shifts in the direction that tends to oppose (counteract) that change.
+  例题：
+    例1：State Le Chatelier's principle in your own words.
+    解：If a change is made to a system at equilibrium, the equilibrium shifts in the direction that opposes that change.
+    例2：The reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) is exothermic. State the effect on the equilibrium of lowering the temperature.
+    解：Lowering temperature favours the exothermic direction, so the equilibrium shifts to the right, producing more SO₃.
+    例3：Explain why adding more N₂ to N₂(g) + 3H₂(g) ⇌ 2NH₃(g) increases the yield of ammonia.
+    解：Adding a reactant is a stress; the equilibrium shifts right to use up the extra N₂, so more NH₃ forms.
+  国内对照：人教版 高中 选择性必修1「化学平衡」
+  考点：判断条件改变时的平衡移动方向；升温利于吸热方向（Extended）
+  可视化：GeoGebra「Equilibrium Shift」嵌入
+  实验：PhET「Reversible Reactions」
+  易错点：升温总是利于吸热方向；加反应物使平衡正向移动
+  Spike提示词：升高温度对吸热方向的平衡怎么移？加压呢
+  趣味叙事：Spike 推天平：「你往一边加料，平衡就往那头歪去抵消，专跟变化对着干！」
+
+== 6.2.3.2 浓度/温度/压强移动 ==
+  英文术语：concentration shift, temperature shift, pressure shift
+  国际定义：Increasing the concentration of a reactant shifts the equilibrium to the right (towards products). Raising the temperature favours the endothermic direction; lowering it favours the exothermic direction. Increasing the pressure shifts the equilibrium towards the side with fewer moles of gas. A catalyst does not change the position of equilibrium; it only speeds up the rate at which equilibrium is reached.
+  例题：
+    例1：For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), state the effect of increasing the pressure.
+    解：There are 4 moles of gas on the left and 2 on the right. Increasing pressure shifts equilibrium to the side with fewer gas moles, to the right, increasing NH₃ yield.
+    例2：State the effect of adding a catalyst to 2SO₂(g) + O₂(g) ⇌ 2SO₃(g).
+    解：A catalyst does not change the position of equilibrium; it only speeds up the rate at which equilibrium is reached.
+    例3：The forward reaction H₂(g) + I₂(g) ⇌ 2HI(g) is endothermic. State the effect of raising the temperature.
+    解：Raising temperature favours the endothermic direction, so the equilibrium shifts to the right, forming more HI.
+  国内对照：人教版 高中 选择性必修1「化学平衡」
+  考点：综合应用勒夏特列判移动方向（Extended）
+  可视化：GeoGebra「Equilibrium Shift」嵌入
+  实验：PhET「Reversible Reactions」
+  易错点：催化剂不移动平衡只加速到达；压强只影响有气体反应
+  Spike提示词：对 N₂ + 3H₂ ⇌ 2NH₃ 增压平衡怎么移？
+  趣味叙事：Spike 数分子：「左边 4 气右边 2 气，加压往分子少那头，正向挤！」
+
+== 6.3.1.1 可溶盐制法 ==
+  英文术语：soluble salt, acid + metal/oxide/base, excess solid
+  国际定义：A soluble salt can be prepared by reacting an acid with an excess of an insoluble solid reactant — a metal, a metal oxide or a metal carbonate, for example CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l). The excess solid ensures all the acid is used up; the remaining solid is filtered off and the salt solution is crystallised by evaporation.
+  例题：
+    例1：Write the equation for preparing copper(II) sulfate from copper(II) oxide and sulfuric acid.
+    解：CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l).
+    例2：Describe the steps to obtain dry copper(II) sulfate crystals from CuO and dilute H₂SO₄.
+    解：Add excess CuO to warm dilute H₂SO₄ until no more reacts; filter off excess CuO; heat the filtrate to evaporate some water; cool to crystallise; filter and dry the crystals.
+    例3：Calculate the mass of CuO needed to react with 50.0 cm³ of 1.00 mol/dm³ H₂SO₄. [Aᵣ: Cu=63.5, O=16.0]
+    解：n(H₂SO₄) = cV = 1.00 × 0.0500 = 0.0500 mol. From CuO + H₂SO₄ → CuSO₄ + H₂O, 1:1, so n(CuO) = 0.0500 mol. Mᵣ(CuO) = 63.5 + 16.0 = 79.5. m = nM = 0.0500 × 79.5 = 3.98 g (3 s.f.).
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：选制盐路径；过量固体作用；蒸发结晶
+  可视化：无
+  实验：PhET「Acid-Base Solutions」
+  易错点：先加过量固体再过滤除余；最后蒸发而非蒸干
+  Spike提示词：怎么用 CuO 和 H₂SO₄ 制硫酸铜？步骤
+  趣味叙事：Spike 倒酸入氧化铜：「反应完过滤掉多余，蒸发得蓝晶，盐就这么诞生！」
+
+== 6.3.1.2 过量固体的作用 ==
+  英文术语：excess solid, ensure acid used up, filter off
+  国际定义：An excess of an insoluble solid reactant (such as a metal, metal oxide or carbonate) is added so that all of the acid is consumed. After the reaction is complete, the unreacted solid is removed by filtration, leaving a pure solution of the salt.
+  例题：
+    例1：Explain why excess copper(II) oxide is added when making copper(II) sulfate.
+    解：Excess CuO ensures all the sulfuric acid is used up, so no acid remains in the final salt solution. The unreacted solid is then filtered off.
+    例2：After reacting excess Mg with HCl, what solid is removed by filtration and why?
+    解：Unreacted Mg is removed by filtration; it was added in excess to make sure all the acid was consumed.
+    例3：A student used exactly the calculated mass of Zn with H₂SO₄ and got an impure salt. Suggest why.
+    解：Without excess, not all acid is guaranteed to react (e.g. due to a measuring error), leaving acid in the product; excess solid avoids this.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：解释过量固体目的；后续过滤
+  可视化：无
+  实验：PhET「Acid-Base Solutions」
+  易错点：过量是为了除尽酸；过滤除去的是未反应固体
+  Spike提示词：制盐时为什么加过量固体而不是精确称量？
+  趣味叙事：Spike 撒把铜氧：「多加点保酸全没，过滤一捞多余，溶液干干净净！」
+
+== 6.3.2.1 沉淀法制不溶盐 ==
+  英文术语：insoluble salt, precipitation, mix two solutions
+  国际定义：An insoluble salt is prepared by mixing solutions of two soluble salts so that the relevant ions combine to form a precipitate, for example AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq). The precipitate is separated by filtration, washed with distilled water and dried.
+  例题：
+    例1：Write the equation for preparing silver chloride by precipitation.
+    解：AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq).
+    例2：Describe how to obtain a dry sample of barium sulfate from BaCl₂(aq) and Na₂SO₄(aq).
+    解：Mix the two solutions; BaSO₄ precipitates. Filter to collect the precipitate, wash with distilled water, then dry.
+    例3：Which two soluble salts could be mixed to make lead(II) iodide, PbI₂? Write the equation.
+    解：Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq). Both reactants are soluble; PbI₂ is insoluble.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：选沉淀反应；过滤洗涤；写沉淀式
+  可视化：3Dmol「沉淀生成示意」
+  实验：PhET「Salts and Solubility」
+  易错点：反应物须均可溶、产物之一不溶；沉淀要洗涤除杂
+  Spike提示词：怎么用两种溶液制 AgCl 沉淀？写出反应
+  趣味叙事：Spike 混两清液：「咔嚓一团白沉落下，不溶盐现形，过滤捞起就到手！」
+
+== 6.3.2.2 沉淀的洗涤与干燥 ==
+  英文术语：wash precipitate, filter, dry
+  国际定义：After filtration, the precipitate is washed with distilled water to remove soluble impurities (unreacted ions) and then dried, often between filter paper and in a warm oven, to obtain a pure sample of the insoluble salt.
+  例题：
+    例1：State why a precipitate is washed with distilled water after filtration.
+    解：Washing removes soluble impurity ions (unreacted reactants) left on the surface of the precipitate, giving a purer solid.
+    例2：Describe how you would dry a sample of filtered silver chloride.
+    解：Leave the precipitate on the filter paper to drain, then dry it in a warm oven (or between filter papers) until constant mass; avoid strong light as AgCl darkens.
+    例3：A student weighed BaSO₄ without washing it. Explain the effect on the measured mass.
+    解：Unwashed precipitate carries trapped soluble ions, so the recorded mass is too high (impure, heavier).
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：沉淀后处理步骤；洗涤目的
+  可视化：3Dmol「沉淀洗涤」
+  实验：PhET「Salts and Solubility」
+  易错点：不洗涤会夹带杂质；干燥前先沥干
+  Spike提示词：得到 BaSO₄ 沉淀后为什么要洗涤再干燥？
+  趣味叙事：Spike 冲沉淀：「清水冲掉杂离子，白晶才纯，不然裹着脏水称重虚高！」
+
+== 6.3.3.1 滴定制盐 ==
+  英文术语：titration, exact neutralisation, indicator
+  国际定义：A soluble salt that cannot be made with an excess solid (for example sodium chloride from sodium hydroxide and hydrochloric acid) is prepared by titration. The exact volumes of acid and alkali that just neutralise each other are found first using an indicator, then larger volumes in the same ratio are mixed, and the water is evaporated to crystallise the salt.
+  例题：
+    例1：Describe how titration is used to prepare pure sodium chloride from HCl and NaOH.
+    解：Titrate NaOH with HCl using phenolphthalein to find the exact volumes that neutralise. Repeat without indicator using those volumes, then evaporate the water to crystallise NaCl.
+    例2：25.0 cm³ of 0.100 mol/dm³ NaOH required 20.0 cm³ of HCl for neutralisation. Calculate the concentration of the HCl.
+    解：n(NaOH) = 0.100 × 0.0250 = 0.00250 mol. HCl + NaOH → NaCl + H₂O, 1:1, so n(HCl) = 0.00250 mol. c(HCl) = n/V = 0.00250 / 0.0200 = 0.125 mol/dm³ (3 s.f.).
+    例3：Why is an excess of solid not used when preparing sodium chloride by titration?
+    解：An excess would leave unreacted NaOH in the solution; titration uses exact volumes so the salt solution contains only NaCl and water.
+  国内对照：人教版 九 第十一单元「盐 化肥」、高中 选择性必修1「滴定」
+  考点：滴定制盐步骤；指示剂终点；无过量固体（Extended）
+  可视化：GeoGebra「Titration」嵌入
+  实验：PhET「Titration」
+  易错点：滴定制盐不加过量固体；先定体积比再大批混合
+  Spike提示词：用滴定法制氯化钠，为什么不能用过量 NaOH
+  趣味叙事：Spike 滴到终点变色：「一滴定乾坤，比例算准，盐纯无杂，比瞎加靠谱！」
+
+== 6.3.3.2 滴定终点判断 ==
+  英文术语：end point, indicator colour change, exact
+  国际定义：The end point of a titration is shown by a permanent colour change of the indicator, for example phenolphthalein is pink in alkali and colourless in acid. The volume of solution delivered is read from the burette at the end point to determine the exact reacting ratio.
+  例题：
+    例1：State the colour change at the end point when titrating NaOH (in the flask) with HCl using phenolphthalein.
+    解：The solution changes from pink (alkaline) to colourless (neutral/acidic) at the end point.
+    例2：A burette reading was 22.50 cm³ initially and 0.00 cm³ at the end point. State the volume delivered.
+    解：Volume delivered = 22.50 − 0.00 = 22.50 cm³. (Read to 0.05 cm³ from the burette scale.)
+    例3：Explain why the end point is found with an indicator rather than by taste.
+    解：The indicator gives a sharp, observable colour change marking neutralisation; tasting chemicals is unsafe and not used in the laboratory.
+  国内对照：人教版 高中 选择性必修1「滴定」
+  考点：识别终点；读滴定管体积（Extended）
+  可视化：GeoGebra「Titration」嵌入
+  实验：PhET「Titration」
+  易错点：终点≠等当点但近似；读数看凹液面
+  Spike提示词：用酚酞滴盐酸和氢氧化钠，终点现象是什么？
+  趣味叙事：Spike 盯色：「粉红一夜退回无色，就是到点，记体积别眨眼！」
+
+== 6.3.4.1 结晶方法 ==
+  英文术语：crystallisation, evaporate, cool, crystals
+  国际定义：Crystallisation is the process of obtaining a solid salt from a solution. Evaporating some of the solvent (and cooling) makes the solution saturated, then further cooling or evaporation causes the excess solute to form crystals, for example by heating to evaporate water or by cooling a hot saturated solution.
+  例题：
+    例1：State what happens when a hot saturated solution of copper(II) sulfate is cooled.
+    解：Solubility falls as temperature drops, so the solution becomes supersaturated and blue CuSO₄·5H₂O crystals form.
+    例2：Describe how to obtain crystals of a salt from its solution by evaporation.
+    解：Heat the solution to evaporate some water until a saturated solution forms (or a crystal appears on cooling), then leave to cool and crystallise; filter and dry.
+    例3：A solution contains dissolved KNO₃. Explain how cooling produces crystals even though no water is added.
+    解：KNO₃ solubility drops sharply with temperature, so cooling a hot saturated solution makes it unable to hold all the dissolved salt, and crystals separate.
+  国内对照：人教版 九 第十一单元「粗盐提纯」
+  考点：蒸发/冷却结晶选择；晶体析出条件
+  可视化：3Dmol「晶体生长」
+  实验：PhET「Sugar and Salt Solutions」
+  易错点：蒸发结晶用于溶解度随温度变化小的；冷却用于变化大的
+  Spike提示词：硝酸钾和氯化钠分别适合哪种结晶法
+  趣味叙事：Spike 晾热液：「冷一冷，硝酸钾晶花绽放；晒一晒，氯化钠晶亮回归！」
+
+== 6.3.4.2 蒸发与冷却的选择 ==
+  英文术语：evaporation vs cooling, solubility trend
+  国际定义：The method of crystallisation is chosen from the solubility curve. For a salt whose solubility changes little with temperature, such as sodium chloride, evaporate the solvent. For a salt whose solubility rises steeply with temperature, such as potassium nitrate, cool a hot saturated solution.
+  例题：
+    例1：State whether sodium chloride is best separated by evaporation or by cooling a hot solution, and why.
+    解：By evaporation, because NaCl solubility changes little with temperature; cooling would leave most salt dissolved.
+    例2：Potassium nitrate is separated by cooling a hot saturated solution. Explain the reason.
+    解：KNO₃ solubility rises steeply with temperature, so cooling greatly reduces how much dissolves and crystals form.
+    例3：A student cooled a hot NaCl solution and got few crystals. Explain this result.
+    解：NaCl has a nearly flat solubility curve, so cooling barely reduces the dissolved amount; evaporation of water is needed instead.
+  国内对照：人教版 九 第十一单元「粗盐提纯」
+  考点：依溶解度曲线选结晶法
+  可视化：3Dmol「结晶选择」
+  实验：PhET「Sugar and Salt Solutions」
+  易错点：选错方法得率差；KNO₃ 用蒸发会裹杂质
+  Spike提示词：氯化钠为什么通常蒸发结晶而非冷却结晶？
+  趣味叙事：Spike 比曲线：「氯化钠溶解度躺平不随温度动，只能晒水逼它出！」
+
+== 6.3.5.1 铵盐制备 ==
+  英文术语：ammonium salt, NH₄⁺, fertiliser, ammonia + acid
+  国际定义：Ammonium salts are made by neutralising ammonia (or an ammonium solution) with an acid, for example NH₃(g) + HNO₃(aq) → NH₄NO₃(aq). They are important nitrogen fertilisers. Ammonium compounds contain the NH₄⁺ ion and release ammonia gas when warmed with aqueous hydroxide ions: NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l).
+  例题：
+    例1：Write the equation for making ammonium nitrate from ammonia and nitric acid.
+    解：NH₃(g) + HNO₃(aq) → NH₄NO₃(aq).
+    例2：Ammonium sulfate is used as a fertiliser. Write the equation for its formation from ammonia and sulfuric acid.
+    解：2NH₃(g) + H₂SO₄(aq) → (NH₄)₂SO₄(aq).
+    例3：State why ammonium salts are useful in agriculture.
+    解：They contain nitrogen in the NH₄⁺ ion, which plants absorb as a nutrient, so they act as nitrogen fertilisers that promote growth.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：铵盐制备；铵根检验（加碱加热放 NH₃）；用途
+  可视化：无
+  实验：PhET「Acid-Base Solutions」
+  易错点：铵盐与碱加热放出刺激性 NH₃；铵态氮肥勿与碱混施
+  Spike提示词：硫酸铵怎么制得？怎么检验它含铵根
+  趣味叙事：Spike 搅氨水加酸：「氨咬住酸成铵盐，施进土里庄稼蹿个儿，氮肥立功！」
+
+== 6.3.5.2 铵根检验 ==
+  英文术语：ammonium test, NaOH + heat, NH₃ gas
+  国际定义：To test for an ammonium ion, add aqueous sodium hydroxide and warm the mixture. Ammonia gas is given off; it has a characteristic pungent smell and turns moist red litmus paper blue: NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l).
+  例题：
+    例1：Describe the test for an ammonium ion and the positive result.
+    解：Add aqueous NaOH and warm. A pungent gas (NH₃) is given off that turns moist red litmus paper blue.
+    例2：Write the ionic equation for the test for NH₄⁺ with NaOH on warming.
+    解：NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l).
+    例3：A white solid gives ammonia on warming with NaOH. State what this proves about the solid.
+    解：It contains the ammonium ion, NH₄⁺; the solid is an ammonium salt.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：铵根检验操作与现象；石蕊变色
+  可视化：无
+  实验：PhET「Acid-Base Solutions」
+  易错点：须加热才明显放 NH₃；用湿润红石蕊试纸检验
+  Spike提示词：怎么检验某白色晶体是铵盐？
+  趣味叙事：Spike 加热冒氨：「刺鼻味一冲，红石蕊变蓝，铵根现原形！」
+
+== 7.1.1.1 酸的定义与共性 ==
+  英文术语：acid, H⁺(aq), pH < 7, sour
+  国际定义：An acid is a substance that releases hydrogen ions, H⁺(aq), when dissolved in water. Acidic solutions have pH < 7. Acids react with metals, bases and carbonates, for example HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) and 2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + H₂O(l) + CO₂(g).
+  例题：
+    例1：Write the general ionic equation for an acid reacting with a metal carbonate.
+    解：2H⁺(aq) + CO₃²⁻(aq) → H₂O(l) + CO₂(g). For example 2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + H₂O(l) + CO₂(g).
+    例2：State two properties common to all dilute acids.
+    解：They have pH < 7 and they react with metals, bases and carbonates; they conduct electricity and turn blue litmus red.
+    例3：Write the equation for hydrochloric acid neutralising sodium hydroxide.
+    解：HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l); ionic: H⁺(aq) + OH⁻(aq) → H₂O(l).
+  国内对照：人教版 九 第十单元「酸和碱」
+  考点：酸的共性；写与金属/碳酸盐方程；pH 范围
+  可视化：GeoGebra「pH Scale」嵌入
+  实验：PhET「Acid-Base Solutions」
+  易错点：酸性的本质是 H⁺；浓酸腐蚀性非酸性本身
+  Spike提示词：盐酸和硫酸有什么共同性质？为什么
+  趣味叙事：Spike 舔勺缩舌：「酸都吐 H⁺，遇碱中和、遇碳酸盐冒泡，酸性一家亲！」
+
+== 7.1.1.2 pH 与酸的强弱 ==
+  英文术语：pH scale, strong/weak acid, concentration
+  国际定义：The pH of a solution is defined as pH = −log₁₀[H⁺(aq)]. A lower pH means a higher hydrogen-ion concentration and a stronger acid. The strength of an acid depends on the fraction of molecules that ionise in water (strong acids ionise fully, weak acids only partly); concentration is a separate idea from strength.
+  例题：
+    例1：Calculate the pH of a solution in which [H⁺] = 1.0 × 10⁻³ mol/dm³.
+    解：pH = −log₁₀(1.0 × 10⁻³) = 3.0.
+    例2：Solution A has pH 1 and solution B has pH 3. State which is more acidic and by what factor of [H⁺].
+    解：A is more acidic. Each pH unit is ×10 in [H⁺], so pH 1 has 10² = 100 times the H⁺ concentration of pH 3.
+    例3：Explain why a concentrated solution of ethanoic acid is still a weak acid.
+    解：Strength depends on ionisation, not concentration. Ethanoic acid ionises only slightly in water, so even a concentrated solution is a weak acid.
+  国内对照：人教版 九 第十单元「酸和碱」
+  考点：用 pH 比酸性强弱；区分强弱酸与浓稀
+  可视化：GeoGebra「pH Scale」嵌入
+  实验：PhET「Acid-Base Solutions」
+  易错点：浓≠强（如浓醋酸仍弱酸）；pH 由 [H⁺] 定
+  Spike提示词：pH=1 和 pH=3 哪个酸性强？相差多少倍 H⁺
+  趣味叙事：Spike 排尺：「pH 小一格，H⁺ 翻十倍，1 比 3 猛百倍！」
+
+== 7.1.2.1 碱与可溶碱 ==
+  英文术语：base, alkali, OH⁻(aq), soluble base
+  国际定义：A base is a substance that reacts with an acid to form a salt and water. A base that dissolves in water is called an alkali; it releases hydroxide ions, OH⁻(aq), and gives a solution with pH > 7. Not all bases are soluble — metal oxides such as CuO are bases but not alkalis.
+  例题：
+    例1：State the difference between a base and an alkali, giving an example of each.
+    解：A base neutralises acid; an alkali is a base that dissolves in water, releasing OH⁻. CuO is a base but not an alkali; NaOH is an alkali.
+    例2：Write the ionic equation for an alkali neutralising an acid.
+    解：H⁺(aq) + OH⁻(aq) → H₂O(l).
+    例3：State the pH of an alkaline solution and one test that shows it.
+    解：pH > 7; it turns red litmus blue (or phenolphthalein pink).
+  国内对照：人教版 九 第十单元「酸和碱」
+  考点：碱与可溶碱区别；碱的共性
+  可视化：GeoGebra「pH Scale」嵌入
+  实验：PhET「Acid-Base Solutions」
+  易错点：碱包含不溶的（如 CuO、CaCO₃ 是碱但不是 alkali）；alkali 必可溶
+  Spike提示词：碱和碱液（alkali）是一回事吗？举反例
+  趣味叙事：Spike 摆分类：「能溶的碱叫 alkali，不溶的碱还是碱，别把门关死！」
+
+== 7.1.2.2 碱的通性 ==
+  英文术语：base properties, react with acid, oxide
+  国际定义：Bases neutralise acids to produce a salt and water: CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l). Alkalis react with acids in the same way and also with some metal ions to form precipitates. Many metal hydroxides decompose on heating to the metal oxide and water.
+  例题：
+    例1：Write the equation for copper(II) oxide reacting with sulfuric acid.
+    解：CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l).
+    例2：State two general properties of bases.
+    解：Bases neutralise acids to form salt + water, and metal oxides are basic; insoluble metal hydroxides decompose on heating to the oxide and water.
+    例3：Explain why copper(II) oxide can be called a base but not an alkali.
+    解：It reacts with acid to form a salt and water (a base) but it does not dissolve in water, so it is not an alkali.
+  国内对照：人教版 九 第十单元「酸和碱」
+  考点：碱与酸/非金属氧化物反应；写方程
+  可视化：GeoGebra「pH Scale」嵌入
+  实验：PhET「Acid-Base Solutions」
+  易错点：碱未必可溶；碱与酸必生成盐+水
+  Spike提示词：CuO 是碱吗？它能和硫酸反应吗
+  趣味叙事：Spike 搅氧化铜：「黑粉是碱，遇酸化蓝绿盐溶液，碱性氧化物认酸！」
+
+== 7.1.3.1 中和反应 ==
+  英文术语：neutralisation, H⁺ + OH⁻ → H₂O, salt + water
+  国际定义：Neutralisation is the reaction between an acid and a base (or alkali) to form a salt and water. In ionic terms: H⁺(aq) + OH⁻(aq) → H₂O(l). The reaction is exothermic; for a strong acid and strong base the pH becomes 7 at the exact point of neutralisation.
+  例题：
+    例1：Write the ionic equation for neutralisation.
+    解：H⁺(aq) + OH⁻(aq) → H₂O(l).
+    例2：Calculate the pH at the exact neutralisation point of HCl with NaOH.
+    解：At exact neutralisation of a strong acid with a strong base, [H⁺] = [OH⁻] = 1.0 × 10⁻⁷, so pH = 7.
+    例3：State whether neutralisation is exothermic or endothermic and give evidence.
+    解：Exothermic; the temperature of the solution rises during the reaction.
+  国内对照：人教版 九 第十单元「中和反应」
+  考点：写中和方程；应用（治酸/土壤）；放热
+  可视化：GeoGebra「Neutralisation」嵌入
+  实验：PhET「Acid-Base Solutions」
+  易错点：中和产物是盐+水；恰好中和 pH=7（强酸强碱）
+  Spike提示词：盐酸和氢氧化钠中和生成什么？写方程式
+  趣味叙事：Spike 滴酚酞：「酸红碱蓝，中和变紫，Tom 的酸性和 Jerry 的碱性握手言和成盐加水！」
+
+== 7.1.3.2 中和应用 ==
+  英文术语：neutralise, soil, indigestion, practical
+  国际定义：Neutralisation is used to treat acidic soil (by adding calcium hydroxide, slaked lime), to relieve indigestion (by taking a mild alkali such as magnesium hydroxide), and to treat acidic industrial waste. The base is chosen to be safe and not too corrosive for its use.
+  例题：
+    例1：State which base is used to neutralise acidic soil and why NaOH is not used.
+    解：Calcium hydroxide (slaked lime) is used because it is a mild alkali; NaOH is too corrosive and would harm plants.
+    例2：Name a mild base used in indigestion tablets and the ion it neutralises.
+    解：Magnesium hydroxide (or calcium carbonate) neutralises excess H⁺(aq) (stomach acid, HCl).
+    例3：Explain why neutralisation is used to treat acidic factory waste.
+    解：Acidic waste can harm rivers and soil; adding a base neutralises the acid to a safer pH before discharge.
+  国内对照：人教版 九 第十单元「中和反应」
+  考点：举中和在生活/工业的应用；选合适碱
+  可视化：GeoGebra「Neutralisation」嵌入
+  实验：PhET「Acid-Base Solutions」
+  易错点：改良土壤用 Ca(OH)₂ 而非 NaOH（强碱伤土）；胃药用弱碱
+  Spike提示词：为什么改良酸性土壤用熟石灰而不是氢氧化钠？
+  趣味叙事：Spike 撒石灰：「温和熟石灰调酸土，强碱氢氧化钠会烧根，下手要轻！」
+
+== 7.1.4.1 指示剂 ==
+  英文术语：indicator, litmus, phenolphthalein, colour change
+  国际定义：An indicator is a substance that changes colour with pH. Litmus is red in acid and blue in alkali; phenolphthalein is colourless in acid and pink in alkali; universal indicator gives a range of colours across the pH scale from 0 to 14.
+  例题：
+    例1：State the colour of litmus in acid and in alkali.
+    解：Red in acid, blue in alkali.
+    例2：A solution turns phenolphthalein pink. State whether it is acid, alkaline or neutral.
+    解：Alkaline (pH > 8.3); phenolphthalein is pink in alkali and colourless in acid/neutral.
+    例3：Which indicator would you use to find a rough pH value across the whole scale?
+    解：Universal indicator, because it shows a range of colours from pH 0 to 14.
+  国内对照：人教版 九 第十单元「酸和碱」
+  考点：选指示剂；读变色；酸碱强弱
+  可视化：GeoGebra「pH Scale」嵌入
+  实验：PhET「pH Scale」
+  易错点：指示剂只示范围不精确；酚酞在酸/中性无色
+  Spike提示词：石蕊和酚酞分别在什么情况下变色？
+  趣味叙事：Spike 排色卡：「石蕊红蓝两头通，酚酞只碱里脸红，指示剂各有脾气！」
+
+== 7.1.4.2 pH 尺度 ==
+  英文术语：pH 0–14, neutral 7, universal indicator
+  国际定义：The pH scale runs from 0 to 14. A pH of 7 is neutral; pH values below 7 are acidic (lower = more acidic) and values above 7 are alkaline (higher = more alkaline). Universal indicator estimates pH by comparing the colour of the solution with a standard chart.
+  例题：
+    例1：State the pH of a neutral solution and the colour of universal indicator at that pH.
+    解：pH = 7; universal indicator is green at neutral.
+    例2：Solution X has pH 2 and solution Y has pH 12. State which is more acidic.
+    解：X is more acidic (pH 2 < 7) and Y is alkaline (pH 12 > 7).
+    例3：A solution has [H⁺] = 1.0 × 10⁻⁵ mol/dm³. Calculate its pH and state if it is acidic or alkaline.
+    解：pH = −log₁₀(1.0 × 10⁻⁵) = 5, so it is acidic (pH < 7).
+  国内对照：人教版 九 第十单元「酸和碱」
+  考点：读 pH；酸碱强弱；用广泛指示剂
+  可视化：GeoGebra「pH Scale」嵌入
+  实验：PhET「pH Scale」
+  易错点：pH 是 H⁺ 浓度负对数；指示剂只示范围不精确
+  Spike提示词：pH=3 和 pH=5 哪个更酸？差多少倍
+  趣味叙事：Spike 排色卡：「红酸紫中蓝碱，pH 尺一量，酸到 0 碱到 14，分毫不差！」

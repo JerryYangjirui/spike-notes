@@ -1,0 +1,449 @@
+== 1.5.1.1 定义与公式 ==
+  练习题：
+    1. [1 mark] Write down the equation for the moment of a force about a pivot.
+        答：moment = force × perpendicular distance, M = F × d.
+    2. [2 marks] A force of 15 N acts at a perpendicular distance of 0.40 m from a pivot. Calculate the moment.
+        答：M = F × d = 15 × 0.40 = 6.0 N m.
+    3. [2 marks] State the unit of moment and explain why it is not the joule.
+        答：The unit is the newton-metre (N m). It is a turning effect, not energy transfer, so it is not called a joule.
+    4. [2 marks] A force of 25 N produces a moment of 50 N m about a pivot. Find the perpendicular distance.
+        答：d = M / F = 50 / 25 = 2.0 m.
+    5. [2 marks] Explain what is meant by the perpendicular distance in the moment equation.
+        答：It is the shortest distance from the pivot to the line along which the force acts (at 90° to that line).
+    6. [3 marks] A force of 8.0 N is applied at the end of a 2.0 m rod, at 90° to the rod. Calculate the moment about the pivot at the other end.
+        答：d = 2.0 m (perpendicular). M = 8.0 × 2.0 = 16 N m.
+
+== 1.5.1.2 力臂与方向 ==
+  练习题：
+    1. [1 mark] State the direction of the moment produced by a downward force on the left side of a pivot.
+        答：Anticlockwise.
+    2. [2 marks] A 10 N force acts at 30° to a 3.0 m rod at its far end. Find the moment arm.
+        答：d = L sinθ = 3.0 × sin30° = 1.5 m.
+    3. [2 marks] Calculate the moment in question 2.
+        答：M = F × d = 10 × 1.5 = 15 N m (clockwise).
+    4. [2 marks] Explain why the moment arm is shorter when the force is applied at an angle rather than perpendicular.
+        答：Only the component perpendicular to the rod causes turning, so the effective distance is L sinθ, which is less than L.
+    5. [2 marks] A force of 6 N acts along a rod (parallel to it) at 2.0 m from the pivot. State the moment.
+        答：The perpendicular distance is 0, so the moment is 0 N m.
+    6. [3 marks] A 5.0 N force is applied at 40° to a 1.2 m rod. Calculate the moment about the pivot at one end.
+        答：d = 1.2 × sin40° = 0.771 m. M = 5.0 × 0.771 = 3.86 ≈ 3.9 N m.
+
+== 1.5.2.1 平衡条件 ==
+  练习题：
+    1. [1 mark] State the principle of moments for a body in equilibrium.
+        答：Total clockwise moments = total anticlockwise moments about the pivot.
+    2. [2 marks] A 30 N weight is 1.0 m left of a pivot. A 10 N weight is right of the pivot. Find its distance for balance.
+        答：10 × d = 30 × 1.0 = 30 → d = 3.0 m.
+    3. [2 marks] On the left, 40 N at 0.50 m; on the right, 20 N at 1.0 m. Is the beam balanced?
+        答：Left = 40 × 0.50 = 20 N m; right = 20 × 1.0 = 20 N m. Equal, so balanced.
+    4. [2 marks] Explain why balance does not require the two forces to be equal.
+        答：Balance depends on moments (force × distance), so a smaller force farther away can balance a larger force closer in.
+    5. [3 marks] A uniform metre rule of weight 2.0 N is pivoted at 50 cm. A 5.0 N weight is hung at 20 cm. Where must a 3.0 N weight be placed to balance it?
+        答：Rule weight acts at pivot (no moment). 5.0 N at 30 cm left gives 5.0 × 0.30 = 1.5 N m anticlockwise. 3.0 × d = 1.5 → d = 0.50 m right, i.e. at 100 cm.
+    6. [3 marks] Show that for a balanced beam, the sum of clockwise moments equals the sum of anticlockwise moments given: 60 N at 0.5 m left, 30 N at 1.0 m right.
+        答：Left = 60 × 0.5 = 30 N m; right = 30 × 1.0 = 30 N m. They are equal, so the principle holds.
+
+== 1.5.2.2 应用解题 ==
+  练习题：
+    1. [2 marks] A clockwise moment of 24 N m acts on the left of a pivot. On the right a 12 N child sits. Find the distance for balance.
+        答：12 × d = 24 → d = 2.0 m.
+    2. [2 marks] A 40 N force acts 0.30 m anticlockwise from a pivot. A 15 N force acts clockwise. Find its required distance.
+        答：15 × d = 40 × 0.30 = 12 → d = 0.80 m.
+    3. [3 marks] Tom (weight 400 N) sits 1.5 m left of a pivot; Jerry (weight 250 N) sits right. Find Jerry's distance for balance.
+        答：400 × 1.5 = 250 × d → d = 600 / 250 = 2.4 m.
+    4. [2 marks] A 5.0 N weight is 0.60 m left of a pivot. What moment must the right side provide to balance it?
+        答：Moment needed = 5.0 × 0.60 = 3.0 N m (clockwise).
+    5. [2 marks] State one precaution when solving moment problems.
+        答：Always multiply each force by its own perpendicular distance from the pivot, and keep units in N and m.
+    6. [3 marks] A balanced beam has 20 N at 2.0 m left and an unknown force F at 0.80 m right. Determine F.
+        答：F × 0.80 = 20 × 2.0 = 40 → F = 40 / 0.80 = 50 N.
+
+== 1.5.3.1 质心定义 ==
+  练习题：
+    1. [1 mark] Define the centre of mass of a body.
+        答：The point at which the whole mass of the body may be considered to act.
+    2. [1 mark] Where is the centre of mass of a uniform rectangular block?
+        答：At its geometric centre.
+    3. [2 marks] State where the centre of mass of a uniform ring lies and explain.
+        答：At the centre of the hole; it is the geometric centre even though no material is there.
+    4. [2 marks] Describe how the plumb-line method finds the centre of mass of a lamina.
+        答：Hang the lamina from a point; its centre of mass lies on the vertical through that point. Repeat from another point; the intersection of the lines is the centre of mass.
+    5. [2 marks] Is the centre of mass always inside the material? Give an example.
+        答：No. For a uniform ring or a boomerang, the centre of mass lies outside the material.
+    6. [3 marks] A uniform L-shaped lamina is tested by the plumb-line method from two suspension points. Explain how the centre of mass is located.
+        答：Draw the vertical line through each suspension point; the point where the two lines cross is the centre of mass.
+
+== 1.5.3.2 稳定性 ==
+  练习题：
+    1. [1 mark] State the condition for a body to be stable.
+        答：The vertical line through its centre of mass falls within its base of support.
+    2. [2 marks] Explain two ways to increase the stability of a tall object.
+        答：Lower its centre of mass and widen its base of support.
+    3. [2 marks] A box of base 0.20 m and height 0.50 m is tilted. Explain when it tips over.
+        答：It tips when the vertical line through its centre of mass falls outside the base, so the weight produces a turning moment.
+    4. [2 marks] Why is a double-decker bus more stable with a low floor?
+        答：A low floor keeps the centre of mass low, so the weight line stays inside the base when turning.
+    5. [3 marks] Compare the stability of a wide short bottle and a narrow tall bottle of the same mass.
+        答：The wide short bottle is more stable because it has a lower centre of mass and a wider base, so its weight line stays inside the base more easily.
+    6. [2 marks] State what happens to stability as the centre of mass is raised.
+        答：Stability decreases because the weight line reaches the edge of the base at a smaller tilt.
+
+== 1.5.4.1 定义与公式 ==
+  练习题：
+    1. [1 mark] Write down the equation linking pressure, force and area.
+        答：P = F / A.
+    2. [2 marks] A 200 N block rests on a base of area 0.050 m². Calculate the pressure.
+        答：P = 200 / 0.050 = 4000 Pa.
+    3. [2 marks] A force of 100 N acts on an area of 0.20 m². Find the pressure.
+        答：P = 100 / 0.20 = 500 Pa.
+    4. [2 marks] Explain the difference between pressure and force.
+        答：Force is a push or pull (N); pressure is the force per unit area (Pa) acting on a surface.
+    5. [3 marks] A woman of weight 500 N stands on two feet, each of area 0.010 m². Calculate the pressure on the floor.
+        答：Total area = 2 × 0.010 = 0.020 m². P = 500 / 0.020 = 2.5 × 10⁴ Pa.
+    6. [2 marks] State the unit of pressure and its equivalent in base units.
+        答：The pascal (Pa), where 1 Pa = 1 N m⁻².
+
+== 1.5.4.2 增减压强 ==
+  练习题：
+    1. [2 marks] Explain why a sharp nail penetrates wood more easily than a blunt one under the same force.
+        答：The sharp nail has a much smaller contact area, so for the same force the pressure is greater.
+    2. [2 marks] Why do snowshoes help a person walk on snow?
+        答：They increase the contact area, reducing the pressure so the person does not sink.
+    3. [2 marks] A tractor has wide tyres. Explain the advantage.
+        答：Wide tyres increase the contact area and reduce pressure on soft ground, preventing sinking.
+    4. [2 marks] State whether pressure increases or decreases when the contact area is reduced, force unchanged.
+        答：Pressure increases because P = F / A and A is smaller.
+    5. [3 marks] A pupil lies on a bed of nails safely. Explain, in terms of pressure, why this works.
+        答：The many nail tips share the pupil's weight over a large total area, so the pressure on any one point is small and does not pierce the skin.
+    6. [2 marks] A knife has a broad back and a thin edge. Explain using pressure.
+        答：The thin edge has a tiny area giving high pressure to cut; the broad back spreads force on the hand (low pressure).
+
+== 1.5.5.1 公式与因素 ==
+  练习题：
+    1. [1 mark] Write down the equation for pressure in a liquid at depth h.
+        答：p = ρgh.
+    2. [2 marks] Calculate the pressure due to water at 8.0 m depth. Take ρ = 1000 kg m⁻³, g = 9.8 m s⁻². (Ignore atmospheric pressure.)
+        答：p = 1000 × 9.8 × 8.0 = 7.84 × 10⁴ Pa.
+    3. [2 marks] At what depth is the water pressure 1.96 × 10⁴ Pa?
+        答：h = p / (ρg) = 19600 / (1000 × 9.8) = 2.0 m.
+    4. [2 marks] State two factors that affect the pressure in a liquid.
+        答：The density of the liquid and the depth below the surface.
+    5. [3 marks] Oil of density 850 kg m⁻³ is stored to a depth of 6.0 m. Calculate the pressure at the bottom (ignore atmospheric).
+        答：p = 850 × 9.8 × 6.0 = 4.998 × 10⁴ ≈ 5.0 × 10⁴ Pa.
+    6. [2 marks] Explain why liquid pressure does not depend on the shape of the container.
+        答：Pressure depends only on depth and density (p = ρgh), not on the container's shape or volume.
+
+== 1.5.5.2 连通器 ==
+  练习题：
+    1. [1 mark] State what is observed about the liquid levels in connected vessels containing the same liquid at rest.
+        答：The liquid stands at the same level in every part.
+    2. [2 marks] A U-tube contains water. More water is poured into the left arm only. What happens to the levels?
+        答：Both levels rise to the same height because it is the same liquid at rest.
+    3. [2 marks] Explain, using pressure, why the levels are equal.
+        答：At equal depths the pressure is equal; if levels differed, pressure would differ and flow would occur until levels match.
+    4. [2 marks] A beaker and a narrow tube are joined at the bottom and filled with the same liquid. Compare the heights.
+        答：They are the same, showing level depends on depth not container shape.
+    5. [2 marks] Does the principle hold if the two arms contain different liquids? Explain.
+        答：No. Different densities give different pressures at the same height, so the levels are not equal.
+    6. [3 marks] A U-tube has water on one side and oil (density 800 kg m⁻³) on the other, meeting at the bottom. If water height is 0.20 m above the join, find the oil height for balance.
+        答：ρ_w g h_w = ρ_o g h_o → 1000 × 0.20 = 800 × h_o → h_o = 0.25 m.
+
+== 1.5.6.1 帕斯卡原理 ==
+  练习题：
+    1. [1 mark] State Pascal's principle in one sentence.
+        答：Pressure applied to an enclosed fluid is transmitted equally in all directions.
+    2. [2 marks] A hydraulic jack: small piston area 0.02 m², force 20 N; large piston area 0.20 m². Find the output force.
+        答：F₂ = F₁ × A₂/A₁ = 20 × 0.20/0.02 = 200 N.
+    3. [2 marks] A small piston of area 0.005 m² has 5 N applied. The large piston has area 0.05 m². Find the force produced.
+        答：F₂ = 5 × 0.05/0.005 = 50 N.
+    4. [2 marks] Write the equation linking the forces and areas in a hydraulic system.
+        答：F₁ / A₁ = F₂ / A₂.
+    5. [3 marks] To lift a 3000 N load with a large piston of 0.60 m², what force is needed on a 0.03 m² small piston?
+        答：F₁ = F₂ × A₁/A₂ = 3000 × 0.03/0.60 = 150 N.
+    6. [2 marks] Explain why the force is larger on the big piston, not the pressure.
+        答：Pressure is equal throughout; the larger area means force = pressure × area is larger on the big piston.
+
+== 1.5.6.2 功守恒视角 ==
+  练习题：
+    1. [2 marks] In the jack above (areas 0.02 and 0.20 m²), the small piston moves 0.10 m. Find the large piston movement.
+        答：Distance ratio is inverse to area: d₂ = 0.10 × 0.02/0.20 = 0.010 m.
+    2. [2 marks] Explain why a hydraulic system does not create energy.
+        答：Force is multiplied but distance moved is reduced by the same factor, so work input ≈ work output.
+    3. [2 marks] If the small piston moves 4 cm and the area ratio large:small is 8:1, how far does the large piston move?
+        答：Large moves 1/8 of small = 0.5 cm.
+    4. [3 marks] A small piston (A₁ = 0.01 m²) moves 0.25 m with 10 N. The large piston (A₂ = 0.10 m²) lifts a load. Find the load and its distance.
+        答：F₂ = 10 × 0.10/0.01 = 100 N. d₂ = 0.25 × 0.01/0.10 = 0.025 m. Work: 10×0.25 = 2.5 J; 100×0.025 = 2.5 J. Equal.
+    5. [2 marks] State why the large piston moves a smaller distance than the small piston.
+        答：Work is conserved, so a larger output force must move a smaller distance.
+    6. [2 marks] Explain the phrase "force multiplied, distance divided" for hydraulics.
+        答：The output force is greater than the input force, but the output piston moves less far, keeping work the same.
+
+== 1.5.7.1 成因与体积 ==
+  练习题：
+    1. [2 marks] Explain, in terms of molecules, what causes the pressure of a gas.
+        答：Gas molecules move and collide with the walls of the container, exerting a force per unit area (pressure).
+    2. [2 marks] A gas is compressed to half its volume at constant temperature. What happens to its pressure?
+        答：Pressure doubles because molecules hit the walls twice as often per unit area.
+    3. [2 marks] Explain why pumping more air into a fixed tyre raises the pressure.
+        答：More molecules in the same volume give more collisions per second with the wall, increasing pressure.
+    4. [2 marks] State the pressure in a perfect vacuum and why.
+        答：Zero, because there are no molecules to collide with the walls.
+    5. [3 marks] A gas in a syringe is compressed from 0.040 m³ to 0.010 m³. By what factor does the pressure change (temperature constant)?
+        答：Volume becomes 1/4, so collisions per area become 4× more frequent; pressure increases by a factor of 4.
+    6. [2 marks] Explain why decreasing the volume does not "create" pressure but increases it.
+        答：The same number of molecules in a smaller space collide with the walls more frequently, raising pressure.
+
+== 1.5.7.2 大气压 ==
+  练习题：
+    1. [2 marks] Explain why the atmosphere exerts a pressure on the Earth's surface.
+        答：Air has mass and is pulled down by gravity, so it presses on surfaces below (atmospheric pressure).
+    2. [2 marks] State and explain how atmospheric pressure changes with altitude.
+        答：It decreases with altitude because there is less air above, so fewer molecular collisions.
+    3. [2 marks] A barometer reading falls as it is taken up a mountain. Explain.
+        答：Atmospheric pressure is lower higher up, so the column height falls.
+    4. [2 marks] State one piece of evidence that atmospheric pressure exists.
+        答：A drinking straw works, or a sucker sticks, because atmospheric pressure pushes where a lower pressure is created.
+    5. [3 marks] Explain why a sealed packet expands when taken up in an aeroplane.
+        答：Outside atmospheric pressure is lower at altitude, so the greater internal gas pressure pushes the packet outwards and it expands.
+    6. [2 marks] State the pressure in a vacuum and compare it with atmospheric pressure.
+        答：Zero; it is lower than atmospheric pressure at sea level.
+
+== 1.6.1.1 公式与 k ==
+  练习题：
+    1. [1 mark] Write down Hooke's law.
+        答：F = kx (within the elastic limit).
+    2. [2 marks] A spring extends 8.0 cm under a 4.0 N load. Find the spring constant k.
+        答：x = 0.080 m. k = F/x = 4.0/0.080 = 50 N m⁻¹.
+    3. [2 marks] A spring of k = 80 N m⁻¹ is stretched 0.05 m. Find the force.
+        答：F = kx = 80 × 0.05 = 4.0 N.
+    4. [2 marks] What does a larger value of k mean about the spring?
+        答：A larger k means the spring is stiffer (harder to stretch).
+    5. [3 marks] A load of 6.0 N stretches a spring from 10.0 cm to 12.5 cm. Find k.
+        答：x = 12.5 − 10.0 = 2.5 cm = 0.025 m. k = 6.0/0.025 = 240 N m⁻¹.
+    6. [2 marks] State the unit of the spring constant.
+        答：N m⁻¹ (newton per metre).
+
+== 1.6.1.2 限度内适用 ==
+  练习题：
+    1. [2 marks] State the condition under which Hooke's law is valid.
+        答：Only while the spring is within its elastic limit.
+    2. [2 marks] A spring obeys Hooke's law up to 6.0 N (extension limit 0.12 m). Find k and say if 9 N can use the formula.
+        答：k = 6.0/0.12 = 50 N m⁻¹. At 9 N it is past the limit, so F = kx no longer applies.
+    3. [2 marks] Explain why the force–extension graph becomes curved above the elastic limit.
+        答：Beyond the limit, extension is no longer proportional to force, so the graph bends away from the straight line.
+    4. [2 marks] A spring stretches 0.04 m under 2.0 N (within limit). Find k and state validity.
+        答：k = 2.0/0.04 = 50 N m⁻¹; valid because it is within the elastic limit.
+    5. [3 marks] Sketch (describe) the force–extension graph of a spring taken beyond its elastic limit.
+        答：A straight line through the origin up to the limit, then a curve bending away as extension grows non-proportionally.
+    6. [2 marks] State what x represents in F = kx.
+        答：The extension, i.e. the increase in length from the unstretched length.
+
+== 1.6.2.1 定义 ==
+  练习题：
+    1. [2 marks] Define elastic limit.
+        答：The maximum force that can be applied and still allow the spring to return to its original length when unloaded.
+    2. [2 marks] A spring returns to its original length after a 4.0 N load is removed. Was it within the elastic limit?
+        答：Yes, because it recovered, so the load did not exceed the elastic limit.
+    3. [2 marks] After a large load, a spring is 3 cm longer than before. What happened?
+        答：The load exceeded the elastic limit; the deformation is now permanent (plastic).
+    4. [2 marks] Distinguish between recoverable and permanent deformation.
+        答：Recoverable (elastic) returns when unloaded; permanent (plastic) remains after the force is removed.
+    5. [3 marks] A spring is stretched gradually; at 7 N it stops recovering fully. State what this force is and what happens at 10 N.
+        答：7 N is the elastic limit. At 10 N the spring is past the limit and suffers permanent deformation.
+    6. [2 marks] State whether a rubber band stretched slightly is within or beyond its elastic limit.
+        答：Within its elastic limit, since it returns to its original length when released.
+
+== 1.6.2.2 与比例极限 ==
+  练习题：
+    1. [2 marks] Define the limit of proportionality.
+        答：The point beyond which force is no longer proportional to extension.
+    2. [2 marks] On a graph the straight line ends at 5 N and recovery stops at 6 N. Name the two limits.
+        答：Limit of proportionality = 5 N; elastic limit = 6 N.
+    3. [2 marks] Explain the difference between the two limits.
+        答：The limit of proportionality is where F ∝ x ends; the elastic limit is where full recovery ends. The first is at or below the second.
+    4. [2 marks] How does the IGCSE syllabus usually treat these two limits?
+        答：It commonly calls both the "elastic limit" and uses F = kx only up to that point.
+    5. [3 marks] A spring's graph is straight to 4 N then bends but still recovers to 7 N. State both limits and the IGCSE name used.
+        答：Limit of proportionality = 4 N, elastic limit = 7 N; IGCSE calls both the elastic limit.
+    6. [2 marks] State whether F = kx may be used between 4 N and 7 N in the case above.
+        答：No, because force is no longer proportional to extension there.
+
+== 1.6.3.1 斜率即 k ==
+  练习题：
+    1. [2 marks] A force–extension graph passes through (0,0) and (0.20 m, 10 N). Find the spring constant k.
+        答：gradient = 10 / 0.20 = 50 N m⁻¹ = k.
+    2. [2 marks] What does the gradient of a force–extension graph represent?
+        答：The spring constant k.
+    3. [2 marks] The line bends at 8 N. What does this point indicate?
+        答：The elastic limit; beyond it Hooke's law no longer holds.
+    4. [2 marks] Compare the stiffness of two springs from their graphs: A gradient 30, B gradient 60.
+        答：B is stiffer because it has the larger gradient (larger k).
+    5. [3 marks] A graph is a straight line from origin to (0.10 m, 4.0 N). Find k and the force at 0.06 m.
+        答：k = 4.0/0.10 = 40 N m⁻¹. At 0.06 m, F = kx = 40 × 0.06 = 2.4 N.
+    6. [2 marks] State whether the gradient equals k or 1/k.
+        答：The gradient equals k, not 1/k.
+
+== 1.6.3.2 面积即弹性势能 ==
+  练习题：
+    1. [2 marks] A spring (k = 50 N m⁻¹) is stretched 0.20 m. Find the elastic PE stored.
+        答：E = ½kx² = 0.5 × 50 × (0.20)² = 1.0 J.
+    2. [2 marks] What does the area under a force–extension graph represent?
+        答：The elastic potential energy stored in the spring.
+    3. [2 marks] Use the area under a straight-line graph (0 to 0.10 m, force up to 5.0 N) to find the energy.
+        答：Area = ½ × base × height = 0.5 × 0.10 × 5.0 = 0.25 J.
+    4. [2 marks] A spring of k = 100 N m⁻¹ is stretched 0.04 m. Find the energy.
+        答：E = 0.5 × 100 × (0.04)² = 0.08 J.
+    5. [3 marks] A spring is stretched 0.15 m and stores 0.45 J. Find the spring constant k.
+        答：E = ½kx² → 0.45 = 0.5 × k × (0.15)² = 0.5 × k × 0.0225 → k = 0.45 / 0.01125 = 40 N m⁻¹.
+    6. [2 marks] State the unit of elastic potential energy.
+        答：The joule (J).
+
+== 1.6.4.1 弹性形变 ==
+  练习题：
+    1. [2 marks] Define elastic deformation.
+        答：A change of shape that disappears when the deforming force is removed.
+    2. [2 marks] Give two examples of elastic deformation.
+        答：A spring stretched within its limit; a rubber band pulled slightly.
+    3. [2 marks] A rubber band is stretched and released. What type of deformation occurred?
+        答：Elastic deformation, because it returned to its original length.
+    4. [2 marks] State whether a spring stretched beyond its elastic limit shows elastic deformation.
+        答：No, beyond the limit the change is permanent (plastic), not elastic.
+    5. [3 marks] A metal ruler is bent slightly and springs back. Explain the type of deformation and the condition for it.
+        答：Elastic deformation, because it recovers; this happens only while the bending force stays within the elastic limit.
+    6. [2 marks] State the key test for elastic deformation.
+        答：The object returns to its original shape when the force is removed.
+
+== 1.6.4.2 塑性形变 ==
+  练习题：
+    1. [2 marks] Define plastic deformation.
+        答：A permanent change of shape that remains after the deforming force is removed.
+    2. [2 marks] Give two examples of plastic deformation.
+        答：Modelling clay squashed; a metal wire bent far past its limit.
+    3. [2 marks] Compare plastic and elastic deformation using a spring and putty.
+        答：The spring (within limit) recovers → elastic; the putty keeps its new shape → plastic.
+    4. [2 marks] A metal wire is bent far past its limit. State the deformation.
+        答：Plastic deformation, because the change is permanent.
+    5. [3 marks] A spring is stretched to twice its elastic limit and keeps its new length. Classify the deformation and explain.
+        答：Plastic deformation, because the load exceeded the elastic limit so the spring cannot recover its original length.
+    6. [2 marks] State whether elastic or plastic deformation stores recoverable energy.
+        答：Elastic deformation stores recoverable elastic potential energy; plastic does not return it.
+
+== 1.7.1.1 定义与方向 ==
+  练习题：
+    1. [1 mark] Write down the equation for momentum.
+        答：p = mv.
+    2. [2 marks] A 3.0 kg ball moves at 4.0 m/s to the right. Calculate its momentum.
+        答：p = 3.0 × 4.0 = 12 kg m s⁻¹ to the right.
+    3. [2 marks] State the momentum of a 5.0 kg object at rest.
+        答：p = 5.0 × 0 = 0 kg m s⁻¹.
+    4. [2 marks] Is momentum a scalar or a vector? State its direction.
+        答：It is a vector, with the same direction as the velocity.
+    5. [3 marks] Jerry (mass 2.0 kg) runs left at 3.0 m/s. State his momentum with sign, taking right as positive.
+        答：p = mv = 2.0 × (−3.0) = −6.0 kg m s⁻¹ (i.e. 6.0 kg m s⁻¹ to the left).
+    6. [2 marks] State the unit of momentum.
+        答：kg m s⁻¹.
+
+== 1.7.1.2 大小比较 ==
+  练习题：
+    1. [2 marks] An elephant (mass 2000 kg) walks at 1.0 m/s; a mouse (mass 0.05 kg) runs at 10 m/s. Compare their momenta.
+        答：Elephant = 2000; mouse = 0.5. The elephant has far greater momentum.
+    2. [2 marks] Cart A: 4 kg at 2 m/s. Cart B: 2 kg at 5 m/s. Which has greater momentum?
+        答：A = 8, B = 10; B has greater momentum.
+    3. [2 marks] A 1000 kg car at 20 m/s vs a 2000 kg truck at 8 m/s. Which has greater momentum?
+        答：Car = 20000, truck = 16000; the car has greater momentum.
+    4. [2 marks] Explain why a small fast object can have less momentum than a large slow one.
+        答：Momentum is mass × velocity; a huge mass at small speed can outweigh a small mass at large speed.
+    5. [3 marks] Two runners have equal momentum. One has mass 60 kg at 5 m/s. Find the speed of the other of mass 75 kg.
+        答：60 × 5 = 75 × v → v = 300 / 75 = 4.0 m/s.
+    6. [2 marks] State what must be compared to compare momenta.
+        答：The magnitudes |mv|, while direction is stated separately.
+
+== 1.7.2.1 守恒条件 ==
+  练习题：
+    1. [1 mark] State the principle of conservation of momentum.
+        答：Total momentum before = total momentum after, in a closed system.
+    2. [2 marks] A 2 kg cart at 3 m/s hits a stationary 4 kg cart; they stick. Find the common speed.
+        答：Before p = 2 × 3 = 6. After (2+4)v = 6v. v = 1.0 m/s.
+    3. [2 marks] Two skaters (50 kg and 70 kg) at rest push apart; 50 kg moves right at 2 m/s. Find the other's velocity.
+        答：0 = 50×2 + 70v → v = −1.43 m/s (left).
+    4. [2 marks] State the condition for momentum to be conserved in a collision.
+        答：No external force acts, or the resultant external force is zero.
+    5. [3 marks] A 0.20 kg ball at 6 m/s collides with a 0.30 kg ball at rest; first continues at 1 m/s. Find the second's speed.
+        答：Before 0.20×6 = 1.2. After 0.20×1 + 0.30v = 0.2 + 0.30v. 1.2 = 0.2 + 0.30v → v = 3.33 m/s.
+    6. [2 marks] Explain why total momentum is conserved in a collision between two trolleys.
+        答：The forces between them are internal and equal/opposite, so there is no external force changing the total.
+
+== 1.7.2.2 反冲应用 ==
+  练习题：
+    1. [2 marks] Explain, using momentum, why a gun recoils when fired.
+        答：Initially total momentum is zero; the bullet gains forward momentum, so the gun gains equal backward momentum.
+    2. [2 marks] A 0.010 kg bullet is fired at 400 m/s from a 2.0 kg gun. Find the recoil speed.
+        答：0 = 0.010×400 + 2.0v → v = −2.0 m/s (backwards).
+    3. [2 marks] Explain why a rocket moves upwards when it ejects gas downwards.
+        答：The downward gas momentum is balanced by upward rocket momentum to keep total at zero (recoil).
+    4. [2 marks] A 1 kg part of a system moves down at 10 m/s; the rest (9 kg) moves up. Find the rest's speed.
+        答：0 = 1×10 + 9v → v = −1.11 m/s (upwards).
+    5. [3 marks] A stationary firework explodes into two pieces: 0.20 kg at 15 m/s east and 0.30 kg. Find the second's velocity.
+        答：0 = 0.20×15 + 0.30v → v = −0.20×15/0.30 = −10 m/s (west).
+    6. [2 marks] State the total momentum of a system that recoils from rest.
+        答：Zero, before and after the event.
+
+== 1.7.3.1 弹性碰撞 ==
+  练习题：
+    1. [2 marks] Define an elastic collision.
+        答：A collision in which both total momentum and total kinetic energy are conserved.
+    2. [2 marks] Two equal 1 kg balls collide; one at 4 m/s, other at rest. In an elastic collision, find speeds after.
+        答：Velocities swap: first 0 m/s, second 4 m/s.
+    3. [2 marks] Show KE is conserved in the collision above.
+        答：Before ½×1×4² = 8 J; after ½×1×4² = 8 J. Conserved.
+    4. [2 marks] State whether momentum is conserved in an elastic collision.
+        答：Yes, total momentum is always conserved in any collision with no external force.
+    5. [3 marks] Two equal steel balls: A (1 kg) at 5 m/s hits B (1 kg) at rest, elastic. Find both speeds after and check KE.
+        答：A stops (0), B moves at 5 m/s. KE before ½×1×25 = 12.5 J; after ½×1×25 = 12.5 J. Conserved.
+    6. [2 marks] Give one real-life example approximated as an elastic collision.
+        答：Collisions between ideal billiard balls or steel balls on a track.
+
+== 1.7.3.2 非弹性碰撞 ==
+  练习题：
+    1. [2 marks] Define a completely inelastic collision.
+        答：A collision in which the bodies stick together and move with a common final velocity; KE is not conserved.
+    2. [2 marks] A 2 kg cart at 5 m/s hits a 3 kg cart at rest; they stick. Find the common speed.
+        答：p before = 2×5 = 10. After (5)v = 10 → v = 2.0 m/s.
+    3. [2 marks] In the above, state whether KE is conserved.
+        答：No, KE is not conserved (some becomes heat/deformation).
+    4. [2 marks] Why is momentum still conserved in an inelastic collision?
+        答：No external force acts, so total momentum is always conserved; only KE is lost.
+    5. [3 marks] In question 2, calculate the kinetic energy lost.
+        答：KE before = ½×2×25 = 25 J. After = ½×5×(2.0)² = 10 J. Loss = 15 J.
+    6. [2 marks] State the difference between elastic and inelastic collisions regarding KE.
+        答：Elastic conserves KE; inelastic does not conserve KE.
+
+== 1.7.4.1 动量定理 ==
+  练习题：
+    1. [1 mark] Write down the impulse equation.
+        答：F × Δt = m × Δv.
+    2. [2 marks] A 2 kg ball changes speed from 0 to 10 m/s in 4 s. Find the average force.
+        答：Δp = 2 × 10 = 20. F = 20 / 4 = 5.0 N.
+    3. [2 marks] A 0.50 kg ball is stopped from 8 m/s in 0.20 s. Find the force.
+        答：Δp = 0.50 × 8 = 4.0. F = 4.0 / 0.20 = 20 N.
+    4. [2 marks] A force of 12 N acts for 3 s on a 3 kg mass at rest. Find the final speed.
+        答：12×3 = 3×v → v = 12 m/s.
+    5. [3 marks] A 0.20 kg ball hits a wall at 6 m/s and rebounds at 4 m/s (opposite direction) in 0.05 s. Find the average force on the ball.
+        答：Δv = −4 − 6 = −10 m/s. Δp = 0.20 × (−10) = −2.0. F = −2.0 / 0.05 = −40 N (40 N away from wall).
+    6. [2 marks] State what physical quantity equals the impulse FΔt.
+        答：The change in momentum (mΔv) of the object.
+
+== 1.7.4.2 缓冲应用 ==
+  练习题：
+    1. [2 marks] Explain, using F = mΔv/Δt, why increasing impact time reduces the force.
+        答：For the same momentum change, a larger Δt gives a smaller average force.
+    2. [2 marks] A 60 kg person lands at 4 m/s and stops in 0.10 s (stiff) and 0.40 s (bent knees). Compare forces.
+        答：Δp = 240. Stiff F = 240/0.10 = 2400 N; bent F = 240/0.40 = 600 N. Bending reduces force 4×.
+    3. [2 marks] Explain how an airbag protects a passenger.
+        答：It increases the stopping time, lowering the average force for the same momentum change.
+    4. [2 marks] Why bend the knees when jumping to the ground?
+        答：Bending increases impact time, so the force is smaller and injury is avoided.
+    5. [3 marks] A 70 kg person falls and stops in 0.20 s; with a helmet the time increases to 0.50 s. Compare the forces (impact speed 5 m/s).
+        答：Δp = 70×5 = 350. Without: 350/0.20 = 1750 N. With: 350/0.50 = 700 N. Helmet reduces force.
+    6. [2 marks] State the principle behind all cushioning devices.
+        答：They extend the time of impact to reduce the average force for the same momentum change.

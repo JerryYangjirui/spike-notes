@@ -1,0 +1,449 @@
+== 1.3.1.1 定义与属性 ==
+  英文术语：mass, kilogram, inertia
+  国际定义：Mass is a measure of the amount of matter (or 'stuff') in an object. The SI unit of mass is the kilogram (kg). Mass is a scalar quantity and does not change when the object is moved to a different planet. Mass is also a measure of an object's inertia, that is, its resistance to a change in its state of rest or motion.
+  例题：
+    例1：State the SI unit of mass and explain whether the mass of a 5 kg bag of flour changes if it is taken to the Moon.
+    解：The unit is the kilogram (kg). The mass stays 5 kg because mass is the amount of matter in the object and does not depend on location.
+    例2：A brick and a feather have the same mass. Compare their inertia.
+    解：They have equal inertia because inertia depends only on mass; with equal mass both resist changes to their motion equally.
+    例3：An object has a mass of 10 kg on Earth. State its mass on a planet where the gravitational field strength is different.
+    解：The mass is still 10 kg. Mass is a property of the matter in the object and is the same everywhere.
+  国内对照：人教版 七下 / 八下「质量」
+  考点：质量是属性；与重量区分；天平测质量
+  可视化：GeoGebra「Mass Balance」天平
+  实验：PhET「Balancing Act」
+  易错点：质量不随位置、状态变化；是标量
+  Spike提示词：同一根骨头在地球和月球质量一样吗？
+  趣味叙事：Spike 称骨头：「换星球质量不变，这是物质的老底，跑不掉！」
+
+== 1.3.1.2 测量与单位 ==
+  英文术语：balance, kilogram, gram
+  国际定义：Mass is measured using a balance, for example a beam balance or an electronic balance. The SI unit is the kilogram (kg); smaller masses are measured in grams (g), where 1 kg = 1000 g. A balance compares masses and works in the same way whether or not there is gravity.
+  例题：
+    例1：Convert 2.5 kg into grams.
+    解：2.5 kg = 2.5 × 1000 g = 2500 g.
+    例2：A balance gives a reading of 340 g. Convert this to kilograms.
+    解：340 g = 340 ÷ 1000 kg = 0.340 kg.
+    例3：Explain why a beam balance can still compare masses on the Moon.
+    解：A beam balance compares the masses on its two pans; both pans and their loads are equally affected by the Moon's gravity, so the balance point is unchanged.
+  国内对照：人教版 七下 / 八下「质量」
+  考点：选仪器测质量；单位换算
+  可视化：GeoGebra「Mass Scale」刻度
+  实验：PhET「Balancing Act」
+  易错点：弹簧秤测的是重量(力)不是质量；天平测质量不受重力影响
+  Spike提示词：月球上用天平称质量，结果变吗？
+  趣味叙事：Spike 摆天平：「两边同减重，比值不变，月球上照样称准！」
+
+== 1.3.2.1 定义与公式 ==
+  英文术语：weight, gravitational force, W = mg
+  国际定义：Weight is the gravitational force acting on an object. It is a vector quantity, measured in newtons (N), and acts vertically downwards towards the centre of the Earth (or other body). Weight is calculated from W = mg, where m is mass and g is the gravitational field strength.
+  例题：
+    例1：Calculate the weight of a 2.0 kg cat on Earth, where g = 9.8 N/kg.
+    解：W = mg = 2.0 × 9.8 = 19.6 N.
+    例2：State the direction of the weight force acting on a falling ball.
+    解：Vertically downwards, towards the centre of the Earth.
+    例3：An object has a mass of 5.0 kg. Show that its weight on Earth is about 49 N.
+    解：W = mg = 5.0 × 9.8 = 49 N.
+  国内对照：人教版 七下 / 八下「重力」
+  考点：W=mg 计算；用弹簧秤测；与质量区分
+  可视化：GeoGebra「Weight Scale」示意
+  实验：PhET「The Moving Man」(重力)「Gravity and Orbits」
+  易错点：重量随 g 变；重量单位是 N 不是 kg
+  Spike提示词：2kg 的 Tom 在地球上(g=9.8)重多少牛？
+  趣味叙事：Spike 叼秤：「2 乘 9.8，19.6 牛，月亮上只有约 3.3 牛，偷更省力！」
+
+== 1.3.2.2 重量 vs 质量 ==
+  英文术语：weight vs mass, N vs kg
+  国际定义：Mass is the amount of matter in an object, measured in kilograms (kg); it is a scalar and is the same everywhere. Weight is the gravitational force on the object, measured in newtons (N); it is a vector and changes with the gravitational field strength. The two are linked by W = mg.
+  例题：
+    例1：A dog has a mass of 8.0 kg. State its mass and calculate its weight on Earth (g = 9.8 N/kg).
+    解：Mass = 8.0 kg (unchanged). Weight W = mg = 8.0 × 9.8 = 78.4 N.
+    例2：The same dog is taken to the Moon (g ≈ 1.6 N/kg). State what changes: its mass or its weight.
+    解：Its weight changes, W = 8.0 × 1.6 = 12.8 N. Its mass stays 8.0 kg.
+    例3：Explain why a 1 kg bag of sugar weighs less on the Moon although its mass is unchanged.
+    解：Weight depends on g; the Moon's g is smaller, so W = mg is smaller. Mass is the amount of matter and does not change.
+  国内对照：人教版 七下 / 八下「重力」
+  考点：辨析质量与重量；单位不同
+  可视化：GeoGebra「Mass vs Weight」对照
+  实验：PhET「Gravity and Orbits」
+  易错点：日常口语"体重多少斤"指质量，物理重量是 N
+  Spike提示词：Tom 在月球重量变小，质量变吗？
+  趣味叙事：Spike 跳月球：「重量轻了，质量没变，Tom 还是那只胖梗！」
+
+== 1.3.3.1 定义与取值 ==
+  英文术语：gravitational field strength, g, N/kg
+  国际定义：Gravitational field strength g is the gravitational force per unit mass at a point in a field. Its unit is newtons per kilogram (N/kg). Near the Earth's surface g ≈ 9.8 N/kg; on the Moon g ≈ 1.6 N/kg. The relationship is g = W/m.
+  例题：
+    例1：State the value of g at the Earth's surface and its unit.
+    解：g ≈ 9.8 N/kg.
+    例2：On the Moon g ≈ 1.6 N/kg. Calculate the weight of a 10 kg rock on the Moon.
+    解：W = mg = 10 × 1.6 = 16 N.
+    例3：Explain why an astronaut's weight is smaller on the Moon than on Earth, although g is a field property.
+    解：Weight W = mg; on the Moon g is smaller, so for the same mass m the weight is smaller.
+  国内对照：人教版 八下「重力」(g 的含义)
+  考点：g 的取值与位置；W=mg 中 g 的角色
+  可视化：GeoGebra「g Field」示意
+  实验：PhET「Gravity and Orbits」
+  易错点：g 不是恒定 9.8（月球约 1.6）；单位 N/kg
+  Spike提示词：月球 g≈1.6，Tom 在月球重量是地球的几分之几？
+  趣味叙事：Spike 翻天体表：「月球引力弱，Tom 一蹦三丈高，减肥特效！」
+
+== 1.3.3.2 计算与应用 ==
+  英文术语：g = W/m, calculate weight
+  国际定义：The gravitational field strength at a location is found from g = W/m, where W is the weight measured there and m is the mass. Knowing m and W allows g to be calculated; knowing g and m allows W to be calculated.
+  例题：
+    例1：An object of mass 5.0 kg has a weight of 30 N on another planet. Calculate g there.
+    解：g = W/m = 30 / 5.0 = 6.0 N/kg.
+    例2：On Earth (g = 9.8 N/kg) an object weighs 49 N. Determine its mass.
+    解：m = W/g = 49 / 9.8 = 5.0 kg.
+    例3：A planet has g = 6.0 N/kg. Show that a 12 kg rover weighs 72 N there.
+    解：W = mg = 12 × 6.0 = 72 N.
+  国内对照：人教版 八下「重力」
+  考点：用 g=W/m 求场强；比较不同星球
+  可视化：GeoGebra「g Compare」对比
+  实验：PhET「Gravity and Orbits」
+  易错点：g 在同星球表面近似恒定；高度升高略减
+  Spike提示词：某星球上一物重 30N 质量 5kg，该星球 g 多少？
+  趣味叙事：Spike 算账：「30 除以 5 得 6，这星球比地球温柔！」
+
+== 1.3.4.1 定义与公式 ==
+  英文术语：density, mass, volume, ρ = m/V
+  国际定义：Density is the mass per unit volume of a substance. It is calculated from ρ = m/V, where m is mass and V is volume. The SI unit is kg/m³; a common alternative is g/cm³.
+  例题：
+    例1：A metal block has mass 100 g and volume 50 cm³. Calculate its density.
+    解：ρ = m/V = 100 / 50 = 2.0 g/cm³.
+    例2：A liquid has density 0.8 g/cm³ and volume 200 cm³. Find its mass.
+    解：m = ρV = 0.8 × 200 = 160 g.
+    例3：Explain why density can be used to identify a substance.
+    解：Each pure substance has a characteristic density at a given temperature, so comparing a measured density with known values helps identify the material.
+  国内对照：人教版 八下「密度」
+  考点：ρ=m/V 计算；物质鉴别
+  可视化：GeoGebra「Density Explorer」演示
+  实验：PhET「Density」
+  易错点：密度是物质属性，与 m、V 无关；单位换算
+  Spike提示词：100g 体积 50cm³ 的金属密度多少？
+  趣味叙事：Spike 量奶酪：「100 除以 50，密度 2，沉不沉看跟水比！」
+
+== 1.3.4.2 单位换算 ==
+  英文术语：kg/m³, g/cm³, 1 g/cm³ = 1000 kg/m³
+  国际定义：Density may be expressed in g/cm³ or kg/m³. Since 1 g = 10⁻³ kg and 1 cm³ = 10⁻⁶ m³, 1 g/cm³ = (10⁻³)/(10⁻⁶) kg/m³ = 1000 kg/m³. To convert g/cm³ to kg/m³, multiply by 1000.
+  例题：
+    例1：Convert 7.9 g/cm³ (iron) into kg/m³.
+    解：7.9 × 1000 = 7900 kg/m³.
+    例2：The density of water is 1000 kg/m³. Write this in g/cm³.
+    解：1000 ÷ 1000 = 1.0 g/cm³.
+    例3：A substance has density 2.5 g/cm³. Convert to kg/m³ and state whether it sinks in water (ρ = 1000 kg/m³).
+    解：2.5 × 1000 = 2500 kg/m³. Since 2500 > 1000, it sinks.
+  国内对照：人教版 八下「密度」
+  考点：kg/m³ ↔ g/cm³ 互化
+  可视化：GeoGebra「Density Unit」换单位
+  实验：无
+  易错点：水的密度 1 g/cm³ = 1000 kg/m³；别漏乘 1000
+  Spike提示词：铁密度 7.9 g/cm³ 等于多少 kg/m³？
+  趣味叙事：Spike 翻表：「7.9 乘 1000 得 7900，铁比水重八倍！」
+
+== 1.3.5.1 密度判据 ==
+  英文术语：float, sink, density compare
+  国际定义：An object placed in a fluid floats if its density is less than the fluid's density, and sinks if its density is greater. If the two densities are equal, the object remains suspended in the fluid.
+  例题：
+    例1：A wooden block has density 0.6 g/cm³ and water has density 1.0 g/cm³. State whether it floats or sinks.
+    解：0.6 < 1.0, so the block floats.
+    例2：A stone has density 2.5 g/cm³. Determine its behaviour in water (ρ = 1.0 g/cm³).
+    解：2.5 > 1.0, so the stone sinks.
+    例3：A ball is suspended (neither rising nor sinking) in a liquid. What can you say about its density?
+    解：Its density equals the liquid's density.
+  国内对照：人教版 八下「浮力」
+  考点：用密度比较判断沉浮
+  可视化：GeoGebra「Buoyancy」示意
+  实验：PhET「Buoyancy」
+  易错点：沉浮看密度比不是体积；空心可增大排开水
+  Spike提示词：木块密度 0.6，水是 1.0，木块浮还是沉？
+  趣味叙事：Spike 丢木球：「0.6 小于 1，咕咚浮上来，Jerry 的救生圈稳了！」
+
+== 1.3.5.2 浮力方向 ==
+  英文术语：upthrust, buoyancy, Archimedes
+  国际定义：When an object is immersed in a fluid it experiences an upward force called upthrust (or buoyant force). By Archimedes' principle, the upthrust is equal to the weight of the fluid displaced by the object.
+  例题：
+    例1：A ball is fully immersed in water. State the direction of the upthrust on it.
+    解：Upwards, opposite to the weight.
+    例2：A stone displaces 0.002 m³ of water (ρ = 1000 kg/m³, g = 9.8 N/kg). Calculate the upthrust.
+    解：m_water = ρV = 1000 × 0.002 = 2.0 kg. Weight displaced = mg = 2.0 × 9.8 = 19.6 N. Upthrust = 19.6 N.
+    例3：Explain why an object held under water feels lighter than in air.
+    解：The upward upthrust reduces the net downward force, so it appears lighter.
+  国内对照：人教版 八下「浮力」
+  考点：浮力方向竖直向上；用阿基米德原理解释
+  可视化：GeoGebra「Upthrust」示意
+  实验：PhET「Buoyancy」
+  易错点：浮力是向上托的力；与重力反向
+  Spike提示词：浸没水中的球受哪几个力？浮力朝哪？
+  趣味叙事：Spike 托球：「水从下往上顶，浮力向上，和重力唱反调！」
+
+== 1.4.1.1 能量形式 ==
+  英文术语：kinetic, potential, thermal, conservation
+  国际定义：Energy exists in several forms, including kinetic (energy of motion), gravitational potential (energy of position), elastic potential, thermal (heat), chemical, electrical, light (radiant), sound and nuclear energy. Energy can be transferred between objects and converted from one form to another.
+  例题：
+    例1：List three forms of energy a moving car possesses.
+    解：Kinetic energy (motion), chemical energy (in fuel), thermal energy (from the engine).
+    例2：A book on a high shelf has gravitational potential energy. State what happens to this energy when it falls.
+    解：It is converted into kinetic energy as it falls.
+    例3：State the main energy transfer when a microphone is used.
+    解：Sound energy is converted into electrical energy.
+  国内对照：人教版 八下「机械能」「能量守恒」
+  考点：列举能量形式；判断转化方向
+  可视化：GeoGebra「Energy Bar」条形
+  实验：PhET「Energy Skate Park」「Energy Forms and Changes」
+  易错点：混淆能量"形式"与"转移"；同种能量不同形式
+  Spike提示词：Jerry 滑梯顶到底，能量怎么变？
+  趣味叙事：Spike 守骨头山顶（PE 最大），滚下变 KE：「能量不丢只变身，山顶最值钱！」
+
+== 1.4.1.2 能量守恒 ==
+  英文术语：conservation of energy, total constant
+  国际定义：The principle of conservation of energy states that energy cannot be created or destroyed, only transferred from one place to another or converted from one form to another. The total energy of a closed system remains constant.
+  例题：
+    例1：A falling ball loses 20 J of gravitational potential energy and gains 18 J of kinetic energy. Account for the 'missing' 2 J.
+    解：The missing 2 J is transferred to thermal energy (and sound) due to air resistance; total energy is conserved.
+    例2：State the principle of conservation of energy.
+    解：Energy cannot be created or destroyed, only transferred or converted; the total amount stays the same.
+    例3：A battery stores 50 J of chemical energy and powers a bulb that gives out 40 J of light and heat. State the energy change.
+    解：50 J chemical → 40 J light/heat + 10 J other (e.g. thermal in wires); total conserved at 50 J.
+  国内对照：人教版 八下「能量守恒」
+  考点：用守恒列式；解释"损耗"
+  可视化：GeoGebra「Energy Flow」能流图
+  实验：PhET「Energy Skate Park」
+  易错点：能量"消耗"是转移不是消失；形式间转化
+  Spike提示词：摩擦生热，能量守恒吗？
+  趣味叙事：Spike 搓手：「机械能变内能，总量没少，只是搬家了！」
+
+== 1.4.2.1 公式与因素 ==
+  英文术语：kinetic energy, KE = ½mv²
+  国际定义：The kinetic energy of a moving object is the energy it has because of its motion. It is given by E_k = ½mv², where m is mass and v is speed. Kinetic energy is proportional to mass and to the square of the speed.
+  例题：
+    例1：A 2 kg ball moves at 3 m/s. Calculate its kinetic energy.
+    解：E_k = ½mv² = ½ × 2 × 3² = 1 × 9 = 9 J.
+    例2：The speed of a car doubles. State the factor by which its kinetic energy increases.
+    解：E_k ∝ v², so doubling v multiplies E_k by 2² = 4.
+    例3：A 4 kg object has 32 J of KE. Determine its speed.
+    解：v² = 2E_k/m = 2 × 32 / 4 = 16, so v = 4 m/s.
+  国内对照：人教版 八下「动能」
+  考点：KE=½mv² 计算；速度影响更大(平方)
+  可视化：GeoGebra「KE Plot」图像
+  实验：PhET「Energy Skate Park」
+  易错点：漏 ½；v 平方故提速动能暴涨
+  Spike提示词：速度翻倍，动能变几倍？
+  趣味叙事：Spike 加速撞门：「速度翻两倍，动能翻四倍，门更惨！」
+
+== 1.4.2.2 计算与应用 ==
+  英文术语：calculate KE, double speed
+  国际定义：The kinetic energy is found from E_k = ½mv². For a given mass, a small increase in speed produces a much larger increase in kinetic energy because the speed is squared; this is why speed limits are important for safety.
+  例题：
+    例1：A 0.5 kg toy car travels at 4 m/s. Calculate its kinetic energy.
+    解：E_k = ½ × 0.5 × 4² = 0.25 × 16 = 4.0 J.
+    例2：A 60 kg runner moves at 5 m/s. Find the KE and state how it changes if speed rises to 10 m/s.
+    解：KE₁ = ½ × 60 × 5² = 30 × 25 = 750 J. KE₂ = ½ × 60 × 10² = 30 × 100 = 3000 J. It becomes four times larger.
+    例3：Show that a 2 kg object at 3 m/s has 9 J of kinetic energy.
+    解：E_k = ½ × 2 × 3² = 1 × 9 = 9 J.
+  国内对照：人教版 八下「动能」
+  考点：代入求动能；解释限速意义
+  可视化：GeoGebra「KE Compare」对比
+  实验：PhET「Energy Skate Park」
+  易错点：先平方再乘 ½m；单位用 kg、m/s
+  Spike提示词：2kg 球以 3 m/s 运动，动能多少？
+  趣味叙事：Spike 算球：「½×2×9 = 9 焦，撞上 Tom 疼九分！」
+
+== 1.4.3.1 公式与因素 ==
+  英文术语：gravitational potential energy, GPE = mgh
+  国际定义：Gravitational potential energy is the energy an object has because of its position in a gravitational field. Near Earth it is E_p = mgh, where m is mass, g is gravitational field strength and h is the height above a chosen reference level. GPE increases with mass and with height.
+  例题：
+    例1：A 2 kg ball is raised by 5 m (g = 9.8 N/kg). Calculate the increase in GPE.
+    解：ΔE_p = mgh = 2 × 9.8 × 5 = 98 J.
+    例2：A 10 kg box is lifted 3 m. Determine the gain in GPE (g = 9.8 N/kg).
+    解：ΔE_p = 10 × 9.8 × 3 = 294 J.
+    例3：Two objects of the same mass are at heights 2 m and 6 m. State the ratio of their GPE.
+    解：GPE ∝ h, so ratio = 2 : 6 = 1 : 3.
+  国内对照：人教版 八下「重力势能」
+  考点：GPE=mgh 计算；与高度的线性关
+  可视化：GeoGebra「GPE Plot」图像
+  实验：PhET「Energy Skate Park」
+  易错点：用 gh 不是 g；参考面选择影响数值
+  Spike提示词：2kg 球升高 5m(g=9.8)，GPE 增多少？
+  趣味叙事：Spike 把骨头举高：「2×9.8×5 = 98 焦，举得越高越值钱！」
+
+== 1.4.3.2 参考面与转化 ==
+  英文术语：reference level, PE to KE
+  国际定义：Gravitational potential energy is measured relative to a chosen zero reference level (often the ground or the lowest point). As an object falls, GPE is converted into KE and the total mechanical energy is conserved (ignoring friction).
+  例题：
+    例1：A ball of mass 1 kg is 4 m above the ground. Taking the ground as the zero level, calculate its GPE (g = 9.8 N/kg).
+    解：E_p = mgh = 1 × 9.8 × 4 = 39.2 J.
+    例2：The same ball is dropped and reaches the ground with all GPE converted to KE. Find its KE at the ground.
+    解：KE = 39.2 J (by conservation).
+    例3：Explain why choosing a higher reference level changes the numerical value of GPE but not the change in GPE.
+    解：GPE at a point depends on the chosen zero, but the difference between two heights (mgh) is the same whatever level is chosen.
+  国内对照：人教版 八下「重力势能」
+  考点：选参考面；用守恒算末速
+  可视化：GeoGebra「PE-KE Swap」转化
+  实验：PhET「Energy Skate Park」
+  易错点：参考面不同 GPE 值不同但变化量同；底部常取 0
+  Spike提示词：滑梯底取参考面，顶的 GPE 怎么算？
+  趣味叙事：Spike 定底线：「从底往上量 h，顶端才有 PE，滑下来全变 KE！」
+
+== 1.4.4.1 定义与公式 ==
+  英文术语：work done, W = Fd, joule
+  国际定义：Work is done when a force causes an object to move in the direction of the force. The work done is W = Fd, where F is the force and d is the distance moved along the line of action of the force. The unit is the joule (J); 1 J = 1 N·m.
+  例题：
+    例1：A 20 N push moves a box 3 m in the direction of the force. Calculate the work done.
+    解：W = Fd = 20 × 3 = 60 J.
+    例2：A 50 N force pulls a sledge 10 m. Find the work done.
+    解：W = 50 × 10 = 500 J.
+    例3：A force of 12 N acts but the object does not move. State the work done.
+    解：d = 0, so W = Fd = 12 × 0 = 0 J.
+  国内对照：人教版 八下「功」
+  考点：W=Fd 计算；条件(同向位移)；单位 J=N·m
+  可视化：GeoGebra「Work Done」示意
+  实验：PhET「Energy Skate Park」
+  易错点：力与位移垂直不做功；提重物水平走不做功
+  Spike提示词：用 20N 推箱走 3m，做了多少功？
+  趣味叙事：Spike 推车三米：「20 乘 3，60 焦，推到位才算数！」
+
+== 1.4.4.2 不做功的情形 ==
+  英文术语：no work, perpendicular force
+  国际定义：No work is done when the force is perpendicular to the direction of motion, or when there is no movement in the direction of the force. Holding a heavy object stationary also involves no work done on the object, even though the person may feel tired.
+  例题：
+    例1：A person carries a 30 N bag horizontally for 5 m at constant height. Calculate the work done against gravity.
+    解：The upward force (30 N) is perpendicular to the horizontal motion, so work done by that force in the direction of motion = 0 J.
+    例2：Tom holds a 10 N bone still for 20 s. State the work done on the bone.
+    解：No movement, so W = Fd = 10 × 0 = 0 J.
+    例3：Explain why a student pushing a wall that does not move does no work.
+    解：Work requires movement in the direction of the force; with d = 0, W = Fd = 0 J.
+  国内对照：人教版 八下「功」
+  考点：判断何时不做功；辨析"劳累"≠做功
+  可视化：GeoGebra「No Work」对照
+  实验：无
+  易错点：人累不等于对物体做功；垂直力不做功
+  Spike提示词：Tom 抱着重骨头站着不动，他对骨头做功吗？
+  趣味叙事：Spike 抱骨头抖腿：「累是累，可没位移，功是 0，白费劲！」
+
+== 1.4.5.1 定义与公式 ==
+  英文术语：power, P = E/t, watt
+  国际定义：Power is the rate at which energy is transferred or work is done. It is given by P = E/t, where E is energy transferred (or work done) and t is time taken. The unit is the watt (W); 1 W = 1 J/s. Power tells how fast, not how much.
+  例题：
+    例1：100 J of energy is used in 5 s. Calculate the power.
+    解：P = E/t = 100 / 5 = 20 W.
+    例2：A motor does 240 J of work in 8 s. Find its power.
+    解：P = 240 / 8 = 30 W.
+    例3：Two lamps use 60 J each, one in 2 s and one in 6 s. State which is more powerful and why.
+    解：Lamp A: P = 60/2 = 30 W; Lamp B: P = 60/6 = 10 W. Lamp A is more powerful because it transfers the same energy faster.
+  国内对照：人教版 八下「功率」
+  考点：P=E/t 计算；快慢非多少
+  可视化：GeoGebra「Power Meter」表
+  实验：PhET「Energy Skate Park」
+  易错点：功率大=快不是多；P 也可写 Fv
+  Spike提示词：100J 能量 5s 用完，功率多少？
+  趣味叙事：Spike 抢骨头：「100 除 5，20 瓦，吃得快不代表吃得多！」
+
+== 1.4.5.2 推导式 P = Fv ==
+  英文术语：P = Fv, rate of work
+  国际定义：For a constant force moving an object at steady speed, power can be written P = Fv. This follows from P = W/t and W = Fd, giving P = Fd/t = Fv, where v is the speed in the direction of the force.
+  例题：
+    例1：A 10 N force pushes a cart at a steady 2 m/s. Calculate the power.
+    解：P = Fv = 10 × 2 = 20 W.
+    例2：A car engine provides 600 N of forward force at 15 m/s. Find the power output.
+    解：P = 600 × 15 = 9000 W = 9.0 kW.
+    例3：Show that a 50 N force at 4 m/s gives 200 W.
+    解：P = Fv = 50 × 4 = 200 W.
+  国内对照：人教版 八下「功率」
+  考点：用 P=Fv 计算；恒力匀速时
+  可视化：GeoGebra「P=Fv」关系
+  实验：无
+  易错点：P=Fv 要求 v 与 F 同向；单位 W
+  Spike提示词：以 10N 力推车匀速 2 m/s，功率多少？
+  趣味叙事：Spike 推车匀速：「10 乘 2 等于 20 瓦，稳稳输出！」
+
+== 1.4.6.1 定义与计算 ==
+  英文术语：efficiency, useful/total × 100%
+  国际定义：Efficiency is the fraction of the input energy that is usefully transferred. It is efficiency = (useful energy output / total energy input) × 100%, or the same ratio using power. Because some energy is always wasted (e.g. as heat or sound), efficiency is always less than 100%.
+  例题：
+    例1：A device takes in 200 J and usefully outputs 120 J. Calculate its efficiency.
+    解：efficiency = 120/200 × 100% = 60%.
+    例2：A motor receives 500 J and wastes 100 J as heat. Find the useful output and efficiency.
+    解：useful = 500 − 100 = 400 J. efficiency = 400/500 × 100% = 80%.
+    例3：Show that an output of 90 J from an input of 300 J gives 30% efficiency.
+    解：efficiency = 90/300 × 100% = 30%.
+  国内对照：人教版 八下「机械效率」
+  考点：效率计算；识别有用/无用输出
+  可视化：GeoGebra「Efficiency Sankey」桑基
+  实验：PhET「Energy Forms and Changes」
+  易错点：效率<1；用能量或功率比皆可
+  Spike提示词：输入 200J 输出有用 120J，效率多少？
+  趣味叙事：Spike 查电表：「120 除 200 得 60%，其余变热散了，省着点！」
+
+== 1.4.6.2 提高方法 ==
+  英文术语：reduce waste, lubricate
+  国际定义：Efficiency is improved by reducing wasted energy, for example by lubricating moving parts to cut friction, by using smoother surfaces, or by better thermal insulation. However, because some energy is always dissipated, efficiency can never reach 100%.
+  例题：
+    例1：A pulley system wastes energy through friction. Suggest one way to raise its efficiency.
+    解：Lubricate the moving parts to reduce friction and the thermal energy wasted.
+    例2：State why the efficiency of any real machine is always below 100%.
+    解：Some input energy is always dissipated as heat, sound or other unwanted forms, so useful output is always less than input.
+    例3：A bearing is changed for a smoother one and efficiency rises from 70% to 85%. Explain the change in terms of wasted energy.
+    解：Less energy is lost to friction, so a larger share of the input becomes useful output.
+  国内对照：人教版 八下「机械效率」
+  考点：说提高机械效率的方法
+  可视化：GeoGebra「Efficiency Up」对照
+  实验：PhET「Energy Forms and Changes」
+  易错点：效率不可能达 100%（必有损耗）
+  Spike提示词：怎么让滑梯传输效率更高？
+  趣味叙事：Spike 打蜡滑梯：「少摩擦少发热，更多 PE 变 KE，效率上去了！」
+
+== 1.4.7.1 分类 ==
+  英文术语：renewable, non-renewable, fossil fuel
+  国际定义：Energy resources are renewable or non-renewable. Renewable resources (solar, wind, hydro, geothermal, biomass) can be replenished naturally on a human timescale. Non-renewable resources (coal, oil, natural gas, nuclear fuels) are finite and will run out.
+  例题：
+    例1：State whether wind and coal are renewable or non-renewable.
+    解：Wind is renewable; coal is non-renewable.
+    例2：Classify nuclear fuel as renewable or non-renewable, with a reason.
+    解：Non-renewable, because the uranium used is finite and cannot be replenished on a human timescale.
+    例3：Give two examples of renewable energy resources.
+    解：Solar energy and hydroelectric energy (any two from solar, wind, hydro, geothermal, biomass).
+  国内对照：人教版 九「能源与可持续发展」
+  考点：分类；核燃料属不可再生
+  可视化：无
+  实验：PhET「Energy Forms and Changes」
+  易错点：核燃料属不可再生；可再生≠无限(看利用速率)
+  Spike提示词：风和煤哪个可再生？为什么？
+  趣味叙事：Spike 指风车：「风刮不完是可再生，煤挖一点少一点，留着点给 Tom！」
+
+== 1.4.7.2 优缺点与环境 ==
+  英文术语：environment, pollution, carbon
+  国际定义：Fossil fuels (coal, oil, gas) release large amounts of carbon dioxide and pollutants when burned, harming the environment, but they are reliable and energy-dense. Renewable sources are cleaner and sustainable but depend on weather or geography and often need high initial cost.
+  例题：
+    例1：State one environmental disadvantage of burning coal.
+    解：It releases carbon dioxide (a greenhouse gas) and pollutants such as sulphur dioxide, contributing to global warming and acid rain.
+    例2：Give one drawback of solar power.
+    解：It depends on sunlight, so output drops at night or in cloudy weather and storage is needed.
+    例3：Explain why wind power is described as 'low carbon'.
+    解：It generates electricity without burning fuel, so it produces little or no CO₂ during operation.
+  国内对照：人教版 九「能源与可持续发展」
+  考点：比较能源优缺点；环境影响
+  可视化：无
+  实验：PhET「Energy Forms and Changes」
+  易错点：可再生也可能有生态影响（如大坝）；并非零成本
+  Spike提示词：太阳能的缺点是什么？
+  趣味叙事：Spike 看乌云：「太阳板没太阳就歇菜，还得配电池，clean 但看天吃饭！」
+
+== 1.4.7.3 核能定位 ==
+  英文术语：nuclear, finite, low carbon
+  国际定义：Nuclear power uses fission of uranium to release large amounts of energy with very low carbon emissions during operation. However, uranium is a finite (non-renewable) fuel and the radioactive waste must be stored safely for a very long time.
+  例题：
+    例1：State why nuclear fuel is classified as non-renewable.
+    解：Uranium is a finite resource that is consumed and cannot be replenished on a human timescale.
+    例2：Give one advantage and one disadvantage of nuclear power.
+    解：Advantage: very low CO₂ emissions and high energy output. Disadvantage: radioactive waste needs long-term safe storage.
+    例3：Explain why a small mass of uranium can produce as much energy as a large mass of coal.
+    解：Nuclear fission releases energy from the nucleus; the energy density is far higher than chemical burning of coal.
+  国内对照：人教版 九「核能」
+  考点：核燃料归类；利弊权衡
+  可视化：无
+  实验：PhET「Nuclear Fission」
+  易错点：核能≠可再生；废料需长期处置
+  Spike提示词：核电站的铀用完了能再生吗？
+  趣味叙事：Spike 叼铀块：「挖一点少一点，不可再生，但一块顶一山煤！」

@@ -1,0 +1,21 @@
+# dependencies
+node_modules
+dist
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# env (must NEVER be committed)
+.env
+.env.local
+.env.*.local
+
+# vercel
+.vercel

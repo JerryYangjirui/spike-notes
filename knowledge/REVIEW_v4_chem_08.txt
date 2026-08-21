@@ -1,0 +1,467 @@
+== 10.1.1.1 空气的体积组成 ==
+  英文术语：composition of air, nitrogen 78%
+  国际定义：Dry air is a mixture of gases. By volume it is approximately 78% nitrogen (N₂), 21% oxygen (O₂), 0.9% argon (Ar), 0.04% carbon dioxide (CO₂) and small amounts of other gases, with variable water vapour.
+  例题：
+        例1：A 100.0 cm³ sample of dry air is analysed. Calculate the volume of nitrogen present.
+        解：Volume of N₂ = 78% of 100.0 cm³ = 0.78 × 100.0 = 78.0 cm³.
+        例2：State the volume percentage of oxygen in dry air and name the gas present in the largest amount.
+        解：Oxygen is 21% by volume. Nitrogen (78%) is the most abundant gas.
+        例3：A flask contains 250 cm³ of dry air. Determine the volume of argon, given argon is 0.9% by volume.
+        解：Volume of Ar = 0.9% × 250 cm³ = 0.009 × 250 = 2.25 cm³ (2.2 cm³ to 2 s.f.).
+  国内对照：人教版 九年级 上册「空气」
+  考点：各气体体积分数；O₂ 与 CO₂ 测定
+  可视化：无
+  实验：无
+  易错点：78%/21% 是体积分数非质量；水蒸气含量可变
+  Spike提示词：空气中含量最多的气体是什么
+  趣味叙事：Spike 吸空气：「四分之三都是氮，氧才两成，氮是低调老大哥！」
+
+== 10.1.1.2 稀有气体的性质与用途 ==
+  英文术语：noble gases, inert
+  国际定义：The noble gases (Group 0: helium, neon, argon, krypton, xenon) have full outer electron shells, making them very unreactive. They are used as inert atmospheres and in lighting because they emit coloured light when an electric current passes through them.
+  例题：
+        例1：Explain why helium is used to provide an inert atmosphere in welding.
+        解：Helium has a full outer shell, so it does not react with the hot metal; it shields the weld from oxidation.
+        例2：State the colour of light produced by neon in a discharge tube.
+        解：Neon emits a red/orange glow.
+        例3：Name the noble gas with the lowest relative atomic mass and write its symbol.
+        解：Helium, Aᵣ(He) = 4.0; symbol He.
+  国内对照：人教版 九年级 上册「空气」
+  考点：稀有气体惰性；通电发光用途
+  可视化：无
+  实验：无
+  易错点：稀有气体也参与极个别反应（如 Xe）；叫「惰性气体」因难得反应
+  Spike提示词：霓虹灯用的是哪类气体
+  趣味叙事：Spike 点灯：「通电极亮的多是稀有气体，平时懒得反应，一通电就放光彩！」
+
+== 10.1.2.1 主要空气污染物 ==
+  英文术语：air pollutant, CO/SO₂/NOₓ
+  国际定义：Common air pollutants include carbon monoxide (CO), sulfur dioxide (SO₂), oxides of nitrogen (NOₓ), particulates (e.g. soot) and unburnt hydrocarbons / VOCs, produced mainly by the combustion of fuels and industrial processes.
+  例题：
+        例1：State two pollutants produced when sulfur-containing coal burns.
+        解：Sulfur dioxide (SO₂) and carbon dioxide (CO₂); CO may also form from incomplete combustion.
+        例2：Explain why carbon monoxide is dangerous to humans.
+        解：CO binds to haemoglobin in the blood more strongly than O₂, reducing the blood's oxygen-carrying capacity, which can be fatal.
+        例3：Write the formula of one oxide of nitrogen.
+        解：NO (nitrogen monoxide) or NO₂ (nitrogen dioxide).
+  国内对照：人教版 九年级 上册「保护空气」
+  考点：识别污染源；CO 毒性（与血红蛋白结合）
+  可视化：无
+  实验：无
+  易错点：CO 无色无味难察觉；SO₂ 致酸雨
+  Spike提示词：一氧化碳为什么有毒
+  趣味叙事：Spike 捂鼻：「CO 偷偷占位血红蛋白，氧进不来，沉默的杀手！」
+
+== 10.1.2.2 酸雨的成因与危害 ==
+  英文术语：acid rain, sulfur dioxide, nitrogen oxides
+  国际定义：Acid rain is formed when sulfur dioxide (SO₂) and oxides of nitrogen (NOₓ) in the air are oxidised and dissolved in rain to form sulfuric acid (H₂SO₄) and nitric acid (HNO₃), lowering the pH of rainwater below 5.6. It damages buildings, soil and aquatic life.
+  例题：
+        例1：Write the equation for the formation of sulfur dioxide from burning sulfur.
+        解：S(s) + O₂(g) → SO₂(g).
+        例2：Explain why normal rain is slightly acidic even without pollution.
+        解：CO₂ dissolves in rainwater forming weak carbonic acid: CO₂ + H₂O → H₂CO₃, giving pH ≈ 5.6; acid rain has pH < 5.6.
+        例3：State one harmful effect of acid rain on the environment.
+        解：It reacts with calcium carbonate in limestone buildings and statues, weathering them; or it acidifies lakes, killing fish.
+  国内对照：人教版 九年级 上册「保护空气」
+  考点：酸雨成因；减少排放措施
+  可视化：无
+  实验：无
+  易错点：正常雨水因 CO₂ 也微酸（pH≈5.6）；酸雨 pH 更低
+  Spike提示词：酸雨的主要酸性来源是什么
+  趣味叙事：Spike 淋雨：「硫氮化物上天转一圈变强酸，雕像被啃、鱼翻肚，雨也狠！」
+
+== 10.1.2.3 光化学烟雾 (Extended) ==
+  英文术语：photochemical smog, NOₓ + VOC
+  国际定义：Photochemical smog is a brown haze formed when nitrogen oxides (NOₓ) and volatile organic compounds (VOCs) react in the presence of sunlight to produce ozone (O₃) and other irritant oxidants near the ground.
+  例题：
+        例1：State the two classes of pollutant needed to form photochemical smog.
+        解：Nitrogen oxides (NOₓ) and volatile organic compounds (VOCs).
+        例2：Give one condition required for photochemical smog to form.
+        解：Strong sunlight (UV light) is needed to drive the photochemical reactions.
+        例3：Explain why ground-level ozone is harmful.
+        解：Ozone at ground level is a toxic oxidant that irritates lungs and damages plants, unlike the protective ozone layer high in the atmosphere.
+  国内对照：人教版 高中 选择性必修1「大气污染」
+  考点：烟雾成因；城市高温日照下易发
+  可视化：无
+  实验：无
+  易错点：需阳光催化；臭氧在近地面是有害污染物
+  Spike提示词：光化学烟雾需要什么条件
+  趣味叙事：Spike 望天：「尾气加烈日，棕雾罩城市，臭氧在地面反倒伤人！」
+
+== 10.1.3.1 温室效应 ==
+  英文术语：greenhouse effect, greenhouse gases
+  国际定义：The greenhouse effect is the warming of the Earth's surface caused when greenhouse gases (e.g. CO₂, CH₄, water vapour) absorb infrared radiation emitted by the Earth and re-radiate it back, trapping heat. Increased concentrations of these gases enhance global warming.
+  例题：
+        例1：Name two greenhouse gases.
+        解：Carbon dioxide (CO₂) and methane (CH₄).
+        例2：Explain why the greenhouse effect is essential but its enhancement is a problem.
+        解：The natural greenhouse effect keeps the Earth warm enough for life; extra CO₂ from human activity traps more heat, causing global warming.
+        例3：State the main human activity that increases atmospheric CO₂.
+        解：Burning fossil fuels (coal, oil, natural gas) for energy.
+  国内对照：人教版 九年级 上册「二氧化碳」
+  考点：温室气体种类；增强温室效应后果
+  可视化：无
+  实验：无
+  易错点：温室效应本身必要（否则太冷）；问题是「增强」
+  Spike提示词：哪些气体是温室气体
+  趣味叙事：Spike 盖被子：「大气像棉被，薄薄正好暖；盖太厚，地球发烧啦！」
+
+== 10.1.3.2 碳循环与 CO₂ 来源 ==
+  英文术语：carbon cycle, combustion, respiration
+  国际定义：The carbon cycle is the movement of carbon through the environment. Carbon dioxide enters the atmosphere from respiration, combustion and decay, and is removed by photosynthesis and dissolution in the oceans, maintaining a balance.
+  例题：
+        例1：State two natural processes that add CO₂ to the atmosphere.
+        解：Respiration by living organisms and volcanic eruptions (or decay of organisms).
+        例2：Name the process by which green plants remove CO₂ from the air.
+        解：Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll).
+        例3：Explain why cutting down forests increases atmospheric CO₂.
+        解：Fewer trees means less photosynthesis, so less CO₂ is absorbed; burning cleared trees also releases CO₂.
+  国内对照：人教版 九年级 上册「二氧化碳」
+  考点：CO₂ 来源与消耗途径；平衡被打破原因
+  可视化：无
+  实验：无
+  易错点：火山与呼吸也放 CO₂；植物光合是主要消耗
+  Spike提示词：自然界消耗二氧化碳的主要途径是什么
+  趣味叙事：Spike 转圈：「烧与呼吐碳，叶与海吞碳，转得稳才平衡，人一猛烧就乱套！」
+
+== 10.1.3.3 碳足迹与碳中和 ==
+  英文术语：carbon footprint, carbon neutral
+  国际定义：A carbon footprint is the total amount of CO₂ and other greenhouse gases emitted by an activity or organisation, measured in tonnes of CO₂-equivalent. Carbon neutral means the net emissions are zero because emissions are balanced by removal or offset.
+  例题：
+        例1：Define the term "carbon footprint".
+        解：It is the total mass of CO₂ (and equivalent greenhouse gases) released by a person, activity or product over its lifetime.
+        例2：Explain what "carbon neutral" means.
+        解：Net zero emissions: the CO₂ released equals the CO₂ removed or offset, so the net addition to the atmosphere is zero.
+        例3：Suggest one method of offsetting carbon emissions.
+        解：Planting trees (which absorb CO₂ by photosynthesis) or carbon capture and storage (CCS).
+  国内对照：人教版 高中 选择性必修1「碳排放」
+  考点：减排与抵消措施；概念理解
+  可视化：无
+  实验：无
+  易错点：中和≠零排放，是净零；植树与碳捕集可抵消
+  Spike提示词：碳中和是什么意思
+  趣味叙事：Spike 称碳：「左边排多少右边吸多少，账本归零，地球松口气！」
+
+== 10.2.1.1 水的检验（无水硫酸铜） ==
+  英文术语：anhydrous copper(II) sulfate, white→blue
+  国际定义：Anhydrous copper(II) sulfate is a white powder; it turns blue when it reacts with water to form the hydrated salt: CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s). This colour change is used as a test for the presence of water.
+  例题：
+        例1：Describe the colour change used to test for water with copper(II) sulfate.
+        解：White anhydrous CuSO₄ turns blue on adding water (forming hydrated copper(II) sulfate).
+        例2：Write the equation for the reaction of anhydrous copper(II) sulfate with water.
+        解：CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s).
+        例3：A liquid turns white CuSO₄ blue. What does this show?
+        解：It shows water is present in the liquid.
+  国内对照：人教版 九年级 上册「水的组成」
+  考点：用无水硫酸铜检验水；颜色变化
+  可视化：无
+  实验：无
+  易错点：是检验「水存在」不是净水；五水合硫酸铜为蓝色晶体
+  Spike提示词：如何证明某液体中含有水
+  趣味叙事：Spike 撒白粉：「白粉一遇水变蓝，像魔法显形，藏水也藏不住！」
+
+== 10.2.1.2 水的硬度 ==
+  英文术语：hard water, temporary/permanent
+  国际定义：Hard water contains dissolved calcium ions (Ca²⁺) and/or magnesium ions (Mg²⁺). Temporary hard water (containing hydrogencarbonate ions) forms a precipitate (limescale) on heating; permanent hard water does not soften on heating and forms little lather with soap.
+  例题：
+        例1：State the ions responsible for water hardness.
+        解：Calcium ions, Ca²⁺, and magnesium ions, Mg²⁺.
+        例2：Explain how temporary hard water differs from permanent hard water when heated.
+        解：Temporary hard water contains Ca(HCO₃)₂ which decomposes on heating to form insoluble CaCO₃ (limescale); permanent hard water remains hard.
+        例3：Describe a test to distinguish hard from soft water.
+        解：Add soap solution; soft water forms lots of lather, hard water forms little lather and a scummy precipitate.
+  国内对照：人教版 九年级 上册「大自然中的水」
+  考点：硬软水区别；肥皂水检验
+  可视化：无
+  实验：无
+  易错点：暂时硬水由碳酸氢钙受热分解；永久硬水需离子交换
+  Spike提示词：怎样用肥皂水区分硬水软水
+  趣味叙事：Spike 搓泡：「软水一搓满手泡，硬水搓出渣渣少泡，钙镁在里面捣乱！」
+
+== 10.2.2.1 自来水净化步骤 ==
+  英文术语：water treatment, sedimentation/filtration/chlorination
+  国际定义：Drinking water is treated by: sedimentation (solid particles settle after adding a coagulant), filtration through sand and gravel, adsorption by activated carbon (removes taste and odour), and disinfection with chlorine (Cl₂). The product is safe to drink but not pure water.
+  例题：
+        例1：State the chemical used to disinfect water in a treatment plant.
+        解：Chlorine, Cl₂ (or chlorine compounds such as chlorine gas).
+        例2：Give the purpose of the filtration stage.
+        解：To remove suspended solid particles (sand, gravel) from the water.
+        例3：Explain why treated tap water is not pure water.
+        解：It still contains dissolved ions and some dissolved substances; only distillation or deionisation produces pure water.
+  国内对照：人教版 九年级 上册「水的净化」
+  考点：各步骤目的；消毒用氯
+  可视化：无
+  实验：无
+  易错点：净水≠纯水（仍含溶解离子）；活性炭吸附非化学反应
+  Spike提示词：自来水厂消毒用什么物质
+  趣味叙事：Spike 过水厂：「沉淀捞渣、砂滤拦泥、活性炭吸味、氯杀毒，四关出水甜！」
+
+== 10.2.2.2 蒸馏与去离子 ==
+  英文术语：distillation, deionised water
+  国际定义：Distillation separates water from dissolved solids by boiling the liquid and condensing the vapour, giving pure water. Deionised water is produced by passing water through ion-exchange resins that remove ions; it is used where pure water is required, such as in laboratories.
+  例题：
+        例1：Describe how distillation produces pure water.
+        解：Impure water is boiled; steam rises, leaves dissolved solids behind, and is condensed back to liquid water in a condenser.
+        例2：State one use of deionised water.
+        解：In laboratories and car batteries, where dissolved ions would interfere with reactions.
+        例3：Explain why deionised water may still contain dissolved CO₂.
+        解：Deionisation removes ions but CO₂ (a molecular gas) can dissolve, forming weakly ionised carbonic acid, so it is not fully removed.
+  国内对照：人教版 九年级 上册「水的净化」
+  考点：蒸馏原理；去离子水用途
+  可视化：无
+  实验：无
+  易错点：蒸馏耗能高；去离子水几乎不含离子但可能溶 CO₂
+  Spike提示词：实验室为什么用蒸馏水而不是自来水
+  趣味叙事：Spike 煮水：「气上去冷凝下来，杂质留锅底，蒸馏水干净得像处女座！」
+
+== 10.2.2.3 污水处理 ==
+  英文术语：sewage treatment, biological treatment
+  国际定义：Sewage is treated in stages: screening (removing solids), biological treatment (microorganisms break down organic matter), and chemical treatment (e.g. precipitation of phosphates). Treated water is released or reused, reducing eutrophication of rivers.
+  例题：
+        例1：State the stage in which bacteria break down waste.
+        解：The biological treatment stage (e.g. in an activated sludge or trickling filter).
+        例2：Explain how excess nitrates and phosphates cause eutrophication.
+        解：They fertilise algae, causing algal blooms; when algae die and decay, bacteria use O₂, depleting it and killing fish.
+        例3：Name one physical method used at the start of sewage treatment.
+        解：Screening (a mesh removes large solid objects) or sedimentation.
+  国内对照：人教版 九年级 上册「保护水资源」
+  考点：处理阶段；防止富营养化
+  可视化：无
+  实验：无
+  易错点：富营养化来自 N/P 过多；生物处理靠微生物
+  Spike提示词：水体富营养化由什么引起
+  趣味叙事：Spike 看河：「氮磷太多，水藻疯长盖河面，鱼缺氧翻肚，绿汤吓人！」
+
+== 10.3.1.1 化石燃料（煤/石油/天然气） ==
+  英文术语：fossil fuels, coal/oil/natural gas
+  国际定义：Fossil fuels (coal, oil and natural gas) are formed from the remains of ancient plants and animals over millions of years. They are non-renewable and, when burned, release energy and produce carbon dioxide and other pollutants.
+  例题：
+        例1：Name the three main fossil fuels.
+        解：Coal, oil (petroleum) and natural gas.
+        例2：Explain why fossil fuels are described as non-renewable.
+        解：They take millions of years to form but are used far faster than they are produced, so they cannot be replaced on a human timescale.
+        例3：State the main product when a fossil fuel burns completely.
+        解：Carbon dioxide (CO₂) and water (H₂O).
+  国内对照：人教版 九年级 上册「化石燃料」
+  考点：三大化石燃料；不可再生性
+  可视化：无
+  实验：无
+  易错点：形成需数百万年，消耗远快于生成；燃烧排 CO₂ 与污染物
+  Spike提示词：三大化石燃料是什么
+  趣味叙事：Spike 挖煤：「远古森林压成煤，鱼虾变油气，挖一铲少一铲，省着点！」
+
+== 10.3.1.2 天然气主要成分甲烷 ==
+  英文术语：methane, CH₄, natural gas
+  国际定义：Natural gas is mainly methane, CH₄. It burns relatively cleanly: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g), producing mainly carbon dioxide and water with less soot than coal.
+  例题：
+        例1：Write the equation for the complete combustion of methane.
+        解：CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g).
+        例2：Explain why methane is considered a relatively clean fuel.
+        解：It burns to CO₂ and H₂O with little soot or sulfur dioxide, so it causes less air pollution than coal or oil.
+        例3：State the molecular formula of methane and its name as an alkane.
+        解：CH₄; methane, the first member of the alkane homologous series.
+  国内对照：人教版 九年级 上册「化石燃料」
+  考点：甲烷燃烧方程式；相对清洁原因
+  可视化：3Dmol「甲烷分子」
+  实验：无
+  易错点：甲烷是温室气体（泄漏比 CO₂ 强）；完全燃烧产物无污染
+  Spike提示词：天然气充分燃烧产物是什么
+  趣味叙事：Spike 点灶：「蓝火苗烧甲烷，出水出碳少黑烟，比煤干净利落！」
+
+== 10.3.2.1 可再生能源 ==
+  英文术语：renewable energy, solar/wind/hydrogen
+  国际定义：Renewable energy sources are replenished naturally and release little or no CO₂. Examples include solar, wind, hydroelectric and hydrogen. Hydrogen burns to form only water: 2H₂(g) + O₂(g) → 2H₂O(g).
+  例题：
+        例1：Name two renewable energy sources.
+        解：Solar energy and wind energy (or hydroelectric, geothermal, tidal).
+        例2：Write the equation for the combustion of hydrogen as a fuel.
+        解：2H₂(g) + O₂(g) → 2H₂O(g) — only water is formed.
+        例3：State one problem with using hydrogen as a fuel.
+        解：It is difficult and energy-costly to produce and store; if made from fossil fuels it is not fully clean.
+  国内对照：人教版 九年级 上册「能源与可持续发展」
+  考点：列举可再生能源；氢能优点
+  可视化：无
+  实验：无
+  易错点：制氢若用化石能源仍排碳；储能是难点
+  Spike提示词：氢气作燃料的最大优点是什么
+  趣味叙事：Spike 举氢罐：「烧氢只吐水，零碳超干净，就愁怎么便宜造它！」
+
+== 10.3.2.2 绿色化学与减排 ==
+  英文术语：green chemistry, reduce waste
+  国际定义：Green chemistry is the design of chemical products and processes that reduce or eliminate the use and generation of hazardous substances, for example by maximising atom economy, using renewable feedstocks and avoiding waste.
+  例题：
+        例1：State the meaning of "atom economy".
+        解：The proportion of reactant atoms that end up in the desired product; high atom economy means little waste.
+        例2：Give one principle of green chemistry.
+        解：Use catalysts to lower energy use, or choose renewable raw materials, or design for degradation.
+        例3：Explain why prevention is better than clean-up.
+        解：Preventing waste at the design stage avoids pollution and cost, whereas treating waste after it forms uses more energy and resources.
+  国内对照：人教版 高中 选择性必修1「绿色化学」
+  考点：原子经济概念；减排措施
+  可视化：无
+  实验：无
+  易错点：预防优于治理；催化剂与可再生原料是方向
+  Spike提示词：绿色化学的核心理念是什么
+  趣味叙事：Spike 算账：「反应别剩料，原子全进产品，垃圾少、钱包瘦、地球笑！」
+
+== 10.3.3.1 碳捕集与封存 ==
+  英文术语：carbon capture and storage, CCS
+  国际定义：Carbon capture and storage (CCS) is the process of capturing carbon dioxide from large emission sources (e.g. power stations), compressing it, and storing it underground in rock formations or using it in industry, preventing it entering the atmosphere.
+  例题：
+        例1：State what the letters CCS stand for.
+        解：Carbon capture and storage.
+        例2：Describe one way captured CO₂ can be stored.
+        解：It is compressed and injected into porous rock deep underground (e.g. depleted oil/gas fields or saline aquifers).
+        例3：Give one disadvantage of CCS.
+        解：Capturing and compressing CO₂ requires significant energy, reducing the overall efficiency of the power plant.
+  国内对照：人教版 高中 选择性必修1「碳排放」
+  考点：CCS 原理；意义与局限
+  可视化：无
+  实验：无
+  易错点：封存需稳定地质体；捕集本身能耗较高
+  Spike提示词：碳捕集与封存是什么
+  趣味叙事：Spike 封罐：「排气先抓 CO₂，压进岩层深埋，像把烟藏进地窖！」
+
+== 10.3.3.2 个人减排行动 ==
+  英文术语：reduce, reuse, recycle
+  国际定义：Individuals can reduce their carbon footprint through the 3Rs — reduce (use less), reuse (use again) and recycle (process into new materials) — together with energy saving and choosing low-carbon transport.
+  例题：
+        例1：Write the three Rs.
+        解：Reduce, reuse, recycle.
+        例2：Give one example of "reduce".
+        解：Switching off unused lights to save electricity, or using less plastic packaging.
+        例3：Explain how recycling helps lower emissions.
+        解：Making products from recycled material usually needs less energy than from raw materials, so less CO₂ is emitted.
+  国内对照：人教版 九年级 上册「能源与可持续发展」
+  考点：3R 原则；日常减排
+  可视化：无
+  实验：无
+  易错点：减排是系统行动非单一措施；行为改变累积有效
+  Spike提示词：日常生活中的 3R 指什么
+  趣味叙事：Spike 收瓶：「减用、重用、回收，三招齐上月碳降，人人都是减排小将！」
+
+== 11.1.1.1 有机化合物定义 ==
+  英文术语：organic compound, hydrocarbon
+  国际定义：Organic compounds are compounds mainly containing carbon, usually combined with hydrogen, oxygen or nitrogen. A hydrocarbon contains only carbon and hydrogen. Note: carbon oxides (CO, CO₂), carbonates and hydrogencarbonates are inorganic.
+  例题：
+        例1：State what a hydrocarbon contains.
+        解：Only carbon and hydrogen atoms.
+        例2：Explain why carbon dioxide is not classed as organic.
+        解：Although it contains carbon, CO₂ is a simple oxide and is grouped with inorganic compounds (like carbonates).
+        例3：Give one example of an organic compound.
+        解：Methane, CH₄ (or ethanol C₂H₅OH, or glucose C₆H₁₂O₆).
+  国内对照：人教版 九年级 上册「金刚石、石墨和 C60」/ 高中 必修二「有机化合物」
+  考点：识别有机物；烃的定义
+  可视化：无
+  实验：无
+  易错点：CO、CO₂、碳酸盐虽含碳但属无机；有机物多可燃
+  Spike提示词：为什么二氧化碳不算有机物
+  趣味叙事：Spike 点碳：「碳是骨架王，连氢连氧千变万化；但 CO₂ 孤零零，归无机籍！」
+
+== 11.1.1.2 同系物与通式 ==
+  英文术语：homologous series, general formula
+  国际定义：A homologous series is a family of compounds with the same general formula, similar chemical properties and structures differing by a CH₂ unit. For example, the alkanes have the general formula CₙH₂ₙ₊₂.
+  例题：
+        例1：State the general formula of the alkanes.
+        解：CₙH₂ₙ₊₂.
+        例2：Ethane (C₂H₆) and propane (C₃H₈) belong to a homologous series. State what differs between them.
+        解：They differ by a CH₂ group (one –CH₂– unit); their structures and properties are similar.
+        例3：Explain what is meant by "homologous series".
+        解：A group of compounds with the same functional group and general formula, each member differing from the next by CH₂, with similar reactions.
+  国内对照：人教版 高中 必修二「烷烃」
+  考点：判断同系物；写通式
+  可视化：无
+  实验：无
+  易错点：同系物必须结构相似（如都是链烷）；相差 CH₂ 不是唯一条件
+  Spike提示词：甲烷和乙烷是不是同系物
+  趣味叙事：Spike 排梯：「烷烃像梯子一级加个 CH₂，长得像、性也像，一家亲！」
+
+== 11.1.2.1 烷烃通式与命名 ==
+  英文术语：alkane, CₙH₂ₙ₊₂, -ane
+  国际定义：Alkanes are saturated hydrocarbons with only single C–C bonds and the general formula CₙH₂ₙ₊₂. They are named by the number of carbon atoms: methane (1), ethane (2), propane (3), butane (4), pentane (5), hexane (6), etc.
+  例题：
+        例1：Write the molecular formula of the alkane with 5 carbon atoms.
+        解：n = 5, so C₅H₂(5)+2 = C₅H₁₂ (pentane).
+        例2：Name the alkane with formula C₇H₁₆.
+        解：Heptane (7 carbon atoms: hept-).
+        例3：State the general formula of alkanes and one feature of their bonding.
+        解：CₙH₂ₙ₊₂; they contain only single covalent bonds (saturated).
+  国内对照：人教版 高中 必修二「烷烃」
+  考点：写分子式；根据碳数命名
+  可视化：3Dmol「烷烃模型」
+  实验：无
+  易错点：饱和=只含 C-C 单键；命名后缀 -ane
+  Spike提示词：含 5 个碳的烷烃叫什么
+  趣味叙事：Spike 数碳：「甲一乙二丙三丁四，戊五己六庚七辛，背名字像数糖豆！」
+
+== 11.1.2.2 烷烃结构（单键） ==
+  英文术语：saturated, single bond, tetrahedral
+  国际定义：In alkanes each carbon atom forms four single covalent bonds arranged tetrahedrally (bond angle ≈ 109.5°). C–C single bonds can rotate, so alkane chains are not planar and may be straight or branched.
+  例题：
+        例1：State the shape around each carbon atom in methane.
+        解：Tetrahedral, with bond angles of about 109.5°.
+        例2：Explain what "saturated" means for an alkane.
+        解：Saturated means the carbon atoms are joined only by single bonds, so no more atoms can be added without breaking a bond.
+        例3：State the bond angle in an alkane.
+        解：Approximately 109.5° (tetrahedral).
+  国内对照：人教版 高中 必修二「烷烃」
+  考点：认识球棍模型；饱和含义
+  可视化：3Dmol「甲烷四面体」
+  实验：无
+  易错点：四面体键角约 109.5°；单键可旋转非平面
+  Spike提示词：甲烷分子的空间形状是什么
+  趣味叙事：Spike 摆棍：「碳在中心牵四氢，四角撑开像小伞，转一转还是它！」
+
+== 11.1.2.3 甲烷 CH₄ ==
+  英文术语：methane, CH₄
+  国际定义：Methane, CH₄, is the simplest alkane and the main compound of natural gas. In sunlight it undergoes substitution with chlorine: CH₄ + Cl₂ → CH₃Cl + HCl, replacing H by Cl. It burns in air: CH₄ + 2O₂ → CO₂ + 2H₂O.
+  例题：
+        例1：Write the equation for the substitution of methane with chlorine in light.
+        解：CH₄(g) + Cl₂(g) → CH₃Cl(g) + HCl(g) (light). Further substitution can occur.
+        例2：State one product of the complete combustion of methane.
+        解：Carbon dioxide, CO₂ (and water, H₂O).
+        例3：Explain why the reaction of methane with chlorine is a substitution, not an addition.
+        解：A hydrogen atom in CH₄ is replaced by a chlorine atom; the carbon skeleton stays the same, so it is substitution.
+  国内对照：人教版 高中 必修二「烷烃」
+  考点：甲烷燃烧方程式；取代反应（与 Cl₂）
+  可视化：3Dmol「甲烷」
+  实验：无
+  易错点：甲烷与氯气光照发生取代（非加成）；产物为混合物
+  Spike提示词：甲烷和氯气在光照下发生什么反应
+  趣味叙事：Spike 点亮：「甲烷遇氯光一照，氢被氯换生成氯甲烷，取代悄悄进行！」
+
+== 11.1.3.1 烷烃完全燃烧 ==
+  英文术语：complete combustion, CO₂ + H₂O
+  国际定义：In a plentiful supply of oxygen, a hydrocarbon burns completely to carbon dioxide and water, releasing energy: CₓHᵧ + (x + y/4)O₂ → xCO₂ + (y/2)H₂O.
+  例题：
+        例1：Write the general equation for complete combustion of a hydrocarbon CₓHᵧ.
+        解：CₓHᵧ + (x + y/4)O₂ → xCO₂ + (y/2)H₂O.
+        例2：Calculate the volume of CO₂ formed from 10 cm³ of methane, CH₄, burning completely (volumes measured at the same T and p).
+        解：CH₄ + 2O₂ → CO₂ + 2H₂O; 1 volume CH₄ gives 1 volume CO₂, so 10 cm³ CH₄ → 10 cm³ CO₂.
+        例3：Propane, C₃H₈, burns completely. Balance the equation C₃H₈ + O₂ → CO₂ + H₂O.
+        解：C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.
+  国内对照：人教版 高中 必修二「烷烃」
+  考点：写燃烧通式；判断产物
+  可视化：无
+  实验：无
+  易错点：完全燃烧只生成 CO₂ 与 H₂O；氧气不足则不完全
+  Spike提示词：烃完全燃烧生成什么
+  趣味叙事：Spike 点灯：「氧管够，烃烧净，出水出碳不呛人，干净火焰蓝盈盈！」
+
+== 11.1.3.2 不完全燃烧与污染 ==
+  英文术语：incomplete combustion, CO, soot
+  国际定义：With a limited supply of oxygen, a hydrocarbon undergoes incomplete combustion, producing carbon monoxide (CO), carbon (soot) and water. Carbon monoxide is toxic because it reduces the oxygen-carrying ability of the blood.
+  例题：
+        例1：State two products of incomplete combustion of a hydrocarbon.
+        解：Carbon monoxide (CO) and carbon (soot, C), and water.
+        例2：Explain why a yellow, smoky flame indicates incomplete combustion.
+        解：A yellow flame shows unburnt carbon particles (soot) glowing; it means not enough O₂, so CO and soot form.
+        例3：Give one danger of carbon monoxide.
+        解：CO binds to haemoglobin, preventing O₂ transport; it is colourless, odourless and can be fatal.
+  国内对照：人教版 九年级 上册「化石燃料」
+  考点：不完全燃烧产物；CO 危害
+  可视化：无
+  实验：无
+  易错点：不完全燃烧仍放热但少；产生 CO 是中毒源
+  Spike提示词：煤气中毒为什么危险
+  趣味叙事：Spike 捂窗：「氧不够，烃变 CO 偷氧，火苗黄、人晕倒，通风保命！」

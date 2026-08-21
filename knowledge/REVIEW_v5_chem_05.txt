@@ -1,0 +1,359 @@
+== 6.2.1.1 可逆反应 ==
+  练习题：
+    1. [1 mark] State what is meant by the term reversible reaction.
+        答：A reaction that can proceed in both the forward and reverse directions and does not go to completion.
+    2. [2 marks] Write the symbol equation for the reversible dehydration of copper(II) sulfate pentahydrate.
+        答：CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(g).
+    3. [2 marks] Give one example of a reversible reaction that occurs in the Haber process.
+        答：N₂(g) + 3H₂(g) ⇌ 2NH₃(g).
+    4. [2 marks] Explain why writing N₂ + 3H₂ → 2NH₃ with a single arrow is not fully correct.
+        答：The reaction is reversible, so a double arrow ⇌ should be used; it does not go to completion to the right.
+    5. [2 marks] State one observation that shows CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(g) is reversible.
+        答：Blue crystals turn white on heating and turn blue again when water is added.
+    6. [1 mark] Write the reversible arrow symbol.
+        答：⇌.
+
+== 6.2.1.2 符号 ⇌ 含义 ==
+  练习题：
+    1. [1 mark] State what the symbol ⇌ means in a chemical equation.
+        答：The reaction is reversible; it occurs in both directions and does not go to completion.
+    2. [2 marks] Rewrite as a reversible equation: hydrogen and iodine vapours form hydrogen iodide, which can decompose again.
+        答：H₂(g) + I₂(g) ⇌ 2HI(g).
+    3. [2 marks] Explain the difference between the symbols → and ⇌.
+        答：→ means the reaction goes to completion in one direction; ⇌ means both directions occur and neither goes fully to completion.
+    4. [1 mark] Write the equation for the formation and decomposition of water using the reversible arrow.
+        答：2H₂(g) + O₂(g) ⇌ 2H₂O(g).
+    5. [2 marks] A student writes CO₂(g) + H₂O(l) → H₂CO₃(aq). Suggest a better arrow and why.
+        答：Use ⇌ because carbonic acid also decomposes to CO₂ and water; the process is reversible.
+    6. [1 mark] State whether ⇌ indicates a reaction that stops at equilibrium.
+        答：No; it indicates reaction continues in both directions at equal rates.
+
+== 6.2.2.1 动态平衡 ==
+  练习题：
+    1. [2 marks] State the two conditions required for a dynamic equilibrium.
+        答：The system must be closed, and the forward and reverse reaction rates must be equal.
+    2. [2 marks] Explain what is meant by "dynamic" in dynamic equilibrium.
+        答：The forward and reverse reactions are still occurring, but at equal rates, so concentrations stay constant.
+    3. [2 marks] In a sealed container, 2NO₂(g) ⇌ N₂O₄(g) reaches equilibrium. State what is happening to the molecules.
+        答：NO₂ molecules still combine to N₂O₄ and N₂O₄ still decomposes, at equal rates.
+    4. [1 mark] State whether the concentrations of reactants change at dynamic equilibrium.
+        答：No, they remain constant.
+    5. [2 marks] Explain why a reaction at equilibrium is not the same as a reaction that has stopped.
+        答：At equilibrium forward and reverse rates are equal but not zero, so reactions continue; a stopped reaction has rate zero.
+    6. [2 marks] Describe how you would know a closed system has reached dynamic equilibrium.
+        答：An observable property (colour, pressure or concentration) stays constant with time.
+
+== 6.2.2.2 平衡标志 ==
+  练习题：
+    1. [1 mark] State one macroscopic sign that a reversible reaction has reached equilibrium.
+        答：A property such as colour, pressure or concentration remains constant.
+    2. [2 marks] In I₂(s) ⇌ I₂(g) in a sealed tube the purple colour is steady. Has the reaction stopped?
+        答：No; constant colour means forward and reverse rates are equal, but both still occur.
+    3. [2 marks] Distinguish between the macroscopic and microscopic state at equilibrium.
+        答：Macroscopically nothing changes; microscopically particles keep reacting at equal rates.
+    4. [1 mark] State whether the total mass changes at equilibrium in a closed system.
+        答：No, total mass is constant.
+    5. [2 marks] A gas mixture's pressure is no longer changing. State what this indicates.
+        答：The system has reached equilibrium (or the reaction has finished); in a reversible system it indicates equilibrium.
+    6. [2 marks] Explain why constancy of concentration proves equilibrium but not that reactions have ceased.
+        答：Equal forward and reverse rates keep concentrations constant, yet molecules still react.
+
+== 6.2.3.1 勒夏特列原理 ==
+  练习题：
+    1. [2 marks] State Le Chatelier's principle.
+        答：If a system at equilibrium is changed in concentration, temperature or pressure, the equilibrium shifts to oppose that change.
+    2. [2 marks] 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) is exothermic. State the effect of decreasing temperature.
+        答：Equilibrium shifts to the right (exothermic direction), increasing SO₃ yield.
+    3. [2 marks] Explain why adding more reactant shifts equilibrium towards products.
+        答：The added reactant is a stress; equilibrium shifts to use it up, making more products.
+    4. [2 marks] For an endothermic forward reaction, state the effect of raising temperature.
+        答：Equilibrium shifts to the right (endothermic direction) to absorb heat.
+    5. [1 mark] State whether a catalyst changes the position of equilibrium.
+        答：No; it only speeds up reaching equilibrium.
+    6. [2 marks] N₂(g) + 3H₂(g) ⇌ 2NH₃(g) is exothermic. State and explain the effect of lowering temperature on NH₃ yield.
+        答：Yield increases because lowering temperature favours the exothermic forward direction.
+
+== 6.2.3.2 浓度/温度/压强移动 ==
+  练习题：
+    1. [2 marks] For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), state the effect of increasing pressure. Give a reason.
+        答：Shifts right because there are fewer moles of gas on the product side (2 vs 4).
+    2. [2 marks] H₂(g) + I₂(g) ⇌ 2HI(g); state the effect of increasing pressure. Give a reason.
+        答：No shift, because equal moles of gas on both sides (2 vs 2).
+    3. [2 marks] State the effect of adding a catalyst to 2SO₂ + O₂ ⇌ 2SO₃.
+        答：No change in position; equilibrium is reached faster.
+    4. [2 marks] The forward reaction CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g) is exothermic. State the effect of raising temperature.
+        答：Shifts left (towards reactants, the endothermic reverse direction).
+    5. [2 marks] Explain why increasing pressure has no effect on a reaction with equal gas moles each side.
+        答：Both sides are compressed equally, so neither side is favoured.
+    6. [2 marks] State two factors that can shift equilibrium but do not include a catalyst.
+        答：Change in concentration of a reactant/product, change in temperature, change in pressure (if gas moles differ).
+
+== 6.3.1.1 可溶盐制法 ==
+  练习题：
+    1. [2 marks] Write the equation for making copper(II) sulfate from copper(II) oxide and sulfuric acid.
+        答：CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l).
+    2. [2 marks] Describe the steps to obtain dry copper(II) sulfate crystals from CuO and dilute H₂SO₄.
+        答：Add excess CuO to warm acid, filter off excess, evaporate some water, cool to crystallise, filter and dry crystals.
+    3. [3 marks] Calculate the mass of CuO needed to react with 50.0 cm³ of 1.00 mol/dm³ H₂SO₄. [Aᵣ: Cu = 63.5, O = 16.0]
+        答：n(H₂SO₄) = 1.00 × 0.0500 = 0.0500 mol; 1:1 so n(CuO) = 0.0500 mol; Mᵣ = 79.5; m = 0.0500 × 79.5 = 3.98 g.
+    4. [2 marks] State why excess solid is added in this method.
+        答：To ensure all the acid is used up, leaving none in the final salt solution.
+    5. [1 mark] State the final separation step used to obtain the crystals.
+        答：Filtration followed by drying (after crystallisation).
+    6. [2 marks] Give one other insoluble solid that could react with an acid to make a soluble salt.
+        答：A metal such as Mg, or a metal carbonate such as CaCO₃.
+
+== 6.3.1.2 过量固体的作用 ==
+  练习题：
+    1. [2 marks] Explain why excess copper(II) oxide is added when preparing copper(II) sulfate.
+        答：To make sure all the acid reacts; the unreacted CuO is then filtered off.
+    2. [2 marks] After reacting excess Mg with HCl, name the solid removed by filtration.
+        答：Unreacted magnesium metal.
+    3. [2 marks] State why using exactly the calculated mass of solid is less reliable than using excess.
+        答：Measuring error could leave some acid unreacted; excess guarantees complete reaction.
+    4. [1 mark] State what remains in solution after filtering off the excess solid.
+        答：A pure solution of the salt (and water).
+    5. [2 marks] A student obtained a salt solution that was still acidic. Suggest a mistake.
+        答：Not enough solid was added (no excess), so some acid remained.
+    6. [2 marks] Explain why the excess solid is removed before crystallisation.
+        答：So the solid does not contaminate the crystals; the filtrate contains only dissolved salt.
+
+== 6.3.2.1 沉淀法制不溶盐 ==
+  练习题：
+    1. [2 marks] Write the equation for preparing silver chloride by precipitation.
+        答：AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq).
+    2. [2 marks] Describe how to obtain dry barium sulfate from BaCl₂(aq) and Na₂SO₄(aq).
+        答：Mix solutions, filter the precipitate, wash with distilled water, dry.
+    3. [2 marks] Which two soluble salts make lead(II) iodide? Write the equation.
+        答：Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq).
+    4. [1 mark] State what word describes a salt made by mixing two solutions.
+        答：Insoluble (or precipitate / prepared by precipitation).
+    5. [2 marks] State the condition on solubility for a precipitation method to work.
+        答：Both reactants must be soluble and the product salt must be insoluble.
+    6. [2 marks] Name the apparatus used to separate the precipitate from the solution.
+        答：Filter paper in a funnel (filtration).
+
+== 6.3.2.2 沉淀的洗涤与干燥 ==
+  练习题：
+    1. [2 marks] State why a precipitate is washed after filtration.
+        答：To remove soluble impurity ions (unreacted salts) from the surface.
+    2. [2 marks] Describe how you would dry a sample of filtered silver chloride.
+        答：Drain on filter paper, then dry in a warm oven (or between filter papers) to constant mass.
+    3. [2 marks] A student weighed BaSO₄ without washing it. State the effect on the mass.
+        答：The mass is too high because trapped soluble impurities remain.
+    4. [1 mark] State what liquid is used to wash a precipitate.
+        答：Distilled water.
+    5. [2 marks] Explain why washing improves the purity of the final salt.
+        答：It removes soluble by-product ions that would otherwise be weighed with the precipitate.
+    6. [2 marks] State one precaution when drying a precipitate such as AgCl.
+        答：Avoid strong light / direct sun as AgCl darkens; dry gently.
+
+== 6.3.3.1 滴定制盐 ==
+  练习题：
+    1. [2 marks] Describe how titration prepares pure sodium chloride from HCl and NaOH.
+        答：Find exact neutralising volumes with indicator, then mix larger volumes in that ratio without indicator, evaporate to crystallise.
+    2. [3 marks] 25.0 cm³ of 0.100 mol/dm³ NaOH required 20.0 cm³ HCl. Calculate the HCl concentration.
+        答：n(NaOH) = 0.100 × 0.0250 = 0.00250 mol; 1:1; c(HCl) = 0.00250 / 0.0200 = 0.125 mol/dm³.
+    3. [2 marks] Explain why no excess solid is used in titration salt preparation.
+        答：Exact volumes give only salt + water; excess would leave impurity (e.g. unreacted alkali).
+    4. [1 mark] Name the indicator commonly used in acid–alkali titration.
+        答：Phenolphthalein (or methyl orange).
+    5. [2 marks] State why the final large-scale mixing is done without indicator.
+        答：To avoid contaminating the salt with indicator; the ratio is already known.
+    6. [2 marks] State the equation for the neutralisation used to make NaCl.
+        答：HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l).
+
+== 6.3.3.2 滴定终点判断 ==
+  练习题：
+    1. [2 marks] State the colour change when titrating NaOH (flask) with HCl using phenolphthalein.
+        答：Pink to colourless at the end point.
+    2. [2 marks] A burette read 22.50 cm³ at start and 0.00 cm³ at the end point. State the volume delivered.
+        答：22.50 cm³.
+    3. [1 mark] State what indicates the end point in a titration.
+        答：A permanent colour change of the indicator.
+    4. [2 marks] Explain the difference between the end point and the equivalence point.
+        答：End point is the observed colour change; equivalence point is the exact stoichiometric neutralisation (they are close).
+    5. [2 marks] State how to read a burette volume accurately.
+        答：Read the bottom of the meniscus at eye level to 0.05 cm³.
+    6. [2 marks] A titration of acid into alkali showed no sharp colour change with litmus. Suggest a better indicator.
+        答：Phenolphthalein or methyl orange gives a sharper colour change.
+
+== 6.3.4.1 结晶方法 ==
+  练习题：
+    1. [2 marks] State what happens when a hot saturated copper(II) sulfate solution is cooled.
+        答：Solubility falls, the solution becomes supersaturated and blue crystals form.
+    2. [2 marks] Describe how to obtain crystals of a salt from its solution.
+        答：Evaporate some water to saturate, cool to crystallise, filter and dry the crystals.
+    3. [2 marks] Explain why cooling a saturated KNO₃ solution gives crystals.
+        答：KNO₃ solubility drops sharply with temperature, so excess salt can no longer stay dissolved.
+    4. [1 mark] State the name of the process of forming solid crystals from a solution.
+        答：Crystallisation.
+    5. [2 marks] State one observation that shows crystals have formed.
+        答：Solid particles appear in the solution / solution becomes cloudy with crystals.
+    6. [2 marks] Explain why evaporation of solvent can cause crystallisation.
+        答：Removing water makes the solution more concentrated until it is saturated and crystals form.
+
+== 6.3.4.2 蒸发与冷却的选择 ==
+  练习题：
+    1. [2 marks] State whether NaCl is best obtained by evaporation or cooling, and why.
+        答：Evaporation, because its solubility changes little with temperature.
+    2. [2 marks] Explain why KNO₃ is obtained by cooling a hot saturated solution.
+        答：Its solubility rises steeply with temperature, so cooling makes much of it crystallise.
+    3. [2 marks] A student cooled a hot NaCl solution and got few crystals. Explain.
+        答：NaCl solubility is nearly flat, so cooling barely reduces dissolved amount; evaporation is needed.
+    4. [1 mark] State which type of salt suits cooling crystallisation.
+        答：Salts with solubility that increases greatly with temperature (e.g. KNO₃).
+    5. [2 marks] Compare the suitability of evaporation for NaCl and cooling for KNO₃.
+        答：NaCl: flat curve → evaporate water; KNO₃: steep curve → cool hot solution.
+    6. [2 marks] State one risk of evaporating to dryness instead of crystallising.
+        答：The salt may decompose on overheating or spit, losing product.
+
+== 6.3.5.1 铵盐制备 ==
+  练习题：
+    1. [2 marks] Write the equation for making ammonium nitrate from ammonia and nitric acid.
+        答：NH₃(g) + HNO₃(aq) → NH₄NO₃(aq).
+    2. [2 marks] Write the equation for ammonium sulfate from ammonia and sulfuric acid.
+        答：2NH₃(g) + H₂SO₄(aq) → (NH₄)₂SO₄(aq).
+    3. [2 marks] State why ammonium salts are used in farming.
+        答：They supply nitrogen (NH₄⁺) as a plant nutrient, acting as fertilisers.
+    4. [1 mark] State the ion present in all ammonium salts.
+        答：NH₄⁺ (ammonium ion).
+    5. [2 marks] State the gas released when an ammonium salt is warmed with aqueous NaOH.
+        答：Ammonia, NH₃.
+    6. [2 marks] Explain why ammonium fertilisers should not be mixed with strong alkali before use.
+        答：The alkali releases NH₃ gas, losing nitrogen from the fertiliser.
+
+== 6.3.5.2 铵根检验 ==
+  练习题：
+    1. [2 marks] Describe the test for an ammonium ion and the positive result.
+        答：Add NaOH(aq) and warm; NH₃ gas turns moist red litmus blue.
+    2. [2 marks] Write the ionic equation for the ammonium test.
+        答：NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l).
+    3. [2 marks] A white solid gives NH₃ on warming with NaOH. State what this shows.
+        答：The solid contains the NH₄⁺ ion (it is an ammonium salt).
+    4. [1 mark] State the colour change of red litmus in the ammonium test.
+        答：Red litmus turns blue.
+    5. [2 marks] State why heating is needed in the ammonium test.
+        答：Warming drives off NH₃ gas so it can be detected.
+    6. [2 marks] State the smell of the gas released in a positive ammonium test.
+        答：A pungent (sharp) smell characteristic of ammonia.
+
+== 7.1.1.1 酸的定义与共性 ==
+  练习题：
+    1. [2 marks] State the ion responsible for acidic properties and its formula.
+        答：Hydrogen ion, H⁺(aq).
+    2. [2 marks] Write the equation for hydrochloric acid neutralising sodium hydroxide.
+        答：HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l).
+    3. [2 marks] Write the equation for hydrochloric acid reacting with calcium carbonate.
+        答：2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + H₂O(l) + CO₂(g).
+    4. [1 mark] State the pH range of an acid.
+        答：pH < 7.
+    5. [2 marks] State two properties common to all dilute acids.
+        答：pH < 7; react with metals, bases and carbonates; turn blue litmus red.
+    6. [2 marks] Name three common laboratory acids.
+        答：Hydrochloric acid HCl, sulfuric acid H₂SO₄, nitric acid HNO₃.
+
+== 7.1.1.2 pH 与酸的强弱 ==
+  练习题：
+    1. [2 marks] Calculate the pH of a solution with [H⁺] = 1.0 × 10⁻³ mol/dm³.
+        答：pH = −log₁₀(1.0 × 10⁻³) = 3.0.
+    2. [2 marks] Solution A pH 1, solution B pH 3. State which is more acidic and by what factor.
+        答：A is 100 times more acidic in [H⁺] (10²).
+    3. [2 marks] Explain the difference between acid strength and concentration.
+        答：Strength = fraction ionised (strong ionise fully); concentration = amount of acid per volume.
+    4. [1 mark] State whether a strong acid has a high or low pH.
+        答：Low pH (for a given concentration, strong acids give lower pH).
+    5. [2 marks] Explain why concentrated ethanoic acid is still a weak acid.
+        答：Weak refers to slight ionisation, not amount; it ionises little even when concentrated.
+    6. [2 marks] A solution has pH 2. Calculate [H⁺].
+        答：[H⁺] = 1.0 × 10⁻² mol/dm³.
+
+== 7.1.2.1 碱与可溶碱 ==
+  练习题：
+    1. [2 marks] State the difference between a base and an alkali, with an example of each.
+        答：Base neutralises acid; alkali is a soluble base. CuO is a base not alkali; NaOH is an alkali.
+    2. [2 marks] Write the ionic equation for neutralisation by an alkali.
+        答：H⁺(aq) + OH⁻(aq) → H₂O(l).
+    3. [1 mark] State the pH of an alkaline solution.
+        答：pH > 7.
+    4. [2 marks] State the ion released by an alkali in water.
+        答：Hydroxide ion, OH⁻(aq).
+    5. [2 marks] Explain why copper(II) oxide is a base but not an alkali.
+        答：It neutralises acid but does not dissolve in water, so it cannot be an alkali.
+    6. [2 marks] State one test that shows a solution is alkaline.
+        答：Turns red litmus blue (or phenolphthalein pink).
+
+== 7.1.2.2 碱的通性 ==
+  练习题：
+    1. [2 marks] Write the equation for CuO reacting with H₂SO₄.
+        答：CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l).
+    2. [2 marks] State two general properties of bases.
+        答：Neutralise acids to salt + water; many metal hydroxides decompose on heating to oxide + water.
+    3. [2 marks] Explain why CuO is called a base but not an alkali.
+        答：It reacts with acid to form salt + water yet is insoluble in water.
+    4. [1 mark] State the products of a base neutralising an acid.
+        答：A salt and water.
+    5. [2 marks] State the products when copper(II) hydroxide is heated.
+        答：Copper(II) oxide and water: Cu(OH)₂(s) → CuO(s) + H₂O(l).
+    6. [2 marks] State why metal oxides are described as basic.
+        答：They react with acids to form salts and water.
+
+== 7.1.3.1 中和反应 ==
+  练习题：
+    1. [2 marks] Write the ionic equation for neutralisation.
+        答：H⁺(aq) + OH⁻(aq) → H₂O(l).
+    2. [2 marks] Calculate the pH at exact neutralisation of HCl with NaOH.
+        答：pH = 7.
+    3. [2 marks] State whether neutralisation is exothermic or endothermic; give evidence.
+        答：Exothermic; the mixture temperature rises.
+    4. [2 marks] Write the full equation for HNO₃ neutralising KOH.
+        答：HNO₃(aq) + KOH(aq) → KNO₃(aq) + H₂O(l).
+    5. [1 mark] State the two products of any neutralisation.
+        答：A salt and water.
+    6. [2 marks] Explain in terms of ions why neutralisation always gives water.
+        答：H⁺ from the acid combines with OH⁻ from the base to form H₂O.
+
+== 7.1.3.2 中和应用 ==
+  练习题：
+    1. [2 marks] State which base neutralises acidic soil and why NaOH is not used.
+        答：Calcium hydroxide; NaOH is too corrosive and harms plants.
+    2. [2 marks] Name a mild base in indigestion tablets and the ion it neutralises.
+        答：Magnesium hydroxide (or CaCO₃); neutralises H⁺ (stomach acid).
+    3. [2 marks] Explain why neutralisation treats acidic factory waste.
+        答：It raises pH to a safe level before release, protecting water life.
+    4. [1 mark] State the general name for the reaction used in these applications.
+        答：Neutralisation.
+    5. [2 marks] State why slaked lime is preferred to sodium hydroxide for fields.
+        答：It is a weaker, safer alkali that will not burn crops.
+    6. [2 marks] Explain why an antacid must be a weak base, not a strong alkali.
+        答：A strong alkali would damage the stomach; a weak base safely neutralises excess acid.
+
+== 7.1.4.1 指示剂 ==
+  练习题：
+    1. [1 mark] State the colour of litmus in acid and in alkali.
+        答：Red in acid, blue in alkali.
+    2. [2 marks] A solution turns phenolphthalein pink. State if it is acid, alkaline or neutral.
+        答：Alkaline.
+    3. [2 marks] State which indicator shows a range of colours across pH 0–14.
+        答：Universal indicator.
+    4. [1 mark] State the colour of phenolphthalein in acid.
+        答：Colourless.
+    5. [2 marks] Explain why an indicator cannot give an exact pH value.
+        答：It only shows a colour range, not a precise number; a pH meter is needed for exact value.
+    6. [2 marks] State the colour change of methyl orange in strong acid to alkali.
+        答：Red in acid, yellow in alkali (orange at neutral).
+
+== 7.1.4.2 pH 尺度 ==
+  练习题：
+    1. [1 mark] State the pH of a neutral solution.
+        答：7.
+    2. [2 marks] Solution X pH 2, Y pH 12. State which is acidic.
+        答：X is acidic; Y is alkaline.
+    3. [2 marks] [H⁺] = 1.0 × 10⁻⁵ mol/dm³. Calculate pH and state acidic/alkaline.
+        答：pH = 5, acidic.
+    4. [1 mark] State the colour of universal indicator at pH 7.
+        答：Green.
+    5. [2 marks] Explain what a lower pH value means about [H⁺].
+        答：Lower pH means higher hydrogen-ion concentration (each unit is ×10).
+    6. [2 marks] A solution has pH 9. State whether it is acid or alkali and its relation to neutral.
+        答：Alkaline (pH > 7), above neutral.

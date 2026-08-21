@@ -1,0 +1,413 @@
+== 3.2.1.1 定律 ==
+  英文术语：law of reflection, normal, i = r
+  国际定义：The law of reflection states that the angle of incidence equals the angle of reflection (i = r), and the incident ray, the normal and the reflected ray all lie in the same plane. The normal is the line perpendicular to the reflecting surface at the point of incidence.
+  例题：
+    例1：A ray of light strikes a plane mirror at an angle of incidence of 35°. Find the angle of reflection.
+    解：By the law of reflection, the angle of reflection equals the angle of incidence: r = i = 35°.
+    例2：A ray hits a mirror. The angle between the incident ray and the mirror surface is 60°. Calculate the angle of reflection.
+    解：The angle of incidence is measured from the normal. Since the normal is 90° to the surface, i = 90° − 60° = 30°. Therefore r = 30°.
+    例3：State the law of reflection in words.
+    解：The angle of incidence equals the angle of reflection, and the incident ray, the normal and the reflected ray lie in the same plane.
+  国内对照：人教版 八上「光的反射」
+  考点：画反射光路；i=r；法线垂直界面
+  可视化：GeoGebra「Optics Ray」图
+  实验：PhET「Bending Light」
+  易错点：角是相对法线不是界面；镜面/漫反射都守律
+  Spike提示词：入射 40° 平行镜面法线，反射角多少？
+  趣味叙事：Spike 照镜整毛：「40 进 40 出，对称美，斗牛梗也爱照镜子！」
+
+== 3.2.1.2 漫反射 ==
+  英文术语：diffuse reflection, rough surface
+  国际定义：Diffuse reflection occurs when light strikes a rough or uneven surface and is reflected in many different directions. Each individual ray still obeys the law of reflection (i = r); the scattered directions arise because the surface normals point in different directions at each point.
+  例题：
+    例1：A beam of light hits a sheet of white paper. Describe what happens to the reflected light and whether the law of reflection still applies.
+    解：The light is reflected in many directions (diffuse reflection). At every point the local law of reflection i = r still holds; the different directions come from the uneven surface.
+    例2：Explain why a printed page can be read from any angle but a mirror image is only seen from one direction.
+    解：The page has a rough surface, so it diffusely reflects light in all directions (readable everywhere). A mirror is smooth, reflecting light in one direction, so the image is seen only from that direction.
+    例3：State one similarity between specular and diffuse reflection.
+    解：Both obey the law of reflection: angle of incidence equals angle of reflection at each point.
+  国内对照：人教版 八上「光的反射」
+  考点：区分镜面与漫反射；都遵守反射定律
+  可视化：GeoGebra「Diffuse」图
+  实验：PhET「Bending Light」
+  易错点：漫反射也守 i=r；只是表面不平导致多方向
+  Spike提示词：白纸和镜子都反光，有什么不同？
+  趣味叙事：Spike 晃纸：「纸面糙，光四散漫反射，各角度都看得见，镜子只给你镜像！」
+
+== 3.2.2.1 偏折规则 ==
+  英文术语：refraction, normal, denser medium
+  国际定义：Refraction is the change in direction of a light ray as it passes from one transparent medium into another in which it travels at a different speed. When light enters a denser (slower) medium it bends towards the normal; when it enters a less dense (faster) medium it bends away from the normal. The angles are measured from the normal.
+  例题：
+    例1：A ray of light travels from air into water. Water is optically denser than air. State the direction in which the ray bends.
+    解：Light slows down in water, so it bends towards the normal.
+    例2：A ray passes from glass into air at an angle of incidence of 20° to the normal. State the direction of bending.
+    解：Air is less dense than glass, so the ray bends away from the normal; the angle of refraction is greater than 20°.
+    例3：State what quantity of the light does NOT change during refraction.
+    解：The frequency of the light does not change; its speed and wavelength change.
+  国内对照：人教版 八上「光的折射」
+  考点：判断偏折方向；画折射光路
+  可视化：GeoGebra「Refraction Ray」图
+  实验：PhET「Bending Light」
+  易错点：弯向/离法线看介质疏密；频率不变
+  Spike提示词：筷子插水里为什么看着弯？
+  趣味叙事：Spike 捞筷子：「光出水拐离法线，看着错位，假象骗了眼！」
+
+== 3.2.2.2 视深变浅 ==
+  英文术语：apparent depth, shallower
+  国际定义：When an object in a denser medium (for example water) is viewed from a less dense medium (for example air), refraction makes the object appear closer to the surface than it really is. The apparent depth is less than the real depth.
+  例题：
+    例1：A fish is 1.5 m below the surface of a pond. Explain, with refraction, why it appears shallower than 1.5 m when viewed from above.
+    解：Light from the fish bends away from the normal as it leaves the water, so the rays appear to come from a point higher up. The fish's apparent depth is less than 1.5 m.
+    例2：A coin lies at the bottom of a pool of real depth 2.0 m. State whether its apparent depth is greater or smaller than 2.0 m.
+    解：Apparent depth is smaller than the real depth (2.0 m) because of refraction at the water surface.
+    例3：Explain why a spear fisher should aim below the apparent position of the fish.
+    解：The fish's apparent position is shallower than its true position, so aiming at the image would miss; aim lower to hit the real fish.
+  国内对照：人教版 八上「光的折射」
+  考点：解释视深变浅；钓鱼对准实像下方
+  可视化：GeoGebra「Apparent Depth」图
+  实验：PhET「Bending Light」
+  易错点：看到的是虚像偏浅；实际位置更深
+  Spike提示词：叉鱼要对准看到的鱼还是更下面？
+  趣味叙事：Spike 举叉：「看到的鱼偏浅，真鱼在底下，叉下去才中，Tom 总叉空！」
+
+== 3.2.3.1 条件 ==
+  英文术语：total internal reflection, critical angle, optical fibre
+  国际定义：Total internal reflection occurs when a ray of light travelling in a denser medium strikes the boundary with a less dense medium at an angle of incidence greater than the critical angle. At the critical angle the refracted ray travels along the boundary; beyond it no refraction occurs and all light is reflected back inside the denser medium.
+  例题：
+    例1：State the two conditions necessary for total internal reflection to take place.
+    解：(1) Light must travel from a denser medium to a less dense medium. (2) The angle of incidence must exceed the critical angle.
+    例2：A ray in water strikes the water-air boundary at 50°. The critical angle for water-air is 49°. State what happens to the ray.
+    解：Since 50° > 49°, the angle of incidence exceeds the critical angle, so total internal reflection occurs and the ray is reflected back into the water.
+    例3：A ray in glass meets a glass-air boundary at 30°. The critical angle is 42°. State what happens.
+    解：30° < 42°, so the ray is refracted away from the normal into the air; total internal reflection does not occur.
+  国内对照：人教版 高中 全反射
+  考点：全反射两条件；临界角；应用
+  可视化：GeoGebra「TIR」图
+  实验：PhET「Bending Light」
+  易错点：必须光密到光疏且角>临界；否则只是折射
+  Spike提示词：光线从水进空气，什么条件下全反射？
+  趣味叙事：Spike 打激光进水：「角够大光全弹回，光纤就这么传信号，Jerry 偷看不成！」
+
+== 3.2.3.2 应用 ==
+  英文术语：optical fibre, periscope, prism
+  国际定义：Total internal reflection is used to guide light along optical fibres: light entering the thin glass core strikes the core-cladding boundary above the critical angle and is reflected repeatedly, carrying signals with little loss. It is also used in 45° prisms in cameras and periscopes.
+  例题：
+    例1：Describe how an optical fibre uses total internal reflection to transmit light.
+    解：Light travels in the dense core and hits the core-cladding boundary at an angle greater than the critical angle, so it is totally internally reflected and bounces along the fibre to the far end.
+    例2：State why the cladding of an optical fibre must be less optically dense than the core.
+    解：For total internal reflection the ray must go from denser to less dense, so the cladding is made less dense than the core.
+    例3：Give one use of total internal reflection other than optical fibres.
+    解：Reflecting prisms in periscopes or single-lens reflex camera viewfinders use total internal reflection.
+  国内对照：人教版 高中 全反射
+  考点：说明光纤原理；举应用
+  可视化：GeoGebra「Fibre」图
+  实验：PhET「Bending Light」
+  易错点：光纤内壁全反射，光不漏出；需光密包层
+  Spike提示词：光纤为什么能拐弯传光？
+  趣味叙事：Spike 绕光纤：「光在芯里全反射弹着走，管子再弯也跑不掉，信号蹦到底！」
+
+== 3.2.4.1 会聚与焦距 ==
+  英文术语：convex lens, focal length f, converge
+  国际定义：A convex (converging) lens is thicker at the centre than at the edges and bends parallel incident rays towards a single point called the principal focus (F). The focal length f is the distance from the centre of the lens to the principal focus. A shorter focal length means stronger converging power.
+  例题：
+    例1：Parallel rays of light travel parallel to the principal axis and strike a convex lens. State where they meet after the lens.
+    解：They converge at the principal focus F on the far side of the lens.
+    例2：A convex lens has a focal length of 10 cm. An object is placed 30 cm from the lens. State whether the focal length is short or long and what this implies.
+    解：f = 10 cm is relatively short, so the lens has strong converging power (it bends rays strongly).
+    例3：A ray passes through the optical centre of a thin convex lens. State what happens to its direction.
+    解：A ray through the optical centre of a thin lens continues in a straight line, undeviated.
+  国内对照：人教版 八上「透镜」、高中 透镜成像
+  考点：认焦点焦距；画会聚光路
+  可视化：GeoGebra「Convex Lens」图
+  实验：PhET「Geometric Optics」
+  易错点：凸透镜对光会聚；焦距越小会聚越强
+  Spike提示词：平行光射向凸透镜会聚到哪？
+  趣味叙事：Spike 聚阳光：「一束平行光全收进焦点，蚂蚁灼个小洞，斗牛梗的放大镜！」
+
+== 3.2.4.2 成像规律 ==
+  英文术语：image positions, u>2f, f<u<2f, u<f
+  国际定义：For a convex lens: if the object distance u > 2f, the image is real, inverted and diminished; if f < u < 2f, the image is real, inverted and magnified; if u < f, the image is virtual, upright and magnified. Real images can be formed on a screen.
+  例题：
+    例1：An object is placed 50 cm from a convex lens of focal length 15 cm. State the nature of the image.
+    解：u = 50 cm > 2f = 30 cm, so the image is real, inverted and diminished.
+    例2：An object is placed at 25 cm from a convex lens with f = 15 cm (so 2f = 30 cm). State the image nature.
+    解：f < u = 25 cm < 2f = 30 cm, so the image is real, inverted and magnified.
+    例3：An object is placed 10 cm from a convex lens of focal length 15 cm. State the image nature.
+    解：u = 10 cm < f = 15 cm, so the image is virtual, upright and magnified (a magnifying glass).
+  国内对照：人教版 八上「透镜」、高中 透镜成像
+  考点：按物距判断像的性质大小
+  可视化：GeoGebra「Lens Image」图
+  实验：PhET「Geometric Optics」
+  易错点：u>2f 才缩小实像；虚像不能屏接
+  Spike提示词：物体放在 2 倍焦距外，成什么像？
+  趣味叙事：Spike 调投影：「远于 2f 出倒立小实像，幕布正好接，Tom 上镜变小喽！」
+
+== 3.2.4.3 实像与虚像 ==
+  英文术语：real vs virtual image, screen
+  国际定义：A real image is formed where actual light rays converge and can be projected onto a screen. A virtual image is formed where rays only appear to diverge from (their backward extensions meet); no light actually arrives there, so it cannot be caught on a screen but is seen by the eye.
+  例题：
+    例1：A convex lens forms an image on a screen 20 cm from the lens. State whether it is real or virtual.
+    解：Because the image is formed on a screen where real rays meet, it is a real image.
+    例2：A magnifying glass held close to a coin produces an enlarged upright image seen by the eye but not on a screen. State its type.
+    解：The rays only appear to come from a point behind the lens, so it is a virtual image.
+    例3：Explain why a virtual image cannot be caught on a screen.
+    解：No actual light rays meet at a virtual image; only their backward extensions do, so there is nothing to project onto a screen.
+  国内对照：人教版 八上「透镜」
+  考点：区分实/虚像；能否用屏接收
+  可视化：GeoGebra「Real Virtual」对照
+  实验：PhET「Geometric Optics」
+  易错点：虚像看得见但屏接不到；u<f 出虚像
+  Spike提示词：放大镜成的像是实像还是虚像？
+  趣味叙事：Spike 举放大镜：「放大的 Jerry 是虚像，屏上接不到，只能眼睛看！」
+
+== 3.2.5.1 成像规律 ==
+  英文术语：concave lens, diverging, virtual image
+  国际定义：A concave (diverging) lens is thinner at the centre than at the edges and spreads parallel incident rays apart. It always forms a virtual, upright and diminished image of a real object, regardless of the object distance. It is used to correct short sight (myopia).
+  例题：
+    例1：Parallel rays strike a concave lens. State what happens to them after the lens.
+    解：They diverge as if coming from the principal focus on the same side as the incident light.
+    例2：An object is placed in front of a concave lens. State the nature of the image formed.
+    解：The image is always virtual, upright and diminished, for any object position.
+    例3：State one use of a concave lens in everyday life.
+    解：A concave lens is used in spectacles to correct short sight (myopia), spreading light so the image falls on the retina.
+  国内对照：人教版 八上「透镜」
+  考点：凹透镜成像总是正立缩小虚；矫正近视
+  可视化：GeoGebra「Concave Lens」图
+  实验：PhET「Geometric Optics」
+  易错点：凹透镜只成虚像；用于近视镜
+  Spike提示词：近视为什么要戴凹透镜？
+  趣味叙事：Spike 戴凹镜：「发散一下把像往后推回视网膜，看清 Jerry 的小爪！」
+
+== 3.2.5.2 与凸镜对比 ==
+  英文术语：concave vs convex lens, diverge/converge
+  国际定义：A convex lens is thicker at the centre and converges light; it can form either a real image (u > f) or a virtual image (u < f). A concave lens is thinner at the centre and diverges light; it always forms a virtual, upright and diminished image. They are opposed in their action on parallel rays.
+  例题：
+    例1：A parallel beam is sent into a convex lens and into a concave lens. State the result for each.
+    解：The convex lens converges the beam to a real focus; the concave lens diverges the beam as if from a virtual focus.
+    例2：Compare the image formed by a convex lens (object beyond 2f) with that formed by a concave lens.
+    解：Convex lens: real, inverted, diminished. Concave lens: virtual, upright, diminished. Both diminished but only the convex gives a real image.
+    例3：State which lens type is used to correct short sight and why.
+    解：A concave (diverging) lens is used for short sight because it pushes the focused image back onto the retina.
+  国内对照：人教版 八上「透镜」
+  考点：对比两类透镜作用与像
+  可视化：GeoGebra「Lens Compare」对照
+  实验：PhET「Geometric Optics」
+  易错点：别把凹透镜当凹面镜；透镜透射成像
+  Spike提示词：凸透镜和凹透镜对平行光分别怎么处理？
+  趣味叙事：Spike 比两镜：「凸的收拢成点，凹的散开成扇，作用正相反！」
+
+== 3.2.6.1 成因 ==
+  英文术语：dispersion, spectrum, prism
+  国际定义：Dispersion is the splitting of white light into its constituent colours when it passes through a prism. Different colours travel at different speeds in glass, so they have different refractive indices and are refracted by different amounts; violet is bent most and red least.
+  例题：
+    例1：White light passes through a glass prism and forms a spectrum. Explain why the colours separate.
+    解：Each colour has a different frequency and therefore a different refractive index in glass, so each is refracted by a different amount and the colours spread out.
+    例2：In a spectrum produced by a prism, which colour is deviated the most?
+    解：Violet is deviated the most because it has the largest refractive index in glass.
+    例3：State what type of light white light is, in terms of colours.
+    解：White light is a mixture of many colours (the visible spectrum, typically seven named colours).
+  国内对照：人教版 八上「光的色散」
+  考点：白光复合成七色；折射率差异
+  可视化：GeoGebra「Dispersion」图
+  实验：PhET「Color Vision」「Bending Light」
+  易错点：紫光折射最强偏折最大；白光是混合光
+  Spike提示词：为什么棱镜能把白光拆成七色？
+  趣味叙事：Jerry 用棱镜拆白光成七色，Spike 叼彩虹：「折射率不同各走各道，Tom 追进光里迷路！」
+
+== 3.2.6.2 七色顺序 ==
+  英文术语：ROYGBIV, violet bends most
+  国际定义：The visible spectrum from a prism is, in order of increasing deviation: red, orange, yellow, green, blue, indigo, violet (ROYGBIV). Red light has the lowest frequency and smallest refractive index (bent least); violet has the highest frequency and largest refractive index (bent most).
+  例题：
+    例1：Write the seven colours of the visible spectrum in order from least to most deviated by a prism.
+    解：Red, orange, yellow, green, blue, indigo, violet (ROYGBIV).
+    例2：In a rainbow, which colour appears on the outside of the arc and which on the inside?
+    解：Red is on the outside (least deviated) and violet on the inside (most deviated).
+    例3：State which colour of visible light has the highest frequency.
+    解：Violet has the highest frequency.
+  国内对照：人教版 八上「光的色散」
+  考点：背七色顺序；知红折射最小紫最大
+  可视化：GeoGebra「Spectrum Order」图
+  实验：PhET「Color Vision」
+  易错点：紫偏最多红偏最少；顺序别反
+  Spike提示词：彩虹里红光在外还是紫光在外？
+  趣味叙事：Spike 指彩虹：「红在外紫在内，紫光拐得最狠，排队有规矩！」
+
+== 3.3.1.1 产生与传播 ==
+  英文术语：sound, vibration, medium
+  国际定义：Sound is produced by a vibrating object and travels as a longitudinal wave, carrying energy through a material medium (solid, liquid or gas) by the vibration of particles. Sound cannot travel through a vacuum because there are no particles to carry it.
+  例题：
+    例1：Explain why a bell struck inside a vacuum jar cannot be heard even though the hammer is seen to strike.
+    解：Sound needs a material medium; in a vacuum there are no particles to vibrate, so the sound cannot travel to the outside.
+    例2：State through which of solid, liquid, gas sound travels fastest.
+    解：Sound travels fastest in solids because the particles are closest together.
+    例3：Describe the motion of particles as a sound wave passes through air.
+    解：Particles move back and forth (longitudinally) along the direction of travel, forming compressions and rarefactions.
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：声源振动；介质要求；真空无声
+  可视化：GeoGebra「Sound Wave」图
+  实验：PhET「Sound」
+  易错点：真空不能传声；固体传声最快
+  Spike提示词：Spike 在太空汪汪，Jerry 能听见吗？
+  趣味叙事：Spike 在太空汪汪(无声)，Jerry 偷笑：「真空不传声，你的吠叫白费力气！」
+
+== 3.3.1.2 介质速度 ==
+  英文术语：speed in solid>liquid>gas, no vacuum
+  国际定义：The speed of sound depends on the medium: it is greatest in solids, less in liquids, and least in gases, because of how closely the particles are packed. In air at about 15°C it is roughly 340 m/s; it is zero in a vacuum.
+  例题：
+    例1：Rank the speed of sound in steel, water and air from fastest to slowest.
+    解：Steel (solid) > water (liquid) > air (gas).
+    例2：State the approximate speed of sound in air at 15°C.
+    解：About 340 m/s.
+    例3：Explain why sound cannot travel in a vacuum.
+    解：A vacuum has no particles, so there is nothing to vibrate and pass the wave along; the speed is zero.
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：比较各介质声速；解释真空无声
+  可视化：GeoGebra「Sound Speed」图
+  实验：PhET「Sound」
+  易错点：介质越密通常越快；真空不传声
+  Spike提示词：声音在铁轨和空气里哪个传得快？
+  趣味叙事：Spike 贴铁轨：「固体里声速飞起，Tom 把耳朵贴轨早听见火车！」
+
+== 3.3.2.1 定义 ==
+  英文术语：pitch, frequency, high/low
+  国际定义：The pitch of a sound is how high or low it sounds, and it is determined by the frequency of the wave: a higher frequency gives a higher pitch and a lower frequency gives a lower pitch. Frequency is measured in hertz (Hz).
+  例题：
+    例1：A sound wave has a frequency of 500 Hz and another has 200 Hz. State which has the higher pitch.
+    解：The 500 Hz wave has the higher frequency and therefore the higher pitch.
+    例2：A mouse squeaks at 8000 Hz and a lion roars at 80 Hz. State which sounds higher in pitch.
+    解：The mouse squeak (8000 Hz) has the higher pitch because pitch rises with frequency.
+    例3：Write the unit of frequency.
+    解：Hertz (Hz).
+  国内对照：人教版 八上「声音的特性」
+  考点：音调由频率定；实例(弦长短)
+  可视化：GeoGebra「Pitch」图
+  实验：PhET「Sound」
+  易错点：音调高=频率高不是响度大
+  Spike提示词：老鼠叫和狮子吼谁音调高？
+  趣味叙事：Spike 比嗓：「Jerry 吱吱频率高音调尖，狮子轰隆频率低，可别被响度骗！」
+
+== 3.3.2.2 影响因素 ==
+  英文术语：string length, tension, frequency
+  国际定义：For a stretched string, the frequency (and hence the pitch) increases when the string is shorter, tighter (greater tension) or thinner, and decreases when the string is longer, looser or thicker.
+  例题：
+    例1：A guitar string is pressed so that the vibrating length becomes shorter. State what happens to the pitch.
+    解：A shorter vibrating length gives a higher frequency, so the pitch becomes higher.
+    例2：The tension in a string is increased. State the effect on its frequency and pitch.
+    解：Greater tension raises the frequency, so the pitch becomes higher.
+    例3：Two identical strings differ only in thickness; the thicker one is played. State which has lower pitch.
+    解：The thicker string vibrates at a lower frequency, so it produces the lower pitch.
+  国内对照：人教版 八上「声音的特性」
+  考点：解释乐器调音；弦长与音调
+  可视化：GeoGebra「String Pitch」图
+  实验：PhET「Sound」
+  易错点：短弦频率高；紧弦频率高
+  Spike提示词：吉他按弦越靠上（越短）音调怎么变？
+  趣味叙事：Spike 按弦：「越短抖越快，频率高，音调尖，Jerry 弹高音吓 Tom！」
+
+== 3.3.3.1 定义 ==
+  英文术语：loudness, amplitude, decibel
+  国际定义：The loudness of a sound is how loud or quiet it is, and it depends on the amplitude of the wave: a larger amplitude gives a louder sound. Loudness is measured on the decibel scale (dB).
+  例题：
+    例1：Two sound waves of the same frequency have amplitudes 2 cm and 5 cm. State which is louder.
+    解：The 5 cm amplitude wave is louder because loudness increases with amplitude.
+    例2：Write the unit used to compare loudness levels.
+    解：The decibel (dB).
+    例3：A singer increases the loudness of a note without changing its pitch. State what changes in the wave.
+    解：The amplitude increases; the frequency (and therefore the pitch) stays the same.
+  国内对照：人教版 八上「声音的特性」
+  考点：响度由振幅定；与音调区分
+  可视化：GeoGebra「Amplitude-Loudness」图
+  实验：PhET「Sound」
+  易错点：响度看振幅不是频率；大不代表高音
+  Spike提示词：把音量开大改变了振幅还是频率？
+  趣味叙事：Spike 吼大嗓门：「振幅鼓成球，响度爆表，频率没变还是那只梗！」
+
+== 3.3.3.2 分贝与距离 ==
+  英文术语：decibel dB, distance drop
+  国际定义：Loudness is measured in decibels (dB), a logarithmic scale. For a given source, the loudness decreases as the distance from the source increases, because the wave's energy spreads over a larger area and the amplitude falls.
+  例题：
+    例1：A sound is 80 dB at 1 m from a speaker. State and explain what happens to the loudness at 4 m.
+    解：The loudness decreases with distance because the sound energy spreads over a larger area, reducing the amplitude.
+    例2：Explain why a whisper (about 30 dB) is much quieter than normal speech (about 60 dB), even though 60 is only twice 30 as a number.
+    解：The decibel scale is logarithmic, so a 30 dB increase is a large multiplicative drop in perceived intensity; the scale is not linear.
+    例3：State the effect on loudness as you walk away from a ringing bell.
+    解：Loudness decreases (the sound gets quieter) as distance increases.
+  国内对照：人教版 八上「声音的特性」
+  考点：理解 dB；距离对响度影响
+  可视化：GeoGebra「dB」图
+  实验：PhET「Sound」
+  易错点：dB 是对数标度；远则响度降
+  Spike提示词：为什么离音响越远声音越小？
+  趣味叙事：Spike 退后：「振幅一路衰减，离得远响度掉，Tom 躲远偷懒听不清！」
+
+== 3.3.4.1 回声测距 ==
+  英文术语：echo, speed of sound, d = vt/2
+  国际定义：An echo is the reflection of a sound wave back to the listener. The distance d to a reflecting surface is found from d = v t / 2, where v is the speed of sound and t is the total time for the sound to travel to the surface and back.
+  例题：
+    例1：A shout travels at 340 m/s and the echo returns after 0.60 s. Calculate the distance to the cliff.
+    解：Total distance travelled = v t = 340 × 0.60 = 204 m. This is the return journey, so d = 204 / 2 = 102 m.
+    例2：A sonar pulse sent into the sea at 1500 m/s returns after 0.40 s. Calculate the depth of the seabed.
+    解：Total distance = 1500 × 0.40 = 600 m. Depth = 600 / 2 = 300 m.
+    例3：State why the measured time must be halved when finding a one-way distance.
+    解：The time includes the outward and return journey, so halving gives the one-way time and distance.
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：回声测距；声速受温度影响
+  可视化：GeoGebra「Echo」图
+  实验：PhET「Sound」
+  易错点：往返路程要除以 2；声速空气约 340
+  Spike提示词：对着崖壁喊 340m/s 声速，0.6s 听到回声，崖多远？
+  趣味叙事：Spike 对崖吼：「340×0.6÷2=102 米，回声打转，Tom 别数单程！」
+
+== 3.3.4.2 声速因素 ==
+  英文术语：speed depends on medium/temp, 340 m/s
+  国际定义：The speed of sound depends on the medium and its temperature. In air at about 15°C it is roughly 340 m/s; sound travels faster in liquids and solids than in gases, and in a given gas it increases slightly as temperature rises.
+  例题：
+    例1：State the approximate speed of sound in air at 15°C.
+    解：About 340 m/s.
+    例2：Explain whether sound travels faster in warm air or cold air.
+    解：Sound travels slightly faster in warm air because the particles move more quickly and pass the wave on faster.
+    例3：State, with a reason, in which medium sound is fastest: air, water or steel.
+    解：Steel, because sound is fastest in solids where particles are closest together.
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：记住空气中声速；知其与温度关系
+  可视化：GeoGebra「Sound Speed」图
+  实验：PhET「Sound」
+  易错点：声速随温度升高略增；固体中最快
+  Spike提示词：冬天和夏天空气中声速一样吗？
+  趣味叙事：Spike 比温度：「夏天暖空气声速略快，Tom 的骂声传得更利索！」
+
+== 3.3.5.1 定义与特点 ==
+  英文术语：ultrasound, above 20 kHz
+  国际定义：Ultrasound is sound with a frequency above the upper limit of human hearing, about 20 kHz (20 000 Hz). Because of its short wavelength, ultrasound can be focused into a narrow beam and penetrates soft tissue, making it useful for imaging.
+  例题：
+    例1：State the frequency above which sound is called ultrasound.
+    解：Above 20 kHz (20 000 Hz).
+    例2：A wave has a frequency of 50 kHz. State whether it is ultrasound and whether humans can hear it.
+    解：50 kHz > 20 kHz, so it is ultrasound; humans cannot hear it.
+    例3：Give one property of ultrasound that makes it useful for scanning.
+    解：It has a short wavelength and can be formed into a narrow, directional beam that penetrates tissue and reflects from boundaries.
+  国内对照：人教版 八上「声的利用」
+  考点：超声定义与频率；vs 可听声
+  可视化：无
+  实验：PhET「Sound」
+  易错点：超声人耳听不到但存在；方向性好
+  Spike提示词：超声为什么能给人做 B 超？
+  趣味叙事：Spike 照 B 超：「高频短波钻得深又清晰，Tom 肚里偷藏的骨头现形啦！」
+
+== 3.3.5.2 应用 ==
+  英文术语：scanning, cleaning, sonar
+  国际定义：Ultrasound is used in medicine for imaging inside the body (for example scanning a foetus), in industry for cleaning delicate parts and for detecting flaws, and in sonar (echo location) for measuring distances underwater. Bats and dolphins use echo location.
+  例题：
+    例1：State one medical use of ultrasound.
+    解：Ultrasound imaging, such as scanning a foetus during pregnancy.
+    例2：Explain how ultrasound can clean a dirty watch.
+    解：High-frequency ultrasound creates tiny bubbles that collapse and dislodge dirt from small surfaces (cavitation), cleaning without scrubbing.
+    例3：State how a bat uses ultrasound to find a moth.
+    解：It emits ultrasound pulses; the echo returns from the moth and the bat uses the time and direction to locate the moth (echo location).
+  国内对照：人教版 八上「声的利用」
+  考点：列举超声应用；说明原理
+  可视化：无
+  实验：PhET「Sound」
+  易错点：超声方向性好故成像清晰；非"音量更大"
+  Spike提示词：超声波清洗眼镜利用什么？
+  趣味叙事：Spike 洗墨镜：「高频震出小泡泡炸污垢，眼镜亮晶晶，Tom 偷戴也清楚！」

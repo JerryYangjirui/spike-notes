@@ -1,0 +1,29 @@
+== 9.6.1.1 画线原则 ==
+  练习题：
+    1. [1 mark] Write down the purpose of drawing a line of best fit on a scatter diagram.
+        答：To show the general trend or correlation between the two variables and to estimate unknown values.
+    2. [2 marks] A scatter diagram has 12 points. Describe how you would draw a line of best fit.
+        答：Draw a straight line so that roughly 6 points are above and 6 below it, with the points balanced on both sides and the line following the trend of the cloud.
+    3. [1 mark] State whether a line of best fit must pass through the origin.
+        答：No, it does not have to pass through the origin.
+    4. [2 marks] The line of best fit for mass x (g) against length y (cm) is y = 0.5x + 2. Estimate y when x = 20.
+        答：y = 0.5 × 20 + 2 = 10 + 2 = 12 cm.
+    5. [2 marks] A line of best fit is y = 3x − 4. Use it to estimate the value of y when x = 10.
+        答：y = 3 × 10 − 4 = 30 − 4 = 26.
+    6. [2 marks] Explain why the line of best fit should have a similar number of points above and below it.
+        答：This balances the data so the line represents the overall trend rather than being pulled towards one side.
+
+== 9.6.1.2 内插与外推 ==
+  练习题：
+    1. [1 mark] State the difference between interpolation and extrapolation.
+        答：Interpolation estimates a value within the data range; extrapolation estimates a value outside the data range.
+    2. [2 marks] Data have x-values from 5 to 15. State whether estimating y at x = 9 is interpolation or extrapolation.
+        答：x = 9 is between 5 and 15, within the range, so it is interpolation.
+    3. [2 marks] The line of best fit is y = 4x − 3, with data x from 0 to 10. Estimate y at x = 7 and state the type of estimate.
+        答：y = 4 × 7 − 3 = 28 − 3 = 25. Since 7 is within 0 to 10, it is interpolation.
+    4. [2 marks] Using the same line y = 4x − 3, estimate y at x = 25 and comment on reliability.
+        答：y = 4 × 25 − 3 = 100 − 3 = 97. x = 25 is outside 0 to 10, so this is extrapolation and is less reliable.
+    5. [2 marks] Explain why extrapolation is usually less reliable than interpolation.
+        答：Extrapolation assumes the trend continues unchanged beyond the data, which may not be true outside the observed range.
+    6. [2 marks] A line of best fit is used to predict y at x = 50, but all data lie between x = 10 and x = 40. State the type of estimate and one reason for caution.
+        答：It is extrapolation, because 50 is above the data range; the prediction is less reliable as the trend may change outside the data.

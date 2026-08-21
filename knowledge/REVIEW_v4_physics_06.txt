@@ -1,0 +1,449 @@
+== 3.4.1.1 本质与共性 ==
+  英文术语：electromagnetic wave, transverse, c = 3×10⁸ m/s
+  国际定义：Electromagnetic waves are transverse waves that transfer energy through a vacuum or a material medium at the speed of light c ≈ 3.0 × 10⁸ m/s in vacuum. They require no material medium for propagation, and all electromagnetic waves travel at this same speed in vacuum.
+  例题：
+    例1：A radio wave and a gamma ray both travel from the Sun to the Earth through the vacuum of space. State the speed of each wave in vacuum and explain whether one arrives first.
+    解：In vacuum every electromagnetic wave travels at c = 3.0 × 10⁸ m/s, so both travel at the same speed; neither arrives first.
+    例2：State one property that all electromagnetic waves share and one property by which they differ.
+    解：Shared property: all are transverse waves and all travel at c in vacuum. Difference: they have different frequencies (and therefore different wavelengths), e.g. radio waves have low frequency while gamma rays have high frequency.
+    例3：A microwave signal takes 0.50 s to travel from a satellite to Earth through vacuum. Calculate the distance it travels. (Use c = 3.0 × 10⁸ m/s.)
+    解：distance = speed × time = 3.0 × 10⁸ × 0.50 = 1.5 × 10⁸ m.
+  国内对照：人教版 高中 电磁波、八上「光现象」
+  考点：电磁波不需介质；真空中同速 c
+  可视化：GeoGebra「EM Spectrum」图
+  实验：无
+  易错点：所有电磁波真空同速；都是横波
+  Spike提示词：无线电和 γ 在真空里谁跑得快？
+  趣味叙事：Spike 拉尺：「真空里都 3e8，谁也不抢跑，齐头并进！」
+
+== 3.4.1.2 七波段顺序 ==
+  英文术语：order: radio → microwave → infrared → visible → ultraviolet → X-ray → gamma; frequency increases
+  国际定义：In order of increasing frequency (and decreasing wavelength), the electromagnetic spectrum is: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Frequency and energy increase across this order.
+  例题：
+    例1：Write the seven regions of the electromagnetic spectrum in order of increasing frequency.
+    解：radio waves → microwaves → infrared → visible light → ultraviolet → X-rays → gamma rays.
+    例2：Which region has the longest wavelength and which has the highest frequency?
+    解：Radio waves have the longest wavelength; gamma rays have the highest frequency and the greatest energy.
+    例3：A wave has a shorter wavelength than visible light but a longer wavelength than X-rays. Name the region.
+    解：Ultraviolet lies between visible light and X-rays in wavelength, so the region is ultraviolet.
+  国内对照：人教版 高中 电磁波
+  考点：记住七波段顺序；频率↑波长↓
+  可视化：GeoGebra「EM Order」图
+  实验：无
+  易错点：γ 频率最高能量最大；可见光仅占很小一段
+  Spike提示词：按频率从低到高排出七种电磁波
+  趣味叙事：Spike 拉出一条彩虹尺：「从无线电到 γ，频率一路飙升，Tom 站在可见光小段里刚好看清 Jerry！」
+
+== 3.4.2.1 特征与用途 ==
+  英文术语：radio waves, longest wavelength, communication
+  国际定义：Radio waves have the lowest frequencies and the longest wavelengths in the electromagnetic spectrum. They are used for broadcasting (radio and television), communications, radar and navigation.
+  例题：
+    例1：State two uses of radio waves.
+    解：Radio waves are used for broadcasting (radio and television) and for communications such as mobile phones and radar.
+    例2：A radio station transmits at 90 MHz. State the region of the spectrum and one reason it suits long-distance communication.
+    解：90 MHz is a radio wave. Radio waves have long wavelengths and diffract around obstacles (and reflect off the ionosphere), so they travel long distances.
+    例3：A radio wave has wavelength 300 m. Calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+    解：f = c / λ = 3.0 × 10⁸ / 300 = 1.0 × 10⁶ Hz = 1.0 MHz.
+  国内对照：人教版 八下 信息的传递（科普）
+  考点：无线电波用途；波长最长
+  可视化：无
+  实验：无
+  易错点：波长最长、频率最低、能量最低
+  Spike提示词：为什么收音机用无线电波而不是 X 射线？
+  趣味叙事：Spike 拧收音机：「最长波长最会绕弯钻墙，Tom 的摇滚乐全靠它传！」
+
+== 3.4.3.1 加热原理 ==
+  英文术语：microwaves, water molecule resonance, heating
+  国际定义：Microwaves have frequencies that cause polar water molecules in food to absorb energy and vibrate (resonate), generating heat. This is the principle of the microwave oven.
+  例题：
+    例1：Explain how a microwave oven heats food but leaves a dry ceramic plate largely cool.
+    解：Microwaves make polar water molecules in the food vibrate and heat up. A dry plate contains little water, so it absorbs little microwave energy and stays cooler.
+    例2：State the type of electromagnetic wave used in a microwave oven and one other use.
+    解：Microwaves are used; another use is satellite communication and mobile phones.
+    例3：A microwave oven emits waves of frequency 2.45 GHz and wavelength 0.122 m. Calculate the wave speed.
+    解：v = f λ = 2.45 × 10⁹ × 0.122 = 2.99 × 10⁸ m/s ≈ 3.0 × 10⁸ m/s, consistent with an electromagnetic wave.
+  国内对照：人教版 八下 信息的传递（科普）
+  考点：微波加热原理；卫星通信
+  可视化：无
+  实验：无
+  易错点：微波炉用微波使水振动生热；干物不热
+  Spike提示词：微波炉为什么能热食物却不太热盘子？
+  趣味叙事：Spike 热奶酪：「微波专逗水分子跳舞生热，干盘子没水就凉着，Jerry 别烫嘴！」
+
+== 3.4.3.2 通信用途 ==
+  英文术语：microwave communication, satellite, mobile phones
+  国际定义：Microwaves are used for satellite communication and mobile (cell) phones because they can carry large amounts of information (high bandwidth) and travel in straight lines, so they are sent via satellites or line-of-sight transmitters.
+  例题：
+    例1：State two communication uses of microwaves and give one reason microwaves suit them.
+    解：Uses: satellite communication and mobile phones. Microwaves have a high frequency, so they carry a large amount of information and can be directed in narrow beams.
+    例2：Explain why microwave links often need satellites or tall masts rather than following the curve of the Earth.
+    解：Microwaves travel in straight lines and are not strongly diffracted by the ground, so they need satellites or high masts to relay the signal over the horizon.
+    例3：A microwave link operates at 12 GHz. State the spectrum region and whether its frequency is higher or lower than that of radio waves.
+    解：12 GHz is a microwave. Its frequency is higher than that of radio waves.
+  国内对照：人教版 八下 信息的传递（科普）
+  考点：卫星/手机用微波；比无线电频段高
+  可视化：无
+  实验：无
+  易错点：微波频段高于无线电；需直视/卫星中继
+  Spike提示词：手机信号主要靠哪种电磁波？
+  趣味叙事：Spike 举手机：「微波频段传数据，卫星接力，Tom 自拍秒发！」
+
+== 3.4.4.1 特征与用途 ==
+  英文术语：infrared, thermal radiation, remote control
+  国际定义：Infrared radiation has frequencies higher than microwaves but lower than visible light. All objects emit infrared as thermal radiation; it is used in thermal imaging, remote controls and cooking.
+  例题：
+    例1：State two uses of infrared radiation and explain why a remote control uses infrared rather than visible light.
+    解：Uses: remote controls and thermal imaging (also toasters and grills). A remote control uses infrared because it is invisible, does not disturb the room lighting, and is easily produced by an LED.
+    例2：Explain why a hot object emits more infrared than a cool object.
+    解：The hotter an object is, the greater the rate of thermal (infrared) radiation it emits.
+    例3：A remote-control LED emits infrared of wavelength 9.4 × 10⁻⁷ m. Calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+    解：f = c / λ = 3.0 × 10⁸ / (9.4 × 10⁻⁷) = 3.19 × 10¹⁴ Hz ≈ 3.2 × 10¹⁴ Hz.
+  国内对照：人教版 八上 光现象（不可见光）
+  考点：红外是热辐射；遥控器/夜视
+  可视化：无
+  实验：无
+  易错点：所有热物体都发红外；不可见
+  Spike提示词：为什么遥控器用红外而不是可见光？
+  趣味叙事：Spike 举遥控器：「看不见的红外一按，电视就听令，Tom 抢不到信号！」
+
+== 3.4.5.1 波段范围 ==
+  英文术语：visible light, 400–700 nm, ROYGBIV
+  国际定义：Visible light is the narrow band of the electromagnetic spectrum (wavelengths about 400 nm to 700 nm) that the human eye can detect. White light is a mixture of the seven colours of the rainbow (red, orange, yellow, green, blue, indigo, violet), which can be separated by a prism.
+  例题：
+    例1：State the approximate wavelength range of visible light and name the seven colours of the spectrum.
+    解：Visible light is about 400 nm to 700 nm. The colours are red, orange, yellow, green, blue, indigo, violet.
+    例2：White light passes through a prism. State what is observed and explain why.
+    解：A spectrum (rainbow) is seen because different colours are refracted by different amounts; red bends least and violet bends most.
+    例3：A green laser has wavelength 532 nm. State whether it lies within the visible range and calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+    解：532 nm = 5.32 × 10⁻⁷ m, which is within 400–700 nm (visible). f = c / λ = 3.0 × 10⁸ / 5.32 × 10⁻⁷ = 5.64 × 10¹⁴ Hz.
+  国内对照：人教版 八上 第五章「光现象」
+  考点：光的色散；七色顺序；不同色频率不同
+  可视化：GeoGebra「Visible Spectrum」图
+  实验：PhET「Color Vision」
+  易错点：红光频率最低波长最长；紫光频率最高
+  Spike提示词：彩虹为什么是红到紫排列？
+  趣味叙事：Spike 拆白光：「棱镜一斜，七色排队出场，红在尾紫在头，Tom 追进光里迷路！」
+
+== 3.4.5.2 颜色与频率 ==
+  英文术语：colour determined by frequency, red lowest frequency
+  国际定义：The colour of light is determined by its frequency. Red light has the lowest frequency (and longest wavelength) of visible light; violet has the highest frequency (and shortest wavelength). Frequency does not change when light enters a different medium.
+  例题：
+    例1：State which visible colour has the lowest frequency and which has the highest.
+    解：Red has the lowest frequency; violet has the highest frequency.
+    例2：Red light of frequency 4.6 × 10¹⁴ Hz enters water. State whether its colour changes and explain.
+    解：The colour does not change because frequency is unchanged when light enters a new medium; only speed and wavelength change.
+    例3：Violet light has wavelength 4.0 × 10⁻⁷ m in air. Calculate its frequency. (Use c = 3.0 × 10⁸ m/s.)
+    解：f = c / λ = 3.0 × 10⁸ / 4.0 × 10⁻⁷ = 7.5 × 10¹⁴ Hz.
+  国内对照：人教版 八上 第五章「光现象」
+  考点：颜色对应频率；不依赖介质
+  可视化：GeoGebra「Colour Freq」图
+  实验：PhET「Color Vision」
+  易错点：颜色由频率定（入介质频率不变色不变）
+  Spike提示词：红光进水里还是红色吗？
+  趣味叙事：Spike 戳水红：「频率没变，红还是红，只是慢一拍拐个弯！」
+
+== 3.4.6.1 特征与危害 ==
+  英文术语：ultraviolet, UV, fluorescence, sterilisation
+  国际定义：Ultraviolet radiation has frequencies higher than visible light. It causes some substances to fluoresce and can kill microorganisms, but excessive exposure damages skin and eyes and increases the risk of skin cancer.
+  例题：
+    例1：State two beneficial uses of ultraviolet radiation and one harmful effect.
+    解：Uses: causing fluorescence (security marks, posters) and sterilising / killing bacteria. Harm: excessive exposure causes sunburn and increases skin-cancer risk.
+    例2：Explain why we are warned to protect our skin from ultraviolet light even though it is invisible.
+    解：Ultraviolet has higher energy than visible light; it can damage living cells (DNA), causing sunburn and skin cancer, even though our eyes cannot see it.
+    例3：A UV lamp is used to sterilise water. State the spectrum region used and whether its frequency is higher or lower than visible light.
+    解：Ultraviolet is used; its frequency is higher than that of visible light.
+  国内对照：人教版 八上 光现象（不可见光）
+  考点：紫外杀菌/荧光；危害（晒伤、皮肤癌）
+  可视化：无
+  实验：无
+  易错点：能量高于可见光；过量有害需防护
+  Spike提示词：为什么晒太阳能杀菌但也伤皮肤？
+  趣味叙事：Spike 涂防晒：「紫外杀菌是好帮手，晒多了把你烤成红虾，Jerry 记得躲！」
+
+== 3.4.7.1 X 射线 ==
+  英文术语：X-rays, medical imaging, security
+  国际定义：X-rays are high-frequency electromagnetic waves that can penetrate soft tissue but are absorbed by denser materials such as bone and metal. They are used in medical imaging and airport security.
+  例题：
+    例1：Explain why an X-ray image of a hand shows bone clearly but not soft tissue.
+    解：X-rays pass through soft tissue but are absorbed by denser bone, so bone appears as a light/shadow region on the image.
+    例2：State two precautions taken to limit harm from X-rays.
+    解：Limit exposure time, use lead shielding / lead aprons, and X-ray only when medically necessary.
+    例3：State the spectrum region with frequency just above X-rays and one with frequency just below.
+    解：Gamma rays are above X-rays in frequency; ultraviolet is below X-rays.
+  国内对照：人教版 高中 电磁波（科普）
+  考点：X 射线用途；防护
+  可视化：无
+  实验：无
+  易错点：X 来自电子层跃迁；穿透组织但被骨挡
+  Spike提示词：医院拍片用哪种波？为什么能看骨头？
+  趣味叙事：Spike 穿铅衣：「X 光穿肉不穿骨，骨头挡住显影，Tom 的偷藏全露馅！」
+
+== 3.4.7.2 γ 射线 ==
+  英文术语：gamma rays, nuclear, radiotherapy
+  国际定义：Gamma rays are electromagnetic waves emitted from the nuclei of unstable atoms. They have the highest frequency and energy in the spectrum, can kill cells, and are used to sterilise equipment, treat tumours (radiotherapy) and preserve food. Thick lead or concrete is needed for shielding.
+  例题：
+    例1：State the source of gamma rays and one medical use.
+    解：Gamma rays come from the nuclei of radioactive atoms. A medical use is radiotherapy, where they kill cancer cells / tumours.
+    例2：Explain why gamma sources are stored behind thick lead.
+    解：Gamma rays are highly penetrating and damaging to living cells; thick lead absorbs them and protects people.
+    例3：State how gamma rays differ from X-rays in origin, and state which has the higher frequency.
+    解：Gamma rays come from the nucleus; X-rays come from electron transitions. Gamma rays have the higher frequency.
+  国内对照：人教版 高中 电磁波（科普）
+  考点：γ 用途；危害与防护；频率最高
+  可视化：无
+  实验：无
+  易错点：γ 来自细胞核，X 来自电子层；二者都高能有害
+  Spike提示词：放疗用哪种波？为什么要防护？
+  趣味叙事：Spike 穿铅衣：「γ 光杀肿瘤，能量太猛得躲远，Tom 别乱照！」
+
+== 4.1.1.1 定义与公式 ==
+  英文术语：electric current, I = Q/t, ampere (A)
+  国际定义：Electric current is the rate of flow of electric charge. It is defined by I = Q / t, where Q is charge in coulombs (C) and t is time in seconds (s). The unit is the ampere (A), where 1 A = 1 C/s.
+  例题：
+    例1：A charge of 10 C passes through a point in a wire in 2.0 s. Calculate the current.
+    解：I = Q / t = 10 / 2.0 = 5.0 A.
+    例2：A current of 3.0 A flows for 4.0 s. Calculate the charge that passes.
+    解：Q = I t = 3.0 × 4.0 = 12 C.
+    例3：State the unit of current and its relation to charge and time.
+    解：The unit is the ampere (A); 1 A = 1 coulomb per second (1 A = 1 C/s).
+  国内对照：人教版 九「电流和电路」
+  考点：I=Q/t 计算；串联处处相等
+  可视化：GeoGebra「Current」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电流方向是正电荷流向(与电子反)；串联 I 相等
+  Spike提示词：10C 电荷 2s 过截面，电流多少？
+  趣味叙事：Spike 数电子：「10 除 2 得 5 安，电荷排队过门，电流汹汹！」
+
+== 4.1.1.2 方向与电子流 ==
+  英文术语：conventional current, electron flow
+  国际定义：Conventional current is defined as the flow of positive charge from the positive terminal to the negative terminal of a source. Electrons, which are negatively charged, actually flow in the opposite direction (from negative to positive).
+  例题：
+    例1：State the direction of conventional current in the external circuit and the direction of electron flow.
+    解：Conventional current flows from the positive terminal to the negative terminal. Electrons flow from negative to positive, opposite to conventional current.
+    例2：In a wire, which particles actually move to carry charge: protons or electrons?
+    解：Electrons (in the metal's outer shells) move; protons stay fixed in the atomic nuclei.
+    例3：A current of 2.0 A flows in a circuit. State the direction you would draw the current arrow on a circuit diagram.
+    解：Draw the arrow from the positive battery terminal, through the circuit, to the negative terminal.
+  国内对照：人教版 九「电流和电路」
+  考点：辨析约定方向与电子流；画电流方向
+  可视化：GeoGebra「Current Direction」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电子从负到正；约定电流从正到负
+  Spike提示词：导线里电子往哪跑？约定电流呢？
+  趣味叙事：Spike 指线：「电子从负极溜向正极，约定电流反着走，老规矩不改！」
+
+== 4.1.2.1 定义与公式 ==
+  英文术语：potential difference, voltage, volt (V)
+  国际定义：Potential difference (voltage) is the work done (energy transferred) per unit charge between two points in a circuit: V = E / Q (or V = W / Q), measured in volts (V), where 1 V = 1 J/C. A source provides the potential difference that drives current.
+  例题：
+    例1：Three 1.5 V cells are connected in series. Calculate the total voltage.
+    解：V_total = 1.5 + 1.5 + 1.5 = 4.5 V.
+    例2：A battery transfers 6.0 J of energy to every 2.0 C of charge that passes. Calculate the potential difference.
+    解：V = E / Q = 6.0 / 2.0 = 3.0 V.
+    例3：State the unit of potential difference and what 1 V means in terms of energy and charge.
+    解：The unit is the volt (V); 1 V = 1 joule per coulomb (1 V = 1 J/C).
+  国内对照：人教版 九「电压」
+  考点：电压作用；用电压表测
+  可视化：GeoGebra「Voltage」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电压是两点差不是某点；并联各支路等压
+  Spike提示词：三节电池串联多少伏(每节1.5V)？
+  趣味叙事：Spike 叠电池：「1.5 加 1.5 加 1.5 = 4.5 伏，串联电压叠罗汉！」
+
+== 4.1.2.2 串并联电压 ==
+  英文术语：series: voltages add; parallel: equal voltages
+  国际定义：In a series circuit, the total potential difference equals the sum of the individual potential differences: V_total = V₁ + V₂ + … . In a parallel circuit, the potential difference is the same across each branch and equals the supply voltage.
+  例题：
+    例1：Two lamps are connected in parallel to a 6.0 V supply. State the voltage across each lamp.
+    解：In parallel, each branch has the same voltage as the supply, so each lamp has 6.0 V.
+    例2：Two lamps in series have voltages 2.0 V and 4.0 V across them. Calculate the supply voltage.
+    解：V_total = V₁ + V₂ = 2.0 + 4.0 = 6.0 V.
+    例3：A 6.0 V battery is connected to two resistors in series, R₁ and R₂, with R₁ across 1.5 V. State the voltage across R₂.
+    解：V_total = V₁ + V₂ → 6.0 = 1.5 + V₂ → V₂ = 4.5 V.
+  国内对照：人教版 九「串联和并联」
+  考点：判断串/并联电压关系
+  可视化：GeoGebra「Voltage Split」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联各支路等压；串联分压与阻成正比
+  Spike提示词：两灯并联接 6V 电源，每灯电压多少？
+  趣味叙事：Spike 接并联：「并联像两户同水压，每灯都满 6 伏，亮堂堂！」
+
+== 4.1.3.1 电阻与欧姆定律 ==
+  英文术语：resistance, R = V/I, Ohm's law
+  国际定义：Resistance is a measure of how difficult it is for current to flow. It is defined by R = V / I and measured in ohms (Ω). For an ohmic conductor at constant temperature, V = I R (Ohm's law), so current is directly proportional to potential difference.
+  例题：
+    例1：A lamp has a potential difference of 6.0 V across it and a current of 2.0 A. Calculate its resistance.
+    解：R = V / I = 6.0 / 2.0 = 3.0 Ω.
+    例2：A resistor of 4.0 Ω has a current of 3.0 A. Calculate the potential difference across it.
+    解：V = I R = 3.0 × 4.0 = 12 V.
+    例3：A 5.0 Ω resistor is connected to a 10 V supply. Calculate the current.
+    解：I = V / R = 10 / 5.0 = 2.0 A.
+  国内对照：人教版 九「欧姆定律」
+  考点：V=IR 计算；线性元件
+  可视化：GeoGebra「Ohm's Law」图
+  实验：PhET「Ohm's Law」「Circuit Construction Kit (DC)」
+  易错点：R 不是由 V/I 决定(是属性)；非线性元件不守比
+  Spike提示词：灯两端 6V 流 2A，电阻多少？
+  趣味叙事：Spike 掐表：「6 除 2 = 3 欧，R 是料的脾气，不随电压随便变！」
+
+== 4.1.3.2 电阻的影响因素 ==
+  英文术语：R depends on material, length, cross-sectional area, temperature
+  国际定义：The resistance of a wire depends on its material (resistivity), its length L (directly proportional to L), its cross-sectional area A (inversely proportional to A), and its temperature. It does not depend on the applied voltage or current.
+  例题：
+    例1：A metal wire is stretched so its length doubles and its cross-sectional area halves. State and explain what happens to its resistance.
+    解：R ∝ L / A. Length ×2 and area ÷2 means R increases by 2 ÷ (1/2) = 4 times. Resistance becomes four times larger.
+    例2：State whether the resistance of a metal wire increases or decreases as its temperature rises, and explain.
+    解：For most metals, resistance increases with temperature because ions vibrate more, hindering electron flow.
+    例3：Two copper wires are identical except wire B is twice as long as wire A. Compare their resistances.
+    解：R ∝ L, so wire B has twice the resistance of wire A.
+  国内对照：人教版 九「欧姆定律」拓展
+  考点：判断 R 随长度/截面/温度变化
+  可视化：GeoGebra「R Factors」图
+  实验：PhET「Ohm's Law」
+  易错点：R 是导体属性，不是 V/I 算出来的"可变值"
+  Spike提示词：把电阻丝拉长，电阻变大还是变小？
+  趣味叙事：Spike 拉丝：「越长越细电阻涨，像细管子堵水，电流更费劲！」
+
+== 4.1.4.1 电流与电压 ==
+  英文术语：series circuit: same current, shared voltage
+  国际定义：In a series circuit, the current is the same at every point (I_total = I₁ = I₂ = …). The total potential difference is the sum of the individual voltages, and the total resistance equals the sum of the individual resistances: R_total = R₁ + R₂ + … .
+  例题：
+    例1：Two resistors of 2.0 Ω and 4.0 Ω are in series with a 6.0 V supply. Calculate the total resistance and the current.
+    解：R_total = 2.0 + 4.0 = 6.0 Ω. I = V / R = 6.0 / 6.0 = 1.0 A. The same 1.0 A flows everywhere.
+    例2：In a series circuit the current is 0.50 A at one point. State the current at another point.
+    解：In series the current is the same everywhere, so it is also 0.50 A.
+    例3：Two lamps in series share a 9.0 V supply; the first has 3.0 V. State the voltage across the second.
+    解：In series, voltages add: V₂ = 9.0 − 3.0 = 6.0 V.
+  国内对照：人教版 九「串联和并联」
+  考点：串联电流相等；电压相加；总阻相加
+  可视化：GeoGebra「Series Circuit」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串联 I 相等不是 V 相等；总阻相加
+  Spike提示词：串联两灯电流一样吗？一盏灭了另一盏呢？
+  趣味叙事：Spike 串灯：「电流一条道，处处相等；Tom 掐断一处全黑，串联脆弱！」
+
+== 4.1.4.2 断点影响 ==
+  英文术语：series break stops all current
+  国际定义：In a series circuit there is only one path for current. If one component fails or the circuit is broken at any point, the current becomes zero and every component stops working.
+  例题：
+    例1：A string of series-connected fairy lights has one bulb removed. State what happens to the other bulbs.
+    解：The circuit is broken, so current = 0 and all the other bulbs go out.
+    例2：Explain why a single switch can control all the lamps in a series circuit.
+    解：Because there is one path; opening the switch breaks the whole circuit, stopping current to all lamps.
+    例3：Two cells and a lamp are in series with a switch. The switch is opened. State the current and the lamp's state.
+    解：Current = 0 A; the lamp is off because the single series path is broken.
+  国内对照：人教版 九「串联和并联」
+  考点：解释串联"一断全断"
+  可视化：GeoGebra「Series Break」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串联任一处断全路断；无旁路
+  Spike提示词：圣诞灯串一盏坏了全灭，为什么？
+  趣味叙事：Spike 拔灯：「一串线断全黑，圣诞树罢工，Tom 偷笑没人看见！」
+
+== 4.1.5.1 电压与电流 ==
+  英文术语：parallel circuit: same voltage, shared current
+  国际定义：In a parallel circuit, the potential difference is the same across each branch, the total current is the sum of the branch currents (I_total = I₁ + I₂ + …), and the total resistance is less than the smallest individual resistance.
+  例题：
+    例1：Two resistors of 6.0 Ω each are in parallel with a 12 V supply. Calculate the current in each branch and the total current.
+    解：Each branch: I = V / R = 12 / 6.0 = 2.0 A. Total current = 2.0 + 2.0 = 4.0 A.
+    例2：State what is the same in every branch of a parallel circuit.
+    解：The potential difference (voltage) is the same across every branch.
+    例3：Two lamps in parallel draw 0.30 A and 0.50 A. Calculate the current supplied by the battery.
+    解：I_total = I₁ + I₂ = 0.30 + 0.50 = 0.80 A.
+  国内对照：人教版 九「串联和并联」
+  考点：并联等压；电流分叉；总阻变小
+  可视化：GeoGebra「Parallel Circuit」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联总阻变小；一支路断其余照常
+  Spike提示词：两 6Ω 电阻并联总阻多少？
+  趣味叙事：Spike 接电线：「并联像多条逃跑通道，总电阻更小电流更猛，小心短路！」
+
+== 4.1.5.2 互不影响 ==
+  英文术语：independent branches
+  国际定义：In a parallel circuit each branch is independent. If one branch is broken or removed, current still flows in the other branches, so the remaining components keep working.
+  例题：
+    例1：In a parallel circuit one lamp is unscrewed. State what happens to the other lamp.
+    解：The other lamp stays on because each branch is independent and still connected to the supply.
+    例2：Explain why household lighting is wired in parallel rather than in series.
+    解：In parallel, each lamp gets full supply voltage and operates independently; if one fails, the others remain on.
+    例3：A parallel circuit has three branches each drawing 0.20 A. One branch is opened. State the new total current.
+    解：Only two branches remain: I_total = 0.20 + 0.20 = 0.40 A.
+  国内对照：人教版 九「串联和并联」
+  考点：解释家庭电路用并联；支路独立
+  可视化：GeoGebra「Parallel Indep」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联断一支路其余照常；与串联相反
+  Spike提示词：家里一盏灯坏了，其他灯还亮，为什么？
+  趣味叙事：Spike 关一灯：「并联各走各道，这盏灭那盏亮，互不连坐！」
+
+== 4.1.6.1 串联总阻 ==
+  英文术语：R_total (series) = R₁ + R₂ + …
+  国际定义：For resistors connected in series, the combined (total) resistance is the sum of the individual resistances: R_total = R₁ + R₂ + … . The total is always greater than any single resistor.
+  例题：
+    例1：Calculate the total resistance of 3.0 Ω and 6.0 Ω connected in series.
+    解：R_total = 3.0 + 6.0 = 9.0 Ω.
+    例2：Three resistors 2.0 Ω, 5.0 Ω and 3.0 Ω are in series. State the total resistance.
+    解：R_total = 2.0 + 5.0 + 3.0 = 10.0 Ω.
+    例3：A 9.0 Ω total is made of two series resistors, one being 4.0 Ω. Find the other.
+    解：R_total = R₁ + R₂ → 9.0 = 4.0 + R₂ → R₂ = 5.0 Ω.
+  国内对照：人教版 九「电阻的串联和并联」
+  考点：套公式求等效电阻
+  可视化：GeoGebra「Combined R」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串联直接相加；总阻变大
+  Spike提示词：3Ω 与 6Ω 串联等效电阻多少？
+  趣味叙事：Spike 叠电阻：「3+6=9 欧，串一起更拦路，电流更慢！」
+
+== 4.1.6.2 并联总阻 ==
+  英文术语：1/R_total = 1/R₁ + 1/R₂
+  国际定义：For resistors connected in parallel, the reciprocal of the total resistance equals the sum of the reciprocals: 1/R_total = 1/R₁ + 1/R₂ + … . For two resistors, R_total = R₁R₂ / (R₁ + R₂). The total is always less than the smallest resistor.
+  例题：
+    例1：Calculate the total resistance of 3.0 Ω and 6.0 Ω connected in parallel.
+    解：1 / R_total = 1 / 3.0 + 1 / 6.0 = 2/6 + 1/6 = 3/6 = 1/2. So R_total = 2.0 Ω.
+    例2：Two identical 8.0 Ω resistors are in parallel. State the total resistance.
+    解：R_total = (8.0 × 8.0) / (8.0 + 8.0) = 64 / 16 = 4.0 Ω. (Also 8.0 / 2 = 4.0 Ω.)
+    例3：A 2.0 Ω total comes from two equal parallel resistors. Find each resistor's value.
+    解：For equal resistors in parallel, R_total = R / 2, so R = 2 × 2.0 = 4.0 Ω each.
+  国内对照：人教版 九「电阻的串联和并联」
+  考点：求并联等效电阻；判断总阻变化
+  可视化：GeoGebra「Combined R」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联用倒数和；两电阻别直接相加
+  Spike提示词：3Ω 与 6Ω 并联等效电阻多少？
+  趣味叙事：Spike 算并联：「1/3+1/6=1/2，等效 2 欧，比单个还小，通道多了！」
+
+== 4.1.7.1 符号与画图 ==
+  英文术语：circuit symbols, standard diagram
+  国际定义：Circuits are drawn using standard symbols (cell/battery, switch, lamp, resistor, ammeter, voltmeter, etc.). Wires that join are marked with a dot; crossing wires without a dot are not connected.
+  例题：
+    例1：Draw (describe) the standard symbol order for a circuit with a battery, a switch and a lamp in series.
+    解：Draw a battery symbol, then a switch symbol, then a lamp symbol in one closed loop, with connecting wires. A junction dot is used only where wires actually join.
+    例2：State the rule for showing a connection point in a circuit diagram.
+    解：Place a solid dot where two or more wires are joined (connected); crossing wires with no dot are not joined.
+    例3：Name the standard symbol used to measure current in a circuit.
+    解：An ammeter symbol (a circle with A) is used to show where current is measured.
+  国内对照：人教版 九「电流和电路」「电压」
+  考点：识别符号；画规范电路图
+  可视化：GeoGebra「Circuit Diagram」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：符号要规范；节点才画实心点
+  Spike提示词：画电池+开关+灯串联的电路图。
+  趣味叙事：Spike 画圈：「电池灯泡开关排好，接点打点，图一清二楚！」
+
+== 4.1.7.2 电表接法 ==
+  英文术语：ammeter in series, voltmeter in parallel
+  国际定义：An ammeter is connected in series with a component to measure current (ideal ammeter has zero resistance). A voltmeter is connected in parallel across a component to measure potential difference (ideal voltmeter has very large / infinite resistance).
+  例题：
+    例1：State how to connect a meter to measure the current through a lamp, and how to measure the voltage across it.
+    解：Connect an ammeter in series with the lamp; connect a voltmeter in parallel across the lamp.
+    例2：Explain why an ammeter must not be connected directly across a battery.
+    解：An ammeter has very low resistance; across a battery it would draw a huge current and could short the circuit / damage the meter.
+    例3：A voltmeter reads 4.0 V. State how it is connected and why it is placed that way.
+    解：It is connected in parallel across the component so it measures the potential difference between the two points without breaking the circuit.
+  国内对照：人教版 九「电流和电路」「电压」
+  考点：表接法(串/并)；量程
+  可视化：GeoGebra「Meter Hook」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电流表误并联会短路；电压表须并联
+  Spike提示词：测灯电流电表怎么接？测电压呢？
+  趣味叙事：Spike 接表：「电流串着走，电压并着量，接反了表针反转可丢脸！」

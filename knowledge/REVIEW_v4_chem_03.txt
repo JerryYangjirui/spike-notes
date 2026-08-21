@@ -1,0 +1,453 @@
+== 3.3.1.1 质量分数计算 ==
+  英文术语：percentage composition, mass %, Aᵣ ÷ Mᵣ
+  国际定义：The percentage by mass of an element in a compound = (total mass of that element in one mole ÷ Mᵣ of the compound) × 100%. Mᵣ is found by summing Aᵣ × the number of atoms of each element; for example, in H₂O, %H = (2 × 1) ÷ 18 × 100% = 11.1%. State symbols are not required for this calculation.
+  例题：
+    例1：Calculate the percentage by mass of calcium in calcium carbonate, CaCO₃. (Aᵣ: Ca = 40, C = 12, O = 16)
+    解：Mᵣ(CaCO₃) = 40 + 12 + (3 × 16) = 100. Mass of Ca in one mole = 40. %Ca = (40 ÷ 100) × 100% = 40.0%.
+    例2：Calculate the percentage by mass of hydrogen in water, H₂O. (Aᵣ: H = 1, O = 16)
+    解：Mᵣ(H₂O) = (2 × 1) + 16 = 18. Mass of H = 2 × 1 = 2. %H = (2 ÷ 18) × 100% = 11.1% (3 s.f.).
+    例3：Copper(II) oxide, CuO, contains 80.0% copper by mass. Find the mass of copper in 25.0 g of CuO.
+    解：mass Cu = (80.0 ÷ 100) × 25.0 = 20.0 g.
+  国内对照：人教版 高中 必修一「物质的量」
+  考点：算各元素质量分数；反推式量信息（Extended）
+  可视化：无
+  实验：无
+  易错点：用 Aᵣ×原子个数再求和比 Mᵣ；结果和为 100%
+  Spike提示词：算 CaCO₃ 中钙的质量分数（Ca=40,C=12,O=16）
+  趣味叙事：Spike 切蛋糕：「总重 100 份钙占 40 份，碳酸钙里钙四成，啃得明明白白！」
+
+== 3.3.1.2 质量分数应用 ==
+  英文术语：composition use, impurity, fertiliser
+  国际定义：Percentage composition is used to compare nutrient content in fertilisers, to assess the purity of a sample, and to check that an analysis is reasonable. The sum of the mass percentages of all elements in a pure compound must equal 100%; a total far from 100% indicates a calculation or measurement error.
+  例题：
+    例1：A fertiliser contains 21% nitrogen by mass. Calculate the mass of nitrogen in 200 g of the fertiliser.
+    解：mass N = (21 ÷ 100) × 200 = 42 g.
+    例2：A sample of NaCl (Aᵣ: Na = 23, Cl = 35.5) is found to be 39% sodium by mass. Determine whether this matches the pure compound.
+    解：Mᵣ(NaCl) = 23 + 35.5 = 58.5. %Na = (23 ÷ 58.5) × 100% = 39.3%. This is close to 39% (rounding), so the sample is essentially pure.
+    例3：Explain why the mass percentages of C, H and O in a pure compound must add up to about 100%.
+    解：The compound contains only those elements, so each percentage is a fraction of the total mass; together they account for the whole, summing to 100%.
+  国内对照：人教版 高中 必修一「物质的量」
+  考点：用质量分数比较物质；判断数据合理性（Extended）
+  可视化：无
+  实验：无
+  易错点：各元素%之和应≈100%；可据此查错
+  Spike提示词：若算出某化合物各元素%之和不是 100%，说明什么？
+  趣味叙事：Spike 加总：「钙四十碳十二氧四十凑百，差一点就是算错了，对账神器！」
+
+== 3.3.2.1 实验式推导 ==
+  英文术语：empirical formula, simplest ratio, moles from %
+  国际定义：The empirical formula is the simplest whole-number ratio of atoms of each element in a compound. It is found by dividing the mass (or percentage by mass) of each element by its Aᵣ to obtain a mole ratio, then simplifying that ratio to the smallest whole numbers.
+  例题：
+    例1：A compound contains 40.0% C, 6.7% H and 53.3% O by mass. Find its empirical formula. (Aᵣ: C = 12, H = 1, O = 16)
+    解：Assume 100 g: C = 40.0 g, H = 6.7 g, O = 53.3 g. moles C = 40.0 ÷ 12 = 3.33; H = 6.7 ÷ 1 = 6.7; O = 53.3 ÷ 16 = 3.33. Ratio C:H:O = 3.33 : 6.7 : 3.33 = 1 : 2 : 1 (÷ 3.33). Empirical formula = CH₂O.
+    例2：A compound has 2.0 g of magnesium combining with 1.3 g of oxygen. Find the empirical formula. (Aᵣ: Mg = 24, O = 16)
+    解：moles Mg = 2.0 ÷ 24 = 0.0833; O = 1.3 ÷ 16 = 0.0813. Ratio Mg:O ≈ 1 : 1. Empirical formula = MgO.
+  国内对照：人教版 高中 必修一「物质的量」
+  考点：由质量%求实验式；约简技巧（Extended）
+  可视化：无
+  实验：无
+  易错点：先除 Aᵣ 得摩尔比再约简；不是直接除百分比
+  Spike提示词：某物含 C 40% H 6.7% O 53.3%，求实验式
+  趣味叙事：Spike 分家产：「把各元素质量除以原子量，比一比最简整数，实验式就出来！」
+
+== 3.3.2.2 约简技巧与易错 ==
+  英文术语：simplest ratio, divide by smallest, ×2 trick
+  国际定义：To simplify a mole ratio to the empirical formula, divide all values by the smallest. If the ratio contains a non-integer such as 1.5 or 1.33, multiply the whole ratio by 2, 3 or another small integer until every value is a whole number.
+  例题：
+    例1：A mole ratio of C:H is 1 : 1.5. Give the empirical formula.
+    解：Multiply by 2: C:H = 2 : 3. Empirical formula = C₂H₃.
+    例2：A mole ratio is found to be C:H:O = 1 : 1.33 : 1. Determine the empirical formula.
+    解：Multiply by 3: 3 : 4 : 3. Empirical formula = C₃H₄O₃.
+    例3：A ratio N:O = 2 : 5 is obtained. State whether further simplification is needed.
+    解：Both are whole numbers and share no common factor, so no simplification is needed; empirical formula = N₂O₅.
+  国内对照：人教版 高中 必修一「物质的量」
+  考点：处理非整数比；保证最简整数（Extended）
+  可视化：无
+  实验：无
+  易错点：约简必须到最小整数比；出现 0.5 就整体×2
+  Spike提示词：摩尔比 C:H = 1:1.5，实验式怎么写？
+  趣味叙事：Spike 翻倍数：「1 比 1.5 不整，全乘 2 成 2:3，C₂H₃ 干净利落！」
+
+== 3.3.3.1 分子式推导 ==
+  英文术语：molecular formula, ×n, Mᵣ check
+  国际定义：The molecular formula is the actual number of atoms of each element in one molecule. It is a whole-number multiple (n) of the empirical formula: molecular formula = (empirical formula)ₙ, where n = Mᵣ ÷ mass of the empirical formula. The value of n must be a positive integer.
+  例题：
+    例1：A compound has empirical formula CH₂ and Mᵣ = 42. Find its molecular formula. (Aᵣ: C = 12, H = 1)
+    解：mass of CH₂ = 12 + (2 × 1) = 14. n = 42 ÷ 14 = 3. Molecular formula = (CH₂)₃ = C₃H₆.
+    例2：Benzene has empirical formula CH and Mᵣ = 78. Find its molecular formula. (Aᵣ: C = 12, H = 1)
+    解：mass of CH = 12 + 1 = 13. n = 78 ÷ 13 = 6. Molecular formula = (CH)₆ = C₆H₆.
+  国内对照：人教版 高中 必修一「物质的量」
+  考点：由实验式+ Mᵣ 求分子式；验证（Extended）
+  可视化：无
+  实验：无
+  易错点：n 必须为整数；分子式量必须能被实验式量整除
+  Spike提示词：实验式 CH₂、Mᵣ=42，求分子式
+  趣味叙事：Spike 翻倍数：「实验式量 14，42 是其 3 倍，C₃H₆ 登场，分子式揭晓！」
+
+== 3.3.3.2 n 整数验证 ==
+  英文术语：n integer check, Mᵣ divisible
+  国际定义：After finding n = Mᵣ ÷ empirical-formula mass, the value of n must be a whole number. If the result is not an integer, either the empirical formula or the given Mᵣ is incorrect and should be re-checked; n cannot be a fraction.
+  例题：
+    例1：An empirical formula has mass 15 and Mᵣ is given as 42. State whether n is sensible.
+    解：n = 42 ÷ 15 = 2.8, not a whole number. n is not sensible; check the empirical formula or the Mᵣ value.
+    例2：Empirical formula mass = 14, Mᵣ = 56. Find n and the molecular formula if the empirical formula is CH₂.
+    解：n = 56 ÷ 14 = 4 (integer, acceptable). Molecular formula = (CH₂)₄ = C₄H₈.
+  国内对照：人教版 高中 必修一「物质的量」
+  考点：用整除性检验推导；发现计算错误（Extended）
+  可视化：无
+  实验：无
+  易错点：n 必须是整数；不可接受小数 n
+  Spike提示词：实验式量 15、Mᵣ=42，n 合理吗？
+  趣味叙事：Spike 检测：「42 除 15 不是整数，n 出错，回头查实验式！」
+
+== 3.3.4.1 结晶水合物 ==
+  英文术语：hydrated salt, water of crystallisation, CuSO₄·5H₂O
+  国际定义：A hydrated salt contains water of crystallisation in a fixed ratio, written MₓAᵧ·nH₂O. For example, blue copper(II) sulfate crystals are CuSO₄·5H₂O; heating drives off the water to leave white anhydrous CuSO₄(s), and the mass loss equals the mass of water lost.
+  例题：
+    例1：Write the formula of hydrated copper(II) sulfate that contains five water molecules per formula unit.
+    解：CuSO₄·5H₂O.
+    例2：A sample of CuSO₄·5H₂O is heated and turns white. State the name and formula of the product and explain the colour change.
+    解：Product = anhydrous copper(II) sulfate, CuSO₄(s). The blue colour is due to the water of crystallisation; removing it gives the white anhydrous solid.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：写带水合物式；由质量差算结晶水数；无水硫酸铜验水（Extended）
+  可视化：3Dmol「胆矾晶体结构」
+  实验：无
+  易错点：·nH₂O 中 n 为整数；加热失水质量=结晶水质量
+  Spike提示词：CuSO₄·xH₂O 加热失水，怎么求 x
+  趣味叙事：Spike 烤蓝晶：「火一烤变白胖，丢的水就是结晶水，蓝白变身记！」
+
+== 3.3.4.2 结晶水数计算 ==
+  英文术语：x value, mass loss, mole ratio H₂O
+  国际定义：The number of water molecules n in MₓAᵧ·nH₂O is found from the mass loss on heating: convert the mass of anhydrous salt and the mass of water lost into moles, then write the mole ratio salt : water = 1 : n. The value of n must be a whole number.
+  例题：
+    例1：1.25 g of CuSO₄·xH₂O loses 0.45 g of water on heating. Find x. (Mᵣ: CuSO₄ = 159.5, H₂O = 18.0)
+    解：mass of anhydrous CuSO₄ = 1.25 − 0.45 = 0.80 g. moles CuSO₄ = 0.80 ÷ 159.5 = 5.02 × 10⁻³. moles H₂O = 0.45 ÷ 18.0 = 2.50 × 10⁻². Ratio = 5.02 × 10⁻³ : 2.50 × 10⁻² = 1 : 4.98 ≈ 1 : 5. So x = 5.
+    例2：4.76 g of MgSO₄·xH₂O leaves 2.32 g of anhydrous MgSO₄ on heating. Find x. (Mᵣ: MgSO₄ = 120, H₂O = 18.0)
+    解：mass H₂O = 4.76 − 2.32 = 2.44 g. moles MgSO₄ = 2.32 ÷ 120 = 0.0193. moles H₂O = 2.44 ÷ 18.0 = 0.136. Ratio = 0.0193 : 0.136 = 1 : 7.0. So x = 7.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：计算水合物中 n；用摩尔比（Extended）
+  可视化：3Dmol「胆矾晶体结构」
+  实验：无
+  易错点：先用摩尔再比；n 取整数
+  Spike提示词：1.25 g CuSO₄·xH₂O 失水 0.45 g，求 x（CuSO₄=159.5）
+  趣味叙事：Spike 称差：「无水盐 0.8 克、水 0.45 克，摩尔一比恰好 1:5，x 得 5！」
+
+== 4.1.1.1 电解与电解质条件 ==
+  英文术语：electrolysis, electrolyte, molten, aqueous
+  国际定义：Electrolysis is the decomposition of an ionic compound by passing a direct electric current through it when it is molten or in aqueous solution. A substance is an electrolyte only if it contains (or forms) freely moving ions; solid ionic compounds do not conduct because their ions are fixed in the lattice and cannot move.
+  例题：
+    例1：State whether solid sodium chloride conducts electricity. Give a reason.
+    解：No. In solid NaCl the ions are fixed in a lattice and cannot move, so no charge is carried through the solid.
+    例2：Explain why molten lead(II) bromide conducts electricity.
+    解：When molten, the ionic lattice breaks down and Pb²⁺ and Br⁻ ions are free to move, carrying the current.
+  国内对照：人教版 九 第十单元「酸 碱」、高中 选择性必修1「电解」
+  考点：电解质条件；判断能否导电；与非电解质对比
+  可视化：3Dmol「电解槽示意」
+  实验：PhET「Conductivity」
+  易错点：固态离子化合物不导电（离子固定）；熔融/水溶液才导电
+  Spike提示词：为什么固态食盐不导电而食盐水能导电
+  趣味叙事：Spike 通电极：「固体里离子被锁，化了或溶了才满场跑，电这就通了！」
+
+== 4.1.1.2 电离与导电 ==
+  英文术语：ionise, mobile ions, conduct
+  国际定义：An electrolyte conducts because it ionises in the molten state or in water to produce mobile ions; these ions move in opposite directions under the applied voltage and carry the current. A non-electrolyte (e.g. sugar) does not form ions and so does not conduct.
+  例题：
+    例1：Explain why pure water is a poor conductor but sodium chloride solution conducts well.
+    解：Pure water has almost no ions, so little charge is carried. NaCl(aq) contains free Na⁺(aq) and Cl⁻(aq) that move and conduct.
+    例2：State one example of a non-electrolyte and explain its behaviour.
+    解：Sugar dissolved in water. It does not ionise into charged particles, so the solution does not conduct.
+  国内对照：人教版 九 第十单元「酸 碱」、高中 选择性必修1「电解」
+  考点：解释导电原因；区分电解质/非电解质
+  可视化：3Dmol「离子移动」
+  实验：PhET「Conductivity」
+  易错点：导电靠自由离子，不是电子（区别于金属）
+  Spike提示词：纯水几乎不导电，食盐水却导电，差别在哪？
+  趣味叙事：Spike 搅盐水：「水里游着 Na⁺ Cl⁻，电推着它们跑，纯水没这份热闹！」
+
+== 4.1.2.1 阴阳极接线 ==
+  英文术语：anode (+), cathode (−), positive, negative
+  国际定义：In electrolysis the anode is the electrode connected to the positive (+) terminal of the power supply and the cathode is connected to the negative (−) terminal. Electrons leave the cell at the anode and enter the cell at the cathode.
+  例题：
+    例1：In an electrolysis cell, which electrode is connected to the positive terminal of the supply?
+    解：The anode is connected to the positive terminal.
+    例2：State the polarity of the cathode and the direction of electron flow into the cell.
+    解：The cathode is negative (−). Electrons flow from the supply into the cathode.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：辨认阴阳极接线；电子流向
+  可视化：3Dmol「电解槽电极」
+  实验：PhET「Conductivity」
+  易错点：阳极正、阴极负（与外电源极性一致）；别和原电池混淆
+  Spike提示词：电解时哪极接电源正极？电子从哪极流出
+  趣味叙事：Spike 挂牌：「正极小狗(阳极)叼走电子，负极小猫(阴极)接电子，极性别搞反！」
+
+== 4.1.2.2 电子流向与电流 ==
+  英文术语：electron flow, external circuit, direction
+  国际定义：In the external circuit of an electrolysis cell, electrons flow from the anode to the positive terminal of the supply, through the supply, and back to the cathode. Conventional current flows in the opposite direction to electron flow.
+  例题：
+    例1：State the direction of electron flow in the external wire of an electrolysis cell.
+    解：Electrons flow from the anode, through the wire to the positive supply terminal, then through the supply to the cathode.
+    例2：Explain how the electron flow in electrolysis differs from that in a cell (battery).
+    解：In electrolysis the power supply drives the electrons (non-spontaneous); in a chemical cell electrons flow out of the negative electrode spontaneously.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：判断电子/电流方向；与原电池区分
+  可视化：3Dmol「电子流向」
+  实验：PhET「Conductivity」
+  易错点：电解电子由电源驱动（非自发）；原电池电子由负极流出
+  Spike提示词：电解槽外电路电子怎么流？和原电池一样吗
+  趣味叙事：Spike 指线：「电源推着电子从阳极跑向正极，原电池可没这姥爷在后面推！」
+
+== 4.1.3.1 阳极氧化 ==
+  英文术语：oxidation at anode, lose electron, OIL
+  国际定义：Oxidation occurs at the anode: anions lose electrons there (e.g. 2Cl⁻(l) → Cl₂(g) + 2e⁻). A useful memory aid is "Oxidation Is Loss" (OIL) at the anode.
+  例题：
+    例1：Write the half-equation for the reaction at the anode during electrolysis of molten sodium chloride.
+    解：2Cl⁻(l) → Cl₂(g) + 2e⁻. Chloride ions are oxidised, losing electrons.
+    例2：Explain why the anode is the site of oxidation.
+    解：The anode is positive, so it attracts anions; these lose electrons to the positive electrode, which is oxidation.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：写阳极半反应；判定氧化极
+  可视化：3Dmol「阳极电子转移」
+  实验：PhET「Conductivity」
+  易错点：阳极失电子氧化；阳离子向阴极、阴离子向阳极
+  Spike提示词：电解熔融 NaCl，阳极发生什么反应？
+  趣味叙事：Spike 喊流程：「阳极丢电子被氧化，氯离子甩电子变氯气，氧原子也来凑！」
+
+== 4.1.3.2 阴极还原 ==
+  英文术语：reduction at cathode, gain electron, RIG
+  国际定义：Reduction occurs at the cathode: cations gain electrons there (e.g. Na⁺(l) + e⁻ → Na(l)). Memory aid: "Reduction Is Gain" (RIG) at the cathode.
+  例题：
+    例1：Write the half-equation for the reaction at the cathode during electrolysis of molten sodium chloride.
+    解：Na⁺(l) + e⁻ → Na(l). Sodium ions are reduced, gaining an electron.
+    例2：State what happens to Cu²⁺ ions at the cathode during electrolysis of copper(II) sulfate solution.
+    解：Cu²⁺(aq) + 2e⁻ → Cu(s). Copper ions gain electrons and are reduced to copper metal.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：写阴极半反应；判定还原极
+  可视化：3Dmol「阴极电子转移」
+  实验：PhET「Conductivity」
+  易错点：阴极得电子还原；与阳极氧化配对
+  Spike提示词：电解熔融 NaCl，阴极发生什么反应？
+  趣味叙事：Spike 接电子：「阴极捡电子被还原，钠离子抱电子变金属钠，软软一坨！」
+
+== 4.1.4.1 熔融电解产物 ==
+  英文术语：molten lead(II) bromide, molten NaCl, products
+  国际定义：During electrolysis of a molten ionic compound, the metal cation is reduced at the cathode to form the metal, and the non-metal anion is oxidised at the anode to form the non-metal. For example, 2NaCl(l) → 2Na(l) + Cl₂(g), with no H⁺ or OH⁻ competing because water is absent.
+  例题：
+    例1：State the products at each electrode during electrolysis of molten lead(II) bromide, PbBr₂.
+    解：Cathode: Pb(l) (Pb²⁺ + 2e⁻ → Pb). Anode: Br₂(g) (2Br⁻ → Br₂ + 2e⁻). Overall: Pb²⁺ + 2Br⁻ → Pb + Br₂.
+    例2：Write the overall equation for the electrolysis of molten sodium chloride.
+    解：2NaCl(l) → 2Na(l) + Cl₂(g).
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：写熔融电解产物；配平电极式
+  可视化：3Dmol「熔融电解示意」
+  实验：PhET「Conductivity」
+  易错点：熔融态无 H⁺/OH⁻ 竞争，产物直接由离子决定
+  Spike提示词：电解熔融 PbBr₂，阴阳极产物分别是什么？写电极式
+  趣味叙事：Spike 通电解盐：「正极小狗叼走电子氧化，负极小猫接电子还原，离子各回各家！」
+
+== 4.1.4.2 电极半反应式 ==
+  英文术语：half-equation, electrode, balance e⁻
+  国际定义：Electrode half-equations must be balanced for both atoms and charge (electrons). For molten electrolysis: cathode Mⁿ⁺ + n e⁻ → M, and anode 2X⁻ → X₂ + 2e⁻. The number of electrons lost at the anode equals the number gained at the cathode.
+  例题：
+    例1：Write the two half-equations for electrolysis of molten magnesium chloride, MgCl₂.
+    解：Cathode: Mg²⁺ + 2e⁻ → Mg(l). Anode: 2Cl⁻(l) → Cl₂(g) + 2e⁻.
+    例2：Write a balanced half-equation for the formation of oxygen from oxide ions at the anode in molten Al₂O₃.
+    解：2O²⁻(l) → O₂(g) + 4e⁻. (each O²⁻ loses 2e⁻; two oxide ions give O₂ and 4e⁻)
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：写配平的电极半反应；电子守恒
+  可视化：3Dmol「电极半反应」
+  实验：PhET「Conductivity」
+  易错点：半反应电子数要配平；正负极产物对应
+  Spike提示词：写出电解熔融 MgCl₂ 的两极半反应
+  趣味叙事：Spike 写半式：「镁离子接俩电子变镁，氯离子甩俩电子成氯，电子账平！」
+
+== 4.1.5.1 离子迁移方向 ==
+  英文术语：cation → cathode, anion → anode, migrate
+  国际定义：During electrolysis, cations (positive ions) migrate towards the cathode and anions (negative ions) migrate towards the anode. This movement carries charge through the electrolyte and keeps the solution electrically neutral.
+  例题：
+    例1：State the direction of migration of Cu²⁺ and Cl⁻ during electrolysis of copper(II) chloride solution.
+    解：Cu²⁺ (cation) migrates to the cathode; Cl⁻ (anion) migrates to the anode.
+    例2：Explain, in terms of charge, why sulfate ions move to the anode.
+    解：The anode is positive; SO₄²⁻ is negative, so it is attracted towards the positive anode.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：判断离子迁移方向；与电极产物呼应
+  可视化：3Dmol「离子迁移示意」
+  实验：PhET「Conductivity」
+  易错点：阳离子去阴极（异号相吸），阴离子去阳极
+  Spike提示词：电解 CuCl₂ 溶液时 Cu²⁺ 和 Cl⁻ 各往哪极跑
+  趣味叙事：Spike 指路：「正离子奔负极，负离子奔正极，像磁铁两头吸，电流畅通！」
+
+== 4.1.5.2 迁移与电中性 ==
+  英文术语：maintain neutrality, ion flow, current carrier
+  国际定义：Ion migration maintains electrical neutrality within the electrolyte: cations discharge at the cathode and anions discharge at the anode, so charge is continuously replaced by moving ions. Without ion migration the internal circuit would be broken and electrolysis would stop.
+  例题：
+    例1：Explain why ion migration is necessary for electrolysis to continue.
+    解：Electrons only flow in the external wire; inside the electrolyte charge is carried by moving ions. If ions did not migrate, the circuit would be incomplete and no current would flow.
+    例2：Describe how migration and discharge together complete the cell.
+    解：Cations move to the cathode and gain electrons (discharge); anions move to the anode and lose electrons (discharge); this balances charge and sustains the current.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：解释迁移如何维持电中性；联系总反应
+  可视化：3Dmol「离子迁移」
+  实验：PhET「Conductivity」
+  易错点：若离子不迁移，电路将中断
+  Spike提示词：为什么电解时必须靠离子迁移而不能只靠电子？
+  趣味叙事：Spike 比接力：「电子走外线，离子走内场，接力传电才不断！」
+
+== 4.2.1.1 水溶液电解竞争 ==
+  英文术语：aqueous electrolysis, H⁺/OH⁻ compete, inert electrode
+  国际定义：In aqueous electrolysis the ions from the dissolved substance compete with H⁺(aq) and OH⁻(aq) from the water for discharge at the electrodes. The actual products depend on the reactivity of the ions and the discharge (electrochemical) series.
+  例题：
+    例1：State the likely products when aqueous sodium chloride is electrolysed using inert electrodes.
+    解：Cathode: H₂(g) (from H⁺, since Na⁺ is too reactive to discharge). Anode: Cl₂(g) (Cl⁻ preferred over OH⁻). NaOH remains in solution.
+    例2：Explain why, in aqueous solution, Na⁺ is not discharged at the cathode.
+    解：Sodium is a very reactive metal; H⁺(aq) from water is discharged more readily, forming H₂. So Na metal is not produced.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：判断水溶液产物；考虑 H⁺/OH⁻ 参与
+  可视化：3Dmol「水溶液电解示意」
+  实验：PhET「Conductivity」
+  易错点：水溶液阴极可能析出 H₂ 而非金属（活泼金属离子不先放电）
+  Spike提示词：电解 NaCl 水溶液用惰性电极，产物有哪些
+  趣味叙事：Spike 通水电盐：「水里 H⁺ 和 Na⁺ 抢阴极，H⁺ 更猛先变氢气溜走！」
+
+== 4.2.1.2 H⁺/OH⁻ 竞争放电 ==
+  英文术语：H⁺ discharge, OH⁻ discharge, water participation
+  国际定义：In aqueous electrolysis, if the metal cation is from a reactive metal (e.g. Na⁺, K⁺) it is not discharged and H⁺ is reduced to H₂ at the cathode. At the anode, if no halide ion is present, OH⁻ is oxidised to O₂. Thus water itself can be electrolysed.
+  例题：
+    例1：State the products of electrolysis of aqueous sodium sulfate using inert electrodes.
+    解：Cathode: H₂(g) (2H⁺ + 2e⁻ → H₂). Anode: O₂(g) (4OH⁻ → O₂ + 2H₂O + 4e⁻). Water is decomposed; Na⁺ and SO₄²⁻ remain in solution.
+    例2：Explain whether water takes part in the electrolysis of Na₂SO₄(aq).
+    解：Yes. H⁺ and OH⁻ come from water; H⁺ forms H₂ at the cathode and OH⁻ forms O₂ at the anode, so water is the substance being electrolysed.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：判断水是否参与；写产物
+  可视化：3Dmol「竞争放电」
+  实验：PhET「Conductivity」
+  易错点：活泼金属阳离子（Na⁺/K⁺）水溶液阴极只析 H₂
+  Spike提示词：电解 Na₂SO₄ 水溶液产物是什么？水参与了吗
+  趣味叙事：Spike 电解硫酸钠：「钠离子旁观，氢氧上场，阴极氢气阳极氧气，水被电解！」
+
+== 4.2.2.1 阴极放电顺序 ==
+  英文术语：discharge order, reactive metal stays, H₂ at cathode
+  国际定义：At the cathode (inert electrode), the cation that is least reactive (or, for reactive metals, H⁺) is discharged. Metals below hydrogen in the reactivity series are deposited as metal; reactive metal ions (Na⁺, K⁺, Ca²⁺…) are not discharged and H₂ is produced instead.
+  例题：
+    例1：State the cathode product when CuSO₄(aq) is electrolysed with inert electrodes.
+    解：Cu(s) is deposited: Cu²⁺(aq) + 2e⁻ → Cu(s). Copper is less reactive than hydrogen, so it discharges in preference to H⁺.
+    例2：Explain why H₂, not Na, is formed at the cathode in electrolysis of NaOH(aq).
+    解：Na⁺ is a very reactive metal ion and is not discharged; H⁺(aq) from water is reduced instead: 2H⁺ + 2e⁻ → H₂.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：按放电顺序判产物；活泼金属离子让位 H⁺
+  可视化：3Dmol「阴极放电顺序」
+  实验：PhET「Conductivity」
+  易错点：活泼金属（如 Na⁺、K⁺）水溶液阴极只析 H₂
+  Spike提示词：电解 CuSO₄ 溶液用惰性电极，阴极产物？
+  趣味叙事：Spike 排座次：「铜离子比氢猛，阴极抢先在，析出红铜；钠可不行！」
+
+== 4.2.2.2 阳极放电顺序 ==
+  英文术语：Cl₂/O₂ at anode, halide优先, OH⁻
+  国际定义：At the anode (inert electrode), halide ions (Cl⁻, Br⁻, I⁻) are discharged in preference to OH⁻, forming the halogen. If no halide is present, OH⁻ is oxidised to O₂. With a reactive (metal) anode, the anode itself dissolves instead.
+  例题：
+    例1：State the anode product when aqueous sodium chloride is electrolysed with inert electrodes.
+    解：Cl₂(g): 2Cl⁻(aq) → Cl₂(g) + 2e⁻. Chloride is discharged in preference to OH⁻.
+    例2：State the anode product during electrolysis of Na₂SO₄(aq) with inert electrodes, and give the half-equation.
+    解：O₂(g): 4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻. No halide present, so OH⁻ is oxidised.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：按放电顺序判阳极产物；卤素优先于 OH⁻
+  可视化：3Dmol「阳极放电顺序」
+  实验：PhET「Conductivity」
+  易错点：Cl⁻ 优先 OH⁻；但含氧酸根不放电（如 SO₄²⁻）
+  Spike提示词：电解 NaCl 水溶液阳极产物？电解 Na₂SO₄ 呢
+  趣味叙事：Spike 比顺序：「氯溴碘抢阳极先上，硫酸根靠边，氧从氢氧里冒！」
+
+== 4.2.3.1 电镀装置 ==
+  英文术语：electroplating, coat object, anode = metal
+  国际定义：Electroplating uses electrolysis to coat an object with a thin layer of metal. The object to be plated is the cathode, the coating metal is the anode, and the electrolyte contains ions of the coating metal. On passing current the coating metal deposits evenly on the object.
+  例题：
+    例1：Describe the apparatus used to electroplate an iron key with silver.
+    解：The iron key is the cathode (−); the silver anode is a silver electrode (+); the electrolyte is a solution containing Ag⁺ ions (e.g. AgNO₃(aq)). Ag⁺ + e⁻ → Ag coats the key.
+    例2：State the polarity of the article being plated.
+    解：It is connected to the negative terminal, so it is the cathode.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：电镀装置各极材料；原理
+  可视化：3Dmol「电镀层示意」
+  实验：PhET「Conductivity」
+  易错点：镀件接阴极、镀层金属接阳极；电解液含镀层金属离子
+  Spike提示词：给铁钥匙镀银，阴极阳极电解液分别是什么
+  趣味叙事：Spike 给骨头镀铬：「铜阳极溶解，阴极骨头长铜衣，电镀就是这么干的！」
+
+== 4.2.3.2 电镀原理 ==
+  英文术语：metal ion reduction, even coat, anode dissolve
+  国际定义：During electroplating the coating metal anode is oxidised into ions (e.g. Ag(s) → Ag⁺ + e⁻) which enter the solution, while at the cathode the same metal ions are reduced and plate the object (Ag⁺ + e⁻ → Ag(s)). Using the same metal as the anode keeps the electrolyte concentration constant.
+  例题：
+    例1：Explain why the anode in silver plating is made of silver.
+    解：Ag(s) → Ag⁺ + e⁻ at the anode; silver dissolves to replace Ag⁺ used at the cathode, so the solution concentration stays constant and plating continues evenly.
+    例2：State the half-equation at the cathode during copper plating of an object.
+    解：Cu²⁺(aq) + 2e⁻ → Cu(s). Copper ions gain electrons and deposit on the object.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：解释镀层如何形成；两极反应
+  可视化：3Dmol「电镀原理」
+  实验：PhET「Conductivity」
+  易错点：镀层厚度由电量与时间控制；阳极金属须与镀层同
+  Spike提示词：电镀时阳极为什么要用镀层金属而不是惰性电极？
+  趣味叙事：Spike 讲门道：「阳极用同种金属，边溶边镀，溶液浓度稳，镀层才匀！」
+
+== 4.2.4.1 铜精炼装置 ==
+  英文术语：purification of copper, impure anode, pure cathode
+  国际定义：Purification of copper uses a cell where impure copper is the anode and pure copper is the cathode, with CuSO₄(aq) as electrolyte. At the anode Cu → Cu²⁺ + 2e⁻; at the cathode Cu²⁺ + 2e⁻ → Cu. Less reactive impurities (Ag, Au) fall as anode slime; more reactive impurities (Zn, Fe) stay in solution.
+  例题：
+    例1：State the electrode reactions in the purification of copper.
+    解：Anode: Cu(s) → Cu²⁺(aq) + 2e⁻. Cathode: Cu²⁺(aq) + 2e⁻ → Cu(s).
+    例2：Predict what happens to the mass of the pure copper cathode during refining.
+    解：It increases, because Cu²⁺ ions are reduced and deposited as Cu(s) on the cathode.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：铜精炼装置；电极反应；杂质去向
+  可视化：3Dmol「铜精炼槽」
+  实验：PhET「Conductivity」
+  易错点：粗铜阳极、纯铜阴极；活泼杂质入液、不活泼沉泥
+  Spike提示词：铜精炼中阳极泥是什么？阴极质量怎么变
+  趣味叙事：Spike 炼纯铜：「脏铜当阳极化掉，纯铜在阴极长出来，杂质沉底当废料！」
+
+== 4.2.4.2 杂质去向 ==
+  英文术语：anode slime, soluble impurity, insoluble
+  国际定义：In copper refining, impurities more reactive than copper (Zn, Fe, Ni) dissolve as ions and remain in the electrolyte but are not deposited. Impurities less reactive than copper (Ag, Au, Pt) do not dissolve and collect as anode slime beneath the anode, which is a source of precious metals.
+  例题：
+    例1：State where gold and zinc from impure copper end up during refining.
+    解：Gold (less reactive than Cu) collects as anode slime. Zinc (more reactive than Cu) dissolves as Zn²⁺ and remains in the electrolyte.
+    例2：Explain why silver is found in the anode slime rather than the cathode.
+    解：Silver is less reactive than copper, so it is not oxidised at the anode; it stays as solid metal and falls to the bottom as slime instead of being deposited at the cathode.
+  国内对照：人教版 高中 选择性必修1「电解」
+  考点：判断杂质去向；阳极泥价值
+  可视化：3Dmol「阳极泥」
+  实验：PhET「Conductivity」
+  易错点：阳极泥富含贵金属；活泼杂质使电解液变杂
+  Spike提示词：粗铜里的金和锌在精炼时分别去哪了？
+  趣味叙事：Spike 扒泥：「金沉底成阳极泥，锌溶进液里，各走各路，金子别浪费！」
+
+== 4.2.5.1 水电解产物 ==
+  英文术语：Hofmann voltameter, electrolysis of water, 2:1 ratio
+  国际定义：Electrolysis of acidified water (e.g. in a Hofmann voltameter with dilute H₂SO₄) decomposes water: 2H₂O(l) → 2H₂(g) + O₂(g). Hydrogen forms at the cathode and oxygen at the anode; the volume of H₂ collected is twice that of O₂.
+  例题：
+    例1：Write the overall equation for the electrolysis of acidified water and state the gas volumes produced.
+    解：2H₂O(l) → 2H₂(g) + O₂(g). Volume H₂ : O₂ = 2 : 1.
+    例2：Explain why a little dilute sulfuric acid is added before electrolysing water.
+    解：Pure water conducts too poorly; the acid provides H⁺ and SO₄²⁻ ions to carry current. Water, not the acid, is the substance being decomposed.
+  国内对照：人教版 九 第四单元「自然界的水」
+  考点：水电解产物与体积比；加酸/碱增强导电
+  可视化：3Dmol「水电解示意」
+  实验：PhET「Conductivity」
+  易错点：加稀 H₂SO₄ 只为导电，水才是被电解物；体积比 2:1
+  Spike提示词：电解水为什么加少量硫酸？阴阳极气体体积比是多少
+  趣味叙事：Spike 读数管：「氢气两根管、氧气一根管，二比一，水就是氢氧俩拼的！」
+
+== 4.2.5.2 体积比与验证 ==
+  英文术语：volume ratio, 2H₂:O₂, confirm formula
+  国际定义：The 2 : 1 volume ratio of H₂ : O₂ from electrolysis confirms water's composition of H : O atoms in a 2 : 1 ratio, giving the formula H₂O. The gases are identified by tests: H₂ pops with a lit splint; O₂ relights a glowing splint.
+  例题：
+    例1：In electrolysis of water, 10 cm³ of gas is collected at the anode. State the gas and the volume collected at the cathode.
+    解：Anode gas = O₂. Since H₂ : O₂ = 2 : 1, cathode gas = H₂ with volume 2 × 10 = 20 cm³.
+    例2：Describe a test to confirm the gas at the cathode is hydrogen.
+    解：Hold a lit splint to the gas; hydrogen gives a squeaky pop.
+  国内对照：人教版 九 第四单元「自然界的水」
+  考点：用体积比验证水组成；气体检验
+  可视化：3Dmol「水电解比例」
+  实验：PhET「Conductivity」
+  易错点：体积比 2:1 指 H₂:O₂；不是质量比
+  Spike提示词：若阳极收集到 10 mL 气体，阴极约多少？是什么气体
+  趣味叙事：Spike 倒推：「阳极 10 mL 是氧气，阴极氢气必 20 mL，二比一铁律！」

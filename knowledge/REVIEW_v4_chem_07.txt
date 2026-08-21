@@ -1,0 +1,485 @@
+== 9.1.1.1 金属在自然界的存在形式 ==
+  英文术语：metal ore, native metal, combined metal
+  国际定义：The most reactive metals (potassium to lead in the reactivity series) are too reactive to exist uncombined and are found in the Earth's crust as compounds called ores. The least reactive metals, such as gold, platinum and silver, occur native as the uncombined element.
+  例题：
+    例1：State whether iron is found native or in ores, and name one iron ore.
+    解：Iron is too reactive to occur native; it is found in ores. One iron ore is haematite, Fe₂O₃.
+    例2：Gold is found native in streams. Explain why gold does not need to be extracted by reduction.
+    解：Gold lies below hydrogen in the reactivity series and is very unreactive. It exists as the free element Au(s), so no chemical reduction is needed.
+    例3：Name two metals that are found native and two that are found only in ores.
+    解：Native: Au, Pt (also Ag in small amounts). In ores only: Al, Na, Fe, K.
+  国内对照：人教版 九年级 下册「金属资源的利用与保护」
+  考点：判断金属以游离态或化合态存在；识别常见矿石
+  可视化：无
+  实验：无
+  易错点：只有很不活泼金属才以单质存在；铁、铝都需从矿石提炼
+  Spike提示词：为什么金能以单质存在而铁不能
+  趣味叙事：Spike 挖矿：「金子躺沙里等捡，铁躲石头里要炼，活泼的就是会躲！」
+
+== 9.1.1.2 金属活动性顺序 ==
+  英文术语：reactivity series, potassium to gold
+  国际定义：The reactivity series lists metals in order of decreasing reactivity: K, Ca, Na, Mg, Al, C, Zn, Fe, Sn, Pb, (H), Cu, Hg, Ag, Pt, Au. Carbon and hydrogen are included as references: a metal above hydrogen displaces it from dilute acids.
+  例题：
+    例1：Write the reactivity series from potassium to gold, including carbon and hydrogen.
+    解：K > Ca > Na > Mg > Al > C > Zn > Fe > Sn > Pb > (H) > Cu > Hg > Ag > Pt > Au.
+    例2：State which of zinc and copper is more reactive.
+    解：Zinc is above copper in the series, so zinc is more reactive.
+    例3：Explain why gold is found unreacted in nature using the series.
+    解：Gold is at the bottom of the series, below hydrogen, so it is the least reactive and does not combine with oxygen or acids.
+  国内对照：人教版 九年级 下册「金属活动性顺序」
+  考点：用活动性顺序预测金属与酸、与水、与盐溶液反应
+  可视化：无
+  实验：无
+  易错点：顺序中 H 不是金属，是酸反应的参照；排在 H 前才能置换酸中氢
+  Spike提示词：哪些金属能置换稀盐酸中的氢
+  趣味叙事：Spike 排座次：「钾钙钠镁铝，活泼坐前排；铜汞银铂金，懒得动一动！」
+
+== 9.1.1.3 活动性顺序的应用 ==
+  英文术语：displacement prediction, acid reaction
+  国际定义：A metal higher in the reactivity series displaces a less reactive metal from its compound in solution (e.g. Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)). A metal above hydrogen reacts with dilute acids to release hydrogen gas.
+  例题：
+    例1：Predict the outcome of placing an iron nail in copper(II) sulfate solution. Write the equation.
+    解：Iron is above copper, so it displaces copper: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). The blue solution fades and pink/brown copper forms.
+    例2：State whether silver reacts with dilute hydrochloric acid.
+    解：Silver is below hydrogen, so it cannot displace hydrogen; no reaction occurs with dilute HCl.
+    例3：Magnesium is added to zinc sulfate solution. Write the equation and state the observation.
+    解：Mg(s) + ZnSO₄(aq) → MgSO₄(aq) + Zn(s). Magnesium displaces zinc; a grey solid of Zn appears.
+  国内对照：人教版 九年级 下册「金属活动性顺序及其应用」
+  考点：判断置换反应能否发生；解释锈蚀与防护
+  可视化：无
+  实验：无
+  易错点：活动性强的金属先反应；不能用活动性判断反应速率快慢
+  Spike提示词：铁能置换硫酸铜溶液中的铜吗
+  趣味叙事：Spike 抢座位：「铁冲进铜溶液把铜挤走，座位表说了算，活泼优先！」
+
+== 9.1.2.1 还原法提取金属原理 ==
+  英文术语：reduction of oxide, extract by reduction
+  国际定义：Reduction is the removal of oxygen. A metal oxide can be reduced to the metal by a reducing agent such as carbon, carbon monoxide or hydrogen: 2MO(s) + C(s) → 2M(s) + CO₂(g). This method is used for metals in the middle of the reactivity series.
+  例题：
+    例1：Write the equation for reducing zinc oxide with carbon.
+    解：2ZnO(s) + C(s) → 2Zn(s) + CO₂(g). Carbon removes oxygen from zinc oxide.
+    例2：Name a reducing agent used to extract metals and state what it does.
+    解：Carbon (coke). It removes oxygen from the metal oxide, reducing it to the free metal.
+    例3：Why is electrolysis, not carbon reduction, used for aluminium?
+    解：Aluminium is above carbon in the reactivity series, so carbon cannot remove oxygen from Al₂O₃. Electrolysis is required.
+  国内对照：人教版 九年级 下册「铁的冶炼」
+  考点：写还原反应方程式；判断合适还原剂
+  可视化：3Dmol「金属氧化物还原」
+  实验：无
+  易错点：还原是夺氧；活泼金属氧化物（如 Al₂O₃）不能被碳还原
+  Spike提示词：为什么铝不用碳还原法提取
+  趣味叙事：Spike 抢氧：「碳一把抢走氧，金属自由了——但铝太黏氧，碳抢不过！」
+
+== 9.1.2.2 高炉炼铁 ==
+  英文术语：blast furnace, reduction by carbon monoxide
+  国际定义：In the blast furnace, iron is extracted from haematite (Fe₂O₃) by reduction with carbon monoxide: Fe₂O₃(s) + 3CO(g) → 2Fe(l) + 3CO₂(g). Coke (C) burns to give heat and produces CO; limestone removes impurities as slag.
+  例题：
+    例1：Write the main reduction equation in the blast furnace.
+    解：Fe₂O₃(s) + 3CO(g) → 2Fe(l) + 3CO₂(g).
+    例2：State the role of coke in the blast furnace.
+    解：Coke burns in hot air to produce heat and reacts to form carbon monoxide, the actual reducing agent.
+    例3：Show that 160 g of Fe₂O₃ yields 112 g of Fe (Aᵣ: Fe = 56, O = 16).
+    解：Mᵣ(Fe₂O₃) = 2×56 + 3×16 = 160. Mass of Fe = (112/160) × 160 g = 112 g.
+  国内对照：人教版 九年级 下册「铁的冶炼」
+  考点：高炉中各物质作用；写炼铁主反应式
+  可视化：无
+  实验：无
+  易错点：直接还原剂是 CO 不是 C；焦碳先生成 CO
+  Spike提示词：高炉里真正还原氧化铁的是什么物质
+  趣味叙事：Spike 指高炉：「焦碳点火生 CO，一氧化碳悄悄把铁抢出来，高炉像魔术箱！」
+
+== 9.1.2.3 炼铁产物与炉渣 ==
+  英文术语：pig iron, slag, molten iron
+  国际定义：The blast furnace produces pig iron (molten iron containing about 4% carbon) and slag. Limestone (CaCO₃) decomposes to CaO, which reacts with sandy impurities (SiO₂) to form calcium silicate slag: CaO(s) + SiO₂(s) → CaSiO₃(l).
+  例题：
+    例1：Write the equation for the formation of slag from limestone and sand.
+    解：CaCO₃(s) → CaO(s) + CO₂(g); then CaO(s) + SiO₂(s) → CaSiO₃(l).
+    例2：State the carbon content of pig iron and of steel.
+    解：Pig iron contains about 4% carbon; steel contains 0.03–2% carbon.
+    例3：Why does slag float on molten iron?
+    解：Slag is less dense than molten iron, so it floats on top and is removed separately.
+  国内对照：人教版 九年级 下册「铁的冶炼」
+  考点：炉渣成分；生铁与钢的区别（含碳量）
+  可视化：无
+  实验：无
+  易错点：炉渣来自石灰石与杂质反应；生铁硬而脆因含碳高
+  Spike提示词：高炉里石灰石起什么作用
+  趣味叙事：Spike 捞炉渣：「石灰石黏走脏石头，铁水干净沉底，分层像喝奶茶去珍珠！」
+
+== 9.1.3.1 活泼金属电解提取 ==
+  英文术语：electrolysis of molten ore, reactive metal
+  国际定义：The most reactive metals (K, Ca, Na, Mg, Al) are extracted by electrolysis of their molten compounds, because carbon cannot reduce their oxides. For example, molten sodium chloride decomposes: 2NaCl(l) → 2Na(l) + Cl₂(g).
+  例题：
+    例1：Write the equation for the electrolysis of molten sodium chloride.
+    解：2NaCl(l) → 2Na(l) + Cl₂(g). Sodium forms at the cathode, chlorine at the anode.
+    例2：State why electrolysis, not carbon reduction, is used for sodium.
+    解：Sodium is above carbon in the reactivity series, so carbon cannot remove oxygen from its compounds; electrolysis forces the decomposition.
+    例3：Why is molten, not aqueous, sodium chloride used?
+    解：In aqueous NaCl, water would be reduced instead and sodium would react with water to form NaOH; only the molten state gives sodium metal.
+  国内对照：人教版 高中 必修一「金属冶炼」
+  考点：判断哪些金属需电解法；写电极反应
+  可视化：无
+  实验：无
+  易错点：电解的是熔融态不是水溶液（活泼金属会先与水反应）
+  Spike提示词：为什么钠不能像铁一样用碳还原
+  趣味叙事：Spike 通电：「钠太恋氧，碳抢不动，只能上电把氧轰走，电解是硬抢！」
+
+== 9.1.3.2 铝的电解提取 ==
+  英文术语：Hall-Héroult process, cryolite
+  国际定义：Aluminium is extracted by electrolysis of molten aluminium oxide dissolved in cryolite (Na₃AlF₆) to lower the melting point: 2Al₂O₃(l) → 4Al(l) + 3O₂(g). Aluminium forms at the cathode; oxygen forms at the (carbon) anode.
+  例题：
+    例1：Write the overall electrolysis equation for aluminium extraction.
+    解：2Al₂O₃(l) → 4Al(l) + 3O₂(g).
+    例2：State the purpose of cryolite.
+    解：Cryolite lowers the melting point of Al₂O₃ from about 2000 °C to about 950 °C, saving energy.
+    例3：Write the half-equation for aluminium at the cathode.
+    解：Al³⁺ + 3e⁻ → Al(l).
+  国内对照：人教版 高中 必修一「铝的冶炼」
+  考点：冰晶石作用；电极产物
+  可视化：3Dmol「电解铝」
+  实验：无
+  易错点：冰晶石只降熔点不参加反应；阳极生成氧气（耗碳阳极）
+  Spike提示词：电解铝为什么加冰晶石
+  趣味叙事：Spike 调温：「纯氧化铝太难熔，冰晶石一搅熔点掉，省电又顺溜！」
+
+== 9.1.4.1 回收金属的意义 ==
+  英文术语：recycle metals, conserve ore
+  国际定义：Recycling metals saves metal ore, reduces the energy needed for extraction, and limits pollution and landfill. Most metals can be recycled repeatedly without loss of their properties.
+  例题：
+    例1：Give two environmental benefits of recycling aluminium cans.
+    解：Recycling saves bauxite ore and uses far less energy than electrolysis of Al₂O₃, cutting CO₂ emissions.
+    例2：State one economic advantage of recycling metals.
+    解：It costs less than mining and extracting new metal, lowering production costs.
+    例3：Can metals be recycled indefinitely? State a limitation.
+    解：Yes, properties are retained, but alloys must be sorted first; mixed metals can lower quality.
+  国内对照：人教版 九年级 下册「金属资源的保护」
+  考点：回收的环境与经济意义
+  可视化：无
+  实验：无
+  易错点：回收比重新冶炼节能；合金回收需分拣
+  Spike提示词：回收铝罐比新炼铝节省多少能源
+  趣味叙事：Spike 收易拉罐：「旧罐回炉变新罐，省矿省电还省 landfill，环保小能手！」
+
+== 9.2.1.1 合金定义 ==
+  英文术语：alloy, mixture of metals
+  国际定义：An alloy is a mixture of a metal with another metal or with a non-metal, made by melting and mixing. For example, steel is an alloy of iron and carbon.
+  例题：
+    例1：State whether steel is a compound or a mixture. Give a reason.
+    解：Steel is a mixture because its iron and carbon are not chemically bonded in fixed proportions.
+    例2：Name the two main elements in steel.
+    解：Iron (Fe) and carbon (C).
+    例3：Give two examples of alloys and their main elements.
+    解：Brass = Cu + Zn; bronze = Cu + Sn; steel = Fe + C.
+  国内对照：人教版 九年级 下册「合金」
+  考点：判断合金是混合物；举合金例子
+  可视化：3Dmol「合金结构」
+  实验：无
+  易错点：合金是混合物不是化合物；成分间不形成固定比例
+  Spike提示词：钢是化合物还是混合物
+  趣味叙事：Spike 调配方：「铁里撒点碳，性质大不同，合金像化学鸡尾酒！」
+
+== 9.2.1.2 合金的性质 ==
+  英文术语：harder, lower melting point
+  国际定义：Alloys are usually harder, less malleable and have lower melting points than their pure metals. Different-sized atoms disrupt the regular layers, making it harder for them to slide past one another.
+  例题：
+    例1：Explain why an alloy is harder than the pure metal.
+    解：Atoms of different sizes disturb the regular arrangement, so layers cannot slide easily; the alloy is harder.
+    例2：State one property of alloys that makes them useful for coins.
+    解：Alloys are harder and more wear-resistant than pure metals, so coins keep their shape.
+    例3：Is the melting point of an alloy higher or lower than that of its pure metals?
+    解：Usually lower, because the disrupted structure weakens the metallic bonds.
+  国内对照：人教版 九年级 下册「合金」
+  考点：比较合金与纯金属性质；解释用途
+  可视化：3Dmol「晶格畸变」
+  实验：无
+  易错点：合金熔点通常低于任一成分；硬度增大因层间滑移受阻
+  Spike提示词：为什么合金比纯金属硬
+  趣味叙事：Spike 捏金属：「纯金属原子排整齐好滑动，掺进杂原子卡住，硬邦邦！」
+
+== 9.2.2.1 钢（铁碳合金） ==
+  英文术语：steel, iron-carbon alloy
+  国际定义：Steel is an alloy of iron containing 0.03–2% carbon. Its properties depend on carbon content: low-carbon steel is mild and easily shaped; high-carbon steel is hard but brittle. Stainless steel also contains chromium.
+  例题：
+    例1：State the carbon content range of steel and of cast iron.
+    解：Steel: 0.03–2% C. Cast iron: >2% C (about 4%).
+    例2：Which is more brittle, high-carbon steel or low-carbon steel? Explain.
+    解：High-carbon steel is harder but more brittle because more carbon disrupts the iron layers.
+    例3：Name the element added to steel to make stainless steel.
+    解：Chromium (Cr); nickel (Ni) is also added for toughness.
+  国内对照：人教版 九年级 下册「合金」
+  考点：钢与生铁含碳量差异；不锈钢含 Cr
+  可视化：无
+  实验：无
+  易错点：生铁含碳 >2%，钢 0.03–2%，纯铁几乎不含碳
+  Spike提示词：钢和生铁的根本区别是什么
+  趣味叙事：Spike 打铁：「少点碳软可锻，多点碳硬易脆，钢的含碳量是个 sweet spot！」
+
+== 9.2.2.2 黄铜与青铜 ==
+  英文术语：brass, bronze
+  国际定义：Brass is an alloy of copper and zinc (Cu–Zn), used for musical instruments and fittings because it is easily worked. Bronze is an alloy of copper and tin (Cu–Sn), harder and used for statues and bearings.
+  例题：
+    例1：Name the metals in brass and in bronze.
+    解：Brass = copper + zinc (Cu + Zn). Bronze = copper + tin (Cu + Sn).
+    例2：State one use of brass and why it is suitable.
+    解：Brass is used for instruments because it is malleable and resists corrosion.
+    例3：Which alloy contains tin, brass or bronze?
+    解：Bronze contains tin; brass contains zinc.
+  国内对照：人教版 九年级 下册「合金」
+  考点：黄铜/青铜成分；各自用途
+  可视化：无
+  实验：无
+  易错点：黄铜含锌、青铜含锡；都与纯铜性质不同
+  Spike提示词：黄铜和青铜分别含什么金属
+  趣味叙事：Spike 敲乐器：「黄铜亮堂做乐器，青铜沉稳铸钟鼎，铜的变身秀！」
+
+== 9.2.2.3 铝合金与用途 ==
+  英文术语：aluminium alloy, low density
+  国际定义：Aluminium alloys contain small amounts of Cu, Mg or Si. They have low density and high strength, so they are used in aircraft, cans and window frames. A protective Al₂O₃ layer resists corrosion.
+  例题：
+    例1：State two properties that make aluminium alloys useful in aircraft.
+    解：Low density (light) and high strength-to-weight ratio, reducing fuel use.
+    例2：Name one element added to aluminium to form an alloy.
+    解：Copper, magnesium or silicon (e.g. Cu, Mg, Si).
+    例3：Explain why aluminium resists corrosion despite being reactive.
+    解：It forms a thin, tough Al₂O₃ layer that shields the metal from air and water.
+  国内对照：人教版 九年级 下册「合金」
+  考点：铝合金低密度优势；常见用途
+  可视化：无
+  实验：无
+  易错点：铝合金比纯铝硬且轻；表面氧化膜防腐蚀
+  Spike提示词：飞机为什么多用铝合金
+  趣味叙事：Spike 举飞机：「又轻又硬还抗锈，铝合金上天入地都靠谱，减重即省油！」
+
+== 9.3.1.1 铁生锈需要水与氧气 ==
+  英文术语：rusting, both water and oxygen
+  国际定义：Rusting of iron requires both water and oxygen: 4Fe(s) + 3O₂(g) + 2xH₂O(l) → 2Fe₂O₃·xH₂O(s). Both must be present; neither alone causes rust.
+  例题：
+    例1：Write the word and symbol equation for rusting.
+    解：Iron + oxygen + water → hydrated iron(III) oxide: 4Fe + 3O₂ + 2xH₂O → 2Fe₂O₃·xH₂O.
+    例2：In a test, nail A is dry in air, nail B is in boiled water with oil on top, nail C is in water and air. Which rusts?
+    解：Only C rusts, because it has both water and oxygen. A lacks water; B lacks oxygen.
+    例3：State two conditions that speed up rusting.
+    解：Salt (ions) and acid (low pH) increase the rate of rusting.
+  国内对照：人教版 九年级 下册「金属资源的腐蚀与防护」
+  考点：设计对照实验证明水与氧气共同作用
+  可视化：无
+  实验：无
+  易错点：干燥无氧都不生锈；盐水和酸加速锈蚀
+  Spike提示词：证明铁生锈需要水和氧气怎么设计实验
+  趣味叙事：Spike 做对照：「一支干罐一支油封，都好好的；又湿又氧的那支，红锈哗哗长！」
+
+== 9.3.1.2 铁锈的组成与特征 ==
+  英文术语：hydrated iron(III) oxide, flaky rust
+  国际定义：Rust is hydrated iron(III) oxide, Fe₂O₃·xH₂O. It is flaky and porous, so it does not protect the iron beneath and rusting continues.
+  例题：
+    例1：Give the formula and appearance of rust.
+    解：Fe₂O₃·xH₂O; it is a flaky, porous orange-brown solid.
+    例2：Explain why rusting continues once it starts.
+    解：Rust is porous, so water and oxygen still reach the iron underneath; corrosion spreads.
+    例3：Compare rust with the oxide layer on aluminium.
+    解：Aluminium oxide is dense and sticks to the metal, protecting it; rust is porous and does not.
+  国内对照：人教版 九年级 下册「金属资源的腐蚀与防护」
+  考点：铁锈成分；与铝氧化膜对比
+  可视化：3Dmol「铁锈结构」
+  实验：无
+  易错点：铁锈疏松不保护；铝氧化膜致密反而保护
+  Spike提示词：为什么铝生锈却不易烂而铁易烂
+  趣味叙事：Spike 摸铁锈：「铁锈像掉渣的墙皮，越烂越大；铝膜像贴膜，护得严！」
+
+== 9.3.2.1 涂覆保护法 ==
+  英文术语：painting, greasing, plating
+  国际定义：Coating iron with paint, oil, grease or a metal plate (Zn, Sn, Cr) keeps out water and oxygen, preventing rust. Tin plating is used for food cans.
+  例题：
+    例1：State two coatings that prevent rust by barrier action.
+    解：Painting and greasing (or plating with tin/zinc/chromium) block water and oxygen.
+    例2：Why is tin, not zinc, used to coat food cans?
+    解：Tin is non-toxic and does not react with food; it forms a safe barrier inside the can.
+    例3：What happens if a painted coating is scratched to the iron?
+    解：Water and oxygen reach the exposed iron, so that spot rusts.
+  国内对照：人教版 九年级 下册「金属资源的防护」
+  考点：列举隔离法；锡镀层用于食品罐
+  可视化：无
+  实验：无
+  易错点：镀层破损后若底层铁暴露仍会锈；镀锡罐不能装酸性
+  Spike提示词：罐头为什么用镀锡铁而不是镀锌铁
+  趣味叙事：Spike 刷漆：「给铁穿雨衣，水氧进不来，锈虫饿肚子！」
+
+== 9.3.2.2 牺牲阳极（镀锌/镁） ==
+  英文术语：sacrificial protection, galvanising
+  国际定义：A more reactive metal (Zn or Mg) is placed on iron; it corrodes first, protecting the iron. This is sacrificial protection. Zinc plating is called galvanising.
+  例题：
+    例1：Explain why a zinc coating protects iron even when scratched.
+    解：Zinc is more reactive than iron, so it oxidises first (sacrificially), keeping iron unreacted.
+    例2：Write the reaction showing zinc acting as the sacrificial anode.
+    解：Zn(s) → Zn²⁺(aq) + 2e⁻ (oxidation); iron is spared.
+    例3：Why are blocks of magnesium attached to steel ship hulls?
+    解：Mg is more reactive than Fe, so it corrodes instead of the hull (sacrificial protection).
+  国内对照：人教版 九年级 下册「金属资源的防护」
+  考点：解释镀锌防锈；船体附加镁块
+  可视化：无
+  实验：无
+  易错点：被牺牲的是更活泼金属；即使镀层划伤仍保护铁
+  Spike提示词：镀锌铁划伤后为什么还不易锈
+  趣味叙事：Spike 护盾：「锌抢着被吃，铁躲后面偷生，划破也不怕，替身顶上！」
+
+== 9.3.2.3 不锈钢与合金防锈 ==
+  英文术语：stainless steel, chromium oxide layer
+  国际定义：Stainless steel contains chromium, which forms a thin, tough oxide layer (Cr₂O₃) that prevents rusting. Nickel improves strength and shine.
+  例题：
+    例1：State the element that makes steel stainless and how it works.
+    解：Chromium; it forms a dense Cr₂O₃ layer that blocks water and oxygen.
+    例2：How does stainless steel differ from painted iron as rust protection?
+    解：Stainless steel protects itself via its own oxide layer; paint is an added external barrier.
+    例3：Name one other element added to stainless steel.
+    解：Nickel (Ni), which adds toughness and a polished finish.
+  国内对照：人教版 九年级 下册「合金」
+  考点：不锈钢防锈原理；与涂覆法区别
+  可视化：无
+  实验：无
+  易错点：不锈钢靠自身氧化膜而非外部涂层；仍可能被强酸强碱腐蚀
+  Spike提示词：不锈钢为什么不锈
+  趣味叙事：Spike 亮刀：「铬一掺，表面结透明盔甲，酸碱难侵，自带防护罩！」
+
+== 9.4.1.1 金属与稀酸反应通式 ==
+  英文术语：metal + acid → salt + hydrogen
+  国际定义：A metal above hydrogen in the reactivity series reacts with a dilute acid to form a salt and hydrogen: M(s) + 2HCl(aq) → MCl₂(aq) + H₂(g).
+  例题：
+    例1：Write the equation for zinc with hydrochloric acid.
+    解：Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g).
+    例2：State whether copper reacts with dilute sulfuric acid.
+    解：No; copper is below hydrogen, so it does not displace H⁺ and no reaction occurs.
+    例3：Complete: Mg(s) + H₂SO₄(aq) → ……
+    解：MgSO₄(aq) + H₂(g).
+  国内对照：人教版 九年级 下册「金属的化学性质」
+  考点：写反应式；判断能否产生氢气
+  可视化：无
+  实验：无
+  易错点：生成 H₂ 不是 H；活泼金属（K/Na/Ca）与水剧烈，不与酸温和反应
+  Spike提示词：铜能与稀盐酸反应放出氢气吗
+  趣味叙事：Spike 放锌粒：「扑哧扑哧冒氢气，铜躺瓶底睡大觉——座次表说了不算！」
+
+== 9.4.1.2 反应剧烈程度 ==
+  英文术语：rate of reaction, reactivity
+  国际定义：The rate of reaction of a metal with a dilute acid increases with reactivity: more reactive metals react faster, shown by a greater volume of hydrogen per unit time.
+  例题：
+    例1：Put Mg, Zn, Fe in order of decreasing rate with dilute HCl.
+    解：Mg > Zn > Fe (magnesium fastest, iron slowest).
+    例2：A reacts faster than B with the same acid. What does this show?
+    解：A is more reactive than B.
+    例3：Name two factors, other than reactivity, that change the rate.
+    解：Acid concentration and temperature (higher = faster).
+  国内对照：人教版 九年级 下册「金属的化学性质」
+  考点：比较反应速率；联系活动性顺序
+  可视化：无
+  实验：无
+  易错点：反应速率≠能否反应；温度与酸浓度也影响速率
+  Spike提示词：镁锌铁与同浓度酸谁最快
+  趣味叙事：Spike 计时：「镁嗖一下飙完，铁慢悠悠，活泼度写在气泡速度上！」
+
+== 9.4.2.1 金属与水/水蒸气反应 ==
+  英文术语：metal + water/steam
+  国际定义：Very reactive metals (K, Na, Ca) react with cold water; Mg reacts with steam; Fe reacts with steam to give Fe₃O₄: 3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g). Reactivity falls down the series.
+  例题：
+    例1：Write the equation for iron with steam.
+    解：3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g).
+    例2：Which metals react with cold water: Cu, Na, Mg, Ca?
+    解：Sodium and calcium react with cold water; copper does not, magnesium needs steam.
+    例3：State the product of magnesium with steam.
+    解：Magnesium oxide and hydrogen: Mg(s) + H₂O(g) → MgO(s) + H₂(g).
+  国内对照：人教版 九年级 下册「金属的化学性质」
+  考点：写钠/钙与水反应；镁与蒸汽反应
+  可视化：无
+  实验：无
+  易错点：只有很活泼金属与冷水反应；铁高温与水蒸气生成 Fe₃O₄
+  Spike提示词：铁与水蒸气反应的产物是什么
+  趣味叙事：Spike 点蒸汽：「铁遇热蒸汽变四氧化三铁还冒氢，红热铁条遇水滋滋响！」
+
+== 9.4.2.2 钾钠钙的剧烈反应 ==
+  英文术语：sodium + water, alkali + hydrogen
+  国际定义：Sodium reacts vigorously with cold water: 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). The sodium melts to a ball, moves, and the hydrogen may ignite. Calcium reacts more slowly to give Ca(OH)₂ and H₂.
+  例题：
+    例1：Write the equation for sodium with water and name the products.
+    解：2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). Products: sodium hydroxide and hydrogen.
+    例2：Describe two observations when sodium is added to water.
+    解：The sodium melts into a moving ball and fizzing (H₂) is seen; the solution turns phenolphthalein pink.
+    例3：Why is sodium stored under oil?
+    解：To keep it away from air and water, which would react with it.
+  国内对照：人教版 九年级 下册「金属的化学性质」
+  考点：钠与水现象；产物碱使酚酞变红
+  可视化：无
+  实验：无
+  易错点：钾反应更剧烈可爆炸；钠保存在煤油中
+  Spike提示词：钠保存在什么液体里为什么
+  趣味叙事：Spike 捞钠：「钠见水就炸，藏煤油里躲清静，取出的小块闪银光！」
+
+== 9.4.3.1 置换反应判断 ==
+  英文术语：displacement reaction, more reactive displaces
+  国际定义：A more reactive metal displaces a less reactive metal from its aqueous compound: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). The more reactive metal is oxidised.
+  例题：
+    例1：Predict and write the equation for Zn in CuSO₄(aq).
+    解：Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s). A pink/brown solid of Cu forms.
+    例2：Will copper displace silver from AgNO₃? Explain.
+    解：Yes; Cu is above Ag, so Cu(s) + 2AgNO₃(aq) → Cu(NO₃)₂(aq) + 2Ag(s).
+    例3：Explain why potassium cannot be used to displace copper from solution directly.
+    解：K reacts with water first, forming KOH and H₂, so it cannot simply displace Cu²⁺.
+  国内对照：人教版 九年级 下册「金属活动性顺序」
+  考点：判断置换能否发生；写方程式与现象
+  可视化：无
+  实验：无
+  易错点：钾钠钙先与水反应不能直接置换；铝表面氧化膜需处理
+  Spike提示词：把锌放入硫酸铜溶液会看到什么
+  趣味叙事：Spike 浸锌片：「蓝液褪色、红铜爬上锌面，活泼的把懒的挤下台！」
+
+== 9.4.3.2 铝表面氧化膜 ==
+  英文术语：aluminium oxide layer, passivation
+  国际定义：Aluminium quickly forms a thin, strong layer of Al₂O₃ in air. This passivates the metal, stopping further reaction even though aluminium is reactive.
+  例题：
+    例1：Write the equation for the formation of the aluminium oxide layer.
+    解：4Al(s) + 3O₂(g) → 2Al₂O₃(s).
+    例2：Explain why aluminium does not continue to corrode like iron.
+    解：The Al₂O₃ layer is dense and sticks to the surface, blocking air and water; rust is porous.
+    例3：State one property of the Al₂O₃ layer (amphoteric or not).
+    解：Al₂O₃ is amphoteric: it reacts with both acids and bases.
+  国内对照：人教版 九年级 下册「金属的化学性质」
+  考点：解释铝耐腐蚀；氧化膜两性（与酸、碱反应）
+  可视化：3Dmol「氧化铝膜」
+  实验：无
+  易错点：铝实际活泼但被膜保护；膜破损后仍可自修复
+  Spike提示词：铝比铁活泼为什么却更耐腐蚀
+  趣味叙事：Spike 敲铝：「铝表面秒结透明盔甲，铁锈松垮，所以铝更经老！」
+
+== 9.4.4.1 金属的导电与结构用途 ==
+  英文术语：electrical conductor, ductile, malleable
+  国际定义：Metals conduct heat and electricity because of delocalised electrons that move freely. They are malleable (can be hammered into shape) and ductile (can be drawn into wire), so they are used for wires, pans and structures.
+  例题：
+    例1：Explain, in terms of electrons, why metals conduct electricity.
+    解：Delocalised (free) electrons move through the metal when a voltage is applied, carrying current.
+    例2：What do 'malleable' and 'ductile' mean?
+    解：Malleable = can be hammered into shape; ductile = can be drawn into wires.
+    例3：Give one use of copper that relies on its conductivity.
+    解：Electrical wiring, because copper conducts electricity well.
+  国内对照：人教版 九年级 下册「金属的物理性质」
+  考点：金属通性（导电/导热/延展）；解释用途
+  可视化：无
+  实验：无
+  易错点：导电靠自由电子而非离子；合金导电性通常弱于纯金属
+  Spike提示词：金属为什么能导电
+  趣味叙事：Spike 拉电线：「自由电子满场跑，一接电源就奔流，金属天生的快递员！」
+
+== 9.4.4.2 金属腐蚀的经济成本 ==
+  英文术语：cost of corrosion, prevention pays
+  国际定义：Corrosion of metals costs billions yearly through replacement and repair of structures, pipes and vehicles. Prevention (coatings, alloys, cathodic protection) is cheaper than the damage.
+  例题：
+    例1：State two costs of rusting to society.
+    解：Replacing rusted bridges/pipes and repairing vehicles; lost production time.
+    例2：Give one reason prevention is economical.
+    解：A cheap coating (paint, galvanising) avoids far larger later repair costs.
+    例3：Name one method of corrosion prevention and its cost benefit.
+    解：Galvanising; a small zinc cost protects steel for years, saving replacement.
+  国内对照：人教版 九年级 下册「金属资源的防护」
+  考点：腐蚀危害；防护经济意义
+  可视化：无
+  实验：无
+  易错点：防护投入远低于腐蚀损失；设计需权衡成本
+  Spike提示词：为什么防锈在经济上很重要
+  趣味叙事：Spike 算账：「桥锈塌、管锈漏，修比防贵十倍；早刷漆，钱包笑！」

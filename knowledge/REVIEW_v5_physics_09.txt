@@ -1,0 +1,299 @@
+== 6.1.1.1 行星与卫星 ==
+  练习题：
+        1. [1] State the difference between a planet and a natural satellite.
+        答：A planet orbits a star directly, whereas a natural satellite orbits a planet.
+        2. [1] Write down one example of a natural satellite in the Solar System.
+        答：The Moon is a natural satellite of the Earth.
+        3. [2] State the shape of the orbit followed by a planet around the Sun.
+        答：The orbit is approximately elliptical, as described by Kepler's first law.
+        4. [1] Write down the name of the star at the centre of our Solar System.
+        答：The Sun.
+        5. [2] Explain why the Moon is described as a natural satellite and not a planet.
+        答：The Moon orbits the Earth (a planet), not the Sun directly, so it is a natural satellite.
+        6. [2] State whether a comet is a planet, a satellite, or neither, and give a reason.
+        答：Neither; a comet is a small icy body orbiting the Sun, not a planet nor a satellite of a planet.
+
+== 6.1.1.2 小行星带与彗星 ==
+  练习题：
+        1. [1] State where the asteroid belt is located in the Solar System.
+        答：Between the orbits of Mars and Jupiter.
+        2. [2] Explain why a comet's tail always points away from the Sun.
+        答：The tail is pushed by the solar wind and radiation pressure, so it streams away from the Sun, not along the direction of motion.
+        3. [1] Write down what a comet is mainly made of.
+        答：Ice and dust.
+        4. [2] State what happens to a comet as it moves closer to the Sun.
+        答：Solar heating vapourises ice and dust, forming a glowing head and a tail pointing away from the Sun.
+        5. [2] Explain why a comet does not always show a tail.
+        答：Far from the Sun it is too cold for material to vapourise, so no tail forms until it approaches the Sun.
+        6. [1] Write down the term for a comet that returns at regular intervals.
+        答：A periodic comet.
+
+== 6.1.2.1 圆周轨道向心力 ==
+  练习题：
+        1. [2] Write down the equation that links the gravitational force to the centripetal force for a circular orbit.
+        答：GMm/r² = mv²/r.
+        2. [2] State the equation for the orbital speed v of a satellite in a circular orbit.
+        答：v = √(GM/r), where M is the central mass and r is the orbital radius.
+        3. [2] A satellite moves to a higher orbit. State and explain what happens to its orbital speed.
+        答：The speed decreases because v ∝ 1/√r; a larger radius gives a smaller speed.
+        4. [3] A planet of mass 6.0 × 10²⁴ kg is orbited by a satellite at radius 7.0 × 10⁶ m. Calculate its orbital speed. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+        答：v = √(GM/r) = √[(6.67×10⁻¹¹ × 6.0×10²⁴)/(7.0×10⁶)] = 7.56×10³ m/s ≈ 7.6 km/s.
+        5. [2] Explain why gravity does not pull a satellite straight down to the planet.
+        答：Gravity provides the centripetal force, so the satellite continuously falls around the planet in a curved orbit.
+        6. [1] State whether a satellite in a larger orbit has a greater or smaller speed.
+        答：A smaller speed.
+
+== 6.1.2.2 轨道周期与半径 ==
+  练习题：
+        1. [1] State Kepler's third law in words.
+        答：For bodies orbiting the same central body, the square of the period is proportional to the cube of the orbital radius.
+        2. [2] Write down the relationship between T and r in the form T² = ... for one planet.
+        答：T²/r³ = constant, so T² = (constant) × r³ for that planet.
+        3. [3] Satellite B orbits at twice the radius of satellite A. The period of A is 4.0 h. Determine the period of B.
+        答：T² ∝ r³, so (T_B/4.0)² = (2)³ = 8; T_B = 4.0 × √8 = 11.3 h.
+        4. [2] State whether a planet farther from the Sun has a longer or shorter orbital period.
+        答：Longer, because T² ∝ r³ so a larger radius gives a larger period.
+        5. [2] Explain why Kepler's third law constant depends on the central body.
+        答：T²/r³ = 4π²/(GM), so the constant changes with the mass M of the central body.
+        6. [1] State whether Kepler's third law applies to satellites of different masses around the same planet.
+        答：Yes, the constant is the same because it depends only on the planet's mass, not the satellite's mass.
+
+== 6.1.2.3 同步轨道与极轨 ==
+  练习题：
+        1. [2] State two conditions for a satellite to be geostationary.
+        答：Orbital period of 24 hours and orbit in the equatorial plane, so it stays above one point.
+        2. [1] Write down the orbital period of a geostationary satellite.
+        答：24 hours.
+        3. [2] Explain why a geostationary satellite does not fall to the Earth.
+        答：Gravity supplies the centripetal force for its circular orbit at the same rate the Earth rotates, so it stays above one point.
+        4. [2] State one advantage of a polar-orbiting satellite for monitoring the Earth.
+        答：Its orbit passes over the poles, giving global coverage of the whole Earth's surface.
+        5. [2] State whether a geostationary satellite can be above any latitude.
+        答：No, it must be above the Equator to remain fixed above one point.
+        6. [1] Write down the approximate orbital radius of a geostationary satellite.
+        答：About 42 000 km from the Earth's centre.
+
+== 6.1.3.1 万有引力 ==
+  练习题：
+        1. [2] Write down Newton's law of gravitation as an equation.
+        答：F = GMm/r².
+        2. [2] State how the gravitational force changes if the distance between two masses is doubled.
+        答：F ∝ 1/r², so doubling r makes the force 1/4 of its original value.
+        3. [3] Calculate the force between masses of 5.0 kg and 8.0 kg placed 2.0 m apart. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+        答：F = (6.67×10⁻¹¹ × 5.0 × 8.0)/(2.0)² = 6.67×10⁻¹⁰ N.
+        4. [2] Show that g = GM/R² at the Earth's surface.
+        答：Weight W = mg = GMm/R², so dividing by m gives g = GM/R².
+        5. [2] State what quantity r represents in the equation F = GMm/r².
+        答：The distance between the centres of the two masses.
+        6. [1] Write down the value of the gravitational constant G.
+        答：6.67 × 10⁻¹¹ N m² kg⁻².
+
+== 6.1.3.2 人造卫星 ==
+  练习题：
+        1. [2] State the first cosmic velocity for the Earth and what it allows.
+        答：About 7.9 km/s; it is the minimum speed for a circular orbit just above the Earth.
+        2. [2] Describe the orbit of a satellite launched horizontally at 5.0 km/s near the Earth.
+        答：Below 7.9 km/s, so it cannot orbit; it falls back to the Earth.
+        3. [2] A satellite is launched at 9.0 km/s. State the type of orbit it follows.
+        答：An elliptical orbit around the Earth (between 7.9 and 11.2 km/s).
+        4. [2] Explain why the first cosmic velocity is also the maximum speed for a circular orbit at the surface.
+        答：A circular orbit needs v = √(GM/r); at the surface this is 7.9 km/s, and any greater speed gives an elliptical or escape path.
+        5. [1] Write down the speed needed for a satellite to leave the Earth's gravity entirely.
+        答：About 11.2 km/s (second cosmic velocity).
+        6. [2] State what happens to a satellite launched at exactly 11.2 km/s from the Earth.
+        答：It escapes the Earth's gravity and follows a path out into the Solar System.
+
+== 6.1.4.1 失重原理 ==
+  练习题：
+        1. [2] Explain why an astronaut in an orbiting spacecraft appears weightless.
+        答：The astronaut and craft fall towards the Earth with the same acceleration, so there is no support force; this feels like weightlessness.
+        2. [1] State whether gravity acts on an astronaut in orbit.
+        答：Yes, gravity is still present and provides the centripetal force.
+        3. [2] Describe the apparent weight of a person in a lift whose cable has broken and which is falling freely.
+        答：Zero apparent weight; the person and lift fall together, so no normal force acts.
+        4. [2] Explain why weightlessness in orbit is not the same as having no gravity.
+        答：Gravity is still acting and supplies the centripetal force; weightlessness is the absence of a support force, not of gravity.
+        5. [1] Write down the term for the continuous falling motion of a spacecraft in orbit.
+        答：Free fall.
+        6. [2] State what provides the centripetal force for a spacecraft in orbit.
+        答：The gravitational pull of the Earth.
+
+== 6.1.4.2 三大宇宙速度 ==
+  练习题：
+        1. [1] Write down the three cosmic velocities for the Earth.
+        答：7.9 km/s, 11.2 km/s, 16.7 km/s.
+        2. [2] State what the second cosmic velocity allows a spacecraft to do.
+        答：Escape the Earth's gravity entirely (about 11.2 km/s).
+        3. [2] A probe is launched at 10.0 km/s from the Earth. Describe its path.
+        答：An elliptical orbit around the Earth, since 7.9 < 10.0 < 11.2 km/s.
+        4. [2] State what the third cosmic velocity (16.7 km/s) allows.
+        答：Escape the Sun's gravity from near the Earth and leave the Solar System.
+        5. [2] Explain why the second cosmic velocity is greater than the first.
+        答：Escaping the Earth needs more energy than merely orbiting it, so the escape speed is higher.
+        6. [1] State whether 7.9 km/s is the minimum or maximum speed for a circular Earth orbit.
+        答：Both the minimum speed to orbit and the maximum for a circular orbit at the surface.
+
+== 6.2.1.1 主序星与形成 ==
+  练习题：
+        1. [2] State the process that provides the energy of a main-sequence star.
+        答：Nuclear fusion of hydrogen into helium in the core.
+        2. [2] Explain why a main-sequence star is in equilibrium.
+        答：Outward radiation pressure from fusion balances the inward force of gravity.
+        3. [1] Write down the approximate core temperature needed to start hydrogen fusion.
+        答：About 10 million K (10⁷ K).
+        4. [2] State what a protostar is.
+        答：A contracting cloud of gas and dust that is heating up before fusion begins.
+        5. [2] Explain why a star does not collapse under its own gravity during the main sequence.
+        答：The radiation pressure from fusion pushes outward and balances the inward gravitational force.
+        6. [1] Write down the term for the cloud from which a star forms.
+        答：A nebula (or molecular cloud).
+
+== 6.2.1.2 红巨星与白矮星 ==
+  练习题：
+        1. [2] State what a Sun-like star becomes after the red-giant stage.
+        答：It sheds its outer layers and leaves a white dwarf.
+        2. [2] Explain why a white dwarf no longer produces energy by fusion.
+        答：Its nuclear fuel is used up, so no fusion occurs; it cools by radiating stored heat.
+        3. [1] Write down what supports a white dwarf against collapse.
+        答：Electron degeneracy pressure.
+        4. [2] State whether the Sun will become a black hole. Give a reason.
+        答：No; the Sun is too low in mass to form a black hole, ending instead as a white dwarf.
+        5. [2] Explain why a red giant is large and cool at its surface.
+        答：After core hydrogen is exhausted the star expands, so its surface area grows and cools while it is luminous.
+        6. [1] Write down the final fate of a low-mass star.
+        答：A white dwarf that slowly cools.
+
+== 6.2.1.3 超新星与致密残骸 ==
+  练习题：
+        1. [2] State the remnant left by a very massive star after a supernova.
+        答：A neutron star or, for the most massive cores, a black hole.
+        2. [2] Explain why light cannot escape from a black hole.
+        答：Its escape speed exceeds the speed of light, so its gravity traps even light.
+        3. [1] Write down what a neutron star is made of.
+        答：Mostly neutrons, in an extremely dense remnant.
+        4. [2] State the event that marks the end of a massive star's life.
+        答：A supernova explosion caused by the collapse of its iron core.
+        5. [2] Explain why a black hole is not a hole in space.
+        答：It is an extremely dense object whose gravity is so strong that light cannot escape; it is a body, not an empty hole.
+        6. [1] Write down the term for the explosion of a massive star.
+        答：A supernova.
+
+== 6.2.1.4 赫罗图 H–R diagram ==
+  练习题：
+        1. [2] State what is plotted on the vertical and horizontal axes of an H–R diagram.
+        答：Luminosity (vertical) against surface temperature (horizontal, decreasing to the right).
+        2. [1] State where red giants are found on an H–R diagram.
+        答：Upper-right region (cool but luminous).
+        3. [1] State where white dwarfs are found on an H–R diagram.
+        答：Lower-left region (hot but faint).
+        4. [2] Explain the direction of the temperature axis on an H–R diagram.
+        答：It is reversed, with temperature decreasing from left to right, so hot stars are on the left.
+        5. [2] State where most stars lie on an H–R diagram and why.
+        答：On the diagonal main sequence, because most stars are in the stable hydrogen-fusing phase.
+        6. [2] Describe the position of a hot, faint star on the H–R diagram.
+        答：Lower-left, because high temperature and low luminosity place it among the white dwarfs.
+
+== 6.2.2.1 颜色与温度 ==
+  练习题：
+        1. [2] State the relationship between a star's colour and its surface temperature.
+        答：Hotter stars appear blue-white; cooler stars appear red.
+        2. [1] Write down which is hotter: a blue star or a red star.
+        答：A blue star is hotter.
+        3. [2] Explain why a blue (hot) star has a shorter life than a red star.
+        答：It burns its fuel much faster, so it uses up its supply sooner.
+        4. [2] State what model describes a star's colour by its temperature.
+        答：A black-body radiator model.
+        5. [1] Write down whether a star's colour shows its age.
+        答：No, colour shows surface temperature, not age.
+        6. [2] Describe the colour of a cool star.
+        答：Red, because lower surface temperature shifts its light to longer (redder) wavelengths.
+
+== 6.2.2.2 吸收光谱 ==
+  练习题：
+        1. [2] Explain what causes dark lines in a star's absorption spectrum.
+        答：Cooler gas in the star's atmosphere absorbs specific wavelengths, leaving dark lines.
+        2. [2] State what the pattern of dark lines in a spectrum tells us.
+        答：Each line matches a particular element, so the pattern reveals the star's composition.
+        3. [1] Write down the name given to the dark lines in the solar spectrum.
+        答：Fraunhofer lines.
+        4. [2] State whether the dark lines are caused by emission or absorption.
+        答：Absorption; atoms take in energy at specific wavelengths, producing dark lines.
+        5. [2] Explain how a star's spectrum can show it is moving.
+        答：If the lines are shifted (redshift or blueshift), the star is moving away from or towards us.
+        6. [1] Write down what an absorption spectrum is missing compared with a continuous spectrum.
+        答：Specific dark lines where wavelengths have been absorbed.
+
+== 6.2.3.1 大爆炸模型 ==
+  练习题：
+        1. [1] State the approximate age of the universe.
+        答：About 13.8 billion years.
+        2. [2] Explain why the Big Bang is not an explosion at one point in space.
+        答：It is the expansion of space itself, so all points move apart rather than flying from one place.
+        3. [2] State one piece of evidence that the universe is expanding.
+        答：The redshift of light from distant galaxies shows they are receding from us.
+        4. [1] Write down the term for the very hot, dense beginning of the universe.
+        答：The Big Bang.
+        5. [2] State whether matter or space began in the Big Bang.
+        答：Both; space, time, matter, and energy originated in the event.
+        6. [2] Explain how the expansion of the universe supports the Big Bang model.
+        答：If galaxies are moving apart now, they must have been closer together in the past, matching a hot dense origin.
+
+== 6.2.3.2 红移与哈勃定律 ==
+  练习题：
+        1. [2] State what redshift of a galaxy's light tells us about its motion.
+        答：Its light is stretched to longer wavelengths, so the galaxy is moving away (receding).
+        2. [2] Write down Hubble's law as an equation.
+        答：v = H₀d, where v is recession speed, d is distance, and H₀ is the Hubble constant.
+        3. [3] A galaxy at 2.0 × 10⁸ light-years recedes at 1.5 × 10⁴ km/s. Determine H₀ in km s⁻¹ per million light-years.
+        答：H₀ = v/d = (1.5×10⁴)/(2.0×10⁸) = 7.5×10⁻⁵ km s⁻¹ ly⁻¹ = 75 km s⁻¹ per 10⁶ ly.
+        4. [2] A galaxy is three times farther away than another. State how its recession speed compares.
+        答：By v = H₀d, it recedes three times as fast.
+        5. [2] Explain the difference between redshift from motion and redshift from expansion.
+        答：Both stretch light; cosmological redshift comes from the expansion of space itself, not just motion through space.
+        6. [1] Write down the name of the law linking recession speed to distance.
+        答：Hubble's law.
+
+== 6.2.3.3 宇宙微波背景 ==
+  练习题：
+        1. [1] State the temperature of the cosmic microwave background.
+        答：About 2.7 K.
+        2. [2] Explain why the CMB supports the Big Bang model.
+        答：It is the cooled remnant of the early hot universe, matching a hot dense beginning that expanded.
+        3. [1] State whether the CMB comes from stars.
+        答：No, it is radiation left over from the early universe.
+        4. [2] State one property of the CMB that makes it strong evidence.
+        答：It is nearly uniform in all directions, as expected from an early hot dense state.
+        5. [2] Write down what the letters CMB stand for.
+        答：Cosmic microwave background.
+        6. [2] Explain why the CMB has a temperature rather than being visible light.
+        答：The universe has expanded and cooled for 13.8 billion years, so the radiation is now microwave, about 2.7 K.
+
+== 6.2.4.1 系外行星探测 ==
+  练习题：
+        1. [2] Explain how the transit method detects an exoplanet.
+        答：The planet blocks a small fraction of the star's light as it passes in front, causing a periodic dip in brightness.
+        2. [2] State what the radial-velocity method measures.
+        答：A periodic wobble (shift) in the star's spectral lines caused by the planet's gravity.
+        3. [1] Write down the term for a planet orbiting another star.
+        答：An exoplanet.
+        4. [2] State one condition needed for the transit method to detect a planet.
+        答：The orbital plane must be nearly edge-on to us so the planet crosses the star's face.
+        5. [2] Explain why the brightness drop in a transit is very small.
+        答：The planet is much smaller than the star, so it blocks only a tiny fraction of the light.
+        6. [1] Write down a second method, besides transit, used to find exoplanets.
+        答：The radial-velocity (wobble) method.
+
+== 6.2.4.2 宜居带与生命搜寻 ==
+  练习题：
+        1. [2] State why the habitable zone is defined by the presence of liquid water.
+        答：Liquid water needs a limited temperature range, so the zone is where a planet is neither too hot nor too cold.
+        2. [1] Write down one gas that would be a biosignature in a planet's atmosphere.
+        答：Oxygen (O₂) or methane (CH₄).
+        3. [2] Explain whether a planet in the habitable zone must contain life.
+        答：No; being in the zone only allows liquid water, but life also needs a suitable atmosphere and mass.
+        4. [2] State what the term "Goldilocks zone" means.
+        答：The habitable zone: not too hot, not too cold, but just right for liquid water.
+        5. [1] Write down the name of the region around a star where liquid water could exist.
+        答：The habitable zone.
+        6. [2] State two other factors, besides position, that affect whether a planet could support life.
+        答：Its atmosphere and its mass (which affect temperature, pressure, and retained water).

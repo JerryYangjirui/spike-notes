@@ -1,0 +1,395 @@
+== 2.3.1.1 定义与公式 ==
+  英文术语：specific latent heat, E = mL, phase change
+  国际定义：The specific latent heat L of a substance is the thermal energy required to change the state of unit mass of the substance without any change of temperature. The energy transferred is E = mL.
+  例题：
+    例1：Calculate the energy needed to melt 2.0 kg of ice at 0 °C. The specific latent heat of fusion of ice is 3.34 × 10^5 J/kg.
+    解：m = 2.0 kg, L_f = 3.34 × 10^5 J/kg. E = mL = 2.0 × 3.34 × 10^5 = 6.68 × 10^5 J.
+    例2：0.50 kg of water at 100 °C is changed to steam at 100 °C. The specific latent heat of vaporisation of water is 2.26 × 10^6 J/kg. Find the energy absorbed.
+    解：E = mL = 0.50 × 2.26 × 10^6 = 1.13 × 10^6 J.
+    例3：A 4.0 kg block of solid absorbs 8.0 × 10^5 J while melting. Determine its specific latent heat of fusion.
+    解：L = E/m = 8.0 × 10^5 / 4.0 = 2.0 × 10^5 J/kg.
+  国内对照：人教版 八上「熔化和凝固」拓展、九「比热容」衔接
+  考点：E=mL 计算；熔/沸过程温度恒定
+  可视化：GeoGebra「Latent Heat」图
+  实验：PhET「States of Matter: Basics」
+  易错点：潜热过程温度不变；熔/汽潜热数值不同
+  Spike提示词：2kg 冰熔化(熔潜热 3.34e5 J/kg)吸多少热？
+  趣味叙事：Spike 量冰化水：「2 乘 33.4 万，巨热但温度不动，全去拆晶格！」
+
+== 2.3.1.2 熔化 vs 汽化潜热 ==
+  英文术语：latent heat of fusion vs vaporisation
+  国际定义：The specific latent heat of fusion is the energy per unit mass needed to change a solid into a liquid at its melting point. The specific latent heat of vaporisation is the energy per unit mass needed to change a liquid into a gas at its boiling point. For water, L_v (≈ 2.26 × 10^6 J/kg) is much greater than L_f (≈ 3.34 × 10^5 J/kg).
+  例题：
+    例1：State which needs more energy: melting 1 kg of ice or boiling 1 kg of water. Give the values.
+    解：Boiling needs more. L_v = 2.26 × 10^6 J/kg > L_f = 3.34 × 10^5 J/kg, so vaporisation needs about 6.8 times more energy.
+    例2：Calculate the ratio of the energy to vaporise 1 kg of water to that to melt 1 kg of ice.
+    解：ratio = L_v / L_f = 2.26 × 10^6 / 3.34 × 10^5 ≈ 6.77.
+    例3：0.20 kg of water at 100 °C becomes steam and absorbs 4.52 × 10^5 J. Compare this with melting 0.20 kg of ice.
+    解：E_vap = 4.52 × 10^5 J. E_fus = 0.20 × 3.34 × 10^5 = 6.68 × 10^4 J. Vaporisation needs far more energy.
+  国内对照：人教版 八上「熔化和凝固」「汽化和液化」
+  考点：两者区别；汽化需热更多
+  可视化：GeoGebra「Phase Energy」图
+  实验：PhET「States of Matter: Basics」
+  易错点：汽化潜热 >> 熔化潜热；水蒸发也吸热
+  Spike提示词：同质量水沸腾比熔化多吸多少热？
+  趣味叙事：Spike 烧水：「烧开比化冰费热多了，汽潜热是熔潜热的好几倍！」
+
+== 2.3.2.1 汽化潜热 ==
+  英文术语：latent heat of vaporisation, L_v
+  国际定义：The specific latent heat of vaporisation L_v is the thermal energy required to change unit mass of a liquid into vapour at its boiling point, with no change in temperature. For water L_v ≈ 2.26 × 10^6 J/kg, much larger than the latent heat of fusion.
+  例题：
+    例1：Find the energy to turn 1.0 kg of water at 100 °C into steam at 100 °C. L_v = 2.26 × 10^6 J/kg.
+    解：E = mL = 1.0 × 2.26 × 10^6 = 2.26 × 10^6 J.
+    例2：0.30 kg of boiling water becomes steam and absorbs 6.78 × 10^5 J. Determine L_v.
+    解：L_v = E/m = 6.78 × 10^5 / 0.30 = 2.26 × 10^6 J/kg.
+    例3：A kettle supplies 4.52 × 10^5 J to boil water. Calculate the mass vaporised. L_v = 2.26 × 10^6 J/kg.
+    解：m = E/L_v = 4.52 × 10^5 / 2.26 × 10^6 = 0.20 kg.
+  国内对照：人教版 八上「汽化和液化」
+  考点：用汽化潜热算沸腾吸热
+  可视化：GeoGebra「Vaporisation」图
+  实验：PhET「States of Matter: Basics」
+  易错点：沸腾时温度不变仍吸汽化潜热；量很大
+  Spike提示词：1kg 100°C 水变汽吸多少热（L_v=2.26e6）？
+  趣味叙事：Spike 烧开水：「2.26 百万焦，比烧开本身还多，汽化的代价高！」
+
+== 2.3.2.2 蒸发致冷 ==
+  英文术语：evaporation cooling, surface molecules
+  国际定义：Evaporation is the escape of the most energetic molecules from the surface of a liquid at any temperature below the boiling point. The average kinetic energy of the remaining liquid decreases, so its temperature falls (cooling by evaporation).
+  例题：
+    例1：Explain why a person feels cool when sweat evaporates from the skin.
+    解：The fastest-moving water molecules escape, leaving molecules of lower average kinetic energy behind, so the skin temperature drops.
+    例2：State two ways to increase the rate of evaporation from a wet surface.
+    解：Increase the surface area (spread the liquid out) and increase the air flow (wind) above it.
+    例3：A drop of alcohol at 20 °C evaporates although it is far below its boiling point. Explain.
+    解：Evaporation occurs at any temperature; only the most energetic surface molecules have enough energy to escape.
+  国内对照：人教版 八上「汽化和液化」
+  考点：解释出汗/酒精降温；蒸发任何温度发生
+  可视化：GeoGebra「Evap Cool」图
+  实验：PhET「States of Matter: Basics」
+  易错点：蒸发任何温度都行；沸腾才剧烈汽化
+  Spike提示词：为什么夏天洒水地面凉？
+  趣味叙事：Spike 洒水：「水分子逃跑带走热，地面降几度，Tom 乘凉！」
+
+== 2.3.3.1 定律内容 ==
+  英文术语：Boyle's law, P ∝ 1/V, constant T
+  国际定义：For a fixed mass of gas at constant temperature, the pressure is inversely proportional to its volume: P ∝ 1/V, so P₁V₁ = P₂V₂.
+  例题：
+    例1：A gas of volume 4.0 cm³ at 1.0 × 10^5 Pa is compressed to 2.0 cm³ at constant temperature. Find the new pressure.
+    解：P₁V₁ = P₂V₂. P₂ = P₁V₁/V₂ = (1.0 × 10^5 × 4.0)/2.0 = 2.0 × 10^5 Pa.
+    例2：State what happens to the pressure when the volume of a gas is halved at constant temperature.
+    解：By Boyle's law pressure doubles because P ∝ 1/V.
+    例3：A gas at 200 kPa and 3.0 L expands to 6.0 L at constant temperature. Find the new pressure.
+    解：P₂ = P₁V₁/V₂ = (200 × 3.0)/6.0 = 100 kPa.
+  国内对照：人教版 高中 气体定律
+  考点：定温下 P-V 反变；套公式
+  可视化：GeoGebra「Boyle's Law」图
+  实验：PhET「Gas Properties」
+  易错点：仅适用于定温定质量；P 与 V 成反比非正比
+  Spike提示词：气体体积压到一半(定温)，压强变几倍？
+  趣味叙事：Spike 压活塞：「体积减半压强翻倍，P₁V₁ 不变，挤就硬扛！」
+
+== 2.3.3.2 应用解题 ==
+  英文术语：solve Boyle, same mass
+  国际定义：To solve Boyle's law problems, keep the mass and temperature fixed and equate the products of pressure and volume in the two states: P₁V₁ = P₂V₂, then solve for the unknown quantity.
+  例题：
+    例1：P₁ = 100 kPa, V₁ = 2.0 L. The gas is compressed to V₂ = 0.50 L at constant temperature. Find P₂.
+    解：P₂ = P₁V₁/V₂ = (100 × 2.0)/0.50 = 400 kPa.
+    例2：A gas at 250 kPa has volume 1.2 L. Find its volume when the pressure is 600 kPa (constant T).
+    解：V₂ = P₁V₁/P₂ = (250 × 1.2)/600 = 0.50 L.
+    例3：Show that if the volume becomes one quarter, the pressure becomes four times. Use P₁V₁ = P₂V₂.
+    解：Let V₂ = V₁/4. Then P₂ = P₁V₁/(V₁/4) = 4P₁. Pressure is four times the original.
+  国内对照：人教版 高中 气体定律
+  考点：代入 P₁V₁=P₂V₂ 求未知
+  可视化：GeoGebra「Boyle Solve」算
+  实验：PhET「Gas Properties」
+  易错点：质量与温度须不变；先统一单位
+  Spike提示词：P₁=100kPa V₁=2L，压到 V₂=0.5L，P₂ 多少？
+  趣味叙事：Spike 压小：「体积 1/4，压强翻四倍到 400kPa，憋炸啦！」
+
+== 2.3.4.1 定律与开尔文 ==
+  英文术语：pressure law, absolute temperature, Kelvin
+  国际定义：For a fixed mass of gas at constant volume, the pressure is directly proportional to its absolute (thermodynamic) temperature measured in kelvin: P ∝ T, so P₁/T₁ = P₂/T₂. Temperature in kelvin is T(K) = t(°C) + 273.
+  例题：
+    例1：A gas at 27 °C and 1.0 × 10^5 Pa is heated to 327 °C at constant volume. Find the new pressure.
+    解：T₁ = 27 + 273 = 300 K, T₂ = 327 + 273 = 600 K. P₂ = P₁T₂/T₁ = (1.0 × 10^5 × 600)/300 = 2.0 × 10^5 Pa.
+    例2：Convert 0 °C and 100 °C to kelvin.
+    解：0 °C = 273 K, 100 °C = 373 K.
+    例3：State what must remain constant for the pressure law to hold.
+    解：The mass of the gas and its volume must both remain constant.
+  国内对照：人教版 高中 气体定律
+  考点：用绝对温度；定容 P-T 正比
+  可视化：GeoGebra「Pressure-Temp」图
+  实验：PhET「Gas Properties」
+  易错点：必须用 K 不是 °C；体积恒定才成立
+  Spike提示词：27°C 气体压强 1atm，升温到 327°C(定容)压强多少？
+  趣味叙事：Spike 升温罐子：「300K 到 600K 翻倍，压强也翻倍，别让罐炸！」
+
+== 2.3.4.2 应用解题 ==
+  英文术语：convert to K, solve
+  国际定义：In pressure-law problems, first convert each Celsius temperature to kelvin by adding 273, then use P₁/T₁ = P₂/T₂ with T in kelvin to find the unknown pressure or temperature.
+  例题：
+    例1：A fixed-mass gas at 200 K and 50 kPa is heated to 400 K at constant volume. Find the new pressure.
+    解：P₂ = P₁T₂/T₁ = (50 × 400)/200 = 100 kPa.
+    例2：Gas at 300 K has pressure 75 kPa. At what temperature in °C is the pressure 100 kPa?
+    解：T₂ = T₁P₂/P₁ = (300 × 100)/75 = 400 K. t = 400 − 273 = 127 °C.
+    例3：Show that doubling the absolute temperature doubles the pressure.
+    解：P₂/P₁ = T₂/T₁. If T₂ = 2T₁ then P₂ = 2P₁, so pressure doubles.
+  国内对照：人教版 高中 气体定律
+  考点：温标换算后代入公式
+  可视化：GeoGebra「PT Solve」算
+  实验：PhET「Gas Properties」
+  易错点：忘了加 273 直接用 °C 会错；体积不变
+  Spike提示词：定容气体 200K、50kPa，升到 400K 压强？
+  趣味叙事：Spike 翻倍温：「K 翻倍压强翻倍成 100kPa，温度这把推手猛！」
+
+== 2.3.5.1 因素 ==
+  英文术语：evaporation factors, temperature/surface/air
+  国际定义：The rate of evaporation increases when the temperature is higher, the surface area of the liquid is larger, and the air flow (or draught) over the surface is greater. It also increases in dry air.
+  例题：
+    例1：State three ways to make a wet cloth dry faster.
+    解：Raise the temperature, increase the exposed surface area, and place it where air flows freely.
+    例2：Explain why a puddle disappears faster on a hot windy day than on a cool still day.
+    解：Higher temperature and faster air flow both increase the rate at which energetic surface molecules escape.
+    例3：Why does spreading washing on a line dry it quicker than leaving it in a heap?
+    解：Spreading increases the surface area exposed to air, so evaporation is faster.
+  国内对照：人教版 八上「汽化和液化」
+  考点：列举加快蒸发的方法；解释现象
+  可视化：GeoGebra「Evap Factors」图
+  实验：PhET「States of Matter: Basics」
+  易错点：蒸发任何温度都行；不是非到沸点
+  Spike提示词：怎么让湿衣服干得快？
+  趣味叙事：Spike 晾衣：「摊开、晒阳、吹风，三管齐下，Jerry 的衣服秒干！」
+
+== 2.3.5.2 与沸腾区分 ==
+  英文术语：evaporation vs boiling, surface only
+  国际定义：Evaporation takes place only at the surface of a liquid, at any temperature below the boiling point, and is slow. Boiling takes place throughout the liquid (and at the surface), only at the boiling point, and is rapid with bubble formation.
+  例题：
+    例1：State two differences between evaporation and boiling.
+    解：Evaporation occurs at the surface at any temperature; boiling occurs throughout the liquid only at the boiling point.
+    例2：A puddle dries on a cool morning. Is this evaporation or boiling? Explain.
+    解：Evaporation, because it happens below the boiling point and only at the surface.
+    例3：Water in a pan bubbles at 100 °C. Name the process and state where it occurs.
+    解：Boiling; it occurs throughout the liquid and at the surface.
+  国内对照：人教版 八上「汽化和液化」
+  考点：区分蒸发与沸腾
+  可视化：GeoGebra「Evap vs Boil」对照
+  实验：PhET「States of Matter: Basics」
+  易错点：两者都汽化但条件不同；蒸发不限于沸点
+  Spike提示词：蒸发和沸腾有什么不同？
+  趣味叙事：Spike 比水：「蒸发是悄悄溜，沸腾是咕嘟冒，一个温吞一个炸裂！」
+
+== 3.1.1.1 四量定义 ==
+  英文术语：amplitude, wavelength, frequency, period
+  国际定义：The amplitude is the maximum displacement of a particle from its rest position. The wavelength λ is the distance between two successive points in phase (e.g. crest to crest). The frequency f is the number of waves passing a fixed point per second, in hertz (Hz). The period T is the time for one complete wave, T = 1/f.
+  例题：
+    例1：A wave has frequency 2.0 Hz. State its period.
+    解：T = 1/f = 1/2.0 = 0.50 s.
+    例2：The distance from one crest to the next crest is 3.0 m. State the wavelength.
+    解：λ = 3.0 m (wavelength is the crest-to-crest distance).
+    例3：A particle moves 5 cm from rest to its highest point. State the amplitude.
+    解：amplitude = 5 cm (maximum displacement from the rest position).
+  国内对照：人教版 八上「声现象」「光现象」、高中 机械波
+  考点：读波图识四量；单位(Hz, s, m)
+  可视化：GeoGebra「Wave Plotter」图像
+  实验：PhET「Wave on a String」「Waves」
+  易错点：振幅是位移非波长；f 单位 Hz=1/s
+  Spike提示词：频率 2Hz 周期多少？波长怎么量？
+  趣味叙事：Spike 甩绳：「每秒甩 2 下周期 0.5 秒；一个波峰到下一个是波长！」
+
+== 3.1.1.2 频率与周期互倒 ==
+  英文术语：T = 1/f, reciprocal
+  国际定义：The period T and frequency f of a wave are reciprocals: T = 1/f and f = 1/T. A higher frequency means a shorter period.
+  例题：
+    例1：A wave has frequency 4.0 Hz. Calculate its period.
+    解：T = 1/f = 1/4.0 = 0.25 s.
+    例2：The period of a wave is 0.10 s. Find its frequency.
+    解：f = 1/T = 1/0.10 = 10 Hz.
+    例3：If the frequency doubles, what happens to the period?
+    解：T = 1/f, so doubling f halves T to half its original value.
+  国内对照：人教版 八上「声现象」
+  考点：由 f 求 T 或反之；理解"每秒次数"
+  可视化：GeoGebra「T-f」关系
+  实验：PhET「Wave on a String」
+  易错点：T 越短波越快；f 翻倍 T 减半
+  Spike提示词：频率 4Hz 的周期是多少？
+  趣味叙事：Spike 掐表：「一秒四下，一下 0.25 秒，T 和 f 互为倒数，绝配！」
+
+== 3.1.2.1 公式 ==
+  英文术语：wave speed, v = fλ, medium
+  国际定义：The speed v of a wave is the distance travelled per unit time and equals the product of its frequency and wavelength: v = fλ. The speed depends on the medium; the frequency is set by the source.
+  例题：
+    例1：A wave has frequency 2.0 Hz and wavelength 3.0 m. Calculate its speed.
+    解：v = fλ = 2.0 × 3.0 = 6.0 m/s.
+    例2：A sound wave of speed 340 m/s has frequency 170 Hz. Find its wavelength.
+    解：λ = v/f = 340/170 = 2.0 m.
+    例3：Radio waves travel at 3.0 × 10^8 m/s with frequency 100 MHz. Find λ.
+    解：f = 100 × 10^6 = 1.0 × 10^8 Hz. λ = v/f = 3.0 × 10^8 / 1.0 × 10^8 = 3.0 m.
+  国内对照：人教版 八上「声」「光」、高中 波速
+  考点：v=fλ 计算；单位统一
+  可视化：GeoGebra「Wave Speed」图
+  实验：PhET「Wave on a String」
+  易错点：频率由源定不变；波速随介质变故 λ 变
+  Spike提示词：频率 2Hz 波长 3m 的波速多少？
+  趣味叙事：Spike 甩绳造波：「2 乘 3 等于 6 m/s，乘起来就是跑多快！」
+
+== 3.1.2.2 介质影响 ==
+  英文术语：speed depends on medium, f fixed
+  国际定义：When a wave enters a different medium, its frequency f stays the same (set by the source) but its speed v changes, so by v = fλ its wavelength λ changes.
+  例题：
+    例1：A wave of frequency 500 Hz has speed 340 m/s in air. It enters water where its speed is 1500 m/s. State what changes.
+    解：f stays 500 Hz. λ_air = 340/500 = 0.68 m; λ_water = 1500/500 = 3.0 m. Wavelength increases.
+    例2：Light of frequency 5.0 × 10^14 Hz in air (v ≈ 3.0 × 10^8 m/s) enters glass (v ≈ 2.0 × 10^8 m/s). Find the new wavelength.
+    解：λ_glass = v/f = 2.0 × 10^8 / 5.0 × 10^14 = 4.0 × 10^-7 m.
+    例3：State which wave quantity is fixed when a wave changes medium.
+    解：The frequency is fixed; speed and wavelength change.
+  国内对照：人教版 八上「声」「光」
+  考点：解释入水波长变；频率恒定
+  可视化：GeoGebra「Medium Effect」图
+  实验：PhET「Wave on a String」
+  易错点：换介质 f 不变；v 变导致 λ 变
+  Spike提示词：声音从空气入水，频率变吗？波长呢？
+  趣味叙事：Spike 钻水：「呼喊频率不变，水里跑得快波长拉长，Tom 听不真！」
+
+== 3.1.3.1 特征 ==
+  英文术语：transverse wave, crest, trough
+  国际定义：In a transverse wave the particles of the medium vibrate perpendicular to the direction of energy transfer. It has crests (maximum upward displacement) and troughs (maximum downward displacement). Examples: light, waves on a string, earthquake S-waves.
+  例题：
+    例1：State how to tell a wave is transverse from the motion of the medium.
+    解：The particles move at right angles to the direction the wave travels.
+    例2：Name the highest and lowest points on a transverse wave.
+    解：A crest is the highest point; a trough is the lowest point.
+    例3：Give two examples of transverse waves.
+    解：Light (electromagnetic) waves and waves on a string.
+  国内对照：人教版 高中 机械波
+  考点：识别横波；峰/谷；实例
+  可视化：GeoGebra「Transverse Wave」图
+  实验：PhET「Wave on a String」
+  易错点：横波靠剪切，一般不能在气体液体中长距离传
+  Spike提示词：甩动的绳子是横波还是纵波？
+  趣味叙事：Spike 上下甩绳：「质点上下抖、波左右跑，垂直就是横波，峰谷分明！」
+
+== 3.1.3.2 实例辨析 ==
+  英文术语：light is transverse, rope wave
+  国际定义：Light, waves on a string, and earthquake S-waves are transverse: the particles (or the field) oscillate at right angles to the direction of travel. The particles do not move forward with the wave; they only oscillate about their rest position.
+  例题：
+    例1：A red mark is tied on a rope. Does it travel to the other end when a wave passes?
+    解：No. The mark only moves up and down; the wave carries energy, not the matter.
+    例2：Explain why light is classified as a transverse wave.
+    解：Light can be polarised, which is only possible for waves whose oscillations are perpendicular to the travel direction.
+    例3：State whether a transverse wave transfers matter from one place to another.
+    解：No, it transfers energy only; particles return to their rest positions.
+  国内对照：人教版 高中 机械波
+  考点：判断给定波是否横波；澄清"质点随波走"误区
+  可视化：GeoGebra「Transverse Demo」演示
+  实验：PhET「Wave on a String」
+  易错点：质点只在原地振动不随波前进
+  Spike提示词：绳波上的红点会跟着波跑到对岸吗？
+  趣味叙事：Spike 点红绳：「红点只上下蹦，不挪窝，波过去它还在原地，骗不了你！」
+
+== 3.1.4.1 特征 ==
+  英文术语：longitudinal wave, compression, rarefaction
+  国际定义：In a longitudinal wave the particles of the medium vibrate parallel to the direction of energy transfer. It consists of compressions (regions of high pressure/density) and rarefactions (regions of low pressure/density). Sound is a longitudinal wave.
+  例题：
+    例1：State how a longitudinal wave differs from a transverse wave.
+    解：Particles vibrate parallel (not perpendicular) to the direction of travel.
+    例2：Give an example of a longitudinal wave.
+    解：Sound travelling through air is longitudinal.
+    例3：Describe the spacing of particles in a compression.
+    解：Particles are close together, giving high density and high pressure.
+  国内对照：人教版 高中 机械波
+  考点：识别纵波；密/疏部；实例(声)
+  可视化：GeoGebra「Longitudinal Wave」图
+  实验：PhET「Wave Interference」
+  易错点：纵波无峰谷只有疏密；声音是纵波
+  Spike提示词：声波是横波还是纵波？怎么看疏密？
+  趣味叙事：Spike 喊一嗓子：「空气一会挤密一会拉疏，顺着传，这就是纵波！」
+
+== 3.1.4.2 疏密辨析 ==
+  英文术语：compression vs rarefaction, density variation
+  国际定义：A compression is a region where the particles of the medium are closest together (high density, high pressure). A rarefaction is a region where the particles are furthest apart (low density, low pressure). They alternate as the wave travels.
+  例题：
+    例1：On a sound wave diagram, where is the pressure highest?
+    解：At a compression, where particles are most crowded.
+    例2：Compare the particle spacing in a rarefaction with that in a compression.
+    解：In a rarefaction particles are spread out; in a compression they are close together.
+    例3：Does a longitudinal wave have crests and troughs?
+    解：No; it has compressions and rarefactions, not crests and troughs.
+  国内对照：人教版 高中 机械波
+  考点：区分密部与疏部；对应压强
+  可视化：GeoGebra「Compression」图
+  实验：PhET「Wave Interference」
+  易错点：密部不是"波峰"；纵波无上下峰谷
+  Spike提示词：弹簧上的纵波密部和疏部像什么？
+  趣味叙事：Spike 压弹簧：「一圈挤密一圈拉疏，像毛毛虫一节节拱过去！」
+
+== 3.1.5.1 定律 ==
+  英文术语：reflection, angle of incidence = reflection
+  国际定义：When a wave is reflected at a boundary, the angle of incidence equals the angle of reflection, both measured from the normal. The speed, frequency and wavelength are unchanged; only the direction changes.
+  例题：
+    例1：A ray strikes a mirror at 30° to the normal. State the angle of reflection.
+    解：By the law of reflection, angle of reflection = 30°.
+    例2：State what stays the same after reflection of a water wave.
+    解：Speed, frequency and wavelength stay the same; only the direction changes.
+    例3：A wave hits a barrier at 45° to the surface (not the normal). Find the angle of incidence.
+    解：Angle of incidence measured from the normal = 90° − 45° = 45°; reflection is also 45° to the normal.
+  国内对照：人教版 八上「光的反射」
+  考点：反射定律；水波/声波反射实例
+  可视化：GeoGebra「Wave Reflection」图
+  实验：PhET「Wave on a String」「Bending Light」
+  易错点：反射角=入射角都是对法线；波速不变
+  Spike提示词：光线以 30° 入射镜面，反射角多少？
+  趣味叙事：Spike 朝镜子吠：「进去 30 出来 30，对称反弹，Tom 被自己的叫声吓一跳！」
+
+== 3.1.5.2 实例 ==
+  英文术语：echo, water wave bounce
+  国际定义：Reflection produces an echo (sound reflected from a hard surface), water waves bounce off a wall, and light reflected from a mirror forms an image. The reflected wave has the same speed and frequency as the incident wave.
+  例题：
+    例1：Explain how an echo is produced.
+    解：Sound reflects off a distant surface and returns to the listener, arriving later than the direct sound.
+    例2：A cliff is 170 m away. Sound speed is 340 m/s. Calculate the time for an echo to return.
+    解：distance there and back = 2 × 170 = 340 m. t = d/v = 340/340 = 1.0 s.
+    例3：State one property unchanged when light reflects from a mirror.
+    解：The frequency (and speed, wavelength) of the light is unchanged.
+  国内对照：人教版 八上「光的反射」「声」
+  考点：列举反射实例；解释回声
+  可视化：GeoGebra「Reflection Cases」图
+  实验：PhET「Wave on a String」
+  易错点：反射前后波速频率不变；仅方向变
+  Spike提示词：对着山崖喊为什么有回声？
+  趣味叙事：Spike 对崖吼：「声波撞山弹回，延迟到达耳朵，echo 来啦！」
+
+== 3.1.6.1 成因 ==
+  英文术语：refraction, change speed, bend
+  国际定义：Refraction is the change in direction of a wave as it crosses a boundary between two media in which its speed changes. The frequency stays the same but the wavelength changes, so the wave bends unless it travels along the normal.
+  例题：
+    例1：Light enters water from air. What changes, speed or frequency?
+    解：Speed changes (decreases in water); frequency stays the same, so wavelength decreases.
+    例2：Explain why a straw looks bent in water.
+    解：Light slows at the water surface and changes direction; the eye traces it straight on, so the straw appears bent.
+    例3：A wave crosses a boundary and speeds up. Does it bend towards or away from the normal?
+    解：It bends away from the normal because it is entering a faster medium.
+  国内对照：人教版 八上「光的折射」
+  考点：折射成因(变速)；频率不变波长变；偏折方向
+  可视化：GeoGebra「Wave Refraction」图
+  实验：PhET「Bending Light」「Waves」
+  易错点：折射时频率不变；入密介质(慢)弯向法线
+  Spike提示词：光从空气进水中为什么弯？
+  趣味叙事：Spike 戳水面试光：「进水变慢拐向法线，像 Tom 跑进泥地脚一歪！」
+
+== 3.1.6.2 偏折方向 ==
+  英文术语：towards/away from normal, denser medium
+  国际定义：When a wave passes from a less dense (faster) to a more dense (slower) medium it bends towards the normal. When it passes from a more dense to a less dense medium it bends away from the normal. Frequency is unchanged.
+  例题：
+    例1：Light goes from air into glass. State whether it bends towards or away from the normal.
+    解：Glass is more dense (slower), so light bends towards the normal.
+    例2：Light goes from glass into air. State the bending direction.
+    解：Air is less dense (faster), so light bends away from the normal.
+    例3：A wave travels along the normal across a boundary. What happens to its direction?
+    解：No bending; it continues straight because the angle of incidence is 0°.
+  国内对照：人教版 八上「光的折射」
+  考点：判断偏折方向；画折射光路
+  可视化：GeoGebra「Bend Direction」图
+  实验：PhET「Bending Light」
+  易错点：看介质疏密而非"空气/水"标签；频率不变
+  Spike提示词：光从玻璃射入空气，弯向还是弯离法线？
+  趣味叙事：Spike 出玻璃：「玻璃密空气疏，光提速拐离法线，像 Jerry 窜出泥地！」

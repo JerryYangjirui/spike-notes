@@ -1,0 +1,359 @@
+== 4.2.1.1 公式 ==
+  练习题：
+    1. [1] State the equation linking electrical power P, potential difference V and current I.
+        答：P = VI.
+    2. [2] A lamp is connected to a 12 V supply and carries a current of 2.5 A. Calculate its power.
+        答：P = VI = 12 × 2.5 = 30 W.
+    3. [2] A heater is rated 1000 W at 220 V. Determine the current through it.
+        答：I = P/V = 1000 / 220 = 4.55 A (3 s.f.).
+    4. [2] Write down the two alternative forms of the power equation obtained from V = IR.
+        答：P = I²R and P = V²/R.
+    5. [2] A 60 W bulb is connected across 240 V. Find the current.
+        答：I = P/V = 60 / 240 = 0.25 A.
+    6. [2] Explain why a bulb with a higher power rating does not necessarily carry a larger current.
+        答：Current also depends on voltage (I = P/V); a high-power bulb on a high voltage can carry a small current.
+
+== 4.2.1.2 推导式 ==
+  练习题：
+    1. [1] Write the power equation in terms of current I and resistance R.
+        答：P = I²R.
+    2. [1] Write the power equation in terms of voltage V and resistance R.
+        答：P = V²/R.
+    3. [2] A 5 Ω resistor carries a current of 4 A. Calculate the power dissipated.
+        答：P = I²R = 4² × 5 = 16 × 5 = 80 W.
+    4. [3] Two resistors, 10 Ω and 20 Ω, are connected in parallel across 12 V. Show that the 10 Ω resistor dissipates more power.
+        答：P = V²/R. P₁ = 12²/10 = 14.4 W; P₂ = 12²/20 = 7.2 W. 14.4 > 7.2, so the 10 Ω resistor is brighter.
+    5. [2] State which power equation is most useful for comparing lamps in series. Explain.
+        答：P = I²R, because in series the current I is the same through each lamp, so power depends on R.
+    6. [2] A 8 Ω resistor has 3 A through it. Find the power, and the voltage across it.
+        答：P = I²R = 9 × 8 = 72 W; V = IR = 3 × 8 = 24 V.
+
+== 4.2.2.1 公式 ==
+  练习题：
+    1. [1] Write the equation for electrical energy E in terms of V, I and t.
+        答：E = VIt (also E = Pt).
+    2. [2] A 220 V appliance carries 5 A for 10 s. Calculate the energy transferred in J.
+        答：E = VIt = 220 × 5 × 10 = 11 000 J.
+    3. [2] A 2 kW heater runs for 3 hours. Calculate the energy used in kWh.
+        答：E = Pt = 2 × 3 = 6 kWh.
+    4. [2] A 60 W bulb is on for 5 minutes. Find the energy in J.
+        答：t = 300 s; E = Pt = 60 × 300 = 18 000 J.
+    5. [1] State the unit of electrical energy in the SI system.
+        答：The joule (J).
+    6. [2] Explain why kWh rather than J is used on electricity bills.
+        答：J is too small for household amounts; kWh is a convenient larger unit equal to 3.6 × 10⁶ J.
+
+== 4.2.2.2 焦与千瓦时 ==
+  练习题：
+    1. [1] State the number of joules in 1 kWh.
+        答：1 kWh = 3.6 × 10⁶ J.
+    2. [2] Convert 1.08 × 10⁷ J into kWh.
+        答：1.08 × 10⁷ / 3.6 × 10⁶ = 3.0 kWh.
+    3. [2] A device uses 2.5 kWh. Express this in joules.
+        答：2.5 × 3.6 × 10⁶ = 9.0 × 10⁶ J.
+    4. [2] How many joules are in 0.5 kWh?
+        答：0.5 × 3.6 × 10⁶ = 1.8 × 10⁶ J.
+    5. [1] State the unit charged by electricity suppliers.
+        答：The kilowatt-hour (kWh), also called a "unit" of electricity.
+    6. [2] A household uses 8 kWh in a day. Calculate this energy in J.
+        答：8 × 3.6 × 10⁶ = 2.88 × 10⁷ J.
+
+== 4.2.3.1 电费计算 ==
+  练习题：
+    1. [2] A 1000 W heater is used for 2 hours at $0.15 per kWh. Calculate the cost.
+        答：P = 1.0 kW; E = 1.0 × 2 = 2 kWh; cost = 2 × 0.15 = $0.30.
+    2. [2] A 60 W bulb is left on for 10 hours at $0.20 per kWh. Find the cost.
+        答：P = 0.060 kW; E = 0.060 × 10 = 0.60 kWh; cost = 0.60 × 0.20 = $0.12.
+    3. [3] A 2.5 kW oven runs for 1.5 h at $0.12 per kWh. Determine the cost.
+        答：E = 2.5 × 1.5 = 3.75 kWh; cost = 3.75 × 0.12 = $0.45.
+    4. [1] State the two unit conversions needed before using cost = power × time × price.
+        答：Power must be in kW and time in hours.
+    5. [2] Explain why you must not multiply watts by hours directly to find kWh.
+        答：kWh requires kW; 1000 W = 1 kW, so watts must be divided by 1000 first.
+    6. [2] A 1500 W kettle is used for 0.5 h at $0.10 per kWh. Find the cost.
+        答：P = 1.5 kW; E = 1.5 × 0.5 = 0.75 kWh; cost = 0.75 × 0.10 = $0.075.
+
+== 4.2.3.2 节能 ==
+  练习题：
+    1. [2] A 60 W filament lamp and an 8 W LED give the same brightness for 5 h. Find the energy saved by the LED in kWh.
+        答：E_fil = 0.060 × 5 = 0.30 kWh; E_led = 0.008 × 5 = 0.040 kWh; saved = 0.26 kWh.
+    2. [2] Two lamps, 40 W and 100 W, are each on 3 h. Find how much more energy the 100 W lamp uses.
+        答：E₁ = 0.040 × 3 = 0.12 kWh; E₂ = 0.100 × 3 = 0.30 kWh; difference = 0.18 kWh.
+    3. [2] State two ways to reduce the energy used by an appliance.
+        答：Reduce its power P, or reduce the time t it is used (since E = Pt).
+    4. [2] Explain why an LED lamp saves energy compared with a filament lamp of equal brightness.
+        答：For the same light output the LED has a much smaller power rating, so E = Pt is smaller.
+    5. [1] Write the equation for energy used by an appliance.
+        答：E = Pt (with P in kW, t in h, E in kWh).
+    6. [2] A TV (120 W) is left on 4 h instead of 2 h. Calculate the extra energy used in kWh.
+        答：Extra t = 2 h; extra E = 0.120 × 2 = 0.24 kWh.
+
+== 4.2.4.1 保险丝原理 ==
+  练习题：
+    1. [1] State the purpose of a fuse in a circuit.
+        答：To melt and break the circuit if the current exceeds its rated value, protecting against overcurrent.
+    2. [2] A circuit normally carries 3 A. State a suitable fuse rating and give a reason.
+        答：A 5 A fuse: just above 3 A so it allows normal use but blows in a fault.
+    3. [2] Explain, in terms of heating, how a fuse protects a circuit.
+        答：Excess current heats the thin fuse wire above its melting point; it melts and opens the circuit.
+    4. [2] A 13 A fuse is fitted but the normal current is 3 A. State a problem with this choice.
+        答：It is far too high, so it may not blow during a fault and fails to protect the circuit.
+    5. [1] In which wire is the fuse placed?
+        答：In series with the live wire.
+    6. [2] Explain why the fuse must be in the live wire, not the neutral wire.
+        答：Breaking the live wire disconnects the high-potential supply; a neutral fuse would leave the circuit live and dangerous.
+
+== 4.2.4.2 选用原则 ==
+  练习题：
+    1. [2] An appliance normally draws 2.0 A. Choose between a 3 A and a 13 A fuse. Explain.
+        答：Choose 3 A: just above 2 A and will blow in most faults; 13 A is too high to protect.
+    2. [2] State why a 1 A fuse is unsuitable for a device whose normal current is 2 A.
+        答：The normal current exceeds 1 A, so the fuse would melt during ordinary operation.
+    3. [2] A circuit works at 4 A. Choose between 5 A and 10 A fuses, giving a reason.
+        答：Choose 5 A: just above 4 A, protects without nuisance blowing; 10 A is too high.
+    4. [1] State the rule for selecting a fuse rating.
+        答：Pick the smallest standard rating above the normal current but well below a dangerous fault current.
+    5. [2] Explain the danger of using a fuse with too high a rating.
+        答：It will not melt in a fault, so the circuit stays live and may overheat or catch fire.
+    6. [2] A device needs 6 A normally. Which of 5 A, 7 A, 13 A is correct? Give reasons.
+        答：7 A: above 6 A for normal use and will blow in a fault; 5 A would blow normally, 13 A too high.
+
+== 4.2.5.1 地线作用 ==
+  练习题：
+    1. [1] State the purpose of the earth wire.
+        答：To connect the metal case to the ground so fault current drains away safely.
+    2. [2] Explain how the earth wire protects a person touching a faulty washing machine.
+        答：If live touches the case, current flows to earth through the earth wire, blowing the fuse and making the case safe.
+    3. [2] State what happens to the fuse when a fault sends current to earth.
+        答：The large fault current blows the fuse, breaking the circuit and disconnecting the supply.
+    4. [1] Which part of an earthed appliance must be connected to earth?
+        答：The metal case (the conducting outer casing).
+    5. [2] Explain why an earthed appliance needs a metal case to benefit from earthing.
+        答：A metal case can become live in a fault; earthing safely removes that fault current, which is unnecessary for an insulating case.
+    6. [2] Describe what could happen if a metal-case appliance had no earth wire and developed a fault.
+        答：The case could become live; touching it would give an electric shock because fault current has no safe path.
+
+== 4.2.5.2 双重绝缘 ==
+  练习题：
+    1. [2] A hairdryer has a plastic case and the double-square symbol. State whether it needs an earth wire.
+        答：No earth wire needed, because double insulation prevents the user touching any live part.
+    2. [1] Identify the symbol that shows an appliance is double insulated.
+        答：The double-square (two nested squares) symbol.
+    3. [2] Explain why a plastic-cased drill is safe without an earth wire.
+        答：The plastic case is an insulator, so a fault cannot put live voltage on a touchable surface.
+    4. [1] State what "double insulation" means.
+        答：Two layers of insulation (or a non-conducting case) so the user cannot touch live parts.
+    5. [2] State one advantage of double insulation over earthing.
+        答：No earth wire is required, so the appliance is safer to use with two-pin plugs and avoids earth faults.
+    6. [2] Explain why a metal-cased kettle still needs an earth wire even if well built.
+        答：A metal case can become live in a fault; only earthing gives a safe low-resistance path to blow the fuse.
+
+== 4.3.1.1 磁极作用 ==
+  练习题：
+    1. [1] State what happens when two N poles of magnets are brought close together.
+        答：They repel each other.
+    2. [1] State what happens when a N pole is brought near an S pole.
+        答：They attract each other.
+    3. [2] A magnet is cut in half between its poles. State the poles of the two new pieces.
+        答：Each half becomes a full magnet with its own N and S pole.
+    4. [1] State the direction of the magnetic field outside a magnet.
+        答：From the N pole to the S pole.
+    5. [2] Explain, using the poles, why a compass needle points north near a bar magnet's N pole.
+        答：The compass N pole is repelled by the magnet's N pole and attracted to its S pole, aligning N-to-S.
+    6. [2] Two magnets are arranged N–S then S–N facing. State and explain the force in each case.
+        答：N–S attract (unlike poles); S–N also attract (unlike poles). Like poles would repel.
+
+== 4.3.1.2 磁场方向 ==
+  练习题：
+    1. [1] State the direction of magnetic field lines outside a bar magnet.
+        答：From N pole to S pole.
+    2. [1] State the direction of magnetic field lines inside a bar magnet.
+        答：From S pole to N pole (forming closed loops).
+    3. [2] Where is the magnetic field strongest around a bar magnet? Explain.
+        答：Near the poles, where the field lines are closest together.
+    4. [1] State what the closeness of field lines shows.
+        答：The strength of the field (closer lines = stronger field).
+    5. [2] Explain why magnetic field lines never cross.
+        答：At any point the field has a single direction; crossing would mean two directions, which is impossible.
+    6. [2] A small compass is placed in a field. State which pole points along the field line.
+        答：The compass N pole points in the direction of the field (N-to-S outside).
+
+== 4.3.2.1 结构与强弱 ==
+  练习题：
+    1. [2] State two ways to increase the strength of an electromagnet.
+        答：Increase the current, or increase the number of turns on the coil.
+    2. [1] What happens to the magnetism when the current is switched off?
+        答：The magnetic field disappears.
+    3. [2] Explain why a soft-iron core is used rather than steel in an electromagnet.
+        答：Soft iron magnetises and demagnetises easily, so the field switches on and off quickly.
+    4. [1] Name the coil of wire in an electromagnet.
+        答：A solenoid.
+    5. [2] State what is placed inside the solenoid to strengthen the field, and why.
+        答：A soft-iron core, because iron greatly increases the magnetic field produced by the coil.
+    6. [2] Explain why an electromagnet is not a permanent magnet.
+        答：Its magnetism exists only while current flows; switch off the current and the field vanishes.
+
+== 4.3.2.2 应用 ==
+  练习题：
+    1. [2] Explain one advantage of an electromagnet in a scrapyard crane.
+        答：Current on attracts scrap; current off releases it, so loads are lifted and dropped without manual handling.
+    2. [1] State the use of a relay.
+        答：To use a small current in one circuit to switch a larger current in another circuit.
+    3. [2] Give two everyday devices that contain electromagnets.
+        答：Electric bell and loudspeaker (also relay, crane).
+    4. [2] Explain the key advantage of an electromagnet over a permanent magnet in controls.
+        答：Its magnetism can be switched on and off by controlling the current, allowing remote control.
+    5. [1] State the energy change in a loudspeaker using an electromagnet.
+        答：Electrical energy → sound (kinetic) energy.
+    6. [2] Describe how an electric bell uses an electromagnet repeatedly.
+        答：The electromagnet pulls the striker; this breaks the circuit, the magnet releases, and the cycle repeats rapidly.
+
+== 4.3.3.1 效应 ==
+  练习题：
+    1. [1] Name the effect that produces a force on a current-carrying wire in a magnetic field.
+        答：The motor effect.
+    2. [2] State the energy transfer in a device using the motor effect.
+        答：Electrical energy → kinetic (mechanical) energy.
+    3. [1] Is the force on the wire parallel or perpendicular to the magnetic field?
+        答：Perpendicular to both the current and the magnetic field.
+    4. [2] Explain why a current-carrying wire experiences a force in a magnetic field.
+        答：The field of the current interacts with the external magnetic field, producing a force (motor effect).
+    5. [1] State the device that uses the motor effect to produce rotation.
+        答：An electric motor.
+    6. [2] Describe the directions that are mutually perpendicular in the motor effect.
+        答：The current direction, the magnetic field direction, and the force direction are all at right angles.
+
+== 4.3.3.2 力的大小 ==
+  练习题：
+    1. [2] A wire of length 0.20 m carries 3.0 A perpendicular to a 0.50 T field. Calculate the force.
+        答：F = BIL = 0.50 × 3.0 × 0.20 = 0.30 N.
+    2. [1] State the equation for the force on a wire in a magnetic field.
+        答：F = BIL (when perpendicular).
+    3. [2] State what happens to the force if the current is doubled.
+        答：The force doubles, because F is proportional to I.
+    4. [1] State the force when the wire is parallel to the magnetic field.
+        答：Zero.
+    5. [2] Explain why the force is zero when the wire is parallel to the field.
+        答：The force is maximum only at 90°; at 0° (parallel) there is no component of wire across the field.
+    6. [2] A wire in a 0.40 T field carries 2.0 A and feels 0.16 N. Find its length in the field.
+        答：L = F/(BI) = 0.16 / (0.40 × 2.0) = 0.20 m.
+
+== 4.3.4.1 三指对应 ==
+  练习题：
+    1. [1] State which hand is used in Fleming's rule for motors.
+        答：The left hand.
+    2. [2] State which finger represents the force in Fleming's left-hand rule.
+        答：The thumb represents the force (F).
+    3. [2] In the left-hand rule, what do the first finger and second finger represent?
+        答：First finger = magnetic field (B); second finger = current (I).
+    4. [2] Use the left-hand rule: current up, field left-to-right. State the force direction.
+        答：Thumb points out of the page (force is out of the page).
+    5. [1] State the condition that the three fingers must satisfy.
+        答：They must be mutually at right angles (90°).
+    6. [2] Explain why the three fingers must be perpendicular in Fleming's rule.
+        答：Force, field and current are mutually perpendicular, so the rule requires them 90° apart.
+
+== 4.3.4.2 常见误区 ==
+  练习题：
+    1. [1] State which hand rule is used to find the force on a motor's coil.
+        答：The left-hand rule.
+    2. [2] A coil is rotated in a field to generate current. Which hand rule gives current direction?
+        答：The right-hand rule (generator/induction effect).
+    3. [2] Explain why using the right hand for a motor gives a wrong direction.
+        答：The right hand is for induction (force → current), the reverse, so it gives the opposite force direction.
+    4. [1] Name the rule used for electromagnetic induction.
+        答：Fleming's right-hand rule.
+    5. [2] State the energy change for which the left-hand rule applies.
+        答：Electrical → kinetic (motor effect, current to force).
+    6. [2] Explain the difference between the left- and right-hand rules in one sentence each.
+        答：Left hand: current + field → force (motor). Right hand: motion + field → current (generator).
+
+== 4.3.5.1 感应电流条件 ==
+  练习题：
+    1. [2] State the condition needed to induce a current in a coil.
+        答：The coil must cut magnetic field lines, or the magnetic flux through it must change.
+    2. [2] A magnet is held stationary inside a coil. State whether a current is induced.
+        答：No, because there is no change in flux (no cutting of field lines).
+    3. [1] State the energy transfer in electromagnetic induction.
+        答：Mechanical energy → electrical energy.
+    4. [2] Explain why moving a magnet in and out of a coil induces a current only while moving.
+        答：Current is induced only while flux changes; stationary magnet means constant flux, so no EMF.
+    5. [1] Name the process that produces electricity in a bicycle dynamo.
+        答：Electromagnetic induction.
+    6. [2] State whether the induced current is DC or AC in a rotating coil generator, and why.
+        答：AC, because the induced current reverses each half-turn as the coil rotates.
+
+== 4.3.5.2 影响因素 ==
+  练习题：
+    1. [2] A coil is spun faster in a magnetic field. State the effect on the induced current.
+        答：The induced current increases, because faster cutting gives a larger EMF.
+    2. [2] State two other ways to increase the induced EMF.
+        答：Use a stronger magnet, or increase the number of turns on the coil.
+    3. [1] Does spinning faster change the direction of the induced current?
+        答：No; speed affects magnitude only.
+    4. [2] Explain, using the Lenz's law idea, how the induced current opposes the change.
+        答：The induced current flows so as to oppose the motion/flux change causing it (right-hand rule gives its direction).
+    5. [2] A stronger magnet is used but speed kept the same. State and explain the effect.
+        答：EMF increases, because a stronger field B gives a larger induction.
+    6. [1] State which hand rule gives the direction of an induced current.
+        答：Fleming's right-hand rule.
+
+== 4.3.6.1 原理 ==
+  练习题：
+    1. [1] State the energy change in a generator.
+        答：Mechanical energy → electrical energy.
+    2. [2] How does a generator differ from a motor in energy change?
+        答：Motor: electrical → kinetic; generator: kinetic → electrical (the reverse).
+    3. [1] What type of current does a simple generator produce?
+        答：Alternating current (AC).
+    4. [2] Explain why a generator produces AC rather than DC.
+        答：The induced current reverses every half-turn as the coil rotates in the field.
+    5. [1] Name the device that converts motion into electricity by induction.
+        答：A generator (or dynamo).
+    6. [2] State why a generator needs a magnetic field to work.
+        答：A changing flux through the coil is required to induce an EMF; no field means no induction.
+
+== 4.3.6.2 交流电 ==
+  练习题：
+    1. [2] State one difference between AC from a generator and DC from a battery.
+        答：AC reverses direction periodically; DC flows in one constant direction.
+    2. [2] Why does a simple generator produce AC rather than DC?
+        答：The coil's induced current reverses each half-rotation as it turns in the field.
+    3. [1] Give one everyday example of an AC supply.
+        答：The mains electricity supply in homes.
+    4. [1] State the type of current supplied by a battery.
+        答：Direct current (DC).
+    5. [2] Explain the meaning of "alternating" in AC.
+        答：The current repeatedly reverses its direction, changing smoothly in magnitude and sign.
+    6. [2] State one advantage of AC over DC for transmission (hint: transformers).
+        答：AC can be stepped up by transformers to a high voltage, reducing current and I²R loss in cables.
+
+== 4.3.7.1 变压原理 ==
+  练习题：
+    1. [2] A transformer has 100 primary turns and 200 secondary turns. Is it step-up or step-down?
+        答：Step-up, because Ns > Np, so Vs = (Ns/Np)Vp = 2Vp.
+    2. [3] Primary 500 turns, secondary 50 turns, input 240 V. Find the output voltage.
+        答：Vs = Vp × Ns/Np = 240 × 50/500 = 24 V.
+    3. [1] Write the transformer equation linking voltages and turns.
+        答：Vp/Vs = Np/Ns.
+    4. [2] Explain why a transformer does not work with DC.
+        答：DC gives no changing flux, so no EMF is induced in the secondary coil.
+    5. [2] A transformer has equal turns on both coils. State the output voltage if input is 12 V.
+        答：Vs = Vp (1:1), so output = 12 V (isolating transformer).
+    6. [2] State the essential parts of a transformer and their roles.
+        答：Two coils (primary, secondary) on a shared iron core; the core links the changing flux between them.
+
+== 4.3.7.2 升压与降压 ==
+  练习题：
+    1. [3] Step-up transformer: Vp = 12 V, Ip = 2.0 A, Vs = 24 V. Find Is, assuming no loss.
+        答：VpIp = VsIs → Is = 12 × 2.0 / 24 = 1.0 A.
+    2. [2] A transformer is step-down with Ns = Np/4. State what happens to the current.
+        答：Voltage is quartered, so current is increased fourfold (power conserved).
+    3. [2] Explain why stepping up voltage for transmission reduces energy loss.
+        答：Higher voltage means lower current for the same power; heat loss I²R in cables is reduced.
+    4. [1] State the power relationship for an ideal transformer.
+        答：Input power = output power, so VpIp = VsIs.
+    5. [2] A step-down transformer has 1000 primary and 100 secondary turns, input 230 V. Find Vs.
+        答：Vs = Vp × Ns/Np = 230 × 100/1000 = 23 V.
+    6. [2] State why, in a step-up transformer, the secondary current is less than the primary current.
+        答：Power is conserved (VpIp = VsIs); raising V lowers I, so Is < Ip.

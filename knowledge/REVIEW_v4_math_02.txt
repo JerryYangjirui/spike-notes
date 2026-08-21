@@ -1,0 +1,485 @@
+== 1.7.1.1 加减法 ==
+  英文术语：fraction, numerator, denominator, common denominator
+  国际定义：To add or subtract fractions with the same denominator, add or subtract the numerators and keep the denominator: a/b + c/b = (a + c)/b and a/b − c/b = (a − c)/b. For fractions with different denominators, first rewrite them with a common denominator, then add or subtract the numerators.
+  例题：
+    例1：Calculate 2/3 + 3/4.
+    解：Common denominator of 3 and 4 is 12. 2/3 = 8/12, 3/4 = 9/12. 8/12 + 9/12 = 17/12 = 1 5/12.
+    例2：Find 5/6 − 1/4.
+    解：Common denominator 12. 5/6 = 10/12, 1/4 = 3/12. 10/12 − 3/12 = 7/12.
+    例3：State the first step when adding 1/2 and 1/5.
+    解：Find a common denominator (10): 1/2 = 5/10, 1/5 = 2/10, then add numerators: 5/10 + 2/10 = 7/10.
+  国内对照：人教版 五下「分数的加法和减法」
+  考点：2/3 + 3/4 = 17/12；异分母通分
+  可视化：GeoGebra「Fraction Circle」分数饼图
+  实验：无
+  易错点：异分母先通分；分子相加分母不变（同分母时）
+  Spike提示词：2/3 + 3/4 = ? 先通分到几？
+  趣味叙事：Tom 偷 2/3 块 Jerry 的奶酪，Jerry 偷 3/4 块 Tom 的鱼——「加起来 17/12 块，谁欠谁？」
+
+== 1.7.1.2 乘除法 ==
+  英文术语：multiply fractions, divide fractions, reciprocal
+  国际定义：To multiply fractions, multiply the numerators and multiply the denominators: a/b × c/d = ac/bd. To divide by a fraction, multiply by its reciprocal (invert the second fraction): a/b ÷ c/d = a/b × d/c. Cancel common factors before multiplying to keep the working simple.
+  例题：
+    例1：Calculate 5/6 ÷ 2/3.
+    解：5/6 ÷ 2/3 = 5/6 × 3/2 = 15/12 = 5/4.
+    例2：Find 2/5 × 3/4.
+    解：(2 × 3) / (5 × 4) = 6/20 = 3/10.
+    例3：Simplify 3/8 ÷ 9/4.
+    解：3/8 × 4/9 = 12/72 = 1/6.
+  国内对照：人教版 六上「分数乘法」
+  考点：5/6 ÷ 2/3 = 5/6 × 3/2 = 5/4
+  可视化：GeoGebra「Fraction」乘法演示
+  实验：无
+  易错点：除法变乘以倒数；先约分再乘更简便
+  Spike提示词：5/6 ÷ 2/3 = ? 为什么要翻倒数？
+  趣味叙事：Spike 翻牌子：「除以 2/3 等于乘 3/2，奶酪翻倍香！」
+
+== 1.7.1.3 化简 ==
+  英文术语：simplify fraction, cancel common factor
+  国际定义：To simplify a fraction, divide both the numerator and the denominator by their highest common factor (HCF) until the numerator and denominator are coprime (have no common factor greater than 1). The value of the fraction is unchanged.
+  例题：
+    例1：Simplify 18/24.
+    解：HCF of 18 and 24 is 6. 18 ÷ 6 / 24 ÷ 6 = 3/4.
+    例2：Write 8/12 in its simplest form.
+    解：Divide numerator and denominator by 4: 8/12 = 2/3.
+    例3：Show that 45/60 = 3/4.
+    解：HCF is 15. 45 ÷ 15 / 60 ÷ 15 = 3/4.
+  国内对照：人教版 五下「分数的意义和性质」
+  考点：8/12 = 2/3；分子分母同约
+  可视化：无
+  实验：无
+  易错点：约的是因子不是项；约到互质为止
+  Spike提示词：把 18/24 化简到最简
+  趣味叙事：Spike 约分：「18 和 24 同除 6，得 3/4，干净！」
+
+== 1.7.2.1 有限小数运算 ==
+  英文术语：decimal, terminating decimal, align decimal point
+  国际定义：A terminating decimal has a finite number of digits after the decimal point. To add or subtract, align the decimal points and work as for whole numbers, placing the decimal point in the answer directly below. To multiply, multiply as whole numbers then give the answer as many decimal places as the total in the two factors. To divide, use long division and align the decimal point in the quotient.
+  例题：
+    例1：Calculate 0.3 × 0.2.
+    解：3 × 2 = 6. Total decimal places = 1 + 1 = 2, so 0.3 × 0.2 = 0.06.
+    例2：Find 1.25 + 0.4.
+    解：Align the points: 1.25 + 0.40 = 1.65.
+    例3：Calculate 4.8 ÷ 1.2.
+    解：Multiply both numbers by 10: 48 ÷ 12 = 4.
+  国内对照：人教版 五上「小数除法」
+  考点：小数乘除；定位小数点
+  可视化：无
+  实验：无
+  易错点：小数乘法先当整数算，再数总小数位
+  Spike提示词：0.3 × 0.2 = ? 小数点怎么定？
+  趣味叙事：Spike 摆算盘：「3×2=6，两位小数 → 0.06，别多挪！」
+
+== 1.7.2.2 循环小数 ==
+  英文术语：recurring decimal, repeating decimal, dot notation
+  国际定义：A recurring (repeating) decimal is a decimal in which one or more digits repeat forever. In dot notation, a dot is placed over the first and last digit of the repeating block, e.g. 1/3 = 0.333… = 0.3̇ and 1/7 = 0.142857142857… = 0.1̇4285̇7. Every recurring decimal is a rational number.
+  例题：
+    例1：Write 1/3 as a decimal using dot notation.
+    解：1/3 = 0.333… = 0.3̇.
+    例2：State whether 0.142857 with the block 142857 repeating is rational.
+    解：Yes; it is a recurring decimal, so it can be written as a fraction (1/7).
+    例3：Convert 0.2̇ (0.222…) to a fraction.
+    解：Let x = 0.222…; 10x = 2.222…; 10x − x = 2 ⇒ 9x = 2 ⇒ x = 2/9.
+  国内对照：人教版 五上「小数除法」
+  考点：识别循环小数；1/7 = 0.142857（循环节 6 位）
+  可视化：无
+  实验：无
+  易错点：循环小数是有理数；点记在循环节首尾
+  Spike提示词：1/7 是循环小数吗？怎么记？
+  趣味叙事：Spike 把 1/3 写成 0.333…：「Jerry 永远吃不到 1/3 的最后一粒！」
+
+== 1.7.3.1 分数与小数互化 ==
+  英文术语：fraction ↔ decimal, divide
+  国际定义：To convert a fraction to a decimal, divide the numerator by the denominator. A fraction whose denominator (in simplest form) has only prime factors 2 and/or 5 gives a terminating decimal; otherwise it gives a recurring decimal. To convert a terminating decimal to a fraction, write it over a power of 10 and simplify.
+  例题：
+    例1：Convert 3/8 to a decimal.
+    解：3 ÷ 8 = 0.375.
+    例2：Write 0.2 as a fraction in simplest form.
+    解：0.2 = 2/10 = 1/5.
+    例3：Convert 5/6 to a decimal.
+    解：5 ÷ 6 = 0.8333… = 0.8̇3̇ (recurring).
+  国内对照：人教版 六上「百分数」
+  考点：1/4 = 0.25；0.2 = 1/5
+  可视化：无
+  实验：无
+  易错点：除不尽得到循环小数（仍是有理数）
+  Spike提示词：把 3/8 化成小数，再化回分数
+  趣味叙事：Spike 分披萨：「3/8 块 = 0.375 块，精确不丢！」
+
+== 1.7.3.2 小数与百分数互化 ==
+  英文术语：percentage, %, decimal ↔ percent
+  国际定义：A percentage is a fraction of 100: x % = x/100. To convert a decimal to a percentage, multiply by 100 and add the % sign. To convert a percentage to a decimal, divide by 100 (remove the % sign and move the decimal point two places to the left).
+  例题：
+    例1：Write 0.35 as a percentage.
+    解：0.35 × 100 = 35%.
+    例2：Convert 87.5% to a decimal.
+    解：87.5 ÷ 100 = 0.875.
+    例3：Write 7/8 as a percentage, correct to 1 decimal place.
+    解：7/8 = 0.875; 0.875 × 100 = 87.5%.
+  国内对照：人教版 六上「百分数」
+  考点：35% = 0.35 = 7/20
+  可视化：无
+  实验：无
+  易错点：百分比到小数除以 100；小数到百分比乘以 100
+  Spike提示词：把 7/8 写成百分数，保留 1 d.p.
+  趣味叙事：Spike 抢走 87.5% 的奶酪给 Tom，剩 12.5% 给 Jerry——「这不公平！」
+
+== 1.7.4.1 增减计算 ==
+  英文术语：percentage change, increase, decrease
+  国际定义：The percentage change is found using percentage change = (new value − original value) / original value × 100%. To increase a quantity by r %, multiply by (1 + r/100); to decrease by r %, multiply by (1 − r/100).
+  例题：
+    例1：A price of $80 is increased by 20%. Find the new price.
+    解：80 × (1 + 20/100) = 80 × 1.2 = $96.
+    例2：The price is then decreased by 20%. Find the final price.
+    解：96 × (1 − 20/100) = 96 × 0.8 = $76.80.
+    例3：Calculate the percentage change from 50 to 65.
+    解：(65 − 50) / 50 × 100% = 15/50 × 100% = 30% increase.
+  国内对照：人教版 六下「百分数」+ 九上「增长率」
+  考点：原价 80，涨 20% = 96；再降 20% = 76.8
+  可视化：GeoGebra「Slider」增减滑块
+  实验：无
+  易错点：涨跌都以当前价为基数
+  Spike提示词：原价 100，先涨 20% 再降 20%，最终价多少？
+  趣味叙事：Tom 的鱼价涨 20% 又跌 20%，Spike 叼计算器：「少 4% 哦！」
+
+== 1.7.4.2 连涨连跌误区 ==
+  英文术语：successive percentage change, compound
+  国际定义：Successive percentage changes do not cancel out. For a chain of changes, multiply the successive multipliers together: final value = original × m₁ × m₂ × … . Equal percentage increases and decreases give a net decrease, because the decrease is applied to the larger increased amount.
+  例题：
+    例1：An item costs $100. It is increased by 50% then decreased by 50%. Find the final price.
+    解：100 × 1.5 × 0.5 = 100 × 0.75 = $75.
+    例2：Explain why the final price is not $100.
+    解：The 50% decrease acts on $150, not on $100, so 150 × 0.5 = 75, a net 25% loss.
+    例3：A value is increased by 10% then by another 10%. Find the total percentage increase.
+    解：1.1 × 1.1 = 1.21, so a 21% total increase.
+  国内对照：人教版 九上「增长率」
+  考点：×1.2×0.8 = 0.96，净降 4%
+  可视化：GeoGebra「Compound」连乘演示
+  实验：无
+  易错点：连涨连跌 ≠ 回到原价
+  Spike提示词：涨 50% 再降 50%，是回到原价吗？
+  趣味叙事：Spike 摇铃：「先加后减同百分比，永远回不到原点！」
+
+== 1.7.5.1 找原价 ==
+  英文术语：reverse percentage, find original
+  国际定义：Reverse percentages find an original amount when a changed value and the percentage change are known. Divide the new value by the multiplier used for the change: original = new value / (1 ± r/100).
+  例题：
+    例1：After a 20% discount a shirt costs $80. Find the original price.
+    解：$80 is 80% of the original, so original = 80 / 0.8 = $100.
+    例2：A price after 15% tax is $115. Find the pre-tax price.
+    解：$115 is 115% of the original, so original = 115 / 1.15 = $100.
+    例3：A value increased by 25% is now 250. Find the original.
+    解：250 / 1.25 = 200.
+  国内对照：人教版 六下「百分数」应用题
+  考点：折后 80 是原价 8 折，原价 = 80/0.8 = 100
+  可视化：无
+  实验：无
+  易错点：除以变化后比例（不是减百分比）
+  Spike提示词：商品打 7 折后 210 元，原价多少？
+  趣味叙事：Jerry 打完 7 折买奶酪花了 210 块，Spike 叼计算器：「原价 300 块！」
+
+== 1.7.5.2 易错点 ==
+  英文术语：percentage of a quantity, original whole
+  国际定义：A percentage is always a fraction of a whole. The whole (original amount) must be identified before applying or reversing a percentage; the percentage is taken of that whole, not of the changed amount.
+  例题：
+    例1：A price after adding 20% tax is $120. Find the price before tax.
+    解：$120 = 120% of original; original = 120 / 1.2 = $100 (not 120 − 20% of 120).
+    例2：Explain why dividing $120 by 0.2 is wrong here.
+    解：0.2 is the tax rate, not the multiplier for the whole; the whole is 1.2 × original = 120.
+    例3：30% of a number is 45. Find the number.
+    解：0.3 × original = 45, so original = 45 / 0.3 = 150.
+  国内对照：人教版 六下「百分数」应用题
+  考点：避免用折扣价当分母
+  可视化：无
+  实验：无
+  易错点：把折扣价当 100% 来除会算错
+  Spike提示词：加税 20% 后 120 元，税前多少？别用 120÷0.2
+  趣味叙事：Spike 戳穿：「税前是 100 不是 24，税加在原价上！」
+
+== 1.8.1.1 记法与化简 ==
+  英文术语：ratio, a:b, simplest form
+  国际定义：A ratio a : b compares two quantities. It can be written as a fraction a/b and is simplified by dividing both terms by their highest common factor. A ratio compares like quantities and therefore has no units.
+  例题：
+    例1：Simplify the ratio 12 : 18.
+    解：HCF of 12 and 18 is 6; 12/6 : 18/6 = 2 : 3.
+    例2：Write the ratio 250 g : 1 kg in its simplest form.
+    解：1 kg = 1000 g, so 250 : 1000 = 1 : 4.
+    例3：State whether the ratio 3 : 5 has units.
+    解：No; ratios compare like quantities and are unitless.
+  国内对照：人教版 六下「比的意义」
+  考点：12:18 = 2:3；化简比
+  可视化：无
+  实验：无
+  易错点：前后项同除最大公因数；比无单位
+  Spike提示词：把 12:18 化成最简比
+  趣味叙事：Spike 叼 50 块糖分 5 份，Tom 拿 2 份（20），Jerry 拿 3 份（30）。
+
+== 1.8.1.2 按比分配 ==
+  英文术语：divide into ratio, parts
+  国际定义：To divide a quantity in a given ratio, first add the parts to find the total number of shares. Then each part = (its ratio number / total shares) × total amount. The parts should add back to the original total.
+  例题：
+    例1：Divide 50 in the ratio 2 : 3.
+    解：Total shares = 2 + 3 = 5. First part = 2/5 × 50 = 20; second part = 3/5 × 50 = 30. Check: 20 + 30 = 50.
+    例2：Share $120 in the ratio 1 : 2 : 3.
+    解：Shares = 6. Parts = 1/6 × 120 = 20, 2/6 × 120 = 40, 3/6 × 120 = 60. Check 20 + 40 + 60 = 120.
+    例3：80 kg of rice is shared in the ratio 3 : 5. Find the larger share.
+    解：Total = 8; larger = 5/8 × 80 = 50 kg.
+  国内对照：人教版 六下 按比分配
+  考点：按 2:3 切 50 = 20 和 30
+  可视化：无
+  实验：无
+  易错点：总份数要对；按比例还原应回到总数
+  Spike提示词：把 50 块糖按 2:3 分给 Tom 和 Jerry，各得多少？
+  趣味叙事：Spike 分 5 份：「Tom 2 份 20，Jerry 3 份 30，加起来还是 50！」
+
+== 1.8.2.1 判定 ==
+  英文术语：direct proportion, constant of proportionality k
+  国际定义：Two quantities are in direct proportion if they increase together at the same rate, so that y/x = k, a constant. The graph of y against x is a straight line through the origin.
+  例题：
+    例1：y is directly proportional to x. When x = 3, y = 12. Find the constant k.
+    解：k = y/x = 12/3 = 4.
+    例2：State whether the points (0,0), (1,4), (2,8) show direct proportion.
+    解：Ratios y/x = 4, 4, 4 constant and the line passes through the origin, so yes.
+    例3：Explain why y = 2x + 1 is not direct proportion.
+    解：y/x is not constant (it changes with x) and the graph does not pass through the origin.
+  国内对照：人教版 六下「正比例」
+  考点：判断两量是否成正比例
+  可视化：GeoGebra「Proportion Slider」正比例滑块
+  实验：无
+  易错点：必须过原点；比值恒定
+  Spike提示词：y ∝ x，y=12 当 x=3，比值 k 是多少？
+  趣味叙事：Spike 啃骨头速度 ∝ 饥饿度，k=3 根/小时——「越饿啃越快。」
+
+== 1.8.2.2 计算 ==
+  英文术语：y = kx, find unknown
+  国际定义：For direct proportion y = kx, where k is the constant of proportionality. Find k from one known pair, then use y = kx (or x = y/k) to find an unknown value.
+  例题：
+    例1：y ∝ x and y = 12 when x = 3. Find y when x = 10.
+    解：k = 12/3 = 4, so y = 4 × 10 = 40.
+    例2：C ∝ n with C = 15 when n = 5. Find n when C = 45.
+    解：k = 15/5 = 3, so n = C/k = 45/3 = 15.
+    例3：State the equation linking y and x if y = kx and k = 2.5.
+    解：y = 2.5x.
+  国内对照：人教版 六下「正比例」
+  考点：已知一组对应值求 k，再算另一组
+  可视化：GeoGebra「Proportion Slider」
+  实验：无
+  易错点：单位要一致；先求 k 再代
+  Spike提示词：y ∝ x，y=12 当 x=3，求 x=10 时 y？
+  趣味叙事：Spike 套公式：「k=4，x=10 时 y=40，整盘端走！」
+
+== 1.8.3.1 判定 ==
+  英文术语：inverse proportion, y = k/x
+  国际定义：Two quantities are in inverse proportion if, as one increases, the other decreases so that their product is constant: xy = k. The graph of y against x is a hyperbola; it does not pass through the origin and x = 0 is undefined.
+  例题：
+    例1：y is inversely proportional to x. When x = 3, y = 4. Find k.
+    解：k = xy = 3 × 4 = 12.
+    例2：State whether y = 12/x shows inverse proportion.
+    解：Yes, since xy = 12, a constant, so y ∝ 1/x.
+    例3：Explain why x = 0 is not possible in inverse proportion.
+    解：xy = k (non-zero); if x = 0 then xy = 0 ≠ k, so x = 0 is undefined.
+  国内对照：人教版 六下「反比例」
+  考点：判断两量是否成反比例
+  可视化：GeoGebra「Inverse」反比例曲线
+  实验：无
+  易错点：双曲线不过原点；x=0 无意义
+  Spike提示词：人数越多每人分到越少，是反比例吗？
+  趣味叙事：Spike 越多人抢骨头，单人分到越少——「反比例！人越多每只越少。」
+
+== 1.8.3.2 计算 ==
+  英文术语：xy = k, find unknown
+  国际定义：For inverse proportion xy = k. Find k from one known pair, then use it to find an unknown: given xy = k, y = k/x (or x = k/y).
+  例题：
+    例1：y ∝ 1/x and y = 4 when x = 3. Find y when x = 12.
+    解：k = 4 × 3 = 12, so y = 12/12 = 1.
+    例2：If 6 workers take 4 days, how long for 8 workers (same job)?
+    解：k = 6 × 4 = 24 worker-days; time = 24/8 = 3 days.
+    例3：State y when x = 2 and xy = 20.
+    解：y = 20/2 = 10.
+  国内对照：人教版 六下「反比例」
+  考点：已知一组对应值求 k，再算另一组
+  可视化：GeoGebra「Inverse」反比例曲线
+  实验：无
+  易错点：乘积恒定；别和正比例混淆
+  Spike提示词：y ∝ 1/x，y=4 当 x=3，求 x=12 时 y？
+  趣味叙事：Spike 算：「k=12，x=12 时 y=1，骨头被摊薄啦！」
+
+== 1.8.4.1 地图比例尺 ==
+  英文术语：scale, map, 1:n
+  国际定义：A map scale 1 : n means that 1 unit on the map represents n of the same units on the ground. To find the actual distance, multiply the map distance by n and then convert units as needed (e.g. cm to m or km).
+  例题：
+    例1：A map has scale 1 : 50 000. What actual distance does 4 cm on the map represent?
+    解：4 × 50 000 = 200 000 cm = 2000 m = 2 km.
+    例2：Two towns are 6 km apart. How far apart on a 1 : 25 000 map (in cm)?
+    解：6 km = 600 000 cm; map distance = 600 000 / 25 000 = 24 cm.
+    例3：State the unit of the map and ground distance when using a 1 : n scale with cm.
+    解：Both are in cm before conversion; the ground distance is n cm.
+  国内对照：人教版 六下「比例尺」
+  考点：地图距离→实际距离；注意单位换算
+  可视化：GeoGebra「Scale」相似变换
+  实验：无
+  易错点：单位转换（cm vs m vs km）
+  Spike提示词：地图 1:50000 上 4cm，实际距离多少 km？
+  趣味叙事：Spike 叼地图：「4cm × 50000 = 200000cm = 2km，快跑！」
+
+== 1.8.4.2 相似图形 ==
+  英文术语：similar shapes, scale factor
+  国际定义：Two shapes are similar if one is an enlargement of the other: corresponding angles are equal and corresponding sides are in the same ratio (the scale factor). For similar figures, the ratio of their areas equals the square of the scale factor, and the ratio of their volumes equals the cube of the scale factor.
+  例题：
+    例1：Two similar triangles have scale factor 2 : 5. A side of the smaller is 3 cm. Find the corresponding side of the larger.
+    解：larger side = 3 × 5/2 = 7.5 cm.
+    例2：Find the ratio of their areas.
+    解：area ratio = (5/2)² = 25/4.
+    例3：The scale factor from A to B is 3. State the area ratio.
+    解：area ratio = 3² = 9.
+  国内对照：人教版 九上「相似三角形」
+  考点：相似三角形对应边比例；求未知边
+  可视化：GeoGebra「Similarity」相似变换
+  实验：无
+  易错点：面积比是边长比的平方，不是相等
+  Spike提示词：相似比 2:5，小三角形边长 3，大三角形对应边？面积比？
+  趣味叙事：Spike 叼比例尺：「边 3×5/2=7.5；面积要平方，25/4 倍！」
+
+== 1.9.1.1 运算顺序 BODMAS ==
+  英文术语：BODMAS/PEMDAS, brackets, order, indices
+  国际定义：The order of operations is Brackets, Orders (powers/roots), Division and Multiplication (from left to right), Addition and Subtraction (from left to right). This is remembered as BODMAS or BIDMAS.
+  例题：
+    例1：Calculate 3 + 2 × 4.
+    解：Multiplication first: 2 × 4 = 8; then 3 + 8 = 11.
+    例2：Evaluate (3 + 2) × 4.
+    解：Brackets first: 3 + 2 = 5; then 5 × 4 = 20.
+    例3：Find 12 ÷ 3 × 2.
+    解：Left to right: 12 ÷ 3 = 4; then 4 × 2 = 8.
+  国内对照：人教版 七上 1.4「有理数的混合运算」
+  考点：3 + 2 × 4 = 11（不是 20）
+  可视化：无
+  实验：无
+  易错点：乘除同级从左到右；先乘后加减
+  Spike提示词：3 + 2 × 4 = ? 为什么不是 20？
+  趣味叙事：Spike 叼算式：「先乘除后加减，Tom 算 3+2×4 写 20，分数负！」
+
+== 1.9.1.2 有向数与负号 ==
+  英文术语：directed numbers, negative sign, -2² vs (-2)²
+  国际定义：A directed number has a sign showing direction from zero. For powers, −aⁿ = −(aⁿ) (the power is found first, then the sign); whereas (−a)ⁿ means the negative base is raised to the power. For example −2² = −(2²) = −4, but (−2)² = 4.
+  例题：
+    例1：Evaluate −2².
+    解：−2² = −(2²) = −4.
+    例2：Evaluate (−2)².
+    解：(−2)² = (−2) × (−2) = 4.
+    例3：Find −3³ and (−3)³.
+    解：−3³ = −(27) = −27; (−3)³ = −27 (both equal −27).
+  国内对照：人教版 七上 1.4「有理数的混合运算」
+  考点：-2² 与 (-2)² 的区别；有向数加减
+  可视化：无
+  实验：无
+  易错点：-2² = -4（不带括号时负号在指数外）
+  Spike提示词：-2² 等于多少？(-2)² 等于多少？为什么不同？
+  趣味叙事：Spike 举牌：「-2² 是『先平方再变号』=-4；(-2)² 是『负二自乘』=4，括号定生死！」
+
+== 1.10.1.1 时间制换算 ==
+  英文术语：time, 12-hour/24-hour clock, time zone
+  国际定义：The 24-hour clock counts hours from 00:00 to 23:59; the 12-hour clock uses a.m. (before noon) and p.m. (after noon). To convert 12-hour p.m. to 24-hour, add 12 to the hour (e.g. 3:00 p.m. = 15:00); midnight is 00:00 and noon is 12:00. Allowances for time zones are added or subtracted.
+  例题：
+    例1：Write 3:00 p.m. in 24-hour time.
+    解：3 + 12 = 15, so 15:00.
+    例2：London is at 15:00. Beijing is 8 hours ahead. Find Beijing time.
+    解：15:00 + 8 = 23:00 (same day).
+    例3：Convert 09:30 (24-hour) to 12-hour time.
+    解：09:30 is before noon, so 9:30 a.m.
+  国内对照：人教版 三上「时、分、秒」+ 五下 人民币/外币
+  考点：15:00 = 下午 3 点；跨午夜时间计算
+  可视化：无
+  实验：无
+  易错点：跨午夜时间；PM 要加 12
+  Spike提示词：伦敦下午 3 点是北京时间几点？（北京 +8）
+  趣味叙事：Spike 叼世界钟：「伦敦 15:00 = 北京 23:00，Jerry 睡觉了！」
+
+== 1.10.1.2 货币换算 ==
+  英文术语：currency conversion, exchange rate
+  国际定义：Currency conversion uses an exchange rate. To convert from currency A to currency B, multiply by the rate (units of B per unit of A). To convert back, divide by the rate. The direction of multiplication matters: buying and selling rates may differ.
+  例题：
+    例1：1 GBP = 1.25 USD. Convert 50 GBP to USD.
+    解：50 × 1.25 = 62.5 USD.
+    例2：Convert 62.5 USD back to GBP.
+    解：62.5 ÷ 1.25 = 50 GBP.
+    例3：1 EUR = 0.86 GBP. Find the GBP value of 200 EUR.
+    解：200 × 0.86 = 172 GBP.
+  国内对照：人教版 五下 人民币/外币
+  考点：USD→GBP 与 GBP→USD 方向不同（Extended）
+  可视化：无
+  实验：无
+  易错点：汇率方向（买/卖价不同）；乘除方向别反
+  Spike提示词：1 GBP = 1.25 USD，50 GBP 换多少 USD？反向呢？
+  趣味叙事：Spike 叼钱袋：「×1.25 得 62.5 USD；倒过来得 ÷1.25，方向别搞反！」
+
+== 2.1.1.1 字母与记法 ==
+  英文术语：algebraic notation, variable, expression
+  国际定义：In algebra, letters represent unknown numbers or variables. The product of a number and a letter is written with the number first (e.g. 3a means 3 × a). A coefficient is the number multiplying the variable. Like terms contain exactly the same letters with the same powers.
+  例题：
+    例1：Write "three times a plus 5" as an algebraic expression.
+    解：3a + 5.
+    例2：What does 2a mean?
+    解：2a = 2 × a, not 2 + a.
+    例3：Write an expression for "a multiplied by b".
+    解：ab (which means a × b).
+  国内对照：人教版 七上 2.1「代数式」+ 八上「整式」
+  考点：识别代数式中的变量与结构
+  可视化：无
+  实验：无
+  易错点：常把 2a 当成 2+a 而不是 2×a
+  Spike提示词：把「3 个 a 加 5」和「a 的 3 倍加 5」写成代数式
+  趣味叙事：Spike 叼「a」给 Tom：「a 是变量名，2a 是 2 块 a 骨奶酪，别当成 a+2！」
+
+== 2.1.1.2 项与系数 ==
+  英文术语：term, coefficient, like/unlike terms
+  国际定义：A term is a part of an expression separated by + or − signs. The coefficient of a term is the numerical factor multiplying the variable(s). A constant term has no variable.
+  例题：
+    例1：How many terms are in 3x² + 2x − 5?
+    解：Three terms: 3x², 2x, and −5.
+    例2：State the coefficient of x in 3x² + 2x − 5.
+    解：The coefficient of x is 2.
+    例3：Identify the constant term in 4a − 7.
+    解：The constant term is −7.
+  国内对照：人教版 七上 2.1「代数式」+ 八上「整式」
+  考点：识别 term 与 coefficient；区分常数与变量项
+  可视化：无
+  实验：无
+  易错点：3a² 与 3a 不是同类项；常数项是独立项
+  Spike提示词：3x² + 2x − 5 有几项？各项系数是什么？
+  趣味叙事：Spike 拆式子：「3x² 是一块、2x 是一块、-5 是一块，三块拼一盘！」
+
+== 2.2.1.1 识别同类项 ==
+  英文术语：like terms, same variables and powers
+  国际定义：Like terms have exactly the same variables raised to the same powers. The coefficients may differ. Constants are like terms with each other. For example 3a and 5a are like terms, but 3a² and 3a are not.
+  例题：
+    例1：In 3a + 5b + 2a − b, which terms are like terms?
+    解：3a and 2a are like terms (both a); 5b and −b are like terms (both b).
+    例2：State whether 4x² and 4x are like terms.
+    解：No; the powers of x differ (2 vs 1).
+    例3：Are 7 and −2 like terms?
+    解：Yes; both are constants.
+  国内对照：人教版 七上 2.2「合并同类项」
+  考点：判断哪些项可合并
+  可视化：无
+  实验：无
+  易错点：3a² 和 3a 不是同类项；常数和常数同类
+  Spike提示词：3a + 5b + 2a − b 中哪几项能合？
+  趣味叙事：Spike 叼骨头分类：「a 和 a 一伙，b 和 b 一伙，混不进！」
+
+== 2.2.1.2 合并计算 ==
+  英文术语：combine, simplify expression
+  国际定义：To simplify an expression, collect like terms by adding or subtracting their coefficients; the variable part stays unchanged: e.g. 3a + 5a = 8a.
+  例题：
+    例1：Simplify 3a + 5b + 2a − b.
+    解：(3a + 2a) + (5b − b) = 5a + 4b.
+    例2：Simplify 4x − 2x + x.
+    解：(4 − 2 + 1)x = 3x.
+    例3：Simplify 7y + 3 − 2y + 1.
+    解：(7y − 2y) + (3 + 1) = 5y + 4.
+  国内对照：人教版 七上 2.2「合并同类项」
+  考点：合并化简代数式
+  可视化：无
+  实验：无
+  易错点：仅系数相加，字母部分不变
+  Spike提示词：3a + 5b + 2a − b = ?
+  趣味叙事：Spike 收拢：「3a+2a=5a，5b−b=4b，合起来 5a+4b！」

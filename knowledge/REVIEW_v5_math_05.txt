@@ -1,0 +1,376 @@
+== 3.4.1.1 公式推导 ==
+  练习题：
+    1. [1 mark] Write down the formula for the distance d between A(x₁, y₁) and B(x₂, y₂).
+        答：d = √((x₂ − x₁)² + (y₂ − y₁)²).
+    2. [2 marks] Calculate the distance between (1, 2) and (4, 6).
+        答：d = √((4−1)² + (6−2)²) = √(9 + 16) = √25 = 5.
+    3. [2 marks] Find the distance between (0, 0) and (3, 4).
+        答：d = √(3² + 4²) = √(9 + 16) = √25 = 5.
+    4. [2 marks] Point P is 5 units from (0, 0) and has x-coordinate 3. Find its possible y-coordinates.
+        答：25 = 3² + y² ⇒ y² = 16 ⇒ y = 4 or y = −4.
+    5. [2 marks] Explain why the order of the two points does not change the distance.
+        答：Both differences are squared, and (a − b)² = (b − a)², so the result is the same.
+
+== 3.4.1.2 应用与注意 ==
+  练习题：
+    1. [2 marks] Show that the points (0,0), (3,0) and (0,4) form a right-angled triangle.
+        答：Sides 3, 4, 5; 3² + 4² = 5², so the triangle is right-angled.
+    2. [2 marks] State whether (1,1), (2,2) and (3,3) are collinear. Show your working.
+        答：d₁₂ = √2, d₂₃ = √2, d₁₃ = 2√2; √2 + √2 = 2√2, so collinear.
+    3. [2 marks] Find the distance between (2, −1) and (2, 4), and name the line segment.
+        答：d = √(0 + 25) = 5; the segment is vertical.
+    4. [2 marks] The sides of a triangle are 5, 5, 6. State its type by sides.
+        答：Two equal sides ⇒ isosceles triangle.
+    5. [2 marks] A point is 13 units from (0,0) and has y-coordinate 5. Find its x-coordinate.
+        答：13² = x² + 5² ⇒ x² = 169 − 25 = 144 ⇒ x = 12 or −12.
+
+== 3.5.1.1 求斜率 ==
+  练习题：
+    1. [1 mark] Write down the formula for the gradient of a line through (x₁, y₁) and (x₂, y₂).
+        答：m = (y₂ − y₁)/(x₂ − x₁).
+    2. [2 marks] Find the gradient of the line through (1, 3) and (5, 11).
+        答：m = (11 − 3)/(5 − 1) = 8/4 = 2.
+    3. [2 marks] State the gradient of the line through (2, 5) and (2, 9).
+        答：m = 4/0 is undefined; the line is vertical.
+    4. [2 marks] A line has gradient −3 and passes through (4, 2) and (x, 8). Find x.
+        答：6/(x − 4) = −3 ⇒ x − 4 = −2 ⇒ x = 2.
+    5. [2 marks] Two points are (0, 0) and (6, −3). Calculate the gradient.
+        答：m = (−3 − 0)/(6 − 0) = −3/6 = −1/2.
+
+== 3.5.1.2 平行与垂直的斜率关系 ==
+  练习题：
+    1. [2 marks] Line 1 has gradient 3. Write the gradient of a line perpendicular to it.
+        答：m₂ = −1/3 (since 3 × (−1/3) = −1).
+    2. [2 marks] Show that lines with gradients 2 and −1/2 are perpendicular.
+        答：2 × (−1/2) = −1, so the lines are perpendicular.
+    3. [2 marks] Two lines have gradients 4 and 4. State their relationship.
+        答：Equal gradients, so the lines are parallel.
+    4. [2 marks] A line has gradient −2. Write the gradient of a parallel line and of a perpendicular line.
+        答：Parallel = −2; perpendicular = 1/2.
+    5. [2 marks] Explain why lines with gradients 1/2 and −2 are perpendicular.
+        答：(1/2) × (−2) = −1, so they are perpendicular.
+
+== 3.6.1.1 斜截式 ==
+  练习题：
+    1. [2 marks] Write the equation of the line with gradient −2 and y-intercept 3.
+        答：y = −2x + 3.
+    2. [2 marks] State the gradient and y-intercept of y = 4x − 5.
+        答：gradient = 4, y-intercept = −5.
+    3. [2 marks] A line crosses the y-axis at (0, −1) with gradient 1/2. Write its equation.
+        答：y = (1/2)x − 1.
+    4. [1 mark] Write the value of c in the line y = −3x + 7.
+        答：c = 7.
+    5. [2 marks] A line has equation y = 2x + 1. State where it crosses the y-axis.
+        答：At x = 0, y = 1, so the y-intercept is (0, 1).
+
+== 3.6.1.2 点斜式 ==
+  练习题：
+    1. [2 marks] Find the equation of the line through (2, 5) with gradient 2.
+        答：y − 5 = 2(x − 2) ⇒ y = 2x + 1.
+    2. [2 marks] A line passes through (−1, 3) with gradient −1. Write its equation.
+        答：y − 3 = −(x + 1) ⇒ y = −x + 2.
+    3. [2 marks] Use point-slope form for the line through (0, 4) with gradient 3, then state its y-intercept.
+        答：y − 4 = 3x ⇒ y = 3x + 4; y-intercept = 4.
+    4. [2 marks] Write the equation through (3, 0) with gradient −2.
+        答：y − 0 = −2(x − 3) ⇒ y = −2x + 6.
+    5. [2 marks] A line passes through (1, 1) with gradient 1/3. Find its equation in the form y = mx + c.
+        答：y − 1 = (1/3)(x − 1) ⇒ y = (1/3)x + 2/3.
+
+== 3.6.1.3 两点求方程 ==
+  练习题：
+    1. [2 marks] Find the equation of the line through (0, 1) and (3, 7).
+        答：m = 6/3 = 2; 1 = 2(0) + c ⇒ c = 1; y = 2x + 1.
+    2. [2 marks] Write the equation through (1, 2) and (3, 8).
+        答：m = 6/2 = 3; 2 = 3(1) + c ⇒ c = −1; y = 3x − 1.
+    3. [2 marks] A line passes through (−2, 0) and (2, 4). Find its equation.
+        答：m = 4/4 = 1; 4 = 1(2) + c ⇒ c = 2; y = x + 2.
+    4. [2 marks] Find the equation through (0, 0) and (5, 10).
+        答：m = 10/5 = 2; through (0,0) ⇒ c = 0; y = 2x.
+    5. [2 marks] State the y-intercept of the line through (2, 3) and (4, 7).
+        答：m = 4/2 = 2; 3 = 2(2) + c ⇒ c = −1; y-intercept = −1.
+
+== 3.7.1.1 平行 ==
+  练习题：
+    1. [2 marks] Write the equation of the line parallel to y = 3x + 2 that passes through (0, 5).
+        答：m = 3, c = 5 ⇒ y = 3x + 5.
+    2. [2 marks] A line is parallel to y = −x + 4 and passes through (1, 1). Find its equation.
+        答：m = −1; 1 = −1(1) + c ⇒ c = 2; y = −x + 2.
+    3. [2 marks] State whether y = 2x + 1 and y = 2x − 3 are parallel.
+        答：Yes; both have gradient 2 (different y-intercepts).
+    4. [2 marks] Find the equation of the line parallel to y = 1/2 x − 1 through (2, 0).
+        答：m = 1/2; 0 = (1/2)(2) + c ⇒ c = −1; y = (1/2)x − 1.
+    5. [2 marks] Explain why two parallel lines always have the same gradient.
+        答：Parallel lines never meet, so they must rise by the same amount per unit run; hence equal gradient.
+
+== 3.7.1.2 垂直 ==
+  练习题：
+    1. [2 marks] Find the equation of the line perpendicular to y = 3x + 2 that passes through (0, 0).
+        答：m₂ = −1/3, c = 0 ⇒ y = −(1/3)x.
+    2. [2 marks] A line is perpendicular to y = −2x + 5 and passes through (1, 1). Write its equation.
+        答：m₂ = 1/2; 1 = (1/2)(1) + c ⇒ c = 1/2; y = (1/2)x + 1/2.
+    3. [2 marks] State whether lines of gradient 4 and −1/4 are perpendicular.
+        答：Yes; 4 × (−1/4) = −1.
+    4. [2 marks] Write the gradient of a line perpendicular to y = 5x − 3.
+        答：m₂ = −1/5.
+    5. [2 marks] Explain why the product of perpendicular gradients is −1.
+        答：Perpendicular lines have gradients that are negative reciprocals, so m₁ × (−1/m₁) = −1.
+
+== 3.8.1.1 标准方程 ==
+  练习题：
+    1. [2 marks] Write the equation of the circle with centre (2, −3) and radius 5.
+        答：(x − 2)² + (y + 3)² = 25.
+    2. [2 marks] A circle has centre (0, 0) and radius 4. Write its equation.
+        答：x² + y² = 16.
+    3. [2 marks] State the radius of the circle (x − 1)² + (y − 2)² = 9.
+        答：r² = 9 ⇒ r = 3.
+    4. [2 marks] Write the equation of the circle centre (−1, 2) radius 3.
+        答：(x + 1)² + (y − 2)² = 9.
+    5. [2 marks] A circle passes through (5, 0) with centre (0, 0). State its equation.
+        答：radius = 5; x² + y² = 25.
+
+== 3.8.1.2 读圆心与半径 ==
+  练习题：
+    1. [2 marks] State the centre and radius of x² + (y − 4)² = 9.
+        答：Centre (0, 4), radius 3.
+    2. [2 marks] Find the centre and radius of (x + 1)² + (y − 2)² = 16.
+        答：Centre (−1, 2), radius 4.
+    3. [2 marks] A circle is (x − 5)² + (y + 3)² = 1. State its centre and radius.
+        答：Centre (5, −3), radius 1.
+    4. [2 marks] State the radius of the circle (x − 3)² + (y + 2)² = 36.
+        答：r² = 36 ⇒ r = 6.
+    5. [2 marks] Explain why (y + 3)² in a circle equation means the centre has y-coordinate −3.
+        答：(y + 3) = (y − (−3)), so comparing with (y − b)² gives b = −3.
+
+== 4.1.1.1 角的记法 ==
+  练习题：
+    1. [1 mark] In ∠ABC, name the vertex.
+        答：B.
+    2. [2 marks] Write the angle with vertex X and arms through Y and Z.
+        答：∠YXZ (or ∠ZXY; the middle letter is the vertex X).
+    3. [1 mark] State whether ∠ABC and ∠CBA are the same angle.
+        答：Yes; both have vertex B.
+    4. [2 marks] In ∠PQR, which letters are points on the arms?
+        答：P and R.
+    5. [2 marks] Explain why the length of the arms does not affect the size of ∠ABC.
+        答：An angle depends only on the direction between the arms, not on how long they are drawn.
+
+== 4.1.1.2 角的度量 ==
+  练习题：
+    1. [1 mark] Write down the number of degrees in a right angle.
+        答：90°.
+    2. [2 marks] State whether an angle of 130° is acute, right, obtuse or reflex.
+        答：obtuse (between 90° and 180°).
+    3. [2 marks] Two angles make a straight line. One is 65°. Find the other.
+        答：180 − 65 = 115°.
+    4. [2 marks] A full turn is shared equally by four angles. Find each angle.
+        答：360 / 4 = 90°.
+    5. [2 marks] State the type of an angle measuring 200°.
+        答：reflex (greater than 180°).
+
+== 4.1.2.1 共点共线和 ==
+  练习题：
+    1. [2 marks] Angles around a point are 90°, 120° and x. Find x.
+        答：90 + 120 + x = 360 ⇒ x = 150°.
+    2. [2 marks] Angles on a straight line are 65° and y. Find y.
+        答：65 + y = 180 ⇒ y = 115°.
+    3. [2 marks] Three equal angles meet at a point. Find each angle.
+        答：360 / 3 = 120°.
+    4. [2 marks] Angles around a point are 70°, 110° and z. Find z.
+        答：70 + 110 + z = 360 ⇒ z = 180°.
+    5. [2 marks] Explain why the angles on a straight line add to 180° and not 360°.
+        答：A straight line is a half turn (180°); a full turn around a point is 360°.
+
+== 4.1.2.2 补角与余角 ==
+  练习题：
+    1. [2 marks] Find the supplement of 47°.
+        答：180 − 47 = 133°.
+    2. [2 marks] Find the complement of 47°.
+        答：90 − 47 = 43°.
+    3. [2 marks] Two angles are complementary and one is 28°. State the other.
+        答：90 − 28 = 62°.
+    4. [2 marks] An angle is 90°. State its supplement and its complement.
+        答：supplement = 90°; complement = 0° (none in the usual sense).
+    5. [2 marks] Explain the difference between supplementary and complementary angles.
+        答：Supplementary angles sum to 180°; complementary angles sum to 90°.
+
+== 4.1.3.1 同位与内错 ==
+  练习题：
+    1. [2 marks] Parallel lines are cut by a transversal. One corresponding angle is 72°. State its matching angle.
+        答：72° (corresponding angles are equal).
+    2. [2 marks] An alternate angle is 55°. Find the other alternate angle.
+        答：55° (alternate angles are equal).
+    3. [2 marks] Two parallel lines are crossed and a corresponding angle is 110°. State the alternate angle at the same intersection.
+        答：110° (all marked angles equal 110°).
+    4. [2 marks] State the letter shape used to identify alternate angles.
+        答：Z (or N) shape.
+    5. [2 marks] Explain why corresponding angles are equal when lines are parallel.
+        答：The parallel lines keep the same direction, so the transversal meets them at the same angle at each crossing.
+
+== 4.1.3.2 同旁内角 ==
+  练习题：
+    1. [2 marks] Co-interior angles are 110° and z. Find z.
+        答：110 + z = 180 ⇒ z = 70°.
+    2. [2 marks] State whether co-interior angles are equal or add to 180°.
+        答：They add to 180° (supplementary).
+    3. [2 marks] One co-interior angle is 75°. Find its pair.
+        答：180 − 75 = 105°.
+    4. [2 marks] The two co-interior angles are equal. Find each.
+        答：Each = 90° (since 2x = 180).
+    5. [2 marks] Explain why co-interior angles are supplementary, not equal.
+        答：They lie on the same side inside the parallels; with the straight-line angle at each intersection they sum to 180°.
+
+== 4.1.4.1 内角和 ==
+  练习题：
+    1. [2 marks] Find the interior angle sum of a pentagon (n = 5).
+        答：(5 − 2) × 180 = 540°.
+    2. [2 marks] A polygon has interior angle sum 720°. State the number of sides.
+        答：(n − 2) × 180 = 720 ⇒ n = 6 (hexagon).
+    3. [2 marks] Find the sum of interior angles of a quadrilateral.
+        答：(4 − 2) × 180 = 360°.
+    4. [2 marks] A polygon has 8 sides. Find its interior angle sum.
+        答：(8 − 2) × 180 = 1080°.
+    5. [2 marks] Explain why the angle sum grows as the number of sides increases.
+        答：Each extra side adds a triangle (180°) to the shape, so the sum increases by 180° per side.
+
+== 4.1.4.2 正多边形角 ==
+  练习题：
+    1. [2 marks] Find each interior angle of a regular hexagon (n = 6).
+        答：(6 − 2) × 180 / 6 = 120°.
+    2. [2 marks] Find each exterior angle of a regular octagon (n = 8).
+        答：360 / 8 = 45°.
+    3. [2 marks] A regular polygon has exterior angle 30°. Find the number of sides.
+        答：n = 360 / 30 = 12.
+    4. [2 marks] State the sum of the interior and exterior angles at one vertex of a regular polygon.
+        答：180° (they are supplementary).
+    5. [2 marks] A regular polygon has interior angle 156°. Find its exterior angle and number of sides.
+        答：exterior = 180 − 156 = 24°; n = 360 / 24 = 15.
+
+== 4.2.1.1 按边分类 ==
+  练习题：
+    1. [2 marks] A triangle has sides 5 cm, 5 cm, 5 cm. Name its type by sides.
+        答：equilateral.
+    2. [2 marks] A triangle has sides 4 cm, 4 cm, 6 cm. Classify it.
+        答：isosceles (two sides equal).
+    3. [1 mark] State which type has no equal sides.
+        答：scalene.
+    4. [2 marks] Is an equilateral triangle also isosceles? Explain.
+        答：Yes; equilateral has all three sides equal, so it satisfies "at least two equal".
+    5. [2 marks] A triangle has sides 3, 7, 7. State its type by sides.
+        答：isosceles.
+
+== 4.2.1.2 按角分类 ==
+  练习题：
+    1. [2 marks] A triangle has angles 30°, 60°, 90°. Classify it by its angles.
+        答：right-angled triangle.
+    2. [2 marks] A triangle has angles 50°, 60°, 70°. State its type.
+        答：acute triangle (all < 90°).
+    3. [2 marks] Classify a triangle with angles 100°, 40°, 40°.
+        答：obtuse triangle (one angle > 90°).
+    4. [2 marks] Can a triangle have two obtuse angles? Explain.
+        答：No; two obtuse angles alone exceed 180°, but the angle sum must be 180°.
+    5. [2 marks] A triangle has a 90° angle and two equal sides. Name it.
+        答：right-angled isosceles triangle.
+
+== 4.2.2.1 内角和 ==
+  练习题：
+    1. [2 marks] Two angles of a triangle are 50° and 70°. Find the third.
+        答：180 − 50 − 70 = 60°.
+    2. [2 marks] A triangle has angles 45°, 45°, x. Find x.
+        答：x = 180 − 45 − 45 = 90°.
+    3. [2 marks] Can a triangle have angles 100°, 50°, 40°? Explain.
+        答：No; 100 + 50 + 40 = 190 ≠ 180.
+    4. [2 marks] The angles are in the ratio 2 : 3 : 4. Find them.
+        答：Sum = 9 parts = 180° ⇒ 1 part = 20°; angles = 40°, 60°, 80°.
+    5. [2 marks] State the angle sum of any triangle.
+        答：180°.
+
+== 4.2.2.2 外角性质 ==
+  练习题：
+    1. [2 marks] Two interior angles are 40° and 60°. Find the exterior angle at the third vertex.
+        答：40 + 60 = 100°.
+    2. [2 marks] An exterior angle is 120° and one non-adjacent interior angle is 50°. Find the other.
+        答：120 = 50 + x ⇒ x = 70°.
+    3. [2 marks] State the exterior angle if the two opposite interior angles are 75° and 75°.
+        答：75 + 75 = 150°.
+    4. [2 marks] The exterior angle is 95° and the two opposite interior angles are equal. Find them.
+        答：Each = 95 / 2 = 47.5°.
+    5. [2 marks] Explain why the exterior angle equals the sum of the two opposite interior angles.
+        答：Exterior + adjacent interior = 180°, and the three interior angles also sum to 180°, so exterior = sum of the other two.
+
+== 4.2.3.1 等腰三角形 ==
+  练习题：
+    1. [2 marks] An isosceles triangle has vertex angle 40°. Find each base angle.
+        答：(180 − 40)/2 = 70°.
+    2. [2 marks] The base angles of an isosceles triangle are each 55°. Find the vertex angle.
+        答：180 − 55 − 55 = 70°.
+    3. [2 marks] One base angle is 48°. State the other base angle and the vertex angle.
+        答：Other base = 48°; vertex = 180 − 48 − 48 = 84°.
+    4. [2 marks] An isosceles triangle has a base angle of 65°. Find all three angles.
+        答：65°, 65°, 50°.
+    5. [2 marks] Explain why the base angles of an isosceles triangle are equal.
+        答：They are the angles opposite the two equal sides, so by symmetry they are equal.
+
+== 4.2.3.2 等边三角形 ==
+  练习题：
+    1. [1 mark] State each interior angle of an equilateral triangle.
+        答：60°.
+    2. [2 marks] Find the exterior angle at a vertex of an equilateral triangle.
+        答：180 − 60 = 120°.
+    3. [2 marks] A triangle has angles 60°, 60°, 60°. Name it by sides.
+        答：equilateral.
+    4. [2 marks] The perimeter of an equilateral triangle is 18 cm. Find the length of one side.
+        答：18 / 3 = 6 cm.
+    5. [2 marks] Explain why every equilateral triangle is also isosceles.
+        答：It has three equal sides, so it certainly has at least two equal sides.
+
+== 4.2.4.1 SSS 与 SAS ==
+  练习题：
+    1. [2 marks] Triangle P has sides 5, 6, 7. Triangle Q has sides 5, 6, 7. State a congruence test.
+        答：SSS (three sides equal).
+    2. [2 marks] Two sides of one triangle are 4 and 5 with included angle 60°; the other has the same. State the test.
+        答：SAS.
+    3. [2 marks] State why SSA is not enough to prove congruence.
+        答：Two sides and a non-included angle can give two different triangles.
+    4. [2 marks] Two triangles have sides 8, 8, 5. Are they congruent by SSS? Explain.
+        答：Yes, if all three corresponding sides match, then SSS applies.
+    5. [2 marks] In SAS, what must be true about the angle?
+        答：It must be the included angle between the two given sides.
+
+== 4.2.4.2 ASA 与 RHS ==
+  练习题：
+    1. [2 marks] Two angles and the side between them match in two triangles. State the test.
+        答：ASA.
+    2. [2 marks] Two right-angled triangles have equal hypotenuses and one equal leg. State the test.
+        答：RHS.
+    3. [2 marks] Show that AAS follows from ASA.
+        答：If two angles match, the third is fixed (sum 180°), so the side is included between two known angles.
+    4. [2 marks] Which congruence test is used only for right-angled triangles?
+        答：RHS.
+    5. [2 marks] Two triangles have two equal angles and a non-included equal side. Name the test.
+        答：AAS.
+
+== 4.2.5.1 AA 判定 ==
+  练习题：
+    1. [2 marks] Two triangles each have angles 40°, 60°, 80°. State whether they are similar.
+        答：Yes; all angles match (AA).
+    2. [2 marks] Triangle A has angles 50°, 70°. Triangle B has angles 50°, 60°. Are they similar?
+        答：No; A's third is 60°, B's third is 70°, only one matches.
+    3. [2 marks] Two triangles share two equal angles of 45° and 45°. Name the similarity test.
+        答：AA.
+    4. [2 marks] Two triangles are similar. State what is true about their angles.
+        答：Their corresponding angles are equal.
+    5. [2 marks] Explain why only two angles are needed (AA) to prove similarity.
+        答：If two angles match, the third is fixed by the angle sum 180°, so all three correspond.
+
+== 4.2.5.2 对应边比例 ==
+  练习题：
+    1. [2 marks] Two similar triangles have scale factor 5/2. A side of the smaller is 3. Find the matching side of the larger.
+        答：3 × 5/2 = 7.5.
+    2. [2 marks] The sides of two similar triangles are in ratio 2 : 5. Find the ratio of their areas.
+        答：(5/2)² = 25/4, i.e. 4 : 25.
+    3. [2 marks] Similar triangles: a side of the large triangle is 12, the matching side of the small is 4. Find the scale factor (large : small).
+        答：k = 12/4 = 3.
+    4. [2 marks] The area ratio of two similar triangles is 9 : 16. Find the ratio of their corresponding sides.
+        答：side ratio = √(9/16) = 3 : 4.
+    5. [2 marks] A small triangle has side 5 and area 10. A similar large triangle has the matching side 15. Find its area.
+        答：scale factor = 15/5 = 3; area = 10 × 3² = 90.

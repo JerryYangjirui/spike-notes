@@ -1,0 +1,449 @@
+== 2.3.1.1 正系数展开 ==
+  练习题：
+    1. [2 marks] Expand 4(x + 5).
+        答：4(x + 5) = 4x + 20.
+    2. [2 marks] Expand x(x − 3).
+        答：x(x − 3) = x² − 3x.
+    3. [2 marks] Write 2y(y + 6) as a sum of terms.
+        答：2y² + 12y.
+    4. [2 marks] Expand 3(a + 2b).
+        答：3a + 6b.
+    5. [2 marks] A rectangle has sides x and (x + 4). Write an expression for its area.
+        答：x(x + 4) = x² + 4x.
+    6. [2 marks] Explain why every term inside the bracket must be multiplied by the outside term.
+        答：The distributive law gives a(b + c) = ab + ac, so each term inside is multiplied by the outside factor.
+
+== 2.3.1.2 负号分配 ==
+  练习题：
+    1. [2 marks] Expand −3(x − 2).
+        答：−3(x − 2) = −3x + 6.
+    2. [2 marks] Expand −(x + 7).
+        答：−x − 7.
+    3. [2 marks] Expand −5(2x − 1).
+        答：−10x + 5.
+    4. [2 marks] State the constant term in −2(x − 4).
+        答：+8, since −2 × −4 = +8.
+    5. [2 marks] Expand −x(3 − x).
+        答：−3x + x² (or x² − 3x).
+    6. [2 marks] Explain why −2(x − 3) is not equal to −2x − 6.
+        答：The negative must be distributed: −2 × −3 = +6, so the result is −2x + 6.
+
+== 2.3.2.1 FOIL 正项 ==
+  练习题：
+    1. [2 marks] Expand (x + 3)(x + 2).
+        答：x² + 2x + 3x + 6 = x² + 5x + 6.
+    2. [2 marks] Expand (x + 4)(x + 1).
+        答：x² + x + 4x + 4 = x² + 5x + 4.
+    3. [2 marks] Expand (2x + 1)(x + 3).
+        答：2x² + 6x + x + 3 = 2x² + 7x + 3.
+    4. [2 marks] Write down the four terms obtained from (x + 5)(x + 2) using FOIL.
+        答：x², 2x, 5x, 10.
+    5. [2 marks] Expand (x + 2)(x + 2).
+        答：x² + 2x + 2x + 4 = x² + 4x + 4.
+    6. [2 marks] State what the letters in FOIL stand for.
+        答：First, Outer, Inner, Last.
+
+== 2.3.2.2 含负号与末项 ==
+  练习题：
+    1. [2 marks] Expand (x − 2)(x + 3).
+        答：x² + 3x − 2x − 6 = x² + x − 6.
+    2. [2 marks] Expand (x − 2)(x − 3).
+        答：x² − 3x − 2x + 6 = x² − 5x + 6.
+    3. [2 marks] Expand (x + 4)(x − 5).
+        答：x² − 5x + 4x − 20 = x² − x − 20.
+    4. [2 marks] State the constant term in (x − 6)(x − 1).
+        答：+6, since −6 × −1 = +6.
+    5. [2 marks] Expand (x − 3)(x + 3).
+        答：x² + 3x − 3x − 9 = x² − 9.
+    6. [2 marks] Explain why the last term of (x − 2)(x − 3) is positive.
+        答：Multiplying two negatives gives a positive: −2 × −3 = +6.
+
+== 2.4.1.1 提公因子 ==
+  练习题：
+    1. [2 marks] Factorise 8x + 12.
+        答：HCF = 4, so 4(2x + 3).
+    2. [2 marks] Factorise 12x² + 18x.
+        答：HCF = 6x, so 6x(2x + 3).
+    3. [2 marks] Factorise 5a + 15.
+        答：5(a + 3).
+    4. [2 marks] Factorise 7y² − 14y.
+        答：7y(y − 2).
+    5. [2 marks] Factorise 9p + 6q.
+        答：3(3p + 2q).
+    6. [2 marks] Explain why every term of the expression must be divided by the HCF.
+        答：Factorising means writing as a product; the HCF is the largest factor common to all terms, so each term is divided by it.
+
+== 2.4.1.2 易错与检验 ==
+  练习题：
+    1. [2 marks] Factorise 10x + 15 and check your answer by expanding.
+        答：5(2x + 3). Check: 5(2x + 3) = 10x + 15. Correct.
+    2. [2 marks] Is 6x + 18 fully factorised as 2(3x + 9)? Explain.
+        答：No; 3x + 9 still has a common factor 3. Fully factorised is 6(x + 3).
+    3. [2 marks] Factorise 14x + 21.
+        答：7(2x + 3).
+    4. [2 marks] Check whether (4x)(2x + 1) = 8x² + 4x.
+        答：Yes: 4x × 2x = 8x² and 4x × 1 = 4x, so 8x² + 4x. Correct.
+    5. [2 marks] Factorise 22a + 33b.
+        答：11(2a + 3b).
+    6. [2 marks] Explain how to decide if an expression is fully factorised.
+        答：Look inside the bracket; if the terms still share a common factor, it is not fully factorised.
+
+== 2.4.2.1 基本分解 ==
+  练习题：
+    1. [2 marks] Factorise x² + 5x + 6.
+        答：Need sum 5, product 6 → 2 and 3, so (x + 2)(x + 3).
+    2. [2 marks] Factorise x² + 7x + 10.
+        答：Need sum 7, product 10 → 2 and 5, so (x + 2)(x + 5).
+    3. [2 marks] Factorise x² + 9x + 20.
+        答：Need sum 9, product 20 → 4 and 5, so (x + 4)(x + 5).
+    4. [2 marks] Factorise x² + 4x + 3.
+        答：Need sum 4, product 3 → 1 and 3, so (x + 1)(x + 3).
+    5. [2 marks] Factorise x² + 10x + 21.
+        答：Need sum 10, product 21 → 3 and 7, so (x + 3)(x + 7).
+    6. [2 marks] Explain why the two numbers must multiply to c and add to b.
+        答：Expanding (x + p)(x + q) = x² + (p + q)x + pq, so p + q = b and pq = c.
+
+== 2.4.2.2 含负号处理 ==
+  练习题：
+    1. [2 marks] Factorise x² − 5x + 6.
+        答：p + q = −5, pq = 6 → −2 and −3, so (x − 2)(x − 3).
+    2. [2 marks] Factorise x² + x − 6.
+        答：p + q = 1, pq = −6 → 3 and −2, so (x + 3)(x − 2).
+    3. [2 marks] Factorise x² − 7x + 12.
+        答：p + q = −7, pq = 12 → −3 and −4, so (x − 3)(x − 4).
+    4. [2 marks] Factorise x² − x − 12.
+        答：p + q = −1, pq = −12 → 3 and −4, so (x + 3)(x − 4).
+    5. [2 marks] Factorise x² − 9x + 14.
+        答：p + q = −9, pq = 14 → −2 and −7, so (x − 2)(x − 7).
+    6. [2 marks] Explain how to choose the signs of p and q when c is negative.
+        答：If c is negative, p and q have opposite signs; the larger magnitude takes the sign of b.
+
+== 2.4.2.3 首项系数不为 1 (Extended) ==
+  练习题：
+    1. [3 marks] Factorise 2x² + 7x + 3.
+        答：ac = 6; numbers 6 and 1. 2x² + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3).
+    2. [3 marks] Factorise 3x² + 10x + 8.
+        答：ac = 24; numbers 6 and 4. 3x² + 6x + 4x + 8 = 3x(x + 2) + 4(x + 2) = (3x + 4)(x + 2).
+    3. [3 marks] Factorise 2x² + 5x + 2.
+        答：ac = 4; numbers 4 and 1. 2x² + 4x + x + 2 = 2x(x + 1) + 1(x + 1) = (2x + 1)(x + 1).
+    4. [3 marks] Factorise 4x² + 12x + 9.
+        答：ac = 36; numbers 6 and 6. 4x² + 6x + 6x + 9 = 2x(2x + 3) + 3(2x + 3) = (2x + 3)(2x + 3).
+    5. [3 marks] Factorise 3x² + 11x + 6.
+        答：ac = 18; numbers 9 and 2. 3x² + 9x + 2x + 6 = 3x(x + 3) + 2(x + 3) = (3x + 2)(x + 3).
+    6. [2 marks] Explain why the two numbers for splitting the middle term must multiply to ac.
+        答：Splitting bx into px + qx lets us group; the product of the coefficients taken with a gives (ap)(aq)/a² reasoning, and factoring requires pq = ac so the grouping shares a common bracket.
+
+== 2.4.3.1 公式与应用 ==
+  练习题：
+    1. [2 marks] Factorise x² − 9.
+        答：x² − 3² = (x + 3)(x − 3).
+    2. [2 marks] Factorise 16 − y².
+        答：4² − y² = (4 + y)(4 − y).
+    3. [2 marks] Factorise x² − 25.
+        答：(x + 5)(x − 5).
+    4. [2 marks] State the condition needed for the difference of two squares.
+        答：A subtraction between two perfect squares.
+    5. [2 marks] Explain why x² + 4 cannot be factorised using this rule.
+        答：It is a sum, not a difference, and a² + b² does not factorise over the reals.
+    6. [2 marks] Factorise 49 − z².
+        答：7² − z² = (7 + z)(7 − z).
+
+== 2.4.3.2 字母系数 ==
+  练习题：
+    1. [2 marks] Factorise 4x² − 25.
+        答：(2x)² − 5² = (2x + 5)(2x − 5).
+    2. [2 marks] Factorise 9a² − 16b².
+        答：(3a)² − (4b)² = (3a + 4b)(3a − 4b).
+    3. [2 marks] Factorise 25x² − 4.
+        答：(5x)² − 2² = (5x + 2)(5x − 2).
+    4. [2 marks] Factorise 36y² − 1.
+        答：(6y)² − 1² = (6y + 1)(6y − 1).
+    5. [2 marks] Factorise 100 − 81p².
+        答：10² − (9p)² = (10 + 9p)(10 − 9p).
+    6. [2 marks] Explain the first step when applying the rule to 4x² − 25.
+        答：Write each term as a square: (2x)² and 5², then use (ax)² − b² = (ax + b)(ax − b).
+
+== 2.5.1.1 化简 ==
+  练习题：
+    1. [2 marks] Simplify (x² − 9)/(x + 3).
+        答：(x + 3)(x − 3)/(x + 3) = x − 3.
+    2. [2 marks] Simplify (2x² + 4x)/(2x).
+        答：2x(x + 2)/(2x) = x + 2.
+    3. [2 marks] Simplify (x² − 4)/(x − 2).
+        答：(x + 2)(x − 2)/(x − 2) = x + 2.
+    4. [2 marks] Simplify (3x² − 3)/(x − 1).
+        答：3(x + 1)(x − 1)/(x − 1) = 3(x + 1).
+    5. [2 marks] Simplify (x² + 5x)/(x).
+        答：x(x + 5)/x = x + 5.
+    6. [2 marks] Explain why you cancel a factor and not a term.
+        答：Only common factors (things multiplied) may be cancelled; terms added together cannot be cancelled.
+
+== 2.5.1.2 乘除运算 ==
+  练习题：
+    1. [2 marks] Simplify (x² − 4)/x × x/(x − 2).
+        答：(x + 2)(x − 2)/x × x/(x − 2) = x + 2.
+    2. [2 marks] Simplify (x² − 1)/(x + 2) ÷ (x − 1).
+        答：(x + 1)(x − 1)/(x + 2) × 1/(x − 1) = (x + 1)/(x + 2).
+    3. [2 marks] Simplify (3x/4) × (8/(x + 1)).
+        答：24x/(4(x + 1)) = 6x/(x + 1).
+    4. [2 marks] Simplify (a/b) ÷ (c/b).
+        答：(a/b) × (b/c) = a/c.
+    5. [2 marks] Simplify (x² − 9)/(x + 3) × 1/(x − 3).
+        答：(x + 3)(x − 3)/(x + 3) × 1/(x − 3) = 1.
+    6. [2 marks] Explain why division of fractions becomes multiplication by the reciprocal.
+        答：Dividing by a fraction is the same as multiplying by its reciprocal, so (p/q) ÷ (r/s) = (p/q) × (s/r).
+
+== 2.6.1.1 平衡法 ==
+  练习题：
+    1. [2 marks] Solve 3x + 5 = 20.
+        答：3x = 15, x = 5.
+    2. [2 marks] Solve 2x − 7 = 9.
+        答：2x = 16, x = 8.
+    3. [2 marks] Solve 4x = 28.
+        答：x = 7.
+    4. [2 marks] Solve 5x + 2 = 17.
+        答：5x = 15, x = 3.
+    5. [2 marks] Solve (x/3) + 4 = 9.
+        答：x/3 = 5, x = 15.
+    6. [2 marks] Explain why the same operation must be done to both sides.
+        答：To keep the equation balanced, any operation applied to one side must also be applied to the other.
+
+== 2.6.1.2 移项技巧 ==
+  练习题：
+    1. [2 marks] Solve 2x − 7 = 9 by transposing.
+        答：2x = 9 + 7 = 16, x = 8.
+    2. [2 marks] Solve 5x + 3 = 2x + 12.
+        答：5x − 2x = 12 − 3, 3x = 9, x = 3.
+    3. [2 marks] Solve x/2 = 6.
+        答：x = 12.
+    4. [2 marks] Solve 7 − 3x = 1.
+        答：−3x = −6, x = 2.
+    5. [2 marks] Solve 4x − 5 = x + 7.
+        答：4x − x = 7 + 5, 3x = 12, x = 4.
+    6. [2 marks] State the rule for changing the sign of a term you move to the other side.
+        答：A term added becomes subtracted, and a term subtracted becomes added, when moved across the equals sign.
+
+== 2.6.2.1 去括号再解 ==
+  练习题：
+    1. [2 marks] Solve 2(x + 3) = 14.
+        答：2x + 6 = 14, 2x = 8, x = 4.
+    2. [2 marks] Solve 3(x − 2) = 9.
+        答：3x − 6 = 9, 3x = 15, x = 5.
+    3. [2 marks] Solve 4(x + 1) = 20.
+        答：4x + 4 = 20, 4x = 16, x = 4.
+    4. [2 marks] Solve 5(x − 4) = 10.
+        答：5x − 20 = 10, 5x = 30, x = 6.
+    5. [2 marks] Solve 2(3x + 1) = 16.
+        答：6x + 2 = 16, 6x = 14, x = 7/3.
+    6. [2 marks] Explain why you should expand the brackets before collecting like terms.
+        答：Expanding removes the bracket so all x terms and constants can be collected and solved.
+
+== 2.6.2.2 负号括号 ==
+  练习题：
+    1. [2 marks] Solve 3 − (x − 2) = 7.
+        答：3 − x + 2 = 7, 5 − x = 7, x = −2.
+    2. [2 marks] Solve 10 − 2(x + 1) = 4.
+        答：10 − 2x − 2 = 4, 8 − 2x = 4, x = 2.
+    3. [2 marks] Solve 5 − (3 − x) = 1.
+        答：5 − 3 + x = 1, 2 + x = 1, x = −1.
+    4. [2 marks] Solve 8 − 3(x − 2) = 2.
+        答：8 − 3x + 6 = 2, 14 − 3x = 2, x = 4.
+    5. [2 marks] Solve 4 − (2x + 1) = 9.
+        答：4 − 2x − 1 = 9, 3 − 2x = 9, x = −3.
+    6. [2 marks] Explain the sign changes when removing a negative bracket.
+        答：Each term inside changes sign because it is multiplied by −1: −(a + b) = −a − b.
+
+== 2.6.3.1 消分母 ==
+  练习题：
+    1. [2 marks] Solve x/2 + x/3 = 5.
+        答：×6: 3x + 2x = 30, 5x = 30, x = 6.
+    2. [2 marks] Solve x/4 = 3.
+        答：x = 12.
+    3. [2 marks] Solve (x + 1)/2 = 4.
+        答：x + 1 = 8, x = 7.
+    4. [2 marks] Solve x/5 − x/10 = 2.
+        答：×10: 2x − x = 20, x = 20.
+    5. [2 marks] Solve (2x − 1)/3 = 5.
+        答：2x − 1 = 15, 2x = 16, x = 8.
+    6. [2 marks] Explain why every term must be multiplied by the LCM.
+        答：Multiplying all terms by the LCM clears every denominator and keeps the equation balanced.
+
+== 2.6.3.2 检验 ==
+  练习题：
+    1. [2 marks] Check that x = 6 is a solution of x/2 + x/3 = 5.
+        答：6/2 + 6/3 = 3 + 2 = 5. True, so x = 6 is correct.
+    2. [3 marks] Solve 2/x = 3/(x + 1) and check your answer.
+        答：2(x + 1) = 3x, 2x + 2 = 3x, x = 2. Check: denominators 2 and 3 are non-zero and 2/2 = 3/3 = 1. Valid.
+    3. [2 marks] A student finds x = 2 for 1/(x − 2) = 3. Explain why it must be rejected.
+        答：x = 2 makes the denominator x − 2 = 0, so the expression is undefined; reject it.
+    4. [2 marks] Solve (x + 3)/4 = 2 and check.
+        答：x + 3 = 8, x = 5. Check: (5 + 3)/4 = 8/4 = 2. Correct.
+    5. [2 marks] State why a solution that makes a denominator zero is not allowed.
+        答：Division by zero is undefined, so such a value cannot satisfy the equation.
+    6. [3 marks] Solve 3/(x − 1) = 6/(x + 1) and check.
+        答：3(x + 1) = 6(x − 1), 3x + 3 = 6x − 6, 3x = 9, x = 3. Check: denominators 2 and 4 are non-zero and 3/2 = 6/4 = 1.5. Valid.
+
+== 2.7.1.1 不等式解法 ==
+  练习题：
+    1. [2 marks] Solve 2x + 3 < 11.
+        答：2x < 8, x < 4.
+    2. [2 marks] Solve −x > 3.
+        答：x < −3 (reverse the sign).
+    3. [2 marks] Solve 4 − 3x ≤ 10.
+        答：−3x ≤ 6, x ≥ −2.
+    4. [2 marks] Solve 5x − 2 ≥ 13.
+        答：5x ≥ 15, x ≥ 3.
+    5. [2 marks] Solve −2x > 6.
+        答：x < −3 (divide by −2, reverse sign).
+    6. [2 marks] Explain when the inequality sign must be reversed.
+        答：When both sides are multiplied or divided by a negative number.
+
+== 2.7.1.2 数轴与区间 ==
+  练习题：
+    1. [2 marks] Show x ≤ 4 on a number line.
+        答：Closed circle at 4, arrow to the left.
+    2. [2 marks] Show x > −1 on a number line.
+        答：Open circle at −1, arrow to the right.
+    3. [2 marks] Write the inequality shown by a closed circle at 2 with arrow left.
+        答：x ≤ 2.
+    4. [2 marks] Write the inequality shown by an open circle at 5 with arrow right.
+        答：x > 5.
+    5. [2 marks] State what an open circle represents on an inequality number line.
+        答：The endpoint is not included (< or >).
+    6. [2 marks] Show −2 ≤ x < 3 on a number line.
+        答：Closed circle at −2 (included), open circle at 3 (not included), line between them.
+
+== 2.8.1.1 代入求值 ==
+  练习题：
+    1. [2 marks] Given A = ½bh, find A when b = 4 and h = 5.
+        答：A = ½ × 4 × 5 = 10.
+    2. [2 marks] Given v = u + at, find v when u = 5, a = −2, t = 3.
+        答：v = 5 + (−2) × 3 = 5 − 6 = −1.
+    3. [2 marks] Given P = 2l + 2w, find P when l = 6, w = 3.
+        答：P = 2(6) + 2(3) = 12 + 6 = 18.
+    4. [2 marks] Given E = mc², find E when m = 2 and c = 3.
+        答：E = 2 × 3² = 2 × 9 = 18.
+    5. [2 marks] Given y = 3x − 4, find y when x = −2.
+        答：y = 3(−2) − 4 = −6 − 4 = −10.
+    6. [2 marks] Explain why brackets are useful when substituting a negative value.
+        答：Brackets keep the sign and the order of operations correct, e.g. (−2)² not −2².
+
+== 2.8.1.2 代入注意 ==
+  练习题：
+    1. [2 marks] Evaluate x² − 2x when x = −3.
+        答：(−3)² − 2(−3) = 9 + 6 = 15.
+    2. [2 marks] Evaluate y² when y = −5.
+        答：(−5)² = 25.
+    3. [2 marks] Evaluate 3 − a when a = −4.
+        答：3 − (−4) = 3 + 4 = 7.
+    4. [2 marks] Evaluate 2x² when x = −4.
+        答：2(−4)² = 2 × 16 = 32.
+    5. [2 marks] Evaluate (x + 1)² when x = −3.
+        答：(−3 + 1)² = (−2)² = 4.
+    6. [2 marks] Explain why x² with x = −3 gives 9 and not −9.
+        答：x² = (x)(x), so (−3)(−3) = +9; the negative signs multiply to give a positive.
+
+== 2.8.2.1 基本变形 ==
+  练习题：
+    1. [2 marks] Make h the subject of A = ½bh.
+        答：2A = bh, h = 2A/b.
+    2. [2 marks] Make t the subject of v = u + at.
+        答：v − u = at, t = (v − u)/a.
+    3. [2 marks] Make x the subject of y = 3x + 1.
+        答：y − 1 = 3x, x = (y − 1)/3.
+    4. [2 marks] Make r the subject of C = 2πr.
+        答：r = C/(2π).
+    5. [2 marks] Make F the subject of W = Fd.
+        答：F = W/d.
+    6. [2 marks] Explain what "make x the subject" means.
+        答：Rearrange the formula so that x is alone on one side of the equals sign.
+
+== 2.8.2.2 含分式变形 ==
+  练习题：
+    1. [3 marks] Make f the subject of 1/f = 1/u + 1/v.
+        答：1/f = (v + u)/(uv), so f = uv/(u + v).
+    2. [2 marks] Make r the subject of v = 1/r.
+        答：r = 1/v.
+    3. [3 marks] Make x the subject of y = 2/(x + 1).
+        答：y(x + 1) = 2, x + 1 = 2/y, x = 2/y − 1.
+    4. [2 marks] Make t the subject of 1/s = 1/t + 1/u.
+        答：1/t = 1/s − 1/u, so t = 1/(1/s − 1/u) = su/(u − s).
+    5. [2 marks] Make a the subject of 1/a = 1/b + 1/c.
+        答：1/a = (c + b)/(bc), so a = bc/(b + c).
+    6. [2 marks] Explain why cross multiplying helps when the subject is in a denominator.
+        答：Cross multiplying clears the fraction, moving the subject out of the denominator so it can be isolated.
+
+== 2.9.1.1 公式推导 ==
+  练习题：
+    1. [2 marks] Find the nth term of 3, 7, 11, 15, …
+        答：a = 4; Tₙ = 4n + b; T₁ = 3 ⇒ 4 + b = 3 ⇒ b = −1; Tₙ = 4n − 1.
+    2. [2 marks] Find the nth term of 2, 5, 8, 11, …
+        答：a = 3; Tₙ = 3n + b; T₁ = 2 ⇒ 3 + b = 2 ⇒ b = −1; Tₙ = 3n − 1.
+    3. [2 marks] Find the 10th term of 2, 5, 8, 11, …
+        答：Tₙ = 3n − 1; T₁₀ = 3(10) − 1 = 29.
+    4. [2 marks] Find the nth term of 10, 13, 16, 19, …
+        答：a = 3; T₁ = 10 ⇒ 3 + b = 10 ⇒ b = 7; Tₙ = 3n + 7.
+    5. [2 marks] Find the 20th term of 1, 4, 7, 10, …
+        答：Tₙ = 3n − 2; T₂₀ = 3(20) − 2 = 58.
+    6. [2 marks] Explain why you must check your formula with n = 1.
+        答：n = 1 must give the first term; this confirms the constant b is correct.
+
+== 2.9.1.2 反向求项 ==
+  练习题：
+    1. [2 marks] Is 50 a term of the sequence Tₙ = 4n − 1?
+        答：4n − 1 = 50 ⇒ 4n = 51 ⇒ n = 12.75, not a positive integer, so no.
+    2. [2 marks] Is 35 a term of Tₙ = 3n − 1?
+        答：3n − 1 = 35 ⇒ 3n = 36 ⇒ n = 12, so yes (12th term).
+    3. [2 marks] Which term of 5, 8, 11, … equals 32?
+        答：Tₙ = 3n + 2; 3n + 2 = 32 ⇒ 3n = 30 ⇒ n = 10.
+    4. [2 marks] Is 100 a term of Tₙ = 5n + 3?
+        答：5n + 3 = 100 ⇒ 5n = 97 ⇒ n = 19.4, not an integer, so no.
+    5. [2 marks] Is 47 a term of Tₙ = 4n − 1?
+        答：4n − 1 = 47 ⇒ 4n = 48 ⇒ n = 12, so yes (12th term).
+    6. [2 marks] Explain why n must be a positive integer for a number to be in the sequence.
+        答：n counts term positions (1st, 2nd, …), so only positive whole numbers are valid.
+
+== 2.9.2.1 等差数列 AP ==
+  练习题：
+    1. [2 marks] An AP has first term 3 and common difference 4. Find the 10th term.
+        答：T₁₀ = 3 + (10 − 1) × 4 = 3 + 36 = 39.
+    2. [2 marks] Write the first four terms of an AP with a = 5, d = −2.
+        答：5, 3, 1, −1.
+    3. [2 marks] Find the common difference of 11, 15, 19, 23, …
+        答：d = 15 − 11 = 4.
+    4. [2 marks] The 1st term is 7 and d = 3. Find the 8th term.
+        答：T₈ = 7 + (8 − 1) × 3 = 7 + 21 = 28.
+    5. [2 marks] State the nth term formula for an AP with first term a and difference d.
+        答：Tₙ = a + (n − 1)d.
+    6. [2 marks] An AP goes 2, 9, 16, … Find the 6th term.
+        答：d = 7; T₆ = 2 + 5 × 7 = 37.
+
+== 2.9.2.2 等比数列 GP ==
+  练习题：
+    1. [3 marks] A GP begins 3, 6, 12, 24, … State its type, common ratio, and find the 10th term.
+        答：GP with r = 2; T₁₀ = 3 × 2⁹ = 3 × 512 = 1536.
+    2. [2 marks] Write the first four terms of a GP with a = 2, r = 3.
+        答：2, 6, 18, 54.
+    3. [2 marks] Find the common ratio of 5, 10, 20, 40, …
+        答：r = 10/5 = 2.
+    4. [2 marks] A GP has a = 4 and r = 2. Find the 5th term.
+        答：T₅ = 4 × 2⁴ = 4 × 16 = 64.
+    5. [2 marks] State the nth term formula for a GP with first term a and ratio r.
+        答：Tₙ = arⁿ⁻¹.
+    6. [2 marks] A GP begins 1, 1/2, 1/4, … State its common ratio.
+        答：r = (1/2)/1 = 1/2.
+
+== 2.9.2.3 AP 与 GP 比较 ==
+  练习题：
+    1. [3 marks] An AP starts at 10 with d = 5; a GP starts at 2 with r = 3. Find the 5th term of each.
+        答：AP: T₅ = 10 + 4 × 5 = 30. GP: T₅ = 2 × 3⁴ = 162.
+    2. [2 marks] At n = 1, which is larger, the AP term 10 or the GP term 2?
+        答：AP term = 10, GP term = 2, so the AP is larger at the start.
+    3. [2 marks] Explain in words why a GP with r = 2 eventually beats any AP.
+        答：Each GP step multiplies by 2 so terms double repeatedly; an AP only adds a fixed amount, so it cannot keep up.
+    4. [2 marks] An AP has a = 1, d = 10; a GP has a = 1, r = 2. Which is larger at n = 4?
+        答：AP: 1 + 3×10 = 31. GP: 1 × 2³ = 8. AP larger at n = 4.
+    5. [2 marks] For the sequences in Q4, at which term does the GP first exceed the AP?
+        答：n = 5: AP = 41, GP = 16 (still less); n = 6: AP = 51, GP = 32; n = 7: AP = 61, GP = 64. So the GP first exceeds at the 7th term.
+    6. [2 marks] State one key difference between AP growth and GP growth.
+        答：AP adds a constant each step (linear); GP multiplies by a constant each step (exponential).

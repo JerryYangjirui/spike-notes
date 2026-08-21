@@ -1,0 +1,35 @@
+== 9.6.1.1 画线原则 ==
+  英文术语：line of best fit, balance points
+  国际定义：A line of best fit is a straight line drawn on a scatter diagram so that the plotted points are distributed as evenly as possible on either side of it, with roughly equal numbers of points above and below and a similar spread; it balances the points and summarises the trend of the data.
+  例题：
+    例1：On a scatter diagram, describe how to draw a line of best fit.
+    解：Draw a straight line so that about half the points lie above it and half below, the points are balanced on both sides, and the line follows the general direction of the cloud of points. It need not pass through any point or the origin.
+    例2：A scatter diagram of height x (cm) against foot length y (cm) has line of best fit y = 0.3x − 10. Estimate y when x = 150.
+    解：Substitute x = 150: y = 0.3 × 150 − 10 = 45 − 10 = 35. The estimated foot length is 35 cm.
+    例3：A scatter diagram of study hours x and test score y has line of best fit y = 4x + 30. Estimate the score for 6 hours of study.
+    解：y = 4 × 6 + 30 = 24 + 30 = 54. The estimated score is 54.
+  国内对照：人教版 八上 第十二章「数据的分析」— 拟合线 / 趋势线
+  考点：画/读拟合线；用拟合线估计未知值
+  可视化：GeoGebra「Best Fit」拟合线
+  实验：无
+  易错点：线左右点尽量均衡；拟合线不必经过任何数据点，也不必过原点
+  Spike提示词：画散点图的拟合线，预测 x=8 时 y
+  趣味叙事：Spike 叼直尺：「点散布两边均衡，沿线预测最稳当」。
+
+== 9.6.1.2 内插与外推 ==
+  英文术语：interpolation, extrapolation
+  国际定义：Interpolation is using the line of best fit to estimate a value within the range of the given data. Extrapolation is using the line to estimate a value outside that range; extrapolation is less reliable because it assumes the trend continues unchanged beyond the observed data.
+  例题：
+    例1：The x-values of a data set range from 2 to 12. State whether estimating y at x = 8 is interpolation or extrapolation.
+    解：x = 8 lies between 2 and 12, inside the data range, so this is interpolation.
+    例2：A line of best fit y = 2x + 5 is drawn from data with x from 1 to 10. Estimate y at x = 6.
+    解：y = 2 × 6 + 5 = 12 + 5 = 17. Since 6 is within 1 to 10, this is interpolation.
+    例3：Using the same line y = 2x + 5, estimate y at x = 20 and comment on reliability.
+    解：y = 2 × 20 + 5 = 45. But x = 20 is outside the data range 1 to 10, so this is extrapolation and is less reliable.
+  国内对照：人教版 八上 第十二章「数据的分析」— 内插与外推 / 趋势预测
+  考点：用线预测；区分内外推
+  可视化：GeoGebra「Best Fit」
+  实验：无
+  易错点：外推超出数据范围不可靠；内插较可靠但仍为估计值
+  Spike提示词：x=100 远超数据范围，用拟合线预测可靠吗？
+  趣味叙事：Spike 划线外：「超出老远去猜，线都未必灵了，谨慎！」

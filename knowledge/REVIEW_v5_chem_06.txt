@@ -1,0 +1,449 @@
+== 7.2.1.1 盐的命名 ==
+  练习题：
+    1. [1 mark] Name the salt with formula KNO₃.
+        答：Potassium nitrate.
+    2. [1 mark] State the anion present in sodium sulfate, Na₂SO₄.
+        答：The sulfate ion, SO₄²⁻.
+    3. [2 marks] Write the name and formula of the salt containing calcium ions (Ca²⁺) and chloride ions (Cl⁻).
+        答：Calcium chloride, CaCl₂.
+    4. [2 marks] State which acid gives the nitrate ion in a salt.
+        答：Nitric acid, HNO₃, because nitrate salts come from nitric acid.
+    5. [2 marks] Name the salt formed from magnesium ions (Mg²⁺) and the carbonate ion (CO₃²⁻).
+        答：Magnesium carbonate, MgCO₃.
+    6. [2 marks] Explain why the cation is written before the anion in a salt's name.
+        答：By convention the metal (base) cation is named first, then the acid anion, e.g. sodium chloride.
+
+== 7.2.1.2 阴阳离子组合写式 ==
+  练习题：
+    1. [2 marks] Write the formula of the compound formed from aluminium ions (Al³⁺) and oxide ions (O²⁻).
+        答：Al₂O₃ (criss-cross the charges: Al subscript 2, O subscript 3).
+    2. [2 marks] Write the formula of the salt from magnesium ions (Mg²⁺) and phosphate ions (PO₄³⁻).
+        答：Mg₃(PO₄)₂ (brackets group the phosphate ion).
+    3. [1 mark] State why brackets are used around OH in Ca(OH)₂.
+        答：Two hydroxide ions are needed, so the polyatomic group OH is placed in brackets with subscript 2.
+    4. [2 marks] Show that the formula Al₂(SO₄)₃ is electrically neutral.
+        答：2 × (+3) = +6; 3 × (−2) = −6; total = 0, so neutral.
+    5. [2 marks] Write the formula for potassium sulfate given K⁺ and SO₄²⁻.
+        答：K₂SO₄.
+    6. [2 marks] Explain why sodium oxide is Na₂O and not NaO.
+        答：Na is +1 and O is −2, so two Na⁺ balance one O²⁻, giving Na₂O.
+
+== 7.2.2.1 常见盐与用途 ==
+  练习题：
+    1. [1 mark] State one use of sodium chloride (NaCl).
+        答：As a food seasoning and preservative.
+    2. [2 marks] Name the salt used in glass manufacture and write its formula.
+        答：Sodium carbonate, Na₂CO₃.
+    3. [2 marks] Which salt is added to soil to supply nitrogen, and what is its formula?
+        答：An ammonium salt, for example ammonium nitrate, NH₄NO₃.
+    4. [2 marks] Give two uses of calcium carbonate (CaCO₃).
+        答：As a building material (limestone) and as a calcium supplement in medicine.
+    5. [2 marks] Explain why ammonium salts are useful in farming.
+        答：They dissolve in soil water and supply nitrogen, which plants need for growth.
+    6. [1 mark] State the formula of common table salt.
+        答：NaCl.
+
+== 7.2.2.2 盐溶液的酸碱性 ==
+  练习题：
+    1. [2 marks] Is an aqueous solution of Na₂CO₃ acidic, neutral or alkaline? Explain.
+        答：Alkaline, because it is the salt of a strong base and a weak acid, giving pH > 7.
+    2. [1 mark] State the pH range of a salt made from a weak base and a strong acid.
+        答：pH < 7 (acidic).
+    3. [2 marks] Tom says "all salts are neutral". Give one salt that disproves this.
+        答：Sodium carbonate, Na₂CO₃, forms an alkaline solution.
+    4. [2 marks] Name a salt whose solution is alkaline and write its formula.
+        答：Sodium ethanoate, CH₃COONa (or sodium carbonate, Na₂CO₃).
+    5. [2 marks] Explain, in terms of the parent acid and base, why Na₂CO₃ is not neutral.
+        答：It comes from strong NaOH and weak H₂CO₃, so hydrolysis gives an alkaline solution.
+    6. [1 mark] Write the formula of a salt whose solution is acidic.
+        答：NH₄Cl (ammonium chloride, from weak base NH₃ and strong acid HCl).
+
+== 7.2.3.1 溶解性规律 ==
+  练习题：
+    1. [1 mark] State whether all nitrates are soluble in water.
+        答：Yes, all nitrates are soluble.
+    2. [2 marks] State whether barium sulfate (BaSO₄) is soluble or insoluble.
+        答：Insoluble; sulfates of barium are insoluble.
+    3. [2 marks] Which of sodium carbonate and calcium carbonate is insoluble? Give a reason.
+        答：CaCO₃ is insoluble because most carbonates are insoluble except Group 1 and ammonium salts.
+    4. [2 marks] State whether silver chloride (AgCl) is soluble.
+        答：Insoluble; chlorides of silver (and lead) are insoluble.
+    5. [2 marks] Explain why potassium nitrate (KNO₃) dissolves in water.
+        答：All potassium salts and all nitrates are soluble, so KNO₃ is soluble.
+    6. [1 mark] Is calcium sulfate (CaSO₄) soluble?
+        答：Only slightly soluble (it is an exception among sulfates).
+
+== 7.2.3.2 溶解性的应用 ==
+  练习题：
+    1. [2 marks] Predict the observation when aqueous barium nitrate is added to aqueous sodium sulfate, and write the ionic equation.
+        答：A white precipitate forms: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).
+    2. [2 marks] State one use of solubility rules in qualitative analysis.
+        答：They help choose a reagent that forms an insoluble precipitate to identify an ion.
+    3. [2 marks] Explain why mixing two soluble salts may show no visible change.
+        答：If all products stay soluble, no precipitate, gas or water forms, so no reaction is seen.
+    4. [2 marks] Name the precipitate formed when silver nitrate is added to sodium chloride solution.
+        答：Silver chloride, AgCl(s).
+    5. [1 mark] State the colour of the precipitate formed in question 4.
+        答：White.
+    6. [2 marks] Explain why BaSO₄ is a good precipitate to test for sulfate ions.
+        答：Barium sulfate is insoluble, so adding Ba²⁺ to a sulfate solution always gives a white precipitate.
+
+== 7.2.4.1 碳酸盐检验 ==
+  练习题：
+    1. [2 marks] Describe a test to show whether a white solid is a carbonate.
+        答：Add dilute hydrochloric acid; if a gas turns limewater milky, it is a carbonate.
+    2. [2 marks] Write the ionic equation for a carbonate reacting with an acid.
+        答：CO₃²⁻(aq) + 2H⁺(aq) → CO₂(g) + H₂O(l).
+    3. [1 mark] Name the gas that confirms a carbonate test.
+        答：Carbon dioxide, CO₂.
+    4. [2 marks] Why must a dilute acid be used in the carbonate test?
+        答：A dilute acid safely releases CO₂ without side reactions that could confuse the test.
+    5. [2 marks] State the observation when the gas from a carbonate reaches limewater.
+        答：The limewater turns milky (cloudy) due to CaCO₃ precipitate.
+    6. [1 mark] State the apparatus used to deliver the gas to limewater.
+        答：A delivery tube leading the gas into a test tube of limewater.
+
+== 7.2.4.2 石灰水现象与干扰 ==
+  练习题：
+    1. [2 marks] Write the equation for the cloudiness when CO₂ enters limewater.
+        答：CO₂(g) + Ca(OH)₂(aq) → CaCO₃(s) + H₂O(l).
+    2. [2 marks] Explain why limewater clears again if CO₂ is passed for too long.
+        答：Excess CO₂ forms soluble Ca(HCO₃)₂: CaCO₃(s) + CO₂(g) + H₂O(l) → Ca(HCO₃)₂(aq).
+    3. [1 mark] State the observation that confirms a gas is CO₂ using limewater.
+        答：The limewater turns milky.
+    4. [2 marks] Name the white precipitate responsible for the milky appearance.
+        答：Calcium carbonate, CaCO₃.
+    5. [2 marks] Explain why the initial test must not pass CO₂ in excess.
+        答：Excess CO₂ dissolves the CaCO₃ as Ca(HCO₃)₂, clearing the solution and hiding the result.
+    6. [2 marks] State the colour of calcium hydrogencarbonate solution formed in excess CO₂.
+        答：Colourless (it is a soluble, clear solution).
+
+== 7.3.1.1 浓度定义 ==
+  练习题：
+    1. [2 marks] Calculate the concentration when 0.10 mol of NaOH is dissolved to make 0.50 dm³ of solution.
+        答：c = n ÷ V = 0.10 ÷ 0.50 = 0.20 mol/dm³.
+    2. [2 marks] Find the amount, in mol, of solute in 250 cm³ of a 0.40 mol/dm³ solution.
+        答：V = 0.250 dm³; n = cV = 0.40 × 0.250 = 0.10 mol.
+    3. [2 marks] What volume, in dm³, of 0.50 mol/dm³ acid contains 0.25 mol of acid?
+        答：V = n ÷ c = 0.25 ÷ 0.50 = 0.50 dm³.
+    4. [1 mark] State the unit of concentration in the formula c = n ÷ V.
+        答：mol/dm³.
+    5. [2 marks] Convert 500 cm³ into dm³ before using it in a concentration calculation.
+        答：500 ÷ 1000 = 0.50 dm³.
+    6. [2 marks] Explain why the volume must be in dm³, not cm³, in c = n ÷ V.
+        答：The unit mol/dm³ is defined per dm³, so cm³ must be divided by 1000 first.
+
+== 7.3.1.2 mol/dm³ 与 g/dm³ ==
+  练习题：
+    1. [2 marks] A 0.10 mol/dm³ NaCl solution (Mᵣ = 58.5) has what concentration in g/dm³?
+        答：g/dm³ = 0.10 × 58.5 = 5.85 g/dm³.
+    2. [2 marks] Convert 20.0 g/dm³ of NaOH (Mᵣ = 40.0) into mol/dm³.
+        答：mol/dm³ = 20.0 ÷ 40.0 = 0.50 mol/dm³.
+    3. [2 marks] Find the g/dm³ of 0.020 mol/dm³ CuSO₄ (Mᵣ = 159.5).
+        答：g/dm³ = 0.020 × 159.5 = 3.19 g/dm³.
+    4. [1 mark] State the link between mol/dm³ and g/dm³.
+        答：g/dm³ = mol/dm³ × Mᵣ.
+    5. [2 marks] A solution contains 9.20 g/dm³ of HCl (Mᵣ = 36.5). Find its mol/dm³.
+        答：mol/dm³ = 9.20 ÷ 36.5 = 0.252 mol/dm³.
+    6. [2 marks] Explain why the two concentration units differ by a factor of Mᵣ.
+        答：Moles and grams differ by the molar mass, so multiplying by Mᵣ converts mol/dm³ to g/dm³.
+
+== 7.3.2.1 稀释原理 ==
+  练习题：
+    1. [2 marks] 25.0 cm³ of 1.00 mol/dm³ acid is diluted to 0.100 mol/dm³. Find the final volume.
+        答：c₁V₁ = c₂V₂ → 1.00 × 25.0 = 0.100 × V₂ → V₂ = 250 cm³.
+    2. [2 marks] What is the new concentration when 50.0 cm³ of 2.00 mol/dm³ solution is diluted to 200 cm³?
+        答：c₂ = (2.00 × 50.0)/200 = 0.500 mol/dm³.
+    3. [2 marks] Calculate the volume of water added in question 1.
+        答：250 cm³ − 25.0 cm³ = 225 cm³ of water added.
+    4. [1 mark] State what stays constant during dilution.
+        答：The amount of solute, in moles.
+    5. [2 marks] 100 cm³ of 0.50 mol/dm³ solution is diluted to 0.20 mol/dm³. Find the final volume.
+        答：V₂ = (0.50 × 100)/0.20 = 250 cm³.
+    6. [2 marks] Explain why c₁V₁ = c₂V₂ applies to dilution.
+        答：Adding solvent changes volume but not moles, so n = cV is the same before and after.
+
+== 7.3.2.2 稀释操作 ==
+  练习题：
+    1. [1 mark] State the apparatus used to measure 25.0 cm³ of concentrated solution accurately.
+        答：A 25.0 cm³ volumetric pipette.
+    2. [2 marks] Describe how to make 250 cm³ of a diluted solution from a concentrated one.
+        答：Pipette the concentrated solution into a 250 cm³ volumetric flask, add water to near the mark, then dropwise to the mark, stopper and invert.
+    3. [2 marks] Why must the eye be level with the calibration mark when making up to volume?
+        答：To avoid parallax error so the meniscus bottom sits exactly on the mark.
+    4. [1 mark] Name the flask used for accurate dilution to a fixed volume.
+        答：A volumetric flask.
+    5. [2 marks] Explain why you must not add the concentrate to water already in the flask and estimate.
+        答：That cannot give an exact final volume; the mark on the flask must define the total volume.
+    6. [2 marks] State what you do after adding solvent to the mark.
+        答：Stopper the flask and invert it several times to mix the solution thoroughly.
+
+== 7.3.3.1 滴定计算 ==
+  练习题：
+    1. [2 marks] 25.0 cm³ of 0.100 mol/dm³ HCl exactly neutralises 25.0 cm³ of NaOH (1:1). Find the NaOH concentration.
+        答：n(HCl) = 0.100 × 0.0250 = 0.00250 mol; c(NaOH) = 0.00250/0.0250 = 0.100 mol/dm³.
+    2. [3 marks] 19.6 cm³ of 0.200 mol/dm³ HCl neutralises 25.0 cm³ of Ba(OH)₂ (2HCl:1 Ba(OH)₂). Find [Ba(OH)₂].
+        答：n(HCl) = 0.200 × 0.0196 = 0.00392 mol; n(Ba(OH)₂) = 0.00392/2 = 0.00196 mol; c = 0.00196/0.0250 = 0.0784 mol/dm³.
+    3. [2 marks] Show that 0.0500 mol/dm³ acid needs 50.0 cm³ to neutralise 25.0 cm³ of 0.100 mol/dm³ base (1:1).
+        答：n(base) = 0.100 × 0.0250 = 0.00250 mol; V(acid) = 0.00250/0.0500 = 0.0500 dm³ = 50.0 cm³.
+    4. [1 mark] State the formula used to find moles from concentration and volume.
+        答：n = cV (with V in dm³).
+    5. [2 marks] In a 1:1 titration, 22.4 cm³ of 0.100 mol/dm³ acid neutralises 20.0 cm³ of alkali. Find the alkali concentration.
+        答：n = 0.100 × 0.0224 = 0.00224 mol; c = 0.00224/0.0200 = 0.112 mol/dm³.
+    6. [2 marks] Explain why volumes in a titration must be in dm³ in the calculation.
+        答：Because c is in mol/dm³, so V must be in dm³ for n = cV to give moles.
+
+== 7.3.3.2 计量比与单位 ==
+  练习题：
+    1. [2 marks] In H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, 0.00200 mol NaOH reacted. Find mol H₂SO₄.
+        答：Ratio 1:2, so n(H₂SO₄) = 0.00200/2 = 0.00100 mol.
+    2. [1 mark] Convert 19.6 cm³ to dm³.
+        答：19.6 ÷ 1000 = 0.0196 dm³.
+    3. [2 marks] A titration uses a 2:1 acid:base ratio. Write the formula for the base concentration.
+        答：c_base = (2 × c_acid × V_acid) ÷ V_base, with volumes in dm³.
+    4. [2 marks] In 2HCl + Na₂CO₃ → 2NaCl + CO₂ + H₂O, 0.00400 mol HCl reacted. Find mol Na₂CO₃.
+        答：Ratio 2:1, so n(Na₂CO₃) = 0.00400/2 = 0.00200 mol.
+    5. [2 marks] Explain why forgetting to convert cm³ to dm³ makes a titration answer wrong by 1000 times.
+        答：The formula expects V in dm³, so using cm³ without ÷1000 gives a value 1000 times too large.
+    6. [2 marks] State why the stoichiometric ratio must come from a balanced equation.
+        答：Only the balanced equation gives the correct mole ratio between reactants.
+
+== 8.1.1.1 碱金属通性 ==
+  练习题：
+    1. [2 marks] Write the ionic equation for sodium reacting with water.
+        答：2Na(s) + 2H₂O(l) → 2Na⁺(aq) + 2OH⁻(aq) + H₂(g).
+    2. [1 mark] State the charge on a lithium ion.
+        答：Li⁺ (+1).
+    3. [2 marks] Give two physical properties common to Group 1 metals.
+        答：Soft and low density (they are silvery and can be cut with a knife).
+    4. [2 marks] Name the products when potassium reacts with water.
+        答：Potassium hydroxide (an alkali) and hydrogen gas.
+    5. [1 mark] State the number of outer-shell electrons in a Group 1 atom.
+        答：One.
+    6. [2 marks] Explain why Group 1 metals form ions with a +1 charge.
+        答：They lose their single outer electron to achieve a full shell, forming M⁺.
+
+== 8.1.1.2 碱金属递变 ==
+  练习题：
+    1. [2 marks] Explain why potassium is more reactive than sodium.
+        答：K has a larger atomic radius; its outer electron is further from the nucleus and lost more easily.
+    2. [1 mark] State the trend in melting point down Group 1.
+        答：Melting point decreases down the group.
+    3. [2 marks] Predict the reactivity order of Li, Na, K.
+        答：K > Na > Li.
+    4. [2 marks] State and explain the trend in atomic radius down Group 1.
+        答：Atomic radius increases because extra electron shells are added.
+    5. [1 mark] Which Group 1 metal is the most reactive?
+        答：Caesium (or francium, but within the studied group, the bottom metal).
+    6. [2 marks] Explain why density of Group 1 metals mostly increases down the group.
+        答：Mass increases faster than atomic volume, so density generally rises downwards.
+
+== 8.1.2.1 卤素通性 ==
+  练习题：
+    1. [1 mark] Write the formula of a chlorine molecule.
+        答：Cl₂.
+    2. [1 mark] State the charge on a bromide ion.
+        答：Br⁻ (−1).
+    3. [2 marks] Which is more reactive, chlorine or iodine? Explain.
+        答：Chlorine, because down Group 7 atoms are larger and gain an electron less easily.
+    4. [2 marks] State the colour trend going down Group 7.
+        答：Colour deepens: Cl₂ pale green, Br₂ red-brown, I₂ dark grey/purple.
+    5. [1 mark] How many electrons are in the outer shell of a halogen atom?
+        答：Seven.
+    6. [2 marks] Explain why halogens form −1 ions.
+        答：They gain one electron to complete their outer shell, forming X⁻.
+
+== 8.1.2.2 卤素置换顺序 ==
+  练习题：
+    1. [2 marks] Chlorine water is added to potassium bromide solution. Write the equation.
+        答：Cl₂(aq) + 2KBr(aq) → 2KCl(aq) + Br₂(aq).
+    2. [2 marks] State whether iodine can displace bromide ions. Explain.
+        答：No; I₂ is below Br₂ in Group 7, so it cannot displace Br⁻.
+    3. [2 marks] Bromine water is added to potassium iodide. What is observed?
+        答：The solution turns brown as iodine is displaced: Br₂ + 2I⁻ → 2Br⁻ + I₂.
+    4. [1 mark] State the order of oxidising power of the halogens.
+        答：Cl₂ > Br₂ > I₂.
+    5. [2 marks] Predict what happens when chlorine water is added to potassium iodide.
+        答：Iodine is displaced and the solution turns brown: Cl₂ + 2I⁻ → 2Cl⁻ + I₂.
+    6. [2 marks] Explain why a halogen higher in the group displaces one lower.
+        答：Higher halogens are stronger oxidising agents, so they take electrons from lower halide ions.
+
+== 8.1.3.1 稀有气体稳定性 ==
+  练习题：
+    1. [1 mark] State the number of electrons in the outer shell of argon.
+        答：8.
+    2. [2 marks] Why are noble gases unreactive?
+        答：Their outer shell is full, so they do not easily gain, lose or share electrons.
+    3. [1 mark] Are noble gases monatomic or diatomic?
+        答：Monatomic.
+    4. [2 marks] State the number of electrons in helium's outer shell and explain its stability.
+        答：Helium has 2 electrons, a full first shell, so it is very stable.
+    5. [1 mark] Give one use of noble gases based on their stability.
+        答：As inert protective atmospheres (e.g. in welding).
+    6. [2 marks] Explain why neon does not form compounds readily.
+        答：Neon has a full outer shell of 8 electrons, so it has no tendency to react.
+
+== 8.1.3.2 稀有气体用途 ==
+  练习题：
+    1. [2 marks] Give one reason helium, not hydrogen, fills airships.
+        答：Helium is non-flammable and inert, unlike flammable hydrogen.
+    2. [1 mark] Name a noble gas used in welding.
+        答：Argon (Ar).
+    3. [1 mark] State one use of neon.
+        答：In advertising signs and glow lamps.
+    4. [2 marks] Explain why argon is used inside light bulbs.
+        答：It is inert, so it prevents the hot filament from reacting with air.
+    5. [2 marks] State one use of liquid helium and explain the property that allows it.
+        答：As a coolant; helium has a very low boiling point and is inert.
+    6. [1 mark] Name the noble gas with the lowest density.
+        答：Helium.
+
+== 8.1.4.1 递变方向 ==
+  练习题：
+    1. [2 marks] State the trend in reactivity down Group 1 and down Group 7.
+        答：Group 1 increases downwards; Group 7 decreases downwards.
+    2. [2 marks] Explain why the two groups show opposite trends.
+        答：Group 1 loses electrons (easier with larger radius); Group 7 gains electrons (harder with larger radius).
+    3. [2 marks] Which is more reactive, K or Na? Which is more reactive, Cl or I?
+        答：K > Na; Cl > I.
+    4. [1 mark] State what happens to atomic radius down a group.
+        答：It increases.
+    5. [2 marks] Explain the link between larger radius and Group 1 reactivity.
+        答：Larger radius means weaker hold on the outer electron, so it is lost more easily.
+    6. [2 marks] Explain the link between larger radius and Group 7 reactivity.
+        答：Larger radius means weaker attraction for an incoming electron, so reactivity falls.
+
+== 8.1.4.2 半径与反应性关系 ==
+  练习题：
+    1. [2 marks] Why does atomic radius increase down a group?
+        答：More electron shells are added, pushing the outer shell further from the nucleus.
+    2. [2 marks] How does increased shielding affect Group 1 reactivity?
+        答：It weakens attraction on the outer electron, making it easier to lose, so reactivity rises.
+    3. [2 marks] Why does extra nuclear charge not make Group 7 more reactive down the group?
+        答：Inner shells shield the outer electrons, so the effective pull on an incoming electron does not increase.
+    4. [1 mark] What is the shielding effect?
+        答：Inner electron shells reducing the attraction between the nucleus and outer electrons.
+    5. [2 marks] Explain why Group 1 reactivity and Group 7 reactivity move in opposite directions with radius.
+        答：Larger radius helps metals lose electrons but hinders non-metals gaining electrons.
+    6. [2 marks] State the effect of a larger radius on the force holding the outer electron.
+        答：The force is weaker because the electron is further from the nucleus.
+
+== 8.1.5.1 与水/氧反应 ==
+  练习题：
+    1. [2 marks] Write the equation for potassium reacting with water.
+        答：2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g).
+    2. [1 mark] Name the gas produced when sodium reacts with water.
+        答：Hydrogen, H₂.
+    3. [2 marks] Why do alkali metals lose their shine in air?
+        答：They react with oxygen and moisture, forming an oxide layer that tarnishes them.
+    4. [2 marks] State the two products when an alkali metal reacts with cold water.
+        答：A metal hydroxide (alkali) and hydrogen gas.
+    5. [1 mark] Is the solution formed from sodium and water acidic or alkaline?
+        答：Alkaline (NaOH is formed).
+    6. [2 marks] Explain why the products are an alkali and hydrogen, not an oxide.
+        答：Water provides H and O; the metal displaces H to make H₂ and leaves OH⁻, forming an alkali.
+
+== 8.1.5.2 保存与危险递增 ==
+  练习题：
+    1. [2 marks] Why is sodium stored under oil?
+        答：To keep it away from air and water, which would react with it.
+    2. [2 marks] Which is most dangerous with water: Li, Na or K? Explain.
+        答：K, because reactivity increases down Group 1; potassium can react explosively.
+    3. [2 marks] State the hazard if caesium touches water.
+        答：A violent, explosive reaction releasing hydrogen and heat.
+    4. [1 mark] Name the liquid used to store alkali metals.
+        答：Mineral oil (or paraffin oil).
+    5. [2 marks] Why is lithium sometimes stored in paraffin rather than oil?
+        答：Lithium is less dense than oil and can float, so it is kept in paraffin wax.
+    6. [2 marks] Explain why the danger of alkali metals with water increases down the group.
+        答：Reactivity increases down Group 1, so the reaction with water becomes more violent.
+
+== 8.2.1.1 过渡金属通性 ==
+  练习题：
+    1. [2 marks] Give two properties typical of transition metals.
+        答：High melting point and high density (also hard, strong, good conductors).
+    2. [1 mark] Name a transition metal that is liquid at room temperature.
+        答：Mercury (Hg).
+    3. [2 marks] State one property distinguishing transition metals from Group 1 metals.
+        答：Transition metals are hard with high melting points; Group 1 metals are soft with low melting points.
+    4. [2 marks] Name two transition metals and one property they share.
+        答：Iron and copper; both are good conductors of heat and electricity.
+    5. [1 mark] State whether transition metals form ions of one or several oxidation states.
+        答：Several oxidation states.
+    6. [2 marks] Explain why transition metals are useful in construction.
+        答：They are hard, strong and have high melting points, so they make durable materials.
+
+== 8.2.1.2 与主族金属对比 ==
+  练习题：
+    1. [2 marks] Compare the hardness of iron and sodium.
+        答：Iron is hard and strong; sodium is soft and can be cut with a knife.
+    2. [2 marks] Give one difference in oxidation states between Fe and Na.
+        答：Fe forms +2 and +3; Na forms only +1.
+    3. [1 mark] Name a transition metal exception to the "high melting point" rule.
+        答：Mercury (Hg).
+    4. [2 marks] State two ways transition metals differ from main group metals.
+        答：They have higher melting points and show variable oxidation states; main group metals are often softer with one oxidation state.
+    5. [1 mark] Are transition metal ions usually coloured? Give an example.
+        答：Yes, e.g. Cu²⁺ is blue.
+    6. [2 marks] Explain why iron suits structural use better than sodium.
+        答：Iron is hard, strong and high-melting, while sodium is soft and reactive.
+
+== 8.2.2.1 过渡金属催化剂 ==
+  练习题：
+    1. [1 mark] Name the catalyst in the Haber process.
+        答：Iron (Fe).
+    2. [2 marks] Write the catalysed decomposition of hydrogen peroxide.
+        答：2H₂O₂(aq) → 2H₂O(l) + O₂(g), catalysed by MnO₂.
+    3. [2 marks] State what a catalyst does to the rate and to the products.
+        答：It increases the rate but is not used up and does not change the products.
+    4. [2 marks] Name the catalyst used in a car's catalytic converter.
+        答：Platinum (with rhodium), Pt/Rh.
+    5. [1 mark] Which compound catalyses the Contact process?
+        答：Vanadium(V) oxide, V₂O₅.
+    6. [2 marks] Explain why a catalyst is valuable in industry.
+        答：It speeds up the reaction and lowers energy cost without being consumed.
+
+== 8.2.2.2 催化实例与意义 ==
+  练习题：
+    1. [2 marks] Write the catalysed equation for ammonia production.
+        答：N₂(g) + 3H₂(g) ⇌ 2NH₃(g), with Fe catalyst.
+    2. [2 marks] Does a catalyst change the equilibrium yield? Explain.
+        答：No; it speeds up reaching equilibrium but does not change the final yield.
+    3. [1 mark] Name the catalyst in the Contact process.
+        答：Vanadium(V) oxide, V₂O₅.
+    4. [2 marks] Write the catalysed oxidation of sulfur dioxide.
+        答：2SO₂(g) + O₂(g) ⇌ 2SO₃(g), catalysed by V₂O₅.
+    5. [2 marks] State one environmental benefit of the catalytic converter.
+        答：It converts harmful CO and NOₓ into less harmful CO₂ and N₂.
+    6. [1 mark] State the effect of a catalyst on activation energy.
+        答：It lowers the activation energy.
+
+== 8.2.3.1 有色离子 ==
+  练习题：
+    1. [1 mark] State the colour of aqueous copper(II) ions.
+        答：Blue.
+    2. [1 mark] A solution is pale green. Name a likely transition metal ion.
+        答：Fe²⁺ (iron(II)).
+    3. [1 mark] State the colour of Fe³⁺(aq).
+        答：Yellow-brown.
+    4. [2 marks] Name three coloured transition metal ions and their colours.
+        答：Cu²⁺ blue, Fe²⁺ pale green, Fe³⁺ yellow-brown.
+    5. [2 marks] Explain why transition metal ions are often coloured.
+        答：d-electron transitions absorb certain wavelengths, giving the solution a colour.
+    6. [1 mark] Is a solution of Na⁺ coloured? State why.
+        答：No; Na⁺ has no d-electrons to give colour.
+
+== 8.2.3.2 多种氧化态 ==
+  练习题：
+    1. [2 marks] Give two oxidation states of iron.
+        答：+2 and +3 (Fe²⁺ and Fe³⁺).
+    2. [2 marks] Why can transition metals have several oxidation states?
+        答：Their d-subshell is not full, so different numbers of d-electrons can be involved.
+    3. [2 marks] Name a transition metal with oxidation states +2, +4 and +7.
+        答：Manganese (Mn).
+    4. [1 mark] State the two common oxidation states of copper.
+        答：+1 and +2.
+    5. [2 marks] Explain why sodium has only one oxidation state but iron has two.
+        答：Na loses its single outer electron only; Fe can use different d-electrons, giving +2 and +3.
+    6. [2 marks] State one use that depends on transition metals having variable oxidation states.
+        答：Catalysis, because the metal can switch oxidation state during the reaction.

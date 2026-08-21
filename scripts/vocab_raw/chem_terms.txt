@@ -1,0 +1,655 @@
+# Chemistry — raw English terms extracted from knowledge base (654 unique)
+0001	-ane
+0002	2-methylpropane (isobutane)
+0003	2:1 ratio
+0004	absorbs heat
+0005	accurate
+0006	acid
+0007	acid + metal
+0008	acid rain
+0009	acid reaction
+0010	activation energy
+0011	addition polymerisation
+0012	air pollutant
+0013	alcohol
+0014	alkali
+0015	alkali + hydrogen
+0016	alkali metals
+0017	alkane
+0018	alkene
+0019	allotropes
+0020	alloy
+0021	aluminium alloy
+0022	aluminium oxide layer
+0023	ammonia + acid
+0024	ammonium salt
+0025	ammonium test
+0026	amount
+0027	amount of substance
+0028	amphoteric
+0029	anhydrous CaCl₂
+0030	anhydrous copper(II) sulfate
+0031	anion
+0032	anion (−)
+0033	anode (+)
+0034	anode dissolve
+0035	anode slime
+0036	apparent loss
+0037	aqueous
+0038	aqueous electrolysis
+0039	Ar sum
+0040	arrangement
+0041	arrow
+0042	atom count
+0043	atomic identity
+0044	atomic number
+0045	atomic radius
+0046	Avogadro constant
+0047	balance check
+0048	balance e⁻
+0049	balancing
+0050	base
+0051	base properties
+0052	based on limiting
+0053	beaker
+0054	biological treatment
+0055	blast furnace
+0056	boiling
+0057	boiling point
+0058	bond energy
+0059	bonds broken − formed
+0060	both directions
+0061	both water and oxygen
+0062	brackets in formula
+0063	brass
+0064	break needs
+0065	bromine water test
+0066	bronze
+0067	Brownian motion
+0068	burette
+0069	butane
+0070	cancel electrons
+0071	carbon capture and storage
+0072	carbon cycle
+0073	carbon footprint
+0074	carbon neutral
+0075	carbonate test
+0076	carboxylic acid
+0077	catalyst
+0078	catalytic
+0079	catalytic converter
+0080	cathode (−)
+0081	cation (+)
+0082	central
+0083	charge
+0084	charge balance
+0085	chemical equation
+0086	chemical property
+0087	chemically joined
+0088	chloride
+0089	chlorination
+0090	choice
+0091	chromatography
+0092	chromium oxide layer
+0093	closed system
+0094	coal
+0095	coat object
+0096	coefficient vs subscript
+0097	coefficients
+0098	collision
+0099	collision theory
+0100	colour change
+0101	coloured ion
+0102	combine half-equations
+0103	combined metal
+0104	combustion
+0105	combustion of ethanol
+0106	complete combustion
+0107	composition of air
+0108	composition use
+0109	compound
+0110	compound vs mixture
+0111	compressible
+0112	concentration
+0113	concentration gradient
+0114	concentration shift
+0115	condensation
+0116	condensation polymerisation
+0117	condense
+0118	conduct
+0119	confirm formula
+0120	conservation of mass
+0121	conserve atoms
+0122	conserve ore
+0123	constant concentration
+0124	contact
+0125	contact process
+0126	continuous motion
+0127	cool
+0128	cooling
+0129	cost of corrosion
+0130	covalent bond
+0131	CO₂ confirm
+0132	cracking
+0133	criss-cross
+0134	cryolite
+0135	crystallisation
+0136	crystals
+0137	Cu green
+0138	current carrier
+0139	Cu²⁺ blue
+0140	d-electron
+0141	damp red litmus
+0142	decolourise
+0143	deionised water
+0144	dense
+0145	deposition
+0146	diatomic
+0147	different neutron
+0148	diffusion
+0149	dilute
+0150	dilution
+0151	dimensionless
+0152	direction
+0153	discharge order
+0154	displacement
+0155	displacement prediction
+0156	displacement reaction
+0157	distance ratio
+0158	distance travelled
+0159	distillate
+0160	distillation
+0161	divide by smallest
+0162	dm³
+0163	donor
+0164	dot-and-cross
+0165	double arrow
+0166	double bond
+0167	downward
+0168	dry
+0169	dry ice
+0170	drying agent
+0171	ductile
+0172	dynamic equilibrium
+0173	effective nuclear charge
+0174	electrical conductor
+0175	electrode
+0176	electrolysis
+0177	electrolysis of molten ore
+0178	electrolysis of water
+0179	electrolyte
+0180	electron
+0181	electron acceptor
+0182	electron flow
+0183	electron shell
+0184	electron shells
+0185	electron transfer
+0186	electroplating
+0187	electrostatic
+0188	element
+0189	element identification
+0190	element symbol
+0191	empirical formula
+0192	end point
+0193	endothermic
+0194	energy + orientation
+0195	energy barrier
+0196	energy diagram endothermic
+0197	energy diagram exothermic
+0198	energy level diagram
+0199	ensure acid used up
+0200	equal protons electrons
+0201	equal rates
+0202	equilibrium reached
+0203	equilibrium same
+0204	ester
+0205	esterification
+0206	ethanoic acid
+0207	ethanol
+0208	ethene
+0209	ethene from cracking
+0210	evaporate
+0211	evaporation
+0212	evaporation vs cooling
+0213	even coat
+0214	exact
+0215	exact neutralisation
+0216	excess
+0217	excess solid
+0218	exothermic
+0219	external circuit
+0220	extract by reduction
+0221	faster
+0222	Fe (Haber)
+0223	fermentation
+0224	fertiliser
+0225	fertilisers
+0226	filter
+0227	filter off
+0228	filter paper
+0229	filtrate
+0230	filtration
+0231	fixed composition
+0232	fixed ratio
+0233	fixed shape
+0234	fixed volume
+0235	flaky rust
+0236	flame test
+0237	flask
+0238	food
+0239	formula
+0240	formula from ions
+0241	forward
+0242	fossil fuels
+0243	fraction
+0244	fractional distillation
+0245	fractionating column
+0246	fractions
+0247	freezing
+0248	frequency
+0249	fruity smell
+0250	full outer shell
+0251	full shell
+0252	full shells
+0253	G1 trend
+0254	gain electron
+0255	gain oxygen
+0256	galvanising
+0257	gas
+0258	gas escape
+0259	gas generator
+0260	gasoline
+0261	general formula
+0262	giant ionic lattice
+0263	greasing
+0264	green chemistry
+0265	greenhouse effect
+0266	greenhouse gases
+0267	group
+0268	group 0
+0269	group 1
+0270	group 7
+0271	H before
+0272	Haber process
+0273	half-equation
+0274	halide优先
+0275	Hall-Héroult process
+0276	halogens
+0277	hard
+0278	hard water
+0279	harder
+0280	high mp
+0281	Hofmann voltameter
+0282	homologous series
+0283	horizontal
+0284	hydrated iron(III) oxide
+0285	hydrated salt
+0286	hydrocarbon
+0287	hydrogen
+0288	H⁺ discharge
+0289	H₂ at cathode
+0290	identification scheme
+0291	impure anode
+0292	impurity
+0293	incomplete
+0294	incomplete combustion
+0295	indicator
+0296	indicator colour change
+0297	indigestion
+0298	inert
+0299	inert electrode
+0300	inert gas
+0301	insoluble
+0302	insoluble salt
+0303	insoluble solid
+0304	intermolecular force
+0305	iodine
+0306	ion
+0307	ion flow
+0308	ion formula
+0309	ion test
+0310	ionic bond
+0311	ionic dot-and-cross
+0312	ionise
+0313	iron-carbon alloy
+0314	isotope
+0315	jump on heating
+0316	K explodes
+0317	K lilac
+0318	kerosene
+0319	kinetic energy
+0320	Kipp's apparatus
+0321	latent heat
+0322	layout
+0323	Le Chatelier
+0324	left
+0325	lighting
+0326	limewater
+0327	limewater turns milky
+0328	limiting reactant
+0329	liquid
+0330	liquid diffusion
+0331	litmus
+0332	lose
+0333	lose electron
+0334	lose oxygen
+0335	loss of small molecule
+0336	low density
+0337	low melting point
+0338	lower Ea only
+0339	lower melting
+0340	lower melting point
+0341	lowers Ea
+0342	macroscopic static
+0343	maintain neutrality
+0344	make releases
+0345	malleable
+0346	mass %
+0347	mass loss
+0348	mass number
+0349	max product
+0350	measuring cylinder
+0351	melting
+0352	melting point
+0353	metal
+0354	metal + water
+0355	metal ion colour
+0356	metal ion reduction
+0357	metal ore
+0358	metalloid
+0359	methane
+0360	microplastic
+0361	migrate
+0362	milky
+0363	mix two solutions
+0364	mixture
+0365	mixture of metals
+0366	mobile
+0367	mobile ions
+0368	mobile phase
+0369	mol
+0370	molar gas volume
+0371	molar mass
+0372	mole
+0373	mole ratio H₂O
+0374	molecular formula
+0375	molecule
+0376	moles constant
+0377	moles from %
+0378	molten
+0379	molten iron
+0380	molten lead(II) bromide
+0381	molten NaCl
+0382	mol⁻¹
+0383	monomer
+0384	more collisions
+0385	more energetic collisions
+0386	more exposed
+0387	more particles
+0388	more reactive displaces
+0389	more reactive down
+0390	multiply through
+0391	Mᵣ check
+0392	Mᵣ divisible
+0393	Mᵣ vs M
+0394	n integer check
+0395	Na yellow
+0396	NaCl crystal
+0397	NaOH + heat
+0398	NaOH precipitate
+0399	native metal
+0400	natural gas
+0401	natural polymer
+0402	Na₂CO₃ alkaline
+0403	negative
+0404	net movement
+0405	neutral 7
+0406	neutral atom
+0407	neutralisation
+0408	neutralise
+0409	neutron
+0410	neutron number
+0411	NH₃ gas
+0412	nitrate
+0413	nitrate all soluble
+0414	nitrogen 78%
+0415	nitrogen oxides
+0416	noble gas
+0417	noble gases
+0418	non-biodegradable
+0419	non-metal
+0420	not chemically joined
+0421	not complete
+0422	not neutral
+0423	not used up
+0424	notation use
+0425	nucleon number
+0426	nucleus
+0427	nuclide notation
+0428	OH⁻ compete
+0429	OH⁻ discharge
+0430	oil
+0431	one type of atom
+0432	open system
+0433	organic compound
+0434	outer electron
+0435	over water
+0436	overall charge 0
+0437	oxidation
+0438	oxidation at anode
+0439	oxidation half
+0440	oxide
+0441	oxidising agent
+0442	oxidising power
+0443	O₂ at anode
+0444	painting
+0445	paper chromatography
+0446	particle arrangement
+0447	particle model
+0448	particle spacing
+0449	passivation
+0450	peak
+0451	percentage composition
+0452	percentage yield
+0453	period
+0454	period number
+0455	periodic table
+0456	periodic table position
+0457	permanent
+0458	pH scale
+0459	phenolphthalein
+0460	photochemical smog
+0461	physical method
+0462	pig iron
+0463	pipette
+0464	plating
+0465	polyatomic
+0466	polymer recycling
+0467	pop sound
+0468	positive
+0469	potassium to gold
+0470	powdered
+0471	practical
+0472	precipitation
+0473	predict precipitate
+0474	pressure shift
+0475	prevention pays
+0476	product
+0477	products
+0478	products higher
+0479	products lower
+0480	protective
+0481	protein
+0482	proton
+0483	proton number
+0484	pure cathode
+0485	pure substance
+0486	purification
+0487	purification of copper
+0488	purify solid
+0489	radioisotope
+0490	random motion
+0491	random path
+0492	rate of reaction
+0493	rate-time graph
+0494	ratio
+0495	react with acid
+0496	reactant
+0497	reactants
+0498	reactive increases down
+0499	reactive metal
+0500	reactive metal stays
+0501	reactivity
+0502	reactivity series
+0503	recrystallisation
+0504	recycle
+0505	recycle metals
+0506	redox
+0507	redox old view
+0508	reduce
+0509	reduce waste
+0510	reducing agent
+0511	reduction
+0512	reduction at cathode
+0513	reduction by carbon monoxide
+0514	reduction half
+0515	reduction of oxide
+0516	relative atomic mass
+0517	relative formula mass
+0518	releases heat
+0519	relights glowing splint
+0520	renewable energy
+0521	repeat unit
+0522	repeating
+0523	residue
+0524	respiration
+0525	reuse
+0526	reverse
+0527	reversible reaction
+0528	Rf value
+0529	right
+0530	rusting
+0531	sacrificial protection
+0532	salt + CO₂
+0533	salt + water
+0534	salt naming
+0535	salt solution pH
+0536	same as concentration
+0537	same formula
+0538	same proton
+0539	saturated
+0540	saturated solution
+0541	sedimentation
+0542	separate physically
+0543	separating funnel
+0544	separation method
+0545	sewage treatment
+0546	share electron
+0547	shared pair
+0548	sharp m.p.
+0549	shielding
+0550	shift position
+0551	side reaction
+0552	simple molecule
+0553	simplest ratio
+0554	simultaneous
+0555	single bond
+0556	slag
+0557	smaller alkene
+0558	sodium + water
+0559	soft
+0560	soil
+0561	solar
+0562	solid
+0563	solid diffusion
+0564	solubility
+0565	solubility curve
+0566	solubility rules
+0567	solubility trend
+0568	soluble
+0569	soluble base
+0570	soluble impurity
+0571	soluble salt
+0572	soluble solid
+0573	solution
+0574	solvent
+0575	solvent front
+0576	soot
+0577	sour
+0578	speed only
+0579	stainless steel
+0580	staircase
+0581	starch
+0582	state symbol
+0583	stationary phase
+0584	steam
+0585	steel
+0586	stoichiometric ratio
+0587	stoichiometry
+0588	store under oil
+0589	stress
+0590	strong
+0591	structural isomerism
+0592	sublimation
+0593	subscript
+0594	successful collision
+0595	sulfate
+0596	sulfur dioxide
+0597	supersaturated
+0598	superscript
+0599	surface
+0600	surface area
+0601	surface area vs concentration
+0602	suspended particle
+0603	symbol
+0604	systematic test
+0605	tarnish in air
+0606	temperature
+0607	temperature shift
+0608	temporary
+0609	test for ammonia
+0610	test for anions
+0611	test for carbon dioxide
+0612	test for cations
+0613	test for hydrogen
+0614	test for oxygen
+0615	tetrahedral
+0616	theoretical yield
+0617	thermal
+0618	thermoplastic
+0619	thermosetting
+0620	thin-layer chromatography
+0621	titration
+0622	titration calc
+0623	transfer electron
+0624	transfer loss
+0625	transition element
+0626	transition metal catalyst
+0627	trend down group
+0628	unit
+0629	universal indicator
+0630	upward delivery
+0631	use solubility
+0632	V in dm³
+0633	valence electrons
+0634	vaporise
+0635	variable oxidation
+0636	variable oxidation state
+0637	vertical
+0638	volume ratio
+0639	volumetric flask
+0640	vs s-block
+0641	wash precipitate
+0642	water of crystallisation
+0643	water participation
+0644	water treatment
+0645	weak acid
+0646	weighted average
+0647	wind
+0648	word equation
+0649	x value
+0650	yield unchanged
+0651	ΔH estimate
+0652	ΔH negative
+0653	ΔH positive
+0654	ΔH unchanged

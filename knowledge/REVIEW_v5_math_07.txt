@@ -1,0 +1,419 @@
+== 5.8.1.1 公式与单位 ==
+  练习题：
+    1. [2 marks] State the formula for the volume of a cuboid.
+        答：V = lwh (length × width × height).
+    2. [2 marks] Calculate the volume of a cuboid with length 5 cm, width 4 cm and height 3 cm.
+        答：V = 5 × 4 × 3 = 60 cm³.
+    3. [2 marks] A cuboid has volume 120 cm³, length 6 cm and width 5 cm. Find its height.
+        答：h = 120 / (6 × 5) = 4 cm.
+    4. [1 mark] State the unit used for volume.
+        答：cubic units, e.g. cm³ or m³.
+    5. [2 marks] A box measures 2 m by 1.5 m by 0.5 m. Calculate its volume in m³.
+        答：V = 2 × 1.5 × 0.5 = 1.5 m³.
+    6. [2 marks] Explain why cm³ and m³ do not convert by a factor of 1000.
+        答：Three dimensions each use 100, so 1 m³ = 100³ cm³ = 1,000,000 cm³, not 1000.
+
+== 5.8.1.2 单位换算 ==
+  练习题：
+    1. [2 marks] Convert 0.002 m³ into cm³.
+        答：0.002 × 1,000,000 = 2000 cm³.
+    2. [2 marks] Convert 5000 cm³ into m³.
+        答：5000 / 1,000,000 = 0.005 m³.
+    3. [1 mark] State how many cm³ are in 1 m³.
+        答：1,000,000 cm³ (10⁶).
+    4. [2 marks] Convert 3.5 m³ into cm³.
+        答：3.5 × 1,000,000 = 3,500,000 cm³.
+    5. [2 marks] A tank holds 750,000 cm³ of water. State its volume in m³.
+        答：750,000 / 1,000,000 = 0.75 m³.
+    6. [2 marks] Explain why volume conversion uses a power of 1000 three times.
+        答：Each of length, width, height uses factor 100 (m to cm), so total factor is 100³ = 1,000,000.
+
+== 5.8.2.1 一般棱柱 ==
+  练习题：
+    1. [2 marks] State the formula for the volume of a prism.
+        答：V = cross-sectional area × length.
+    2. [2 marks] A triangular prism has cross-sectional area 6 cm² and length 10 cm. Find its volume.
+        答：V = 6 × 10 = 60 cm³.
+    3. [2 marks] A prism has cross-sectional area 15 cm² and volume 225 cm³. Find its length.
+        答：l = 225 / 15 = 15 cm.
+    4. [2 marks] A hexagonal prism has cross-sectional area 24 cm² and length 8 cm. Calculate its volume.
+        答：V = 24 × 8 = 192 cm³.
+    5. [1 mark] State what "uniform cross-section" means.
+        答：Every slice parallel to the ends has the same shape and size.
+    6. [2 marks] A prism has volume 180 cm³ and length 12 cm. Find the cross-sectional area.
+        答：A = 180 / 12 = 15 cm².
+
+== 5.8.2.2 识别横截面 ==
+  练习题：
+    1. [2 marks] State the condition for a solid to be a prism.
+        答：It has a uniform cross-section: the same shape and size at every point along its length.
+    2. [2 marks] A solid has a semicircular cross-section that is the same along its whole length. Can V = A_cross × l be used? Explain.
+        答：Yes — the cross-section is uniform, so V = (area of semicircle) × length.
+    3. [2 marks] Explain why a cone is not a prism.
+        答：Its cross-sections change in size, so it has no uniform cross-section; the prism formula does not apply.
+    4. [1 mark] State what is meant by "congruent ends" of a prism.
+        答：The two end faces are identical (same shape and size) and parallel.
+    5. [2 marks] A stack of identical circular coins forms a cylinder. Explain why the cylinder is a prism.
+        答：Every cross-section parallel to the ends is a congruent circle, so the cross-section is uniform.
+    6. [2 marks] A pyramid has a square base. State whether it is a prism and why.
+        答：No — slices parallel to the base shrink, so the cross-section is not uniform.
+
+== 5.8.3.1 公式 ==
+  练习题：
+    1. [2 marks] State the volume formula for a cylinder.
+        答：V = πr²h.
+    2. [2 marks] Find the volume of a cylinder with radius 3 cm and height 10 cm. Give your answer in terms of π.
+        答：V = π × 3² × 10 = 90π cm³.
+    3. [2 marks] A cylinder has V = 200π cm³ and r = 5 cm. Find its height.
+        答：h = 200π / (π × 25) = 8 cm.
+    4. [1 mark] State whether the formula uses r² or 2r.
+        答：It uses r².
+    5. [3 marks] A cylinder has diameter 8 cm and height 5 cm. Calculate its volume (π = 3.142).
+        答：r = 4; V = π × 4² × 5 = 80π ≈ 251.4 cm³.
+    6. [2 marks] Explain why you should keep π until the final step.
+        答：Substituting π early can introduce rounding error; keeping π gives an exact value.
+
+== 5.8.3.2 应用 ==
+  练习题：
+    1. [2 marks] Convert 282.7 cm³ into litres.
+        答：282.7 / 1000 = 0.2827 L ≈ 0.283 L.
+    2. [2 marks] A cylinder holds 2 L of water. State its volume in cm³.
+        答：2 × 1000 = 2000 cm³.
+    3. [2 marks] A tank measures 20 cm × 15 cm × 10 cm. Find its capacity in litres.
+        答：V = 3000 cm³; capacity = 3000 / 1000 = 3 L.
+    4. [1 mark] State the conversion between litres and cm³.
+        答：1 L = 1000 cm³.
+    5. [2 marks] A fish tank has capacity 45 L. State its volume in cm³.
+        答：45 × 1000 = 45,000 cm³.
+    6. [2 marks] Explain the difference between volume and capacity.
+        答：Volume is the amount of space; capacity is the internal volume a container can hold (often in litres).
+
+== 5.8.4.1 圆锥 ==
+  练习题：
+    1. [2 marks] State the volume formula for a cone.
+        答：V = ⅓πr²h.
+    2. [2 marks] Find the volume of a cone with r = 3 cm, h = 4 cm in terms of π.
+        答：V = ⅓ × π × 9 × 4 = 12π cm³.
+    3. [2 marks] A cone and a cylinder share r = 5 cm and h = 9 cm. State the ratio of their volumes.
+        答：cone : cylinder = ⅓πr²h : πr²h = 1 : 3.
+    4. [1 mark] State whether the cone formula uses ⅓ or ½.
+        答：⅓.
+    5. [3 marks] A cone has r = 6 cm, h = 7 cm. Calculate its volume (π = 3.142).
+        答：V = ⅓ × π × 36 × 7 = 84π ≈ 263.9 cm³.
+    6. [2 marks] A cone has volume 36π cm³ and height 12 cm. Find its radius.
+        答：⅓πr²×12 = 36π → 4πr² = 36π → r² = 9 → r = 3 cm.
+
+== 5.8.4.2 球 ==
+  练习题：
+    1. [2 marks] State the volume formula for a sphere.
+        答：V = ⁴⁄₃πr³.
+    2. [2 marks] Find the volume of a sphere with r = 3 cm in terms of π.
+        答：V = ⁴⁄₃ × π × 27 = 36π cm³.
+    3. [2 marks] A sphere has volume 288π cm³. Find its radius.
+        答：⁴⁄₃πr³ = 288π → r³ = 216 → r = 6 cm.
+    4. [1 mark] State whether the sphere formula uses r³ or r².
+        答：r³.
+    5. [3 marks] A sphere has r = 5 cm. Calculate its volume (π = 3.142).
+        答：V = ⁴⁄₃ × π × 125 = ⁵⁰⁰⁄₃π ≈ 523.7 cm³.
+    6. [2 marks] Explain why the sphere formula has ⁴⁄₃, not a whole number.
+        答：It comes from integrating circular slices; the factor is exactly ⁴⁄₃.
+
+== 5.9.1.1 基本单位 ==
+  练习题：
+    1. [2 marks] Convert 3.5 km into metres.
+        答：3.5 × 1000 = 3500 m.
+    2. [2 marks] Convert 250 cm into metres.
+        答：250 / 100 = 2.5 m.
+    3. [1 mark] State the SI unit of length.
+        答：metre (m).
+    4. [2 marks] Convert 0.8 km into cm.
+        答：0.8 × 1000 = 800 m; 800 × 100 = 80,000 cm.
+    5. [2 marks] A ribbon is 450 cm long. Express this in metres.
+        答：450 / 100 = 4.5 m.
+    6. [2 marks] Explain why 1 km = 1000 m but 1 m = 100 cm.
+        答：kilo- means 1000; centi- means 1/100, so the prefixes set the factors.
+
+== 5.9.1.2 质量与时间 ==
+  练习题：
+    1. [2 marks] Convert 2.5 t into kg.
+        答：2.5 × 1000 = 2500 kg.
+    2. [2 marks] Convert 1.5 hours into minutes.
+        答：1.5 × 60 = 90 minutes.
+    3. [2 marks] Convert 3 hours 20 minutes into minutes.
+        答：3 × 60 + 20 = 200 minutes.
+    4. [1 mark] State how many grams are in 1 kg.
+        答：1000 g.
+    5. [2 marks] A movie lasts 2 h 45 min. State its length in minutes.
+        答：2 × 60 + 45 = 165 minutes.
+    6. [2 marks] Convert 5000 g into kg.
+        答：5000 / 1000 = 5 kg.
+
+== 5.9.2.1 面积单位 ==
+  练习题：
+    1. [2 marks] Convert 5 m² into cm².
+        答：5 × 10,000 = 50,000 cm².
+    2. [2 marks] Convert 80,000 cm² into m².
+        答：80,000 / 10,000 = 8 m².
+    3. [1 mark] State how many cm² are in 1 m².
+        答：10,000 cm².
+    4. [2 marks] Convert 0.03 m² into cm².
+        答：0.03 × 10,000 = 300 cm².
+    5. [2 marks] A floor is 12 m². State its area in cm².
+        答：12 × 10,000 = 120,000 cm².
+    6. [2 marks] Explain why area conversion uses 100² not 100.
+        答：Both length and width convert by 100, so total factor is 100 × 100 = 10,000.
+
+== 5.9.2.2 体积单位 ==
+  练习题：
+    1. [2 marks] Convert 2 m³ into cm³.
+        答：2 × 1,000,000 = 2,000,000 cm³.
+    2. [2 marks] Convert 500,000 cm³ into m³.
+        答：500,000 / 1,000,000 = 0.5 m³.
+    3. [1 mark] State the difference between cm² and cm³.
+        答：cm² is area (2D); cm³ is volume (3D).
+    4. [2 marks] Convert 0.25 m³ into cm³.
+        答：0.25 × 1,000,000 = 250,000 cm³.
+    5. [2 marks] A box has volume 1,500,000 cm³. State this in m³.
+        答：1,500,000 / 1,000,000 = 1.5 m³.
+    6. [2 marks] Explain why volume conversion uses a factor of 100³.
+        答：length, width and height each convert by 100, so 100 × 100 × 100 = 1,000,000.
+
+== 6.1.1.1 定理与斜边 ==
+  练习题：
+    1. [2 marks] State Pythagoras' theorem in symbols.
+        答：a² + b² = c², where c is the hypotenuse.
+    2. [2 marks] Find the hypotenuse of a right triangle with legs 3 and 4.
+        答：c² = 3² + 4² = 25 → c = 5.
+    3. [2 marks] A right triangle has hypotenuse 13 and one leg 5. Find the other leg.
+        答：b² = 13² − 5² = 144 → b = 12.
+    4. [1 mark] State which side c represents.
+        答：the hypotenuse (longest side).
+    5. [2 marks] A triangle has legs 8 and 15. Find the hypotenuse.
+        答：c² = 64 + 225 = 289 → c = 17.
+    6. [2 marks] Explain why Pythagoras' theorem cannot be used on a non-right triangle.
+        答：The relation a² + b² = c² only holds when the angle between a and b is 90°.
+
+== 6.1.1.2 应用与逆用 ==
+  练习题：
+    1. [2 marks] Show that a triangle with sides 5, 12, 13 is right-angled.
+        答：5² + 12² = 25 + 144 = 169 = 13², so it is right-angled.
+    2. [2 marks] A triangle has sides 6, 8, 11. Is it right-angled? Explain.
+        答：6² + 8² = 100 ≠ 121 = 11², so no.
+    3. [2 marks] Find the height of an isosceles triangle with equal sides 13 and base 10.
+        答：half-base = 5; h² = 13² − 5² = 144 → h = 12.
+    4. [2 marks] A rectangle is 9 cm by 12 cm. Find the length of its diagonal.
+        答：d² = 9² + 12² = 225 → d = 15 cm.
+    5. [2 marks] State the converse of Pythagoras' theorem.
+        答：If a² + b² = c² (c longest), then the triangle is right-angled.
+    6. [2 marks] A triangle has sides 7, 24, 25. Show it is right-angled.
+        答：7² + 24² = 49 + 576 = 625 = 25², so it is right-angled.
+
+== 6.2.1.1 定义与比值 ==
+  练习题：
+    1. [2 marks] Write sin θ, cos θ, tan θ in terms of the sides of a right triangle.
+        答：sin θ = O/H, cos θ = A/H, tan θ = O/A.
+    2. [2 marks] In a right triangle, opposite = 3, hypotenuse = 5. Find sin θ.
+        答：sin θ = 3/5 = 0.6.
+    3. [2 marks] State the value of tan θ if opposite = 4 and adjacent = 3.
+        答：tan θ = 4/3.
+    4. [1 mark] State the mnemonic for the three ratios.
+        答：SOH-CAH-TOA.
+    5. [2 marks] In a right triangle, adjacent = 8, hypotenuse = 10. Find cos θ.
+        答：cos θ = 8/10 = 0.8.
+    6. [2 marks] Explain how to identify the opposite side.
+        答：It is the side across from the reference angle θ, never the hypotenuse.
+
+== 6.2.1.2 求边与求角 ==
+  练习题：
+    1. [2 marks] Find x, the side opposite θ = 30°, if hypotenuse = 10.
+        答：x = 10 × sin 30° = 10 × 0.5 = 5.
+    2. [2 marks] Given tan θ = 0.5, find θ.
+        答：θ = tan⁻¹(0.5) ≈ 26.6°.
+    3. [2 marks] Find the adjacent side if hypotenuse = 13 and cos θ = 12/13.
+        答：adjacent = 13 × 12/13 = 12.
+    4. [2 marks] A ladder leans against a wall, 8 m long, making 60° with the ground. Find its height up the wall.
+        答：height = 8 × sin 60° = 8 × √3/2 = 4√3 ≈ 6.93 m.
+    5. [1 mark] State the function used to find an angle.
+        答：inverse trig (sin⁻¹, cos⁻¹, tan⁻¹).
+    6. [2 marks] Find θ if sin θ = 0.5.
+        答：θ = sin⁻¹(0.5) = 30°.
+
+== 6.3.1.1 定理与适用 ==
+  练习题：
+    1. [2 marks] State the sine rule.
+        答：a / sin A = b / sin B = c / sin C.
+    2. [3 marks] In triangle ABC, A = 40°, a = 8, B = 70°. Find b.
+        答：b = 8 sin 70° / sin 40° ≈ 8 × 0.9397 / 0.6428 ≈ 11.7.
+    3. [3 marks] Given C = 50°, c = 10, A = 30°. Find a.
+        答：a = 10 sin 30° / sin 50° ≈ 10 × 0.5 / 0.7660 ≈ 6.53.
+    4. [2 marks] State when the sine rule is used.
+        答：Two angles and one side, or two sides and a non-included angle (SSA).
+    5. [2 marks] In triangle PQR, p = 6, P = 35°, R = 75°. Find r.
+        答：r = 6 sin 75° / sin 35° ≈ 6 × 0.9659 / 0.5736 ≈ 10.1.
+    6. [2 marks] Explain what must match in the sine rule fractions.
+        答：Each side is paired with the sine of its opposite angle.
+
+== 6.3.1.2 求角情形 ==
+  练习题：
+    1. [2 marks] In triangle ABC, a = 10, b = 6, A = 30°. Find angle B.
+        答：sin B = 6 sin 30° / 10 = 0.3 → B ≈ 17.5°.
+    2. [2 marks] Given sin B = 0.5, list the two possible values of B.
+        答：B = 30° or B = 150°.
+    3. [2 marks] State why the SSA case can have two solutions.
+        答：sin θ = sin(180° − θ), so one sine value gives two possible angles.
+    4. [3 marks] In triangle ABC, a = 8, b = 10, A = 30°. Find the possible values of B.
+        答：sin B = 10 sin 30° / 8 = 0.625 → B ≈ 38.7° or B ≈ 141.3° (both valid since each with A < 180°).
+    5. [2 marks] State a check to reject an extra solution.
+        答：The sum of the two known/possible angles must be < 180°.
+    6. [2 marks] Explain the "ambiguous case".
+        答：With SSA, the given data may fit two different triangles, giving two angle solutions.
+
+== 6.4.1.1 求边 ==
+  练习题：
+    1. [2 marks] State the cosine rule for finding side a.
+        答：a² = b² + c² − 2bc cos A.
+    2. [3 marks] Find a when b = 5, c = 7, A = 60°.
+        答：a² = 25 + 49 − 2×5×7×0.5 = 39 → a = √39 ≈ 6.24.
+    3. [3 marks] Find a when b = 8, c = 8, A = 90°.
+        答：a² = 64 + 64 − 0 = 128 → a = √128 ≈ 11.3.
+    4. [2 marks] State when to use the cosine rule instead of the sine rule for a side.
+        答：When two sides and the included angle are known (SAS).
+    5. [3 marks] Find c when a = 6, b = 9, C = 45°.
+        答：c² = 6² + 9² − 2×6×9×cos 45° = 117 − 108×0.7071 ≈ 40.63 → c ≈ 6.37.
+    6. [2 marks] Explain the meaning of "included angle".
+        答：The angle is between the two known sides.
+
+== 6.4.1.2 求角 ==
+  练习题：
+    1. [2 marks] State the formula for cos A given three sides.
+        答：cos A = (b² + c² − a²) / (2bc).
+    2. [3 marks] Find the largest angle of a triangle with sides 5, 7, 8.
+        答：A opposite 8: cos A = (25 + 49 − 64)/70 = 10/70 ≈ 0.1429 → A ≈ 81.8°.
+    3. [3 marks] A triangle has sides 3, 4, 5. Find the angle opposite the side 5.
+        答：cos A = (9 + 16 − 25)/24 = 0 → A = 90°.
+    4. [2 marks] State the final step after finding cos A.
+        答：Take A = cos⁻¹(value).
+    5. [3 marks] Find the angle opposite side 6 in a triangle with sides 4, 5, 6.
+        答：cos A = (16 + 25 − 36)/(2×4×5) = 5/40 = 0.125 → A ≈ 82.8°.
+    6. [2 marks] Explain why the denominator is 2bc.
+        答：It comes from rearranging a² = b² + c² − 2bc cos A.
+
+== 6.5.1.1 公式与适用 ==
+  练习题：
+    1. [2 marks] State the formula for the area given two sides and included angle.
+        答：Area = ½ab sin C.
+    2. [2 marks] Find the area of a triangle with a = 5, b = 7, C = 30°.
+        答：Area = ½ × 5 × 7 × 0.5 = 8.75 cm².
+    3. [3 marks] Find the area with a = 6, b = 8, C = 60°.
+        答：Area = ½ × 6 × 8 × sin 60° = 24 × √3/2 = 12√3 ≈ 20.8 cm².
+    4. [2 marks] State when ½ab sin C is used instead of ½bh.
+        答：When two sides and their included angle are known but the height is not.
+    5. [2 marks] A triangle has a = 10, b = 10, C = 90°. Find its area.
+        答：Area = ½ × 10 × 10 × sin 90° = 50 cm².
+    6. [2 marks] Find the area of a triangle with a = 4, b = 9, C = 45°.
+        答：Area = ½ × 4 × 9 × sin 45° = 18 × √2/2 = 9√2 ≈ 12.7 cm².
+
+== 6.5.1.2 应用 ==
+  练习题：
+    1. [2 marks] Find the area of a triangle with base 10 and height 6.
+        答：Area = ½ × 10 × 6 = 30 cm².
+    2. [3 marks] A triangle has sides 6, 8 and included angle 60°. Find its area.
+        答：Area = ½ × 6 × 8 × sin 60° = 12√3 ≈ 20.8 cm².
+    3. [2 marks] State the relation between ½bh and ½ab sin C.
+        答：Both give the area; ½ab sin C is used when the included angle is known.
+    4. [2 marks] A triangle has base 14 and area 42 cm². Find its height.
+        答：42 = ½ × 14 × h → h = 6 cm.
+    5. [2 marks] State what C must be in ½ab sin C.
+        答：the angle between sides a and b.
+    6. [3 marks] A triangle has a = 7, b = 7, C = 120°. Find its area.
+        答：Area = ½ × 7 × 7 × sin 120° = 24.5 × √3/2 ≈ 21.2 cm².
+
+== 6.6.1.1 两次应用 ==
+  练习题：
+    1. [2 marks] A cube has side 5. Find the face diagonal.
+        答：d² = 25 + 25 = 50 → d = 5√2 ≈ 7.07.
+    2. [3 marks] Find the space diagonal of the same cube.
+        答：D² = (5√2)² + 25 = 75 → D = 5√3 ≈ 8.66.
+    3. [3 marks] A cuboid is 3 × 4 × 12. Find the space diagonal.
+        答：base diag = 5; D = √(5² + 12²) = 13.
+    4. [2 marks] State why 3D trig problems often need two steps.
+        答：You first solve one right triangle, then use that result in a second.
+    5. [3 marks] A cuboid is 6 × 8 × 24. Find the space diagonal.
+        答：base diag = 10; D = √(10² + 24²) = 26.
+    6. [2 marks] Explain how to find a face diagonal of a cuboid.
+        答：Use Pythagoras on the two edges of that face.
+
+== 6.6.1.2 仰角与俯角 ==
+  练习题：
+    1. [3 marks] A tower is 30 m tall and the horizontal distance to it is 40 m. Find the angle of elevation.
+        答：tan θ = 30/40 = 0.75 → θ ≈ 36.9°.
+    2. [3 marks] From the top of a 20 m cliff, the angle of depression to a boat is 30°. Find the horizontal distance.
+        答：tan 30° = 20 / d → d = 20 / 0.5774 ≈ 34.6 m.
+    3. [2 marks] State the relation between the angle of elevation and the angle of depression.
+        答：They are equal (alternate angles).
+    4. [2 marks] State what the angle of elevation is measured from.
+        答：the horizontal line, upwards.
+    5. [3 marks] A kite is 50 m above ground, with horizontal distance 50 m. Find its angle of elevation.
+        答：tan θ = 50/50 = 1 → θ = 45°.
+    6. [2 marks] Explain why the angle of depression is not measured from the vertical.
+        答：Both angles are measured from the horizontal; the vertical would give the complement.
+
+== 6.7.1.1 sin 与 cos 图像 ==
+  练习题：
+    1. [2 marks] State the period and amplitude of y = sin x.
+        答：Period = 360°, amplitude = 1.
+    2. [2 marks] Find sin 90° and cos 0°.
+        答：sin 90° = 1; cos 0° = 1.
+    3. [2 marks] State one point where y = sin x crosses the x-axis between 0° and 360°.
+        答：At 180° (also 0°, 360°).
+    4. [2 marks] State the y-intercept of y = cos x.
+        答：(0, 1).
+    5. [2 marks] State how y = cos x relates to y = sin x.
+        答：cos x is sin x shifted left by 90°.
+    6. [2 marks] State the maximum value of y = sin x.
+        答：1.
+
+== 6.7.1.2 tan 图像 ==
+  练习题：
+    1. [2 marks] State the period of y = tan x.
+        答：180°.
+    2. [2 marks] Explain why tan 90° is undefined.
+        答：tan x = sin x / cos x; cos 90° = 0, so division by zero is undefined.
+    3. [2 marks] Find tan 45°.
+        答：tan 45° = 1.
+    4. [2 marks] State where y = tan x has vertical asymptotes between 0° and 360°.
+        答：at 90° and 270°.
+    5. [2 marks] State one point where y = tan x crosses the x-axis in 0°–180°.
+        答：at 0° (and 180°).
+    6. [2 marks] State the value of tan 0°.
+        答：0.
+
+== 6.8.1.1 数值表 ==
+  练习题：
+    1. [2 marks] Write the exact value of sin 30°.
+        答：½.
+    2. [2 marks] Write the exact value of tan 60°.
+        答：√3.
+    3. [2 marks] Find cos 45° + sin 45°.
+        答：√2/2 + √2/2 = √2.
+    4. [2 marks] State cos 60°.
+        答：½.
+    5. [2 marks] State sin 60°.
+        答：√3/2.
+    6. [2 marks] Find tan 30°.
+        答：1/√3 (or √3/3).
+
+== 6.8.1.2 记忆法 ==
+  练习题：
+    1. [2 marks] Use the pattern to write sin 0°, sin 30°, sin 45°, sin 60°, sin 90°.
+        答：0, ½, √2/2, √3/2, 1.
+    2. [2 marks] State cos 30° using the reversed pattern.
+        答：cos 30° = sin 60° = √3/2.
+    3. [2 marks] Find tan 45° using tan = sin ÷ cos.
+        答：tan 45° = (√2/2) / (√2/2) = 1.
+    4. [2 marks] State sin 0°.
+        答：0.
+    5. [2 marks] Write cos 90°.
+        答：0.
+    6. [2 marks] Explain why sin and cos swap at 30° and 60°.
+        答：cos θ = sin(90° − θ), so cos 30° = sin 60° and cos 60° = sin 30°.

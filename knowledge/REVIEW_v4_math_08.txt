@@ -1,0 +1,395 @@
+== 7.1.1.1 向量记法 ==
+  英文术语：vector, column vector (x/y), bold a
+  国际定义：A vector is a quantity that has both magnitude and direction. A vector may be written as a column vector (x/y), where x is the horizontal component and y is the vertical component, or in bold print as a.
+  例题：
+    例1：Write the vector that moves 3 units right and 2 units up as a column vector.
+    解：The horizontal component is 3 and the vertical component is 2, so the column vector is (3/2).
+    例2：State the magnitude and the direction shown by the column vector (0/4).
+    解：The horizontal component is 0 and the vertical component is 4, so the movement is 4 units vertically (upwards). Its magnitude is 4 and its direction is vertically up.
+    例3：A translation is shown by the vector (-2/1). Describe the movement.
+    解：The horizontal component is -2 (2 units left) and the vertical component is 1 (1 unit up). The movement is 2 units left and 1 unit up.
+  国内对照：人教版 高一 必修二 平面向量
+  考点：写列向量；识别向量
+  可视化：GeoGebra「Vector」向量
+  实验：无
+  易错点：向量 ≠ 标量（向量有方向）
+  Spike提示词：力是向量还是标量？速度？
+  趣味叙事：Spike 叼速度箭头：「风向变了，力也变！」
+
+== 7.1.1.2 向量加法 ==
+  英文术语：vector addition, a + b = (a₁+b₁ / a₂+b₂)
+  国际定义：To add two vectors, add their corresponding components: if a = (a₁/a₂) and b = (b₁/b₂), then a + b = (a₁+b₁ / a₂+b₂). This is equivalent to the triangle law or the parallelogram law of addition.
+  例题：
+    例1：Calculate (3/1) + (2/-1).
+    解：(3+2 / 1+(-1)) = (5/0).
+    例2：Tom walks along vector (4/2) then along vector (-1/3). Write the single vector for the whole journey.
+    解：Add the components: (4+(-1) / 2+3) = (3/5).
+    例3：Show that vector addition is commutative for a = (1/2) and b = (3/-1).
+    解：a + b = (1+3 / 2+(-1)) = (4/1). b + a = (3+1 / -1+2) = (4/1). They are equal, so a + b = b + a.
+  国内对照：人教版 高一 必修二
+  考点：列向量相加
+  可视化：GeoGebra「Vector Add」向量加法
+  实验：无
+  易错点：三角法则和平行四边形法则等价
+  Spike提示词：向量 (3,1) + (2,−1) = ?
+  趣味叙事：Spike 叼矢量尺：(5, 0)，正好水平。
+
+== 7.1.1.3 数乘 ==
+  英文术语：scalar multiplication, k × a = (k a₁ / k a₂)
+  国际定义：Multiplying a vector a = (a₁/a₂) by a scalar k gives k a = (k a₁ / k a₂). If k > 0 the direction is unchanged and the length is multiplied by k; if k < 0 the direction is reversed.
+  例题：
+    例1：Calculate 3 × (2/-1).
+    解：(3×2 / 3×(-1)) = (6/-3).
+    例2：Write -1 × (3/4) and describe the change in direction.
+    解：(-3/-4). The vector is reversed in direction (pointing to the opposite quadrant) but keeps the same length.
+    例3：Two vectors p = (1/2) and q = (2/4) are parallel. Explain this using scalar multiplication.
+    解：q = 2 × (1/2) = 2 p, so q is a scalar multiple of p. Therefore p and q are parallel.
+  国内对照：人教版 高一 必修二
+  考点：数乘；判断平行
+  可视化：GeoGebra「Vector Scale」数乘
+  实验：无
+  易错点：k 负则方向反向
+  Spike提示词：3 × (2, −1) = ?；−1 × (3, 4) = ?
+  趣味叙事：Spike 叼 3 倍放大骨头；-1 倒过来。
+
+== 7.1.1.4 向量模 ==
+  英文术语：magnitude, |a| = √(a₁² + a₂²)
+  国际定义：The magnitude (or length) of a vector a = (a₁/a₂) is |a| = √(a₁² + a₂²), found by applying Pythagoras' theorem to its components.
+  例题：
+    例1：Find the magnitude of the vector (3/4).
+    解：|a| = √(3² + 4²) = √(9+16) = √25 = 5.
+    例2：A vector has components (-5/12). Calculate its magnitude.
+    解：|a| = √((-5)² + 12²) = √(25+144) = √169 = 13.
+    例3：State the magnitude of the vector (1/0).
+    解：|a| = √(1² + 0²) = √1 = 1.
+  国内对照：人教版 高一 必修二
+  考点：求向量长度
+  可视化：GeoGebra「Vector Magnitude」模
+  实验：无
+  易错点：平方后开方
+  Spike提示词：|(3,4)| = ?
+  趣味叙事：Spike 叼尺子：√(9+16) = 5。
+
+== 7.2.1.1 位置向量 ==
+  英文术语：position vector, OA
+  国际定义：The position vector of a point A is the vector OA from the origin O to A. If A has coordinates (x, y), its position vector is (x/y).
+  例题：
+    例1：Point A has coordinates (2, 3). Write its position vector.
+    解：OA = (2/3).
+    例2：The position vector of B is (-4/1). State the coordinates of B.
+    解：The components give the coordinates, so B is at (-4, 1).
+    例3：Find the position vector of the origin O.
+    解：The coordinates of O are (0, 0), so the position vector is (0/0).
+  国内对照：人教版 高一 必修二
+  考点：写位置向量
+  可视化：GeoGebra「Position Vector」位置向量
+  实验：无
+  易错点：位置向量起点固定为原点
+  Spike提示词：A(2,3) 的位置向量？
+  趣味叙事：Spike 从原点拉线到 A：「OA = (2,3)，出发！」
+
+== 7.2.1.2 求 AB ==
+  英文术语：displacement vector AB = OB − OA
+  国际定义：The vector from point A to point B is AB = OB − OA, where OA and OB are the position vectors of A and B. Equivalently, AB = (x_B − x_A / y_B − y_A).
+  例题：
+    例1：A is (2, 3) and B is (5, 7). Find the vectors AB and BA.
+    解：AB = OB − OA = (5/7) − (2/3) = (3/4). BA = −AB = (-3/-4).
+    例2：Given OA = (1/-2) and OB = (4/0), calculate AB.
+    解：AB = (4-1 / 0-(-2)) = (3/2).
+    例3：Show that AB = −BA for any points A and B.
+    解：AB = OB − OA; BA = OA − OB = −(OB − OA) = −AB.
+  国内对照：人教版 高一 必修二
+  考点：求 AB = OB − OA
+  可视化：GeoGebra「Position Vector」向量差
+  实验：无
+  易错点：AB = B − A 不是 A − B
+  Spike提示词：A(2,3), B(5,7)，求 AB 和 BA
+  趣味叙事：Spike 叼 BA = −(AB) = (−3, −4)。
+
+== 7.3.1.1 定义与向量 ==
+  英文术语：translation, vector (a/b)
+  国际定义：A translation moves every point of a shape the same distance in the same direction. It is fully described by a column vector (a/b), where a is the horizontal movement and b is the vertical movement.
+  例题：
+    例1：Describe the translation represented by the vector (3/-2).
+    解：Every point moves 3 units right and 2 units down.
+    例2：A triangle has vertex P(1, 1). Find the image P' after a translation by (3/-2).
+    解：P' = (1+3, 1+(-2)) = (4, -1).
+    例3：Write the translation vector that maps point (0, 0) to (5, 4).
+    解：The vector is (5/4).
+  国内对照：人教版 九下 平移
+  考点：用向量写平移
+  可视化：GeoGebra「Translate」平移
+  实验：无
+  易错点：方向和距离都保留
+  Spike提示词：把三角形按 (3, −2) 平移，标新顶点
+  趣味叙事：Spike 叼 Tom 跑 (3,−2)：右 3 下 2。
+
+== 7.3.1.2 坐标变换 ==
+  英文术语：(x, y) → (x+a, y+b)
+  国际定义：Under a translation by the vector (a/b), each point with coordinates (x, y) is mapped to the image (x+a, y+b).
+  例题：
+    例1：A point (1, 2) is translated by (3/-2). Write the coordinates of its image.
+    解：Image = (1+3, 2+(-2)) = (4, 0).
+    例2：Point Q(-3, 5) is translated by (2/2). Find Q'.
+    解：Q' = (-3+2, 5+2) = (-1, 7).
+    例3：Show that a translation preserves the length of a line segment.
+    解：If endpoints P and R move to P' = P + t and R' = R + t, then P'R' = R' − P' = (R+t) − (P+t) = R − P = PR. So the length is unchanged.
+  国内对照：人教版 九下 平移
+  考点：写出平移后坐标公式
+  可视化：GeoGebra「Translate」
+  实验：无
+  易错点：加减方向别反
+  Spike提示词：(1,2) 按 (3,−2) 平移后坐标？
+  趣味叙事：Spike 算：「(1+3, 2−2) = (4,0)，稳稳落地！」
+
+== 7.3.2.1 定义与轴 ==
+  英文术语：reflection, mirror line
+  国际定义：A reflection flips a shape over a mirror line so that the image is the same distance from the line but on the opposite side. The mirror line is the perpendicular bisector of the line joining each point to its image.
+  例题：
+    例1：A point (3, 5) is reflected in the x-axis. Write the coordinates of its image.
+    解：Reflection in the x-axis changes the sign of y: (3, -5).
+    例2：Reflect (3, 5) in the line y = x.
+    解：Reflection in y = x swaps the coordinates: (5, 3).
+    例3：A point (-4, 2) is reflected in the y-axis. Write its image.
+    解：Reflection in the y-axis changes the sign of x, so the image is (4, 2).
+  国内对照：人教版 九下 轴对称
+  考点：写反射图像；识别对称轴
+  可视化：GeoGebra「Reflect」反射
+  实验：无
+  易错点：(x,y) 关于 x 轴反射 → (x, −y)
+  Spike提示词：(3, 5) 关于 x 轴反射？关于 y=x 反射？
+  趣味叙事：Spike 叼镜子：(3,5) 照镜子变 (3, −5) 或 (5, 3)。
+
+== 7.3.2.2 常见轴公式 ==
+  英文术语：reflection in y=−x, y=k, x=k
+  国际定义：Common reflections of (x, y): in the x-axis → (x, -y); in the y-axis → (-x, y); in y = x → (y, x); in y = -x → (-y, -x); in the horizontal line y = k → (x, 2k − y); in the vertical line x = k → (2k − x, y).
+  例题：
+    例1：Reflect (4, 2) in the line y = -x.
+    解：In y = -x, (x, y) → (-y, -x), so (4, 2) → (-2, -4).
+    例2：A point (3, 5) is reflected in the line y = 1. Find its image.
+    解：Reflection in y = k gives (x, 2k − y). With k = 1: (3, 2×1 − 5) = (3, -3).
+    例3：Reflect (6, 4) in the line x = 2.
+    解：Reflection in x = k gives (2k − x, y). With k = 2: (4 − 6, 4) = (-2, 4).
+  国内对照：人教版 九下 轴对称
+  考点：特殊轴反射坐标
+  可视化：GeoGebra「Reflect」
+  实验：无
+  易错点：关于水平/竖直轴只变一坐标
+  Spike提示词：(4,2) 关于 y=−x 反射？
+  趣味叙事：Spike 翻对角线：「(4,2) 过 y=−x 成 (−2,−4)！」
+
+== 7.3.3.1 定义与方向 ==
+  英文术语：rotation, centre, angle, clockwise/anticlockwise
+  国际定义：A rotation turns a shape about a fixed centre through a given angle. The direction is clockwise or anticlockwise. The distance of every point from the centre and the shape's size are preserved.
+  例题：
+    例1：Point (1, 0) is rotated 90° anticlockwise about the origin. Write the image.
+    解：A 90° anticlockwise turn about the origin sends (x, y) to (-y, x), so (1, 0) → (0, 1).
+    例2：Describe the rotation that maps (0, 2) to (-2, 0) about the origin.
+    解：The point has turned 90° clockwise (or 270° anticlockwise) about the origin.
+    例3：State two properties preserved by a rotation.
+    解：Lengths and angles are preserved; the shape stays congruent to the original.
+  国内对照：人教版 九下 旋转
+  考点：用旋转矩阵或几何方法旋转
+  可视化：GeoGebra「Rotate」旋转
+  实验：无
+  易错点：旋转方向（顺时针/逆时针）
+  Spike提示词：(1, 0) 绕原点逆时针转 90° 到？
+  趣味叙事：Spike 叼指南针：转 90° 到 (0, 1)。
+
+== 7.3.3.2 坐标公式 ==
+  英文术语：90° rotation formulas
+  国际定义：For a rotation of 90° about the origin: anticlockwise maps (x, y) to (-y, x); clockwise maps (x, y) to (y, -x). A rotation of 180° maps (x, y) to (-x, -y).
+  例题：
+    例1：Rotate (2, 1) 90° clockwise about the origin.
+    解：Clockwise 90°: (x, y) → (y, -x), so (2, 1) → (1, -2).
+    例2：A point (-3, 2) is rotated 180° about the origin. Find its image.
+    解：180° rotation: (x, y) → (-x, -y), so (-3, 2) → (3, -2).
+    例3：Rotate (4, -1) 90° anticlockwise about the origin.
+    解：Anticlockwise 90°: (x, y) → (-y, x), so (4, -1) → (1, 4).
+  国内对照：人教版 九下 旋转
+  考点：特殊角旋转坐标
+  可视化：GeoGebra「Rotate」
+  实验：无
+  易错点：顺逆时针公式不同
+  Spike提示词：(2,1) 绕原点顺时针 90° 后？
+  趣味叙事：Spike 套公式：「(2,1)→(1,−2)，叮！」
+
+== 7.3.4.1 正放缩 ==
+  英文术语：enlargement, scale factor k, centre
+  国际定义：An enlargement with centre C and scale factor k maps each point P to an image P' on the line CP such that CP' = k × CP. With k > 0 the image is on the same side of the centre; k > 1 enlarges and 0 < k < 1 reduces.
+  例题：
+    例1：An object point (2, 4) is enlarged with centre the origin and scale factor 2. Find its image.
+    解：Multiply each coordinate by k = 2: (4, 8).
+    例2：Enlarge point (6, -3) by scale factor 1/2 about the origin.
+    解：(6 × 1/2, -3 × 1/2) = (3, -1.5).
+    例3：State what happens to the area of a shape under an enlargement with scale factor 3.
+    解：Area is multiplied by k² = 3² = 9.
+  国内对照：人教版 九下 位似
+  考点：写缩放后坐标
+  可视化：GeoGebra「Enlarge」缩放
+  实验：无
+  易错点：scale factor < 1 是缩小
+  Spike提示词：把 (2, 4) 绕原点放大 2 倍？
+  趣味叙事：Spike 叼放大镜：(2, 4) → (4, 8)。
+
+== 7.3.4.2 负放缩 ==
+  英文术语：negative scale factor, centre of enlargement
+  国际定义：When the scale factor k is negative, the image lies on the opposite side of the centre of enlargement from the object, so the shape is also inverted. For centre the origin, P(x, y) maps to (-k x, -k y) with k < 0.
+  例题：
+    例1：Enlarge (2, 4) with centre the origin and scale factor -2.
+    解：Multiply by -2: (2×-2, 4×-2) = (-4, -8). The point is on the opposite side of the origin.
+    例2：An object point (1, 3) is enlarged by scale factor -1 about the origin. State the image and describe the effect.
+    解：(-1, -3). Scale factor -1 is a point reflection through the origin (a half-turn).
+    例3：Point (5, 0) is enlarged by -1/2 about the origin. Find the image.
+    解：(5×-1/2, 0) = (-2.5, 0).
+  国内对照：人教版 九下 位似
+  考点：识别 scale factor 负（中心对称）
+  可视化：GeoGebra「Enlarge」负因子
+  实验：无
+  易错点：负因子翻到中心另一侧
+  Spike提示词：(2,4) 绕原点以 −2 放缩？
+  趣味叙事：Spike 翻转：「−2 倍，越过中心到 (−4,−8)！」
+
+== 7.3.5.1 顺序重要性 ==
+  英文术语：combined transformations, composition, order matters
+  国际定义：A combined transformation is the result of applying two or more transformations one after another. For transformations in general, the order matters: applying T₁ then T₂ usually gives a different result from T₂ then T₁.
+  例题：
+    例1：Point P(1, 0) is first translated by the vector (1/0), then rotated 90° anticlockwise about the origin. Find the final image.
+    解：After translation P → (1+1, 0) = (2, 0). Rotating (2, 0) 90° anticlockwise about O gives (-0, 2) = (0, 2).
+    例2：Reverse the order: first rotate (1, 0) 90° anticlockwise about O, then translate by (1/0). Find the image.
+    解：Rotation gives (0, 1). Translation gives (0+1, 1) = (1, 1). This differs from (0, 2), so order matters.
+    例3：State one pair of transformations whose order does not change the result.
+    解：Two successive translations commute; the final position is the same whichever is applied first.
+  国内对照：人教版 九下
+  考点：求合成变换
+  可视化：GeoGebra「Combined」组合
+  实验：无
+  易错点：顺序很重要（矩阵乘法不交换）
+  Spike提示词：先平移 (3,0) 再反射 x 轴，合成变换？
+  趣味叙事：Spike 叼两步变换：先走后翻。
+
+== 7.3.5.2 合成示例 ==
+  英文术语：single equivalent transformation, step by step
+  国际定义：A combination of transformations can be applied step by step, each image becoming the object of the next, or replaced by a single equivalent transformation that produces the same final image.
+  例题：
+    例1：Point (1, 1) is first enlarged with centre the origin and scale factor 2, then rotated 90° anticlockwise about the origin. Find the final image.
+    解：Enlargement: (1×2, 1×2) = (2, 2). Rotation 90° anticlockwise: (x, y) → (-y, x), so (2, 2) → (-2, 2).
+    例2：A shape is reflected in the y-axis then in the x-axis. State the single equivalent transformation.
+    解：Reflection in y-axis: (x,y)→(-x,y); then in x-axis: (-x,y)→(-x,-y). This equals a 180° rotation about the origin.
+    例3：Show that a translation by (a/b) followed by a translation by (c/d) equals a single translation by (a+c / b+d).
+    解：First: (x+a, y+b). Second: (x+a+c, y+b+d) = translation by (a+c / b+d).
+  国内对照：人教版 九下
+  考点：用合成变换求像
+  可视化：GeoGebra「Combined」
+  实验：无
+  易错点：逐步算时上一步输出是下一步输入
+  Spike提示词：(1,1) 先放大 2 倍再绕原点转 90°？
+  趣味叙事：Spike 分步：「(1,1)→(2,2)→转 90° 成 (−2,2)！」
+
+== 8.1.1.1 概率尺 ==
+  英文术语：probability scale, impossible (0), certain (1)
+  国际定义：The probability of an event E is a number P(E) such that 0 ≤ P(E) ≤ 1. An event with P = 0 is impossible and an event with P = 1 is certain; all other probabilities lie between these values on the probability scale.
+  例题：
+    例1：State the probability that a fair coin lands heads.
+    解：There are 2 equally likely outcomes and 1 is heads, so P(heads) = 1/2 = 0.5.
+    例2：A bag contains only red balls. What is the probability of drawing a blue ball?
+    解：A blue ball cannot be drawn, so the event is impossible and P(blue) = 0.
+    例3：Mark the probability 0.25 on the probability scale between 0 and 1.
+    解：0.25 is one quarter of the way from 0 to 1, so it is placed at the first quarter mark.
+  国内对照：人教版 七下 概率的意义
+  考点：在数轴上标概率
+  可视化：GeoGebra「Probability Scale」概率尺
+  实验：无
+  易错点：概率不能 >1 或 <0
+  Spike提示词：抛硬币正面概率用分数和小数怎么写？
+  趣味叙事：Spike 叼概率尺：0 到 1 中间是 ½。
+
+== 8.1.1.2 语言描述 ==
+  英文术语：likely, unlikely, even chance
+  国际定义：Probabilities are described in words on the scale: an event is certain when P = 1, likely when P is close to 1, even chance (or equally likely) when P = 0.5, unlikely when P is close to 0, and impossible when P = 0.
+  例题：
+    例1：Describe the likelihood of an event with probability 0.9.
+    解：0.9 is close to 1, so the event is likely.
+    例2：A spinner is equally likely to land on red or blue. State the probability and the word used.
+    解：P = 0.5, which is described as an even chance (or equally likely).
+    例3：A student says a probability of 0.1 is likely. Explain the mistake.
+    解：0.1 is close to 0, so the event is unlikely, not likely.
+  国内对照：人教版 七下 概率的意义
+  考点：用语言匹配概率大小
+  可视化：GeoGebra「Probability Scale」
+  实验：无
+  易错点：even chance = 0.5
+  Spike提示词：P=0.9 用哪个词描述？P=0.5？
+  趣味叙事：Spike 指尺：「0.9 叫 likely，0.5 叫 even chance，公平！」
+
+== 8.2.1.1 相对频率 ==
+  英文术语：relative frequency = frequency / total number of trials
+  国际定义：The relative frequency of an outcome is the number of times it occurs divided by the total number of trials. As the number of trials increases, the relative frequency tends towards the theoretical probability.
+  例题：
+    例1：A coin is tossed 100 times and lands heads 47 times. Find the relative frequency of heads.
+    解：relative frequency = 47 / 100 = 0.47.
+    例2：In 200 spins of a spinner, red appears 60 times. Calculate the relative frequency of red.
+    解：relative frequency = 60 / 200 = 0.3.
+    例3：Explain why the relative frequency of heads approaches 0.5 as the number of tosses grows.
+    解：The coin is fair, so the theoretical probability is 0.5; by the law of large numbers, relative frequency converges to the theoretical probability with more trials.
+  国内对照：人教版 七下 频率与概率
+  考点：求频率
+  可视化：无
+  实验：投币 100 次记录（虚拟）
+  易错点：试验次数越多越接近理论值
+  Spike提示词：投币 100 次正面 47 次，频率？约等于理论概率？
+  趣味叙事：Spike 叼硬币：47/100 = 0.47，约等于 0.5。
+
+== 8.2.1.2 期望频数 ==
+  英文术语：expected frequency = probability × number of trials
+  国际定义：The expected frequency of an outcome is the probability of that outcome multiplied by the number of trials: expected frequency = P(event) × n.
+  例题：
+    例1：A fair die is rolled 60 times. Find the expected number of times a 6 is rolled.
+    解：P(6) = 1/6, so expected frequency = (1/6) × 60 = 10.
+    例2：In 200 spins of a fair spinner with four equal sections, find the expected frequency of one section.
+    解：P = 1/4, expected frequency = (1/4) × 200 = 50.
+    例3：A biased coin has P(heads) = 0.6. In 80 tosses, find the expected number of heads.
+    解：expected frequency = 0.6 × 80 = 48.
+  国内对照：人教版 七下 频率与概率
+  考点：求期望频数
+  可视化：无
+  实验：无
+  易错点：期望是平均值，未必整数
+  Spike提示词：掷 60 次公平骰子，期望出 6 几次？
+  趣味叙事：Spike 算：「1/6×60 = 10 次，平均水准！」
+
+== 8.3.1.1 古典概型 ==
+  英文术语：P(E) = number of favourable outcomes / total number of outcomes
+  国际定义：For an experiment with equally likely outcomes, the probability of an event E is P(E) = (number of favourable outcomes) / (total number of possible outcomes).
+  例题：
+    例1：A fair die is rolled. Find the probability of rolling a 6.
+    解：1 favourable outcome out of 6 equally likely outcomes, so P(6) = 1/6.
+    例2：A bag has 3 red, 5 blue and 2 green balls. Find P(red) when one is chosen at random.
+    解：Total = 3+5+2 = 10; favourable = 3. P(red) = 3/10.
+    例3：Two fair coins are tossed. Find the probability of getting two heads.
+    解：Possible outcomes: HH, HT, TH, TT (4 equally likely). Favourable = 1 (HH). P(two heads) = 1/4.
+  国内对照：人教版 七下
+  考点：求简单事件概率
+  可视化：无
+  实验：无
+  易错点：等可能假设
+  Spike提示词：骰子掷 6 朝上的概率？
+  趣味叙事：Spike 叼骰子：1/6。
+
+== 8.3.1.2 互补事件 ==
+  英文术语：complementary events, P(not E) = 1 − P(E)
+  国际定义：The complement of an event E is the event "E does not happen". The probabilities sum to 1: P(E) + P(not E) = 1, so P(not E) = 1 − P(E).
+  例题：
+    例1：The probability of winning a prize is 0.2. Find the probability of not winning.
+    解：P(not win) = 1 − 0.2 = 0.8.
+    例2：A bag has 4 red and 6 blue balls. Find the probability of not drawing a red ball.
+    解：P(red) = 4/10 = 0.4, so P(not red) = 1 − 0.4 = 0.6.
+    例3：If P(not E) = 0.35, find P(E).
+    解：P(E) = 1 − 0.35 = 0.65.
+  国内对照：人教版 七下
+  考点：用互补求概率
+  可视化：无
+  实验：无
+  易错点：P(E) + P(not E) = 1
+  Spike提示词：中奖项概率 0.2，不中概率？
+  趣味叙事：Spike 算：「1 − 0.2 = 0.8，不中才是常态！」

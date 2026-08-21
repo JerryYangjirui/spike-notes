@@ -1,0 +1,467 @@
+== 2.1.1.1 原子核与亚原子粒子 ==
+  英文术语：proton, neutron, electron, nucleus
+  国际定义：An atom consists of a tiny central nucleus made up of protons (relative charge +1) and neutrons (relative charge 0), surrounded by electrons (relative charge −1) in shells. The mass of a proton and of a neutron is about 1 atomic mass unit (1 amu); the mass of an electron is negligible (about 1/1840 of a proton's mass).
+  例题：
+    例1：State the relative charge and relative mass of a proton, a neutron and an electron.
+    解：proton: relative charge +1, relative mass 1; neutron: relative charge 0, relative mass 1; electron: relative charge −1, relative mass ≈ 1/1840 (negligible).
+    例2：A sodium atom has 11 protons, 12 neutrons and 11 electrons. State the total number of sub-atomic particles and the mass number.
+    解：total sub-atomic particles = 11 + 12 + 11 = 34. Mass number A = protons + neutrons = 11 + 12 = 23.
+    例3：Give the relative charge of the nucleus of a carbon atom that has 6 protons and 6 neutrons.
+    解：The nucleus contains 6 protons (+1 each) and 6 neutrons (0 each), so the nuclear charge is +6, equal to the proton number.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：三种亚原子粒子的电荷与位置；画原子示意图
+  可视化：3Dmol「原子结构示意」
+  实验：PhET「Build an Atom」
+  易错点：原子序数 = 质子数而非质量数；电子质量极小可忽略
+  Spike提示词：碳-12 和碳-14 的质子数、中子数各是多少？为什么都是碳
+  趣味叙事：Spike 数质子：「碳永远 6 个质子，碳-14 多 2 个中子，还是碳只是更重！」
+
+== 2.1.1.2 质子数与中子数决定身份 ==
+  英文术语：proton number, neutron number, atomic identity
+  国际定义：The proton number (atomic number, Z) determines the identity of an element: all atoms of a given element have the same number of protons. The neutron number may vary, changing the mass number and giving isotopes, but the element stays the same.
+  例题：
+    例1：An atom has 8 protons and 9 neutrons. Name the element and state its mass number.
+    解：Proton number 8 identifies oxygen. Mass number A = 8 + 9 = 17, so the atom is oxygen-17.
+    例2：Two atoms each have 8 protons; one has 8 neutrons, the other has 10 neutrons. State whether they are the same element and what term describes them.
+    解：Both have 8 protons, so both are oxygen (same element). Because neutron numbers differ (8 and 10), they are isotopes of oxygen.
+    例3：An atom of fluorine has proton number 9 and mass number 19. Determine the number of neutrons.
+    解：neutrons = A − Z = 19 − 9 = 10.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：由质子/中子数判断元素与同位素；推断质量数
+  可视化：3Dmol「原子结构示意」
+  实验：PhET「Build an Atom」
+  易错点：质子数相同即同元素；中子数不同只成同位素
+  Spike提示词：质子数 8、中子数 9 的粒子是什么？换中子数为 10 还是同种元素吗
+  趣味叙事：Spike 掐指：「质子 8 个必是氧，中子多俩少俩都还是氧，只是轻氧重氧！」
+
+== 2.1.2.1 原子核的位置与性质 ==
+  英文术语：nucleus, central, dense, positive
+  国际定义：The nucleus is at the centre of the atom. It occupies a very small fraction of the atom's volume but contains almost all of its mass, and it carries a positive charge because of the protons. Electrons move in the space outside the nucleus.
+  例题：
+    例1：State two properties of the nucleus of an atom.
+    解：It is at the centre of the atom; it is very dense and contains almost all the mass; it is positively charged (due to protons).
+    例2：Explain why most of an atom is empty space.
+    解：The nucleus is tiny compared with the whole atom, and electrons occupy a large volume of space around it, so most of the atom is empty space.
+    例3：A helium atom has 2 protons, 2 neutrons and 2 electrons. State where most of its mass is located.
+    解：Most mass is in the nucleus, because the 2 protons and 2 neutrons (each ~1 amu) are there, while the 2 electrons have negligible mass.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：核的位置与性质；原子电中性原因
+  可视化：3Dmol「原子核示意」
+  实验：PhET「Build an Atom」
+  易错点：核体积极小但质量大；原子显中性因质子数=电子数
+  Spike提示词：为什么原子整体不带电？质量主要集中在哪
+  趣味叙事：Spike 指核：「小小硬核住正中，正负相抵整只原子安分不带电！」
+
+== 2.1.2.2 原子电中性 ==
+  英文术语：neutral atom, equal protons electrons, overall charge 0
+  国际定义：In a neutral atom the number of protons equals the number of electrons. Because each proton has charge +1 and each electron has charge −1, the total positive charge equals the total negative charge, so the overall charge is zero.
+  例题：
+    例1：A sodium atom has 11 protons. State the number of electrons in a neutral sodium atom.
+    解：In a neutral atom, electrons = protons = 11.
+    例2：A neutral atom has 17 electrons. State its proton number and name the element.
+    解：Proton number = 17, so the element is chlorine (Cl).
+    例3：An atom has 13 protons and 10 electrons. Determine its overall charge.
+    解：Charge = +13 + (−10) = +3, so it is an Al³⁺ ion, not a neutral atom.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：由质子数推电子数；判断原子是否带电
+  可视化：3Dmol「电中性原子」
+  实验：PhET「Build an Atom」
+  易错点：离子因得失电子才带电；中性原子质子数必等于电子数
+  Spike提示词：钠原子有 11 个质子，它有几个电子？为什么整体不带电
+  趣味叙事：Spike 摆天平：「11 正对 11 负，秤平了，原子安分不带电！」
+
+== 2.1.3.1 原子序数的意义 ==
+  英文术语：atomic number, proton number, Z
+  国际定义：The atomic number (proton number, Z) of an element is the number of protons in the nucleus of each of its atoms. It defines the element: changing Z changes the element. In a neutral atom, the atomic number also equals the number of electrons.
+  例题：
+    例1：An element has atomic number 11. Name the element and state the number of electrons in a neutral atom of it.
+    解：Atomic number 11 is sodium (Na); in a neutral atom electrons = protons = 11.
+    例2：What identifies an atom as carbon rather than nitrogen?
+    解：Carbon has 6 protons (Z = 6) and nitrogen has 7 protons (Z = 7); the proton number defines the element.
+    例3：An atom is found to have 8 electrons in its neutral state. State its atomic number.
+    解：For a neutral atom, Z = number of electrons = 8.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：由原子序数定元素；推断电子数
+  可视化：3Dmol「周期表交互」
+  实验：PhET「Build an Atom」
+  易错点：原子序数=质子数，不是质量数；改质子数=变元素
+  Spike提示词：原子序数为 11 的是什么元素？它的电子数是多少
+  趣味叙事：Spike 举牌：「质子数就是身份证号，11 号必是钠，换号就换人！」
+
+== 2.1.3.2 原子序数与周期表定位 ==
+  英文术语：periodic table position, element identification
+  国际定义：The periodic table arranges the elements in order of increasing atomic number. The atomic number of an element therefore tells both its position in the table and its proton number.
+  例题：
+    例1：State how the elements are arranged in the periodic table.
+    解：They are arranged in order of increasing atomic number (proton number), not by relative atomic mass.
+    例2：Element X has atomic number 17. State its position in period and group and its name.
+    解：Atomic number 17 is chlorine (Cl), in Period 3, Group 17 (VII).
+    例3：Two elements have atomic numbers 11 and 12. State which one comes first in the periodic table and why.
+    解：Sodium (Z = 11) comes before magnesium (Z = 12) because the table is ordered by increasing atomic number.
+  国内对照：人教版 九 第三单元「元素周期表」
+  考点：由原子序数查元素；理解周期表排序依据
+  可视化：3Dmol「周期表交互」
+  实验：PhET「Build an Atom」
+  易错点：周期表顺序按原子序数（非相对原子质量）
+  Spike提示词：原子序数 17 的元素在周期表第几周期第几族？叫什么
+  趣味叙事：Spike 数格子：「17 号，氯！排第三周期第七族，数格子就找着！」
+
+== 2.1.4.1 质量数定义与计算 ==
+  英文术语：mass number, nucleon number, A
+  国际定义：The mass number (nucleon number, A) of an atom is the total number of protons and neutrons in its nucleus. The number of neutrons = mass number − atomic number (A − Z).
+  例题：
+    例1：Oxygen-16 has 8 protons. Calculate the number of neutrons.
+    解：A = 16, Z = 8, so neutrons = 16 − 8 = 8.
+    例2：An atom has 11 protons and 12 neutrons. State its mass number and write its nuclide notation.
+    解：A = 11 + 12 = 23. Nuclide notation: ²³₁₁Na.
+    例3：A chlorine atom has mass number 35 and atomic number 17. Determine the number of neutrons and electrons in a neutral atom.
+    解：neutrons = 35 − 17 = 18; electrons = protons = 17 (neutral atom).
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：由质量数/原子序数算中子数；写核素符号 ₐᵤX
+  可视化：3Dmol「原子质量示意」
+  实验：PhET「Isotopes and Atomic Mass」
+  易错点：质量数是整数（质子+中子）；不等于相对原子质量
+  Spike提示词：氧-16 的质子、中子、电子各多少？写出核素符号
+  趣味叙事：Spike 掐指算：「质量数减原子序数，中子数到手，氧-16 有 8 中子！」
+
+== 2.1.4.2 核素符号写法 ==
+  英文术语：nuclide notation, ₐᵤX, superscript/subscript
+  国际定义：In nuclide notation the mass number is written as a superscript on the upper left and the atomic number as a subscript on the lower left of the element symbol: ᴬ_Z X. For example ²³⁵₉₂U is uranium-235, with 92 protons and mass number 235.
+  例题：
+    例1：Write the nuclide notation for carbon-14, which has 6 protons and mass number 14.
+    解：¹⁴₆C (superscript 14 = mass number, subscript 6 = proton number).
+    例2：For the nuclide ⁴⁰₁₉K, state the number of protons, neutrons and electrons in a neutral atom.
+    解：protons = 19, neutrons = 40 − 19 = 21, electrons = 19 (neutral).
+    例3：An atom is represented as ²³⁸₉₂U. State what the superscript and subscript mean and calculate the number of neutrons.
+    解：The superscript 238 is the mass number and the subscript 92 is the atomic number; neutrons = 238 − 92 = 146.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：读/写核素符号；由符号求中子数
+  可视化：3Dmol「核素符号」
+  实验：PhET「Isotopes and Atomic Mass」
+  易错点：下标是原子序数不是中子数；上标是质量数不是相对原子质量
+  Spike提示词：写出碳-14 的核素符号，并指出各数字含义
+  趣味叙事：Spike 写 ¹⁴₆C：「上 14 是质量数，下 6 是质子数，中子一减得 8！」
+
+== 2.1.5.1 电子分层排布规则 ==
+  英文术语：electron shell, arrangement, 2,8,8,2
+  国际定义：Electrons occupy shells (energy levels) around the nucleus. The first shell holds up to 2 electrons, the second up to 8, and the third up to 8 for the first 20 elements. Shells fill from the inside out; the first shell is full at 2 and the outer shells are stable at 8.
+  例题：
+    例1：Sodium has 11 electrons. Write its electron arrangement.
+    解：Fill inner shells first: 2 in first shell, 8 in second shell, remaining 1 in third shell → 2,8,1.
+    例2：Write the electron arrangement of argon (18 electrons).
+    解：2,8,8 (full shells).
+    例3：An atom has arrangement 2,8,7. State the number of electrons and the number of the group it is in.
+    解：Total electrons = 2 + 8 + 7 = 17. The outer shell has 7 electrons, so it is in Group 17.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：写电子排布（如 2,8,8,2）；由排布判族/反应性
+  可视化：3Dmol「电子层排布」
+  实验：PhET「Build an Atom」
+  易错点：先填满内层再填外层；最外层最多 8（首层 2）
+  Spike提示词：画出钠（11 号）的电子排布 2,8,8,2 形式
+  趣味叙事：Spike 摆电子：「里层坐满 2 和 8，多余 1 个挤最外，钠娃最外层就它孤单！」
+
+== 2.1.5.2 电子排布与化学性质 ==
+  英文术语：valence electrons, chemical property, reactivity
+  国际定义：The number of electrons in the outermost shell (valence electrons) determines an element's chemical properties. Metals tend to lose their valence electrons to form positive ions; non-metals tend to gain electrons to reach a stable full outer shell.
+  例题：
+    例1：An atom has electron arrangement 2,8,7. State whether it is a metal or non-metal and what it tends to do.
+    解：Outer shell has 7 electrons (non-metal, Group 17). It tends to gain 1 electron to reach a stable octet, forming a negative ion (X⁻).
+    例2：Sodium has arrangement 2,8,1. Explain its reactivity.
+    解：It has 1 valence electron, which it tends to lose to form Na⁺ and a stable outer shell; this makes sodium very reactive.
+    例3：Which is more reactive, an element with 1 valence electron or one with 7? Explain briefly.
+    解：Both are reactive for opposite reasons: the 1-valence-electron element (metal) loses one easily; the 7-valence-electron element (non-metal) gains one easily. Both are far from a stable octet.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：由最外层电子数判断金属/非金属与反应性
+  可视化：3Dmol「最外层电子」
+  实验：PhET「Build an Atom」
+  易错点：化学活性看最外层电子，不是总电子数
+  Spike提示词：最外层有 7 个电子的元素更可能得电子还是失电子？
+  趣味叙事：Spike 数最外层：「差 1 个就满的卤素，饿虎扑食抢电子，活泼得很！」
+
+== 2.1.6.1 同位素定义与区别 ==
+  英文术语：isotope, same proton, different neutron
+  国际定义：Isotopes are atoms of the same element that have the same number of protons but different numbers of neutrons. They have the same atomic number but different mass numbers. Their chemical properties are the same because they have the same electron arrangement; some physical properties (e.g. mass, density, radioactivity) differ.
+  例题：
+    例1：Carbon-12, carbon-13 and carbon-14 each have 6 protons. State what is the same and what is different among them.
+    解：Same: proton number (6) and electron arrangement → same chemical properties. Different: neutron number (6, 7, 8) and mass number (12, 13, 14).
+    例2：Chlorine has isotopes with mass numbers 35 and 37. State their proton numbers.
+    解：Both are chlorine, so both have proton number 17.
+    例3：Two atoms are isotopes. One has 6 neutrons, the other 8 neutrons, and both have proton number 6. Write their nuclide notations.
+    解：¹²₆C (6p + 6n) and ¹⁴₆C (6p + 8n).
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：同位素定义；用质量数区分；相对原子质量=同位素加权平均
+  可视化：3Dmol「同位素示意」
+  实验：PhET「Isotopes and Atomic Mass」
+  易错点：同位素只是中子数不同；化学行为相同因电子排布同
+  Spike提示词：碳-12、碳-13、碳-14 有什么相同与不同？为什么化学性相同
+  趣味叙事：Spike 比三兄弟：「质子一样是亲兄弟，中子多少只影响体重和脾气（放射性），本质还是碳！」
+
+== 2.1.6.2 同位素应用与相对原子质量 ==
+  英文术语：relative atomic mass, weighted average, radioisotope
+  国际定义：The relative atomic mass (Aᵣ) of an element is the weighted average of the masses of its naturally occurring isotopes, taking account of their abundances. Radioactive isotopes (radioisotopes) are used in medicine (e.g. tracing, radiotherapy) and in dating materials.
+  例题：
+    例1：Chlorine has two isotopes: 75% ³⁵Cl and 25% ³⁷Cl. Calculate the relative atomic mass of chlorine to 1 decimal place.
+    解：Aᵣ = (0.75 × 35) + (0.25 × 37) = 26.25 + 9.25 = 35.5.
+    例2：Copper has 69% ⁶³Cu and 31% ⁶⁵Cu. Calculate its relative atomic mass to 1 decimal place.
+    解：Aᵣ = (0.69 × 63) + (0.31 × 65) = 43.47 + 20.15 = 63.62 ≈ 63.6.
+    例3：Name one use of a radioactive isotope.
+    解：Cobalt-60 is used in radiotherapy to treat cancer; or carbon-14 is used in radiocarbon dating.
+  国内对照：人教版 九 第三单元「原子的结构」
+  考点：用同位素丰度算相对原子质量；举同位素用途
+  可视化：3Dmol「同位素加权」
+  实验：PhET「Isotopes and Atomic Mass」
+  易错点：相对原子质量不是整数（因同位素混合）；不是质量数
+  Spike提示词：某元素含 75% 质量数 35 和 25% 质量数 37 的同位素，相对原子质量约多少
+  趣味叙事：Spike 称平均：「三成七轻、一成四重，一加权平均，氯的相对原子质量落在 35.5！」
+
+== 2.2.1.1 元素定义 ==
+  英文术语：element, one type of atom, periodic table
+  国际定义：An element is a substance that contains only one type of atom. Elements cannot be broken down into simpler substances by chemical reactions. Each element has a symbol in the periodic table (e.g. H, O, Fe, C).
+  例题：
+    例1：State what is meant by an element.
+    解：An element is a pure substance made of only one type of atom, e.g. oxygen (O) or iron (Fe).
+    例2：Which of these are elements: O₂, CO₂, Fe, H₂O?
+    解：O₂ and Fe are elements (one type of atom); CO₂ and H₂O are compounds.
+    例3：Explain why an element cannot be split by a chemical reaction.
+    解：All its atoms are the same type, so there is no simpler chemical substance to obtain; splitting atoms requires nuclear, not chemical, change.
+  国内对照：人教版 九 第三单元「元素」
+  考点：元素定义；由元素组成物质；元素符号
+  可视化：无
+  实验：无
+  易错点：元素论种类不论个数；同种元素可能以不同同素异形体存在
+  Spike提示词：氧气和臭氧都由氧元素组成，它们为何不同物质
+  趣味叙事：Spike 摆积木：「同种原子一色块，拼法不同就成不同宝贝，但底色都是氧！」
+
+== 2.2.1.2 元素符号与同素异形体 ==
+  英文术语：element symbol, allotropes, O₂/O₃
+  国际定义：Each element is represented by a symbol of one or two letters (the first capital, e.g. C, Fe, Cl). Allotropes are different forms of the same element in the same physical state, made of the same atoms arranged differently (e.g. O₂ and O₃; diamond and graphite are allotropes of carbon).
+  例题：
+    例1：Write the symbols for the elements: carbon, iron, chlorine, sodium.
+    解：C, Fe, Cl, Na.
+    例2：Diamond and graphite are both forms of carbon. What term describes them, and why are their properties different?
+    解：They are allotropes of carbon. Their properties differ because the carbon atoms are arranged differently in each structure.
+    例3：State the allotropes of oxygen and give their formulae.
+    解：Oxygen exists as O₂ (oxygen) and O₃ (ozone), which are allotropes.
+  国内对照：人教版 九 第三单元「元素」
+  考点：写元素符号；理解同素异形体
+  可视化：3Dmol「同素异形体」
+  实验：无
+  易错点：同素异形体是不同单质（性质不同）但属同种元素
+  Spike提示词：金刚石和石墨是同素异形体吗？为什么性质差别大
+  趣味叙事：Spike 敲碳：「同是碳，一硬一滑，排列不同脾气两样，都是碳的变身！」
+
+== 2.2.2.1 化合物定义与性质 ==
+  英文术语：compound, chemically joined, fixed ratio
+  国际定义：A compound is a substance formed when two or more elements are chemically combined in fixed proportions by mass. The properties of a compound are different from those of the elements it contains, and it can only be separated into its elements by chemical means.
+  例题：
+    例1：Water (H₂O) is a compound of hydrogen and oxygen. State two ways in which water differs from its elements.
+    解：Hydrogen is a flammable gas and oxygen supports combustion, but water is a liquid that puts out fires; the compound has different properties from its elements.
+    例2：Sodium is a reactive metal and chlorine is a poisonous gas. Name the compound they form and state its use.
+    解：They form sodium chloride, NaCl, which is common table salt, safe to eat.
+    例3：Explain why a compound has a fixed composition.
+    解：The elements are joined in fixed ratios by chemical bonds (e.g. H₂O is always 2 H : 1 O), so the composition is constant.
+  国内对照：人教版 九 第三单元「元素」、第五单元「化学方程式」
+  考点：化合物 vs 混合物；写化学式；性质差异
+  可视化：3Dmol「H₂O 共价分子」
+  实验：PhET「Build a Molecule」
+  易错点：化合物有固定组成（固定式量）；与混合物可物理分离不同
+  Spike提示词：水是由什么元素组成的化合物？为什么和氢气氧气性质都不同
+  趣味叙事：Spike 摇水：「氢会爆氧助燃，合一起成灭火的水，化合物就是这么叛逆！」
+
+== 2.2.2.2 化合物与混合物对比 ==
+  英文术语：compound vs mixture, fixed composition
+  国际定义：A compound has a fixed composition and its components are chemically combined, so it has properties different from its elements and can only be separated by chemical methods. A mixture contains two or more substances not chemically combined; each keeps its own properties, the composition is not fixed, and the parts can be separated by physical methods.
+  例题：
+    例1：State one difference between a compound and a mixture.
+    解：A compound has a fixed composition and needs chemical methods to separate; a mixture has variable composition and can be separated physically.
+    例2：Is salt water a compound or a mixture? Give a reason.
+    解：It is a mixture because salt and water are not chemically combined; salt keeps its properties and can be recovered by evaporation.
+    例3：A sample contains only H₂O molecules. Is it pure? Is it a compound? Explain.
+    解：Yes it is pure (one substance) and it is a compound (hydrogen and oxygen chemically combined in fixed 2:1 ratio).
+  国内对照：人教版 九 第三单元「元素」
+  考点：区分化合物与混合物；选择合适分离法
+  可视化：无
+  实验：PhET「Build a Molecule」
+  易错点：混合物无固定式量；化合物有固定式量
+  Spike提示词：盐水和纯水，哪个是混合物？怎么证明
+  趣味叙事：Jerry 混沙盐，Spike 笑：「沙子还是沙，盐还是盐，各过各的，一滤就分家！」
+
+== 2.2.3.1 混合物定义与性质 ==
+  英文术语：mixture, not chemically joined, separate physically
+  国际定义：A mixture is made when two or more substances are mixed together but not chemically combined. Each substance keeps its own properties, the proportions can vary, and the substances can be separated by physical methods.
+  例题：
+    例1：State whether air is a mixture and name two of its components.
+    解：Air is a mixture; it contains nitrogen (about 78%), oxygen (about 21%), and other gases such as argon.
+    例2：Give two properties of a mixture that distinguish it from a compound.
+    解：The components keep their own properties, and they can be separated by physical methods such as filtration or distillation.
+    例3：Sand and water are mixed. State how you would separate them and why this works.
+    解：Filter the mixture; sand is insoluble so it is trapped on the filter paper while water passes through.
+  国内对照：人教版 九 第三单元「元素」
+  考点：混合物 vs 化合物；选分离方法；性质保留
+  可视化：无
+  实验：无
+  易错点：混合物无固定式量；组分可被物理分离（化合物不能）
+  Spike提示词：空气是混合物吗？它由哪些物质组成
+  趣味叙事：Spike 嗅空气：「氮氧氩凑一锅，各管各的，空气是个大杂烩！」
+
+== 2.2.3.2 混合物的分离思路 ==
+  英文术语：separation method, physical method, choice
+  国际定义：Choose a separation method from the physical properties of the mixture: an insoluble solid from a liquid by filtration; a dissolved solid from a liquid by evaporation or crystallisation; two miscible liquids by distillation (or fractional distillation if boiling points are close); coloured substances by chromatography.
+  例题：
+    例1：Sand is mixed with water. State the best method to separate them.
+    解：Filtration, because sand is an insoluble solid and water is a liquid.
+    例2：Salt is dissolved in water. Name a method to obtain solid salt from the solution.
+    解：Evaporation (or crystallisation) of the water leaves solid salt behind.
+    例3：Ethanol (boiling point 78 °C) is mixed with water (boiling point 100 °C). State the method used to separate them.
+    解：Distillation, because the two liquids have different boiling points; ethanol boils first and is collected as vapour then condensed.
+  国内对照：人教版 九 第三单元「元素」
+  考点：根据混合物类型选分离方法
+  可视化：无
+  实验：PhET「Sugar and Salt Solutions」
+  易错点：先判断组分是否可溶/沸点差，再选方法
+  Spike提示词：要把酒精和水分开，该用过滤、蒸发还是蒸馏？
+  趣味叙事：Spike 翻招数：「酒精水沸点不同，蒸馏上阵，蒸出纯酒精留水底！」
+
+== 2.2.4.1 离子定义与形成 ==
+  英文术语：ion, cation (+), anion (−), lose/gain electron
+  国际定义：An ion is an atom or group of atoms that has gained or lost one or more electrons and so carries an electric charge. Metals lose electrons to form positive ions (cations); non-metals gain electrons to form negative ions (anions). In an ion the number of electrons is not equal to the number of protons.
+  例题：
+    例1：Sodium has 11 protons and 11 electrons. It loses 1 electron. State the charge and formula of the ion formed.
+    解：It now has 11 protons and 10 electrons, so charge = +1; the ion is Na⁺.
+    例2：Chlorine (17p, 17e) gains 1 electron. State the ion formed and its charge.
+    解：It now has 17p and 18e, charge = −1; the ion is Cl⁻.
+    例3：Explain why an ion has a charge.
+    解：Because the number of electrons differs from the number of protons; loss of electrons gives a positive ion, gain gives a negative ion.
+  国内对照：人教版 九 第三单元「离子」
+  考点：写离子符号（如 Na⁺、Cl⁻、SO₄²⁻）；由电子得失判电荷
+  可视化：3Dmol「离子形成示意」
+  实验：PhET「Build an Atom」
+  易错点：离子带电因电子数≠质子数；金属失电子成阳离子
+  Spike提示词：钠原子怎么变成 Na⁺？镁失去几个电子
+  趣味叙事：Spike 抢电子：「钠甩 1 个电子成正电小钢炮，氯吞 1 个成负电，俩电相吸！」
+
+== 2.2.4.2 离子符号写法 ==
+  英文术语：ion formula, charge, superscript
+  国际定义：An ion is written with its element symbol followed by the charge as a superscript: the number of charges comes first and the + or − sign second (the number 1 is omitted). Examples: Na⁺, Mg²⁺, O²⁻, Cl⁻, and polyatomic ions such as SO₄²⁻ and NH₄⁺.
+  例题：
+    例1：Aluminium has 3 valence electrons and loses them. Write the ion formed and its charge.
+    解：Al loses 3 electrons → Al³⁺ (charge +3, written with the number before the sign).
+    例2：Write the formula and charge of the oxide ion and the sulfate ion.
+    解：Oxide ion: O²⁻; sulfate ion: SO₄²⁻ (a polyatomic ion with charge −2).
+    例3：An ion has 12 protons and 10 electrons. Write its symbol and charge.
+    解：It has lost 2 electrons, so charge = +2; the element with Z = 12 is magnesium, giving Mg²⁺.
+  国内对照：人教版 九 第三单元「离子」
+  考点：正确书写常见离子符号；由最外层电子数推电荷
+  可视化：3Dmol「离子符号」
+  实验：PhET「Build an Atom」
+  易错点：电荷数=得/失电子数；原子团带电（如 NH₄⁺、NO₃⁻）
+  Spike提示词：铝原子最外层 3 电子，它形成离子带几电荷？符号怎么写
+  趣味叙事：Spike 甩 3 电子：「铝丢仨变 Al³⁺，右上角标 3+，霸气外露！」
+
+== 2.2.5.1 离子键形成 ==
+  英文术语：ionic bond, transfer electron, electrostatic
+  国际定义：An ionic bond is the strong electrostatic attraction between oppositely charged ions. It forms when a metal atom loses one or more electrons to become a positive ion and a non-metal atom gains those electrons to become a negative ion (e.g. Na⁺ and Cl⁻ in sodium chloride).
+  例题：
+    例1：State what happens to electrons when sodium and chlorine form sodium chloride.
+    解：Sodium transfers 1 electron to chlorine: Na → Na⁺ + e⁻, Cl + e⁻ → Cl⁻. The oppositely charged ions attract.
+    例2：Name the type of bond in MgO and state how it forms.
+    解：Ionic bond: Mg loses 2 electrons to form Mg²⁺ and O gains 2 to form O²⁻; strong electrostatic attraction holds them together.
+    例3：Explain why ionic bonding occurs between a metal and a non-metal.
+    解：Metals lose electrons easily to form cations; non-metals gain electrons to form anions; the resulting oppositely charged ions attract electrostatically.
+  国内对照：人教版 九 第三单元「离子」、高中 化学键
+  考点：判断离子化合物；写电子转移；NaCl 结构
+  可视化：3Dmol「NaCl 离子晶格」
+  实验：PhET「Build a Molecule」
+  易错点：离子键在金属+非金属间；形成的是晶格不是单对分子
+  Spike提示词：NaCl 是离子键还是共价键？电子怎么转移
+  趣味叙事：Spike 把 Na 电子塞给 Cl：「电子一让，俩都稳了，离子键像握手言和！」
+
+== 2.2.5.2 NaCl 晶格结构 ==
+  英文术语：giant ionic lattice, NaCl crystal, repeating
+  国际定义：Sodium chloride forms a giant ionic lattice in which Na⁺ and Cl⁻ ions alternate in a regular three-dimensional arrangement. Each ion is surrounded by ions of opposite charge, and the structure is held together by strong ionic bonds. There are no separate "NaCl molecules"; the formula NaCl shows the 1:1 ratio of ions.
+  例题：
+    例1：State what is meant by a giant ionic lattice.
+    解：A giant ionic lattice is a large, regular 3-D arrangement of positive and negative ions held by ionic bonds, e.g. Na⁺ and Cl⁻ in NaCl.
+    例2：Does solid sodium chloride contain NaCl molecules? Explain.
+    解：No. NaCl is a formula unit showing the 1:1 ratio of ions in a giant lattice; there are no separate NaCl molecules.
+    例3：In the NaCl lattice, how many Cl⁻ ions surround each Na⁺ ion?
+    解：Each Na⁺ ion is surrounded by 6 Cl⁻ ions (and each Cl⁻ by 6 Na⁺), forming a cubic lattice.
+  国内对照：人教版 九 第三单元「离子」、高中 化学键
+  考点：描述离子晶体结构；理解化学式表示比例
+  可视化：3Dmol「NaCl 离子晶格」
+  实验：PhET「Build a Molecule」
+  易错点：NaCl 是比例式（1:1）不是分子式；晶体为巨大晶格
+  Spike提示词：NaCl 晶体里真的存在一个个 NaCl 分子吗？化学式表示什么
+  趣味叙事：Spike 码棋盘：「钠氯交错排满整盘，化学式只说比例，哪来单对分子！」
+
+== 2.2.6.1 共价键形成 ==
+  英文术语：covalent bond, share electron, molecule
+  国际定义：A covalent bond is a shared pair of electrons between two non-metal atoms. The bonding pair is held by both nuclei, giving each atom a stable outer shell. Many covalent substances form molecules such as H₂, O₂, H₂O and CH₄.
+  例题：
+    例1：Show, in words, how two hydrogen atoms form H₂.
+    解：Each H atom has 1 electron; the two atoms share a pair of electrons, so both achieve a full first shell (2 electrons), forming an H–H covalent bond.
+    例2：In a water molecule, how many covalent bonds are there and between which atoms?
+    解：Two O–H covalent bonds: oxygen shares one electron with each of two hydrogen atoms, so oxygen has a share in 8 outer electrons.
+    例3：State why covalent bonding occurs between non-metals.
+    解：Non-metals have high electronegativity and tend to share electrons to complete their outer shells rather than transfer them.
+  国内对照：人教版 九 第三单元「化合价」、高中 化学键
+  考点：画共价分子（点叉图）；判断共价/离子；写分子式
+  可视化：3Dmol「H₂O 共价分子」
+  实验：PhET「Molecule Polarity」
+  易错点：共价键在非金属之间（可同种）；成分子而非大晶格
+  Spike提示词：H₂O 里氧和氢怎么成键？为什么是分子不是离子晶格
+  趣味叙事：Spike 牵手示意：「两颗氢各伸一只电子手，氧两手同牵，三家共享稳稳的！」
+
+== 2.2.6.2 共价分子与性质 ==
+  英文术语：simple molecule, low melting point, intermolecular force
+  国际定义：Simple molecular substances consist of molecules held together by weak intermolecular forces. The atoms within each molecule are joined by strong covalent bonds, but little energy is needed to overcome the weak forces between molecules, so these substances have low melting and boiling points and are often gases or liquids at room temperature.
+  例题：
+    例1：Explain why iodine (I₂) is a solid with a low melting point.
+    解：I₂ is a simple molecular substance; strong covalent bonds hold atoms within each molecule, but weak intermolecular forces between molecules require little energy to break, so it melts at a low temperature.
+    例2：Water boils at 100 °C. State what is broken when water boils.
+    解：Boiling breaks the weak intermolecular forces between H₂O molecules, not the strong O–H covalent bonds.
+    例3：Why does methane (CH₄) exist as a gas at room temperature?
+    解：It is a simple molecule with weak intermolecular forces, so little energy is needed to separate molecules; thus it is gaseous at room temperature.
+  国内对照：人教版 九 第三单元「化合价」、高中 化学键
+  考点：解释共价物质熔沸点低；区分分子内/分子间作用力
+  可视化：3Dmol「共价分子聚集」
+  实验：PhET「Molecule Polarity」
+  易错点：熔沸点取决于分子间力（弱），不是共价键（强）
+  Spike提示词：为什么水加热先破坏分子间作用而非 O-H 共价键？
+  趣味叙事：Spike 拆队：「分子间手松，一热就散；分子内手紧，火烧都难断！」
+
+== 2.2.7.1 共价点叉图 ==
+  英文术语：dot-and-cross, outer electron, shared pair
+  国际定义：A dot-and-cross diagram shows the outer-shell electrons of the atoms in a covalent molecule, using dots for one atom and crosses for the other. Only the valence electrons are drawn, and a shared pair appears as one dot and one cross shared between the two atoms.
+  例题：
+    例1：Draw, in words, the dot-and-cross diagram for HCl.
+    解：H contributes 1 electron (·) and Cl contributes 7 outer electrons (×). One H electron and one Cl electron form a shared pair (·×), giving H a full shell (2) and Cl a full shell (8).
+    例2：Sketch the bonding in H₂ using dots and crosses.
+    解：Each H contributes one electron; the two electrons (· and ×) form one shared pair, so each H has 2 electrons (full first shell).
+    例3：For H₂O, state how many shared pairs are shown.
+    解：Two shared pairs (O–H and O–H), each drawn as one dot and one cross shared between O and H.
+  国内对照：人教版 九 第三单元「离子」「化合价」
+  考点：画简单分子点叉图；标清电子来源
+  可视化：3Dmol「点叉图示意」
+  实验：PhET「Build a Molecule」
+  易错点：只画外层电子；共价要画出共享电子对
+  Spike提示词：画出 HCl 的共价点叉图，标出共享电子对
+  趣味叙事：Spike 点豆子：「我的点他的叉，凑成一对共享，结构图一目了然！」
+
+== 2.2.7.2 离子点叉图 ==
+  英文术语：ionic dot-and-cross, electron transfer, full shells
+  国际定义：A dot-and-cross diagram for an ionic compound shows the complete transfer of electrons from the metal atom to the non-metal atom. The metal atom loses its outer-shell electrons to form a positive ion with a stable full shell, and the non-metal atom gains electrons to complete its outer shell; the resulting ions are shown with full shells.
+  例题：
+    例1：Draw, in words, the dot-and-cross diagram for the formation of NaCl from Na and Cl.
+    解：Na (2,8,1) transfers its single outer electron (·) to Cl (2,8,7). Na becomes Na⁺ with arrangement 2,8 (full shell); Cl becomes Cl⁻ with 2,8,8 (full shell). The transferred electron is shown as a dot in Cl's shell.
+    例2：For MgO, state the electron transfer shown.
+    解：Mg (2,8,2) loses 2 outer electrons to O (2,6). Mg²⁺ becomes 2,8; O²⁻ becomes 2,8 (full octet).
+    例3：Explain why the dot-and-cross diagram for an ionic compound shows full shells on both ions.
+    解：Electron transfer lets each ion reach a stable noble-gas electron arrangement: the metal empties its outer shell, the non-metal fills its outer shell.
+  国内对照：人教版 九 第三单元「离子」「化合价」
+  考点：画离子键点叉图；体现电子转移与满壳
+  可视化：3Dmol「离子点叉图」
+  实验：PhET「Build a Molecule」
+  易错点：离子键要画出电子的完全转移（不是共享）
+  Spike提示词：画出 Na 与 Cl 形成 NaCl 的点叉图，标出电子转移
+  趣味叙事：Spike 拔电子插 Cl：「钠空壳、氯满壳，点叉图亮出转移全过程！」

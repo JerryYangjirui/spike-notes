@@ -1,0 +1,404 @@
+== 11.2.1.1 烯烃通式与双键 ==
+  练习题：
+    1. [1 mark] Write the general formula of an alkene with n carbon atoms.
+        答：CₙH₂ₙ.
+    2. [2 marks] Write the molecular formula of the alkene containing 4 carbon atoms.
+        答：C₄H₈ (butene).
+    3. [2 marks] Explain why ethene, C₂H₄, is described as unsaturated.
+        答：It has a C=C double bond, so it can add more atoms; its formula has two fewer H than the alkane C₂H₆.
+    4. [1 mark] State the name given to the C=C bond in alkenes.
+        答：A double bond.
+    5. [2 marks] Show that propene, C₃H₆, fits the alkene general formula.
+        答：For n = 3, CₙH₂ₙ = C₃H₆, which matches propene's formula.
+    6. [2 marks] An alkane has formula C₅H₁₂. State the formula of the corresponding alkene.
+        答：C₅H₁₀ (replace two H with one C=C double bond).
+
+== 11.2.1.2 乙烯 C₂H₄ ==
+  练习题：
+    1. [1 mark] Write the molecular formula of ethene.
+        答：C₂H₄.
+    2. [2 marks] Write the structural formula of ethene.
+        答：CH₂=CH₂.
+    3. [2 marks] Write a balanced equation for the complete combustion of ethene.
+        答：C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(l).
+    4. [2 marks] State one use of ethene in the food industry.
+        答：It is used to ripen fruit such as bananas.
+    5. [2 marks] Explain why ethene is described as the simplest alkene.
+        答：It has the smallest number of carbon atoms (2) possible for a molecule that contains one C=C double bond.
+    6. [1 mark] State the shape of the ethene molecule.
+        答：Planar (flat).
+
+== 11.2.1.3 溴水检验不饱和键 ==
+  练习题：
+    1. [2 marks] Describe the colour change when an alkene is shaken with bromine water.
+        答：The orange-brown bromine water is decolourised (turns colourless).
+    2. [2 marks] Write the equation for the reaction of ethene with bromine.
+        答：C₂H₄(g) + Br₂(aq) → C₂H₄Br₂(l).
+    3. [1 mark] State the type of reaction occurring between ethene and bromine.
+        答：Addition.
+    4. [2 marks] A hydrocarbon does not decolourise bromine water. State what this shows.
+        答：It has no C=C double bond; it is saturated (an alkane).
+    5. [2 marks] Explain how bromine water is used to distinguish alkanes from alkenes.
+        答：Alkenes decolourise it by addition; alkanes do not react, so the orange colour remains.
+    6. [2 marks] Name the organic product formed when propene reacts with bromine water.
+        答：1,2-dibromopropane, CH₃CHBrCH₂Br.
+
+== 11.2.2.1 同分异构现象 ==
+  练习题：
+    1. [2 marks] Define structural isomers.
+        答：Compounds with the same molecular formula but different structural arrangements of atoms.
+    2. [2 marks] Ethanol (C₂H₆O) and methoxymethane (C₂H₆O) are isomers. Explain why.
+        答：They have the same molecular formula C₂H₆O but different structures, so they are structural isomers.
+    3. [1 mark] State whether isomers always have the same molecular formula.
+        答：Yes, an identical molecular formula is required.
+    4. [2 marks] Give one reason why structural isomers can have different properties.
+        答：Different atom arrangements give different intermolecular forces, so physical properties differ.
+    5. [2 marks] State the molecular formula shared by butane and 2-methylpropane.
+        答：C₄H₁₀.
+    6. [2 marks] Explain why butane and 2-methylpropane are not the same compound.
+        答：They have different structures (straight versus branched chain) despite the same formula, so they are different compounds (isomers).
+
+== 11.2.2.2 丁烷两种异构体 ==
+  练习题：
+    1. [2 marks] Write the molecular formula of butane and of 2-methylpropane.
+        答：Both C₄H₁₀.
+    2. [2 marks] State which of butane and 2-methylpropane has the higher boiling point. Give a reason.
+        答：Butane; its straight chain packs closer, giving stronger London forces than the branched isomer.
+    3. [1 mark] Write the structural formula of 2-methylpropane.
+        答：(CH₃)₃CH.
+    4. [2 marks] Explain why branched molecules generally have lower boiling points than straight-chain ones.
+        答：Branching makes the molecule more compact, reducing surface contact and weakening London forces.
+    5. [2 marks] Show that butane, CH₃CH₂CH₂CH₃, and 2-methylpropane have the same molecular formula.
+        答：Both contain 4 C and 10 H, giving C₄H₁₀.
+    6. [1 mark] State the term for compounds with the same formula but different structures.
+        答：Structural isomers.
+
+== 11.3.1.1 石油分馏原理 ==
+  练习题：
+    1. [1 mark] State whether fractional distillation of crude oil is a physical or chemical change.
+        答：Physical change.
+    2. [2 marks] Explain why crude oil can be separated by fractional distillation.
+        答：Its components have different boiling points, so they vapourise and condense at different heights in the column.
+    3. [2 marks] Which fraction condenses highest in the column, the one with the lowest or highest boiling point?
+        答：The fraction with the lowest boiling point condenses highest (coolest part).
+    4. [1 mark] State the state of the bitumen fraction at the bottom of the column.
+        答：Liquid (or semi-solid).
+    5. [2 marks] Explain why no new substances are formed during fractional distillation.
+        答：Components are only separated by boiling point; molecular structures are unchanged, so the process is physical.
+    6. [2 marks] State one reason fractional distillation is carried out rather than simply burning the oil.
+        答：It separates useful fractions (fuels) without chemically destroying the hydrocarbons.
+
+== 11.3.1.2 馏分与用途 ==
+  练习题：
+    1. [2 marks] Name the fraction used for petrol and give its approximate carbon-number range.
+        答：Gasoline (petrol), about C₅–C₁₀.
+    2. [1 mark] State one use of the kerosene fraction.
+        答：Jet fuel (or heating).
+    3. [2 marks] Explain why fractions lower in the column have higher boiling points.
+        答：They contain larger molecules with stronger London forces, needing more energy to vapourise.
+    4. [1 mark] State the carbon range of refinery gases.
+        答：C₁–C₄.
+    5. [2 marks] State the use of the diesel fraction and explain why it is a mixture, not a pure substance.
+        答：Diesel is used as fuel for vehicles; it is a mixture of many hydrocarbons with a range of boiling points.
+    6. [2 marks] Bitumen remains at the bottom. State one use of bitumen.
+        答：Road surfacing (or roofing).
+
+== 11.3.2.1 裂化反应 ==
+  练习题：
+    1. [2 marks] Write a balanced equation for the cracking of C₁₆H₃₄ into octane and an alkene.
+        答：C₁₆H₃₄ → C₈H₁₈ + C₈H₁₆.
+    2. [1 mark] State the type of hydrocarbon produced in cracking besides alkanes.
+        答：Alkenes (unsaturated hydrocarbons).
+    3. [2 marks] Explain one reason why cracking is important to the oil industry.
+        答：It turns less useful long-chain fractions into shorter-chain petrol and into alkenes for plastics.
+    4. [2 marks] State whether cracking is thermal or catalytic, and name one condition used.
+        答：It can be thermal or catalytic; high temperature (and a catalyst for catalytic cracking).
+    5. [1 mark] State the term for breaking long hydrocarbon chains into shorter ones.
+        答：Cracking.
+    6. [2 marks] Show that the atoms balance in: C₁₆H₃₄ → C₈H₁₈ + C₈H₁₆.
+        答：Left: 16 C, 34 H. Right: 8+8 = 16 C, 18+16 = 34 H. Balanced.
+
+== 11.3.2.2 裂化产物（小分子烯烃） ==
+  练习题：
+    1. [2 marks] Name two alkenes produced by cracking.
+        答：Ethene (C₂H₄) and propene (C₃H₆).
+    2. [1 mark] Write the formula of the alkene with three carbon atoms.
+        答：C₃H₆.
+    3. [2 marks] State one industrial use of ethene from cracking.
+        答：To make poly(ethene) and other chemicals (a petrochemical feedstock).
+    4. [2 marks] Explain why the amount of ethene produced is seen as a measure of a country's chemical industry.
+        答：Ethene is the main feedstock for plastics and many chemicals, so high ethene output means a large petrochemical industry.
+    5. [1 mark] State the name of C₂H₄.
+        答：Ethene.
+    6. [2 marks] Write the structural formula of propene.
+        答：CH₃CH=CH₂.
+
+== 11.4.1.1 醇通式与乙醇 ==
+  练习题：
+    1. [2 marks] Write the general formula of an alcohol with n carbon atoms.
+        答：CₙH₂ₙ₊₁OH.
+    2. [1 mark] Write the molecular formula of ethanol.
+        答：C₂H₆O (or C₂H₅OH).
+    3. [1 mark] State the functional group present in all alcohols.
+        答：Hydroxyl group, –OH.
+    4. [2 marks] Write the structural formula of ethanol.
+        答：CH₃CH₂OH.
+    5. [2 marks] State one use of ethanol and explain its flammable nature.
+        答：Used as a fuel/solvent/antiseptic; it burns in air releasing energy (combustion).
+    6. [2 marks] Explain why methanol, CH₃OH, is an alcohol.
+        答：It contains the –OH functional group, so it fits the alcohol family (CₙH₂ₙ₊₁OH with n = 1).
+
+== 11.4.1.2 乙醇燃烧与发酵 ==
+  练习题：
+    1. [2 marks] Write the balanced equation for fermentation of glucose by yeast.
+        答：C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g).
+    2. [2 marks] Write the equation for complete combustion of ethanol.
+        答：C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l).
+    3. [1 mark] State the conditions needed for fermentation.
+        答：Yeast (enzyme) and absence of air (anaerobic).
+    4. [2 marks] State why ethanol from fermentation is called a renewable fuel.
+        答：It is made from plant sugars (crops), which can be regrown, unlike finite crude oil.
+    5. [2 marks] Calculate the mass of CO₂ produced when 1.00 mol of glucose ferments. (Mᵣ of CO₂ = 44)
+        答：1 mol glucose → 2 mol CO₂; mass = 2 × 44 = 88 g (to 2 s.f.).
+    6. [2 marks] Explain why fermentation must be carried out without air.
+        答：In air, the ethanol would be oxidised further to ethanoic acid (vinegar) by microbes/oxygen.
+
+== 11.4.2.1 羧酸通式与乙酸 ==
+  练习题：
+    1. [2 marks] Write the general formula of a carboxylic acid with n carbons in the chain.
+        答：CₙH₂ₙ₊₁COOH.
+    2. [1 mark] Write the formula of ethanoic acid.
+        答：CH₃COOH.
+    3. [1 mark] State the functional group of carboxylic acids.
+        答：Carboxyl group, –COOH.
+    4. [2 marks] Explain why ethanoic acid is a weak acid.
+        答：It only partially ionises in water, releasing few H⁺ ions, unlike strong mineral acids.
+    5. [2 marks] State the common name and source of ethanoic acid.
+        答：Acetic acid; it is the acid found in vinegar.
+    6. [2 marks] Write the formula of the carboxylic acid with two carbon atoms.
+        答：CH₃COOH (ethanoic acid).
+
+== 11.4.2.2 羧酸与碳酸盐/碱反应 ==
+  练习题：
+    1. [2 marks] Write the equation for ethanoic acid reacting with sodium carbonate.
+        答：2CH₃COOH(aq) + Na₂CO₃(s) → 2CH₃COONa(aq) + CO₂(g) + H₂O(l).
+    2. [1 mark] State the observation when ethanoic acid is added to sodium carbonate.
+        答：Effervescence (bubbles of CO₂).
+    3. [2 marks] Write the equation for neutralisation of ethanoic acid with sodium hydroxide.
+        答：CH₃COOH(aq) + NaOH(aq) → CH₃COONa(aq) + H₂O(l).
+    4. [2 marks] State the salt formed when ethanoic acid reacts with sodium hydroxide.
+        答：Sodium ethanoate, CH₃COONa.
+    5. [2 marks] Explain why carboxylic acids react with carbonates but are weaker than HCl.
+        答：–COOH releases H⁺ to react with carbonate (giving CO₂), but it ionises less than strong HCl.
+    6. [2 marks] Determine the name of the salt formed from ethanoic acid and potassium hydroxide.
+        答：Potassium ethanoate, CH₃COOK.
+
+== 11.4.3.1 酯的形成（酯化） ==
+  练习题：
+    1. [2 marks] Write the equation for esterification of ethanoic acid and ethanol.
+        答：CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.
+    2. [1 mark] State the name of the ester CH₃COOC₂H₅.
+        答：Ethyl ethanoate.
+    3. [2 marks] State what is removed from the acid and from the alcohol in esterification.
+        答：The acid loses –OH; the alcohol loses –H (a hydrogen atom).
+    4. [1 mark] State the catalyst used in esterification.
+        答：Concentrated sulfuric acid.
+    5. [2 marks] Explain how to increase the yield of ester.
+        答：Remove water as it forms (or use excess reactant), shifting equilibrium right (Le Chatelier).
+    6. [2 marks] State the type of reaction and the functional group formed.
+        答：Reversible; the ester –COO– group is formed.
+
+== 11.4.3.2 酯的性质与用途 ==
+  练习题：
+    1. [1 mark] State the typical smell of esters.
+        答：Fruity/sweet.
+    2. [2 marks] Write the equation for alkaline hydrolysis of ethyl ethanoate.
+        答：CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH.
+    3. [1 mark] State two uses of esters.
+        答：Flavourings/perfumes and solvents.
+    4. [2 marks] Explain why alkaline hydrolysis goes to completion but acid hydrolysis reaches equilibrium.
+        答：Alkali neutralises the acid product to a salt, removing it, so equilibrium shifts fully right.
+    5. [1 mark] State the functional group present in all esters.
+        答：–COO– (or –COOC–).
+    6. [2 marks] State the products of acid hydrolysis of an ester.
+        答：A carboxylic acid and an alcohol.
+
+== 11.5.1.1 加聚反应 ==
+  练习题：
+    1. [2 marks] Write the equation for polymerisation of ethene.
+        答：n CH₂=CH₂ → [–CH₂–CH₂–]ₙ.
+    2. [1 mark] State the type of polymerisation shown by ethene.
+        答：Addition polymerisation.
+    3. [2 marks] Explain what happens to the C=C bond during addition polymerisation.
+        答：The double bond opens to a single bond and links monomers into a chain; no by-product forms.
+    4. [1 mark] State the polymer formed from ethene.
+        答：Poly(ethene).
+    5. [2 marks] Write the equation for polymerisation of propene.
+        答：n CH₃CH=CH₂ → [–CH(CH₃)–CH₂–]ₙ (poly(propene)).
+    6. [2 marks] State why addition polymerisation produces no small molecule.
+        答：Monomers join by opening their double bonds; all atoms of the monomers are retained in the polymer.
+
+== 11.5.1.2 单体与重复单元 ==
+  练习题：
+    1. [2 marks] Write the repeat unit of poly(ethene).
+        答：[–CH₂–CH₂–]ₙ.
+    2. [2 marks] The repeat unit is –CH₂–CH(CH₃)–. State the monomer.
+        答：Propene, CH₂=CHCH₃.
+    3. [1 mark] State the meaning of the subscript n in a polymer formula.
+        答：The number of repeat units in the chain (a large number).
+    4. [2 marks] Explain how to recover the monomer from a polymer repeat unit.
+        答：Restore the C=C double bond across the two carbons of the repeat unit by removing the link.
+    5. [1 mark] Write the repeat unit of poly(chloroethene) (PVC) if the monomer is CH₂=CHCl.
+        答：[–CH₂–CHCl–]ₙ.
+    6. [2 marks] State why brackets are used when writing a repeat unit.
+        答：To show the fragment that repeats along the chain.
+
+== 11.5.2.1 缩聚反应 ==
+  练习题：
+    1. [1 mark] State the small molecule eliminated in condensation polymerisation.
+        答：Water (H₂O) or hydrogen chloride (HCl).
+    2. [2 marks] Name the polymer formed from a diol and a dicarboxylic acid.
+        答：A polyester.
+    3. [2 marks] Explain how condensation polymerisation differs from addition polymerisation.
+        答：Condensation releases a small molecule (H₂O/HCl) at each bond; addition has no by-product.
+    4. [1 mark] State the type of polymer formed from a diamine and a dicarboxylic acid.
+        答：A polyamide (e.g. nylon).
+    5. [2 marks] Write the small molecule released when two –COOH groups link with two –NH₂ groups to form a polyamide.
+        答：Water, H₂O.
+    6. [2 marks] State why monomers in condensation polymerisation usually have two functional groups.
+        答：So each monomer can link to two others, forming a long chain.
+
+== 11.5.2.2 天然大分子（淀粉/蛋白质/DNA） ==
+  练习题：
+    1. [1 mark] State the monomer of proteins.
+        答：Amino acids.
+    2. [1 mark] State the common monomer of starch and cellulose.
+        答：Glucose.
+    3. [2 marks] State the monomer of DNA and explain its class.
+        答：Nucleotides; DNA is a natural polymer of nucleotide units.
+    4. [2 marks] Explain one difference between starch and cellulose despite the same monomer.
+        答：Glucose units are joined differently, giving different 3-D structures and digestibility.
+    5. [1 mark] State the bond linking amino acids in proteins.
+        答：Peptide bond.
+    6. [2 marks] State why proteins, starch and DNA are described as natural polymers.
+        答：Each is built from many small monomer units joined into long chains by living organisms.
+
+== 11.5.3.1 塑料污染与降解 ==
+  练习题：
+    1. [2 marks] Explain why most addition polymers are non-biodegradable.
+        答：Their C–C backbone resists microbial/enzymatic breakdown, so they persist for a long time.
+    2. [1 mark] State what microplastics are.
+        答：Very small plastic fragments from the breakdown of larger plastic waste.
+    3. [2 marks] State one environmental problem caused by plastic waste.
+        答：It accumulates in oceans/landfills and enters food chains as microplastics.
+    4. [1 mark] State one advantage of biodegradable polymers.
+        答：They break down naturally, reducing long-term pollution.
+    5. [2 marks] Explain how plastic waste breaks into microplastics.
+        答：Sunlight and mechanical action fragment large items into tiny pieces that spread widely.
+    6. [2 marks] State why recycling is better than disposal for addition polymers.
+        答：It saves crude oil and reduces persistent waste accumulation.
+
+== 11.5.3.2 聚合物回收 ==
+  练习题：
+    1. [2 marks] State whether thermoplastics can be remelted and reshaped. Give a reason.
+        答：Yes; they soften on heating and can be remelted and remoulded repeatedly.
+    2. [2 marks] Explain why thermosetting plastics cannot be recycled by remelting.
+        答：They form permanent cross-links on heating and do not soften again.
+    3. [1 mark] State one method of chemical recycling of polymers.
+        答：Breaking them down into monomers (e.g. by cracking/hydrolysis) for reuse.
+    4. [2 marks] State one difference between thermoplastic and thermosetting polymers in use.
+        答：Thermoplastics can be reheated and reshaped; thermosetting keep their shape permanently.
+    5. [1 mark] Give one example of a thermoplastic.
+        答：Poly(ethene) / poly(propene) / PVC.
+    6. [2 marks] Explain why sorting polymers before recycling is important.
+        答：Different polymers have different melting points and properties and must not be mixed.
+
+== 12.1.1.1 常见玻璃仪器 ==
+  练习题：
+    1. [1 mark] State the apparatus used to measure roughly 20 cm³ of liquid.
+        答：A measuring cylinder.
+    2. [2 marks] State the best apparatus for swirling a reaction mixture and why.
+        答：A conical flask; its shape allows safe swirling without spillage.
+    3. [1 mark] State the apparatus used for heating small amounts of substance.
+        答：A test tube.
+    4. [2 marks] Explain why a beaker is not used to measure accurate volumes.
+        答：Beakers are not calibrated precisely; use a measuring cylinder/pipette/burette for accuracy.
+    5. [1 mark] State one use of a beaker.
+        答：Mixing or heating liquids.
+    6. [2 marks] Explain why a measuring cylinder should not be heated directly.
+        答：It is for measuring only and may crack or give wrong readings if heated.
+
+== 12.1.1.2 精确量取仪器 ==
+  练习题：
+    1. [2 marks] A burette reading falls from 0.00 to 17.40 cm³. Calculate the volume delivered.
+        答：17.40 − 0.00 = 17.40 cm³.
+    2. [1 mark] State the apparatus used to prepare exactly 100.0 cm³ of solution.
+        答：A 100 cm³ volumetric flask.
+    3. [2 marks] Explain how to read a meniscus correctly.
+        答：At eye level, read the bottom of the meniscus, to avoid parallax error.
+    4. [1 mark] State the apparatus that delivers a fixed volume such as 25.0 cm³.
+        答：A pipette.
+    5. [2 marks] State the precision of a burette reading and why it matters.
+        答：Readable to 0.05 cm³; it gives accurate titration volumes.
+    6. [2 marks] Explain why the zero mark of a burette is at the top.
+        答：So the volume delivered is found by subtracting the final from the initial reading as liquid flows down.
+
+== 12.1.1.3 分液漏斗与滴定管 ==
+  练习题：
+    1. [2 marks] Describe how to use a separating funnel to separate oil and water.
+        答：Let layers separate; run off the lower aqueous layer via the tap; pour the upper oil layer from the top.
+    2. [1 mark] State which layer runs out first from a separating funnel.
+        答：The lower (denser) layer.
+    3. [2 marks] Explain the purpose of a burette in a titration.
+        答：It adds titrant drop by drop so the exact volume at the end point is measured.
+    4. [1 mark] State the apparatus used to separate two immiscible liquids.
+        答：A separating funnel.
+    5. [2 marks] Explain why the upper layer is poured from the top, not the tap.
+        答：Running it through the tap would contaminate it with the lower layer still in the funnel.
+    6. [2 marks] State one precaution when using a separating funnel.
+        答：Invert with the stopper in and vent (open tap) to release pressure from evaporated solvent.
+
+== 12.1.2.1 过滤 ==
+  练习题：
+    1. [2 marks] Name the solid and the liquid obtained by filtering sand from water.
+        答：Residue = sand; filtrate = water.
+    2. [1 mark] State the purpose of filtration.
+        答：To separate an insoluble solid from a liquid.
+    3. [2 marks] Explain why the filter paper must be below the funnel rim.
+        答：So liquid cannot bypass the paper and overflow, ensuring it passes through the paper.
+    4. [1 mark] State the name of the liquid that passes through the filter paper.
+        答：The filtrate.
+    5. [2 marks] State one use of the filtrate in a practical context (e.g. a salt solution).
+        答：It can be evaporated or crystallised to recover the dissolved solid.
+    6. [2 marks] Explain why the mixture should be poured down a glass rod.
+        答：To avoid splashing and to direct the liquid onto the filter paper without tearing it.
+
+== 12.1.2.2 蒸发与结晶 ==
+  练习题：
+    1. [2 marks] State the method to obtain copper(II) sulfate crystals from its solution.
+        答：Heat to evaporate solvent until saturated/crystals appear, then cool to crystallise; filter and dry.
+    2. [1 mark] State when to stop heating during evaporation to dryness of a salt.
+        答：When a crust of crystals appears (not fully dry).
+    3. [2 marks] Explain why evaporation should not be taken to complete dryness.
+        答：To prevent splashing, decomposition, or trapping impurities; crystals dry separately.
+    4. [1 mark] State the process of forming crystals by cooling a hot saturated solution.
+        答：Crystallisation.
+    5. [2 marks] Explain why cooling a saturated solution produces crystals.
+        答：Solubility falls as it cools, so the solution becomes supersaturated and excess solute crystallises.
+    6. [2 marks] State one difference between evaporation and crystallisation.
+        答：Evaporation removes solvent by heating; crystallisation forms pure crystals on cooling.
+
+== 12.1.2.3 重结晶提纯 ==
+  练习题：
+    1. [2 marks] State the first step in recrystallising an impure solid.
+        答：Dissolve it in the minimum volume of hot solvent.
+    2. [2 marks] Explain why filtration is done while the solution is hot.
+        答：To remove insoluble impurities before they can crystallise with the product.
+    3. [1 mark] State what remains dissolved in the mother liquor.
+        答：Soluble impurities.
+    4. [2 marks] Explain how recrystallisation purifies a solid.
+        答：Pure solid crystallises out on cooling while impurities stay dissolved, then are filtered off.
+    5. [1 mark] State the term for the liquid left after crystals are removed.
+        答：Mother liquor.
+    6. [2 marks] State one way to improve purity in recrystallisation.
+        答：Repeat the process (recrystallise again) to remove more impurities.

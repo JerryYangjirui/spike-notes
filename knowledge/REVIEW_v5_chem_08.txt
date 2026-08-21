@@ -1,0 +1,335 @@
+== 10.1.1.1 空气的体积组成 ==
+  练习题：
+    1. [1 mark] State the percentage by volume of nitrogen in dry air.
+        答：78% (or 78% nitrogen, N₂).
+    2. [1 mark] State the gas present in the second largest amount in dry air.
+        答：Oxygen, O₂ (21%).
+    3. [2 marks] A 200 cm³ sample of dry air contains 0.04% carbon dioxide by volume. Calculate the volume of carbon dioxide in the sample.
+        答：Volume of CO₂ = 0.04/100 × 200 = 0.08 cm³.
+    4. [2 marks] Explain why the composition of air given as 78% N₂ and 21% O₂ is by volume, not by mass.
+        答：The percentages describe the proportion of the volume occupied by each gas; the gases have different molar masses, so the mass fractions differ.
+    5. [2 marks] State one gas whose amount in air varies with the weather.
+        答：Water vapour (H₂O), which is not a fixed percentage.
+    6. [1 mark] Write the symbol for argon.
+        答：Ar.
+
+== 10.1.1.2 稀有气体的性质与用途 ==
+  练习题：
+    1. [1 mark] Give the group number of the noble gases.
+        答：Group 0 (or Group 18).
+    2. [2 marks] Explain why noble gases are unreactive.
+        答：They have full outer electron shells, so they do not easily gain, lose or share electrons.
+    3. [1 mark] State the colour of light produced by neon.
+        答：Red/orange.
+    4. [2 marks] Name the noble gas used in balloons and explain why.
+        答：Helium (He); it is very light (low density) and non-flammable, unlike hydrogen.
+    5. [2 marks] State why argon is used inside filament light bulbs.
+        答：Argon is inert, so it does not react with the hot tungsten filament, prolonging bulb life.
+    6. [1 mark] Write the symbol for krypton.
+        答：Kr.
+
+== 10.1.2.1 主要空气污染物 ==
+  练习题：
+    1. [2 marks] Name two gaseous pollutants formed by burning fossil fuels.
+        答：Sulfur dioxide (SO₂) and carbon monoxide (CO) [or nitrogen oxides, NOₓ].
+    2. [2 marks] Explain why carbon monoxide is poisonous.
+        答：CO binds to haemoglobin more strongly than O₂, so blood carries less oxygen, which can be fatal.
+    3. [1 mark] State the formula of sulfur dioxide.
+        答：SO₂.
+    4. [2 marks] State one source of nitrogen oxides in the air.
+        答：High-temperature combustion in car engines (or power stations).
+    5. [1 mark] Give the name of unburnt hydrocarbon pollutants from vehicles.
+        答：Volatile organic compounds (VOCs).
+    6. [2 marks] State one solid pollutant found in smoke from burning coal.
+        答：Soot / carbon particles (particulates).
+
+== 10.1.2.2 酸雨的成因与危害 ==
+  练习题：
+    1. [2 marks] Write the equation for the burning of sulfur to form the gas that causes acid rain.
+        答：S(s) + O₂(g) → SO₂(g).
+    2. [2 marks] Name the two main acids present in acid rain.
+        答：Sulfuric acid (H₂SO₄) and nitric acid (HNO₃).
+    3. [1 mark] State the approximate pH below which rain is described as "acid rain".
+        答：Below 5.6.
+    4. [2 marks] Explain why normal rainwater is slightly acidic even without pollution.
+        答：CO₂ dissolves to form weak carbonic acid (CO₂ + H₂O → H₂CO₃), giving pH ≈ 5.6.
+    5. [2 marks] State one harmful effect of acid rain on buildings.
+        答：It reacts with limestone/marble (calcium carbonate), weathering statues and buildings.
+    6. [2 marks] Explain how acid rain harms aquatic life.
+        答：It lowers the pH of lakes, which can kill fish and other organisms.
+
+== 10.1.2.3 光化学烟雾 (Extended) ==
+  练习题：
+    1. [2 marks] State the two types of pollutant that react to form photochemical smog.
+        答：Nitrogen oxides (NOₓ) and volatile organic compounds (VOCs).
+    2. [2 marks] State the condition needed for photochemical smog to form.
+        答：Sunlight (UV light) is required to drive the reaction.
+    3. [1 mark] Name one product of photochemical smog.
+        答：Ozone (O₃) [or other oxidants].
+    4. [2 marks] Explain why ground-level ozone is harmful to health.
+        答：It is a toxic irritant that can damage lungs and worsen breathing problems.
+    5. [2 marks] State why photochemical smog is often worse in cities.
+        答：Cities have many vehicles emitting NOₓ and VOCs, with sunlight and heat promoting the reaction.
+
+== 10.1.3.1 温室效应 ==
+  练习题：
+    1. [2 marks] Name two greenhouse gases.
+        答：Carbon dioxide (CO₂) and methane (CH₄) [or water vapour].
+    2. [2 marks] Explain how the greenhouse effect warms the Earth.
+        答：Greenhouse gases absorb infrared radiation from the Earth and re-radiate it back, trapping heat in the atmosphere.
+    3. [1 mark] State one human activity that increases greenhouse gases.
+        答：Burning fossil fuels (or deforestation).
+    4. [2 marks] Explain the difference between the natural greenhouse effect and the enhanced greenhouse effect.
+        答：The natural effect keeps the Earth warm enough for life; the enhanced effect is extra warming caused by human-added gases.
+    5. [2 marks] State why methane is a more powerful greenhouse gas than CO₂ per molecule.
+        答：Methane absorbs much more infrared radiation per molecule, so it has a stronger warming effect (though it is present in smaller amounts).
+
+== 10.1.3.2 碳循环与 CO₂ 来源 ==
+  练习题：
+    1. [2 marks] Name two processes that release CO₂ to the atmosphere.
+        答：Respiration and combustion (or decay, volcanic activity).
+    2. [1 mark] Name the process by which plants remove CO₂ from air.
+        答：Photosynthesis.
+    3. [2 marks] Write a balanced equation for photosynthesis.
+        答：6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll).
+    4. [2 marks] Explain how the oceans help regulate CO₂.
+        答：Oceans dissolve CO₂ from the air, storing it as dissolved gas and carbonate compounds.
+    5. [2 marks] Explain why deforestation increases atmospheric CO₂.
+        答：Fewer trees mean less photosynthesis, so less CO₂ is removed; burning trees releases stored carbon.
+    6. [1 mark] State one natural source of CO₂ besides respiration.
+        答：Volcanic eruptions (or decay of dead organisms).
+
+== 10.1.3.3 碳足迹与碳中和 ==
+  练习题：
+    1. [2 marks] Define "carbon footprint".
+        答：The total amount of CO₂ and other greenhouse gases emitted by an activity, person or product, usually in tonnes of CO₂-equivalent.
+    2. [2 marks] Explain what "carbon neutral" means.
+        答：Net emissions are zero because CO₂ released is balanced by an equal amount removed or offset.
+    3. [2 marks] Give one way to offset carbon emissions.
+        答：Plant trees (photosynthesis absorbs CO₂) or use carbon capture and storage.
+    4. [1 mark] State whether carbon neutral means no CO₂ is produced.
+        答：No — it means net zero, not zero; emissions are offset.
+    5. [2 marks] Suggest one action a school could take to reduce its carbon footprint.
+        答：Use renewable electricity or improve insulation to use less heating.
+
+== 10.2.1.1 水的检验（无水硫酸铜） ==
+  练习题：
+    1. [2 marks] Describe the test for water using copper(II) sulfate.
+        答：Add anhydrous white CuSO₄; it turns blue if water is present.
+    2. [2 marks] Write the equation for the reaction of anhydrous copper(II) sulfate with water.
+        答：CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s).
+    3. [1 mark] State the colour of anhydrous copper(II) sulfate.
+        答：White.
+    4. [1 mark] State the colour of hydrated copper(II) sulfate.
+        答：Blue.
+    5. [2 marks] Explain why this test shows the presence of water, not the amount.
+        答：The colour change only indicates water is present; it is a qualitative test, not quantitative.
+
+== 10.2.1.2 水的硬度 ==
+  练习题：
+    1. [2 marks] State the ions that cause water hardness.
+        答：Calcium ions (Ca²⁺) and magnesium ions (Mg²⁺).
+    2. [2 marks] Explain how temporary hard water forms scale on heating.
+        答：Dissolved Ca(HCO₃)₂ decomposes to insoluble CaCO₃(s), which deposits as limescale.
+    3. [2 marks] Describe how to test a sample of water to see if it is hard.
+        答：Add soap solution; hard water gives little lather and a scummy precipitate, soft water gives lots of lather.
+    4. [1 mark] State one problem caused by hard water in kettles.
+        答：Limescale builds up, reducing efficiency and wasting energy.
+    5. [2 marks] Explain the difference between temporary and permanent hard water.
+        答：Temporary hard water softens on heating (hydrogencarbonates decompose); permanent hard water stays hard and needs ion exchange.
+
+== 10.2.2.1 自来水净化步骤 ==
+  练习题：
+    1. [2 marks] State the substance used to kill microbes in water treatment.
+        答：Chlorine (Cl₂) or a chlorine compound.
+    2. [2 marks] Give the purpose of the sedimentation stage.
+        答：Solid particles settle out after a coagulant is added, removing suspended matter.
+    3. [1 mark] Name the material used to adsorb bad tastes and odours.
+        答：Activated carbon.
+    4. [2 marks] Explain why treated tap water is not pure water.
+        答：It still contains dissolved ions and some dissolved substances, so it is not pure.
+    5. [2 marks] State the purpose of filtration in treatment.
+        答：To remove small suspended particles using sand and gravel beds.
+
+== 10.2.2.2 蒸馏与去离子 ==
+  练习题：
+    1. [2 marks] Describe how distillation produces pure water.
+        答：Water is boiled, the steam is condensed, leaving dissolved solids behind, giving pure water.
+    2. [1 mark] Name one use of deionised water.
+        答：In laboratories / car batteries (where ions would interfere).
+    3. [2 marks] Explain how ion-exchange resins produce deionised water.
+        答：Water passes through resin that swaps H⁺ and OH⁻ for dissolved ions, removing them.
+    4. [2 marks] State why deionised water may still contain dissolved CO₂.
+        答：CO₂ is a molecule, not an ion, so it can still dissolve and is not fully removed by ion exchange.
+    5. [1 mark] State one disadvantage of distillation on a large scale.
+        答：It uses a lot of energy / is expensive.
+
+== 10.2.2.3 污水处理 ==
+  练习题：
+    1. [2 marks] State the stage where microorganisms break down waste in sewage.
+        答：Biological treatment stage.
+    2. [2 marks] Explain how excess nitrates in rivers cause eutrophication.
+        答：Nitrates fertilise algae, causing blooms; decay uses O₂, depleting it and killing fish.
+    3. [1 mark] Name one physical step at the start of sewage treatment.
+        答：Screening (or sedimentation).
+    4. [2 marks] State why treating sewage before release protects rivers.
+        答：It removes organic matter and nutrients, preventing eutrophication and oxygen depletion.
+    5. [1 mark] State one chemical method used in sewage treatment.
+        答：Precipitation of phosphates (e.g. with chemicals).
+
+== 10.3.1.1 化石燃料（煤/石油/天然气） ==
+  练习题：
+    1. [2 marks] Name the three main fossil fuels.
+        答：Coal, oil and natural gas.
+    2. [2 marks] Explain why fossil fuels are non-renewable.
+        答：They take millions of years to form but are used much faster, so cannot be replaced on a human timescale.
+    3. [1 mark] State the main gas produced when a fossil fuel burns completely.
+        答：Carbon dioxide (CO₂).
+    4. [2 marks] State one pollutant (other than CO₂) from burning coal.
+        答：Sulfur dioxide (SO₂) or carbon monoxide (CO) or particulates.
+    5. [2 marks] Explain why using fossil fuels contributes to global warming.
+        答：Burning them releases CO₂, a greenhouse gas, which traps heat and warms the Earth.
+
+== 10.3.1.2 天然气主要成分甲烷 ==
+  练习题：
+    1. [2 marks] Write the equation for complete combustion of methane.
+        答：CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g).
+    2. [2 marks] Explain why methane is a relatively clean fuel.
+        答：It burns mainly to CO₂ and H₂O with little soot or SO₂, so less air pollution than coal.
+    3. [1 mark] State the molecular formula of methane.
+        答：CH₄.
+    4. [3 marks] Calculate the mass of CO₂ produced from 16 g of methane burning completely. [Mᵣ: CH₄ = 16, CO₂ = 44]
+        答：CH₄ + 2O₂ → CO₂ + 2H₂O; 1 mol CH₄ (16 g) gives 1 mol CO₂ (44 g), so 44 g CO₂.
+    5. [1 mark] Name methane's homologous series.
+        答：Alkanes.
+
+== 10.3.2.1 可再生能源 ==
+  练习题：
+    1. [2 marks] Name two renewable energy sources.
+        答：Solar and wind (or hydroelectric, tidal, geothermal).
+    2. [2 marks] Write the equation for hydrogen burning as a fuel.
+        答：2H₂(g) + O₂(g) → 2H₂O(g).
+    3. [2 marks] State one advantage of hydrogen as a fuel.
+        答：It produces only water on burning, so no CO₂ or other pollutants.
+    4. [2 marks] State one disadvantage of hydrogen as a fuel.
+        答：It is hard and costly to produce/store; made from fossil fuels it is not fully clean.
+    5. [1 mark] State whether wind energy emits CO₂ during use.
+        答：No (no CO₂ during operation).
+
+== 10.3.2.2 绿色化学与减排 ==
+  练习题：
+    1. [2 marks] Define "atom economy".
+        答：The percentage of reactant mass that ends up in the desired product; high economy means less waste.
+    2. [2 marks] State one principle of green chemistry.
+        答：Use catalysts to lower energy use / use renewable feedstocks / design for degradation.
+    3. [2 marks] Explain why prevention is better than treatment of waste.
+        答：Preventing waste avoids pollution and cost; treating waste later uses more energy and resources.
+    4. [1 mark] State one goal of green chemistry.
+        答：Reduce or eliminate hazardous substances in design and manufacture.
+
+== 10.3.3.1 碳捕集与封存 ==
+  练习题：
+    1. [2 marks] State what CCS stands for.
+        答：Carbon capture and storage.
+    2. [2 marks] Describe one method of storing captured CO₂.
+        答：Inject compressed CO₂ into porous rock deep underground (e.g. old oil fields).
+    3. [2 marks] State one disadvantage of CCS.
+        答：It uses extra energy to capture and compress CO₂, lowering plant efficiency.
+    4. [1 mark] Name one source where CO₂ is captured.
+        答：Power stations / factories (large emitters).
+
+== 10.3.3.2 个人减排行动 ==
+  练习题：
+    1. [1 mark] Write the three Rs.
+        答：Reduce, reuse, recycle.
+    2. [2 marks] Give one example of "reuse".
+        答：Refilling a bottle instead of buying a new one (or reusing bags).
+    3. [2 marks] Explain how recycling reduces emissions.
+        答：Products from recycled material need less energy than from raw materials, so less CO₂ is emitted.
+    4. [2 marks] Suggest one low-carbon transport choice.
+        答：Walking, cycling or public transport instead of a petrol car.
+
+== 11.1.1.1 有机化合物定义 ==
+  练习题：
+    1. [2 marks] State what elements a hydrocarbon contains.
+        答：Carbon and hydrogen only.
+    2. [2 marks] Explain why carbon dioxide is not an organic compound.
+        答：Although it contains carbon, CO₂ is a simple oxide grouped with inorganic compounds.
+    3. [1 mark] Name one organic compound.
+        答：Methane (CH₄) [or ethanol, glucose].
+    4. [2 marks] State two elements, besides carbon, commonly found in organic compounds.
+        答：Hydrogen and oxygen (or nitrogen).
+    5. [2 marks] Explain why most organic compounds burn.
+        答：They contain C–H / C–C bonds that react with O₂, releasing energy (combustion).
+
+== 11.1.1.2 同系物与通式 ==
+  练习题：
+    1. [2 marks] State the general formula of the alkanes.
+        答：CₙH₂ₙ₊₂.
+    2. [2 marks] Ethane (C₂H₆) and propane (C₃H₈) are in the same homologous series. State what increases by CH₂.
+        答：The molecular formula / mass increases by a CH₂ unit between members.
+    3. [2 marks] Explain what is meant by "homologous series".
+        答：A family with the same general formula and similar properties, each member differing by CH₂.
+    4. [1 mark] State one property alkanes in a homologous series share.
+        答：Similar chemical reactions (e.g. all burn in air).
+
+== 11.1.2.1 烷烃通式与命名 ==
+  练习题：
+    1. [2 marks] Write the molecular formula of pentane (5 carbons).
+        答：C₅H₁₂.
+    2. [2 marks] Name the alkane with formula C₆H₁₄.
+        答：Hexane.
+    3. [1 mark] State the suffix used in alkane names.
+        答：-ane.
+    4. [2 marks] Show that C₈H₁₈ fits the alkane general formula.
+        答：CₙH₂ₙ₊₂ with n = 8 gives C₈H₁₈; it matches, so it is an alkane.
+    5. [2 marks] Name the alkane with 3 carbon atoms.
+        答：Propane.
+
+== 11.1.2.2 烷烃结构（单键） ==
+  练习题：
+    1. [2 marks] State the shape and bond angle around each carbon in an alkane.
+        答：Tetrahedral, bond angle ≈ 109.5°.
+    2. [2 marks] Explain what "saturated" means for an alkane.
+        答：All carbon–carbon bonds are single, so no more atoms can add without breaking a bond.
+    3. [1 mark] State whether alkane chains are planar.
+        答：No; single bonds rotate, so chains are 3D, not flat.
+    4. [2 marks] State the number of bonds a carbon atom forms in methane.
+        答：Four single bonds (to four H atoms).
+
+== 11.1.2.3 甲烷 CH₄ ==
+  练习题：
+    1. [2 marks] Write the equation for the substitution of methane with chlorine in light.
+        答：CH₄ + Cl₂ → CH₃Cl + HCl (light).
+    2. [2 marks] State one product of complete combustion of methane.
+        答：CO₂ (and H₂O).
+    3. [2 marks] Explain why methane + chlorine is substitution, not addition.
+        答：An H atom is replaced by Cl; the carbon chain is unchanged, so it is substitution.
+    4. [1 mark] State the shape of the methane molecule.
+        答：Tetrahedral.
+
+== 11.1.3.1 烷烃完全燃烧 ==
+  练习题：
+    1. [2 marks] Write the general equation for complete combustion of CₓHᵧ.
+        答：CₓHᵧ + (x + y/4)O₂ → xCO₂ + (y/2)H₂O.
+    2. [2 marks] Balance: C₃H₈ + O₂ → CO₂ + H₂O.
+        答：C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.
+    3. [3 marks] Calculate the volume of CO₂ from 20 cm³ of propane (C₃H₈) burning completely (same T, p).
+        答：C₃H₈ + 5O₂ → 3CO₂ + 4H₂O; 1 vol C₃H₈ gives 3 vol CO₂; 20 cm³ × 3 = 60 cm³ CO₂.
+    4. [2 marks] State the two products of complete combustion of any alkane.
+        答：Carbon dioxide and water.
+    5. [3 marks] Calculate the mass of water from 16 g methane complete combustion. [Mᵣ: CH₄ = 16, H₂O = 18]
+        答：CH₄ + 2O₂ → CO₂ + 2H₂O; 1 mol CH₄ (16 g) gives 2 mol H₂O = 2 × 18 = 36 g.
+
+== 11.1.3.2 不完全燃烧与污染 ==
+  练习题：
+    1. [2 marks] State two products of incomplete combustion of a hydrocarbon.
+        答：Carbon monoxide (CO) and carbon / soot (and water).
+    2. [2 marks] Explain why a yellow flame shows incomplete combustion.
+        答：Yellow shows glowing soot particles, meaning not enough O₂, so CO and soot form.
+    3. [2 marks] Explain why carbon monoxide is dangerous.
+        答：CO binds to haemoglobin, blocking O₂ transport; it is colourless, odourless and can be fatal.
+    4. [2 marks] State one way to improve combustion in a boiler.
+        答：Increase the air / oxygen supply so fuel burns completely.
+    5. [1 mark] Name the solid black product of incomplete combustion.
+        答：Soot (carbon, C).

@@ -1,0 +1,323 @@
+== 8.4.1.1 构造样本空间 ==
+  英文术语：sample space, all possible outcomes
+  国际定义：A sample space is the set of all possible outcomes of an experiment. For two combined events, the sample space is often displayed in a table or grid so that every combination of outcomes is listed exactly once.
+  例题：
+    例1：Two fair dice are rolled. Draw the sample space and state how many outcomes there are.
+    解：There are 6 × 6 = 36 equally likely outcomes. The grid lists each pair (i, j) with i, j ∈ {1, 2, 3, 4, 5, 6}, so the totals range from 1 + 1 = 2 to 6 + 6 = 12.
+    例2：A coin is tossed and a fair die is rolled. List the sample space.
+    解：Outcomes are (H,1), (H,2), …, (H,6), (T,1), …, (T,6). There are 2 × 6 = 12 possible outcomes.
+    例3：Two dice are rolled. Use the sample space to find the probability that the total is 7.
+    解：Favourable pairs: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) → 6 outcomes. P(total 7) = 6/36 = 1/6.
+  国内对照：人教版 七下 第九章「概率初步」— 列表法求概率
+  考点：画样本空间；求组合概率
+  可视化：GeoGebra「Sample Space」样本空间
+  实验：无
+  易错点：列举要全，避免遗漏或重复组合
+  Spike提示词：两骰子点数和的样本空间？和为 7 的概率？
+  趣味叙事：Spike 叼表：6×6=36 格，和 7 占 6/36 = 1/6。
+
+== 8.4.1.2 读表求概率 ==
+  英文术语：read table, count favourable
+  国际定义：To find a probability from a sample space, count the number of favourable outcomes and divide by the total number of equally likely outcomes: P(event) = number of favourable outcomes / total number of outcomes.
+  例题：
+    例1：Two dice are rolled. From the sample space grid, find the probability that the total is even.
+    解：There are 36 outcomes. Even totals occur when both dice are even or both odd → 18 favourable. P(even) = 18/36 = 1/2.
+    例2：A spinner shows 1–4 and a die is rolled. From the 4 × 6 table, find P(total > 8).
+    解：Favourable pairs giving totals 9, 10 are (4,5), (4,6) → 2 outcomes. P(total > 8) = 2/24 = 1/12.
+    例3：From a two-dice grid, find P(the total is a prime number).
+    解：Prime totals: 2, 3, 5, 7, 11 with counts 1, 2, 4, 6, 2 = 15. P = 15/36 = 5/12.
+  国内对照：人教版 七下「概率」— 用表格求概率
+  考点：由表直接读概率
+  可视化：GeoGebra「Sample Space」
+  实验：无
+  易错点：分母恒为总格数，不是某行或某列
+  Spike提示词：两骰子和为偶数概率？
+  趣味叙事：Spike 数偶格：「18/36 = 1/2，奇偶各半！」
+
+== 8.4.2.1 填表 ==
+  英文术语：two-way table, cross-classification
+  国际定义：A two-way table displays the frequencies of two categorical variables in a grid of rows and columns. The row totals, column totals and grand total must be consistent: each cell contributes to its row total and its column total.
+  例题：
+    例1：Complete the two-way table for 100 students by gender and whether they passed.
+    解：Boys = 52, girls = 48; boys passed = 30, so boys failed = 52 − 30 = 22. Girls passed = 36, so girls failed = 48 − 36 = 12. Pass total = 66, fail total = 34, grand total = 100.
+    例2：Of 80 people, 45 like tea, 50 like coffee, 20 like both. Fill the two-way table.
+    解：Tea only = 45 − 20 = 25; coffee only = 50 − 20 = 30; both = 20; neither = 80 − (25 + 30 + 20) = 5.
+    例3：A table has row totals 30 and 20, column totals 25 and 25. Find the four cells.
+    解：Let cells be a, b (row1) and c, d (row2). a + b = 30, c + d = 20, a + c = 25, b + d = 25. Solving: a = 15, b = 15, c = 10, d = 10.
+  国内对照：人教版 七下「数据」— 列联表
+  考点：填表；用表求条件概率
+  可视化：无
+  实验：无
+  易错点：边缘和要一致（行列合计必须等于总和）
+  Spike提示词：男女及格/不及格表，求男生及格概率？
+  趣味叙事：Spike 叼 2×2 表。
+
+== 8.4.2.2 条件概率入门 ==
+  英文术语：conditional from table, given
+  国际定义：The probability of an event A given that event B has occurred is found using only the row or column of B: P(A | B) = number in (A and B) / number in B.
+  例题：
+    例1：From the gender/pass table, given a student is a boy, find P(passed).
+    解：Boys total = 52, boys passed = 30. P(passed | boy) = 30/52 = 15/26.
+    例2：In a class, 12 of 30 students wear glasses; 7 of the glasses-wearers are girls. Given a student wears glasses, find P(girl).
+    解：P(girl | glasses) = 7/12.
+    例3：A survey of 60 people: 20 like both sport and music, 40 like sport. Given a person likes sport, find P(likes music).
+    解：P(music | sport) = 20/40 = 1/2.
+  国内对照：人教版 七下 条件概率入门
+  考点：表中条件概率
+  可视化：无
+  实验：无
+  易错点：分母看条件行/列不是总数
+  Spike提示词：已知是男生，及格概率？（用 2×2 表）
+  趣味叙事：Spike 圈男生行：「只看这一行，及格÷男生总数！」
+
+== 8.4.3.1 构造与乘 ==
+  英文术语：tree diagram, branches, multiply
+  国际定义：A tree diagram shows the outcomes of two or more stages. The probability of a combined path is the product of the probabilities on its branches: P(A and B) = P(A) × P(B after A).
+  例题：
+    例1：A bag has 3 red and 2 blue balls. Draw a tree for two draws without replacement and find P(red then blue).
+    解：First red = 3/5. After one red removed, blue = 2/4. P(red then blue) = (3/5) × (2/4) = 6/20 = 3/10.
+    例2：A coin is tossed twice. Find P(head then tail).
+    解：P(H) = 1/2, P(T after H) = 1/2. P(H then T) = (1/2) × (1/2) = 1/4.
+    例3：Verify that the four end-probabilities in Q1 sum to 1.
+    解：RR = (3/5)(2/4) = 6/20, RB = 6/20, BR = (2/5)(3/4) = 6/20, BB = (2/5)(1/4) = 2/20. Sum = 20/20 = 1.
+  国内对照：人教版 七下 树状图
+  考点：画树图；标概率；乘概率
+  可视化：GeoGebra「Tree」树图
+  实验：无
+  易错点：无放回 vs 有放回（分母变化）
+  Spike提示词：抽 2 球无放回，先红后蓝概率？
+  趣味叙事：Spike 叼树：第一支 3/5（红），第二支 2/4（蓝），乘起来 6/20 = 3/10。
+
+== 8.4.3.2 有放回情形 ==
+  英文术语：with replacement, independent branches
+  国际定义：With replacement, the item is returned after each draw, so the probabilities on the second set of branches are unchanged and the stages are independent.
+  例题：
+    例1：A bag has 3 red and 2 blue balls. Draw twice with replacement. Find P(both red).
+    解：P(red) = 3/5 each time. P(both red) = (3/5) × (3/5) = 9/25.
+    例2：A fair die is rolled twice with replacement. Find P(two 6s).
+    解：P(6) = 1/6 each time. P(two 6s) = (1/6) × (1/6) = 1/36.
+    例3：A bag has 1 red and 4 blue balls. Draw twice with replacement. Find P(one red and one blue in any order).
+    解：RB = (1/5)(4/5) = 4/25; BR = (4/5)(1/5) = 4/25. Total = 8/25.
+  国内对照：人教版 七下 有放回抽样
+  考点：有放回树图
+  可视化：GeoGebra「Tree」
+  实验：无
+  易错点：有放回分母不变；无放回分母减 1
+  Spike提示词：有放回抽 2 次都红（袋 3 红 2 蓝）？
+  趣味叙事：Spike 放回重抽：「每次 3/5，乘起来 9/25！」
+
+== 8.4.4.1 判定与乘法 ==
+  英文术语：independent, P(A and B) = P(A) × P(B)
+  国际定义：Two events A and B are independent if the occurrence of one does not affect the probability of the other. For independent events, P(A and B) = P(A) × P(B).
+  例题：
+    例1：A coin is tossed and a die is rolled. Find P(head and 6).
+    解：P(H) = 1/2, P(6) = 1/6. The events are independent, so P = (1/2) × (1/6) = 1/12.
+    例2：Show that, rolling two dice, P(both even) = 1/4.
+    解：P(even on one die) = 3/6 = 1/2. P(both even) = (1/2) × (1/2) = 1/4.
+    例3：Events "rain today" (P = 0.3) and "coin shows head" are independent. Find P(both happen).
+    解：P(both) = 0.3 × 0.5 = 0.15.
+  国内对照：人教版 七下 独立事件
+  考点：判断独立；用乘法
+  可视化：无
+  实验：无
+  易错点：是否放回影响独立性
+  Spike提示词：投两次硬币都正面的概率？
+  趣味叙事：Spike 叼硬币：½ × ½ = ¼。
+
+== 8.4.4.2 独立 vs 不独立 ==
+  英文术语：dependent vs independent
+  国际定义：Events are dependent when the outcome of one changes the probability of the other. For dependent events P(A and B) ≠ P(A) × P(B); use a tree diagram or conditional probability instead.
+  例题：
+    例1：A bag has 3 red and 2 blue balls, drawn without replacement. Is "first red" independent of "second red"? Find P(both red).
+    解：After a red is removed, 2 red and 4 remain, so P(second red) = 2/4 ≠ 3/5. Dependent. P(both red) = (3/5) × (2/4) = 3/10.
+    例2：Explain why you cannot use P(red)² to find P(both red) above.
+    解：Without replacement the second draw depends on the first, so the probabilities differ; squaring assumes independence, which is false here.
+    例3：With replacement from the same bag, find P(both red).
+    解：Now independent: (3/5) × (3/5) = 9/25, which differs from 3/10, confirming the draws are dependent without replacement.
+  国内对照：人教版 七下 不独立事件
+  考点：识别依赖关系
+  可视化：无
+  实验：无
+  易错点：不独立不能用直接相乘
+  Spike提示词：不放回抽两张都红，能直接 P(红)² 吗？
+  趣味叙事：Spike 摇头：「不放回，第二次概率变了，不能直接平方！」
+
+== 8.4.5.1 公式与含义 ==
+  英文术语：P(B|A) = P(A∩B)/P(A)
+  国际定义：The conditional probability of B given A is P(B | A) = P(A ∩ B) / P(A), provided P(A) > 0.
+  例题：
+    例1：P(A) = 0.4 and P(A ∩ B) = 0.1. Find P(B | A).
+    解：P(B | A) = 0.1 / 0.4 = 0.25.
+    例2：Two dice: A = "first die even", B = "total is 8". Find P(B | A).
+    解：P(A) = 1/2. P(A ∩ B): first even and total 8 → (2,6), (4,4), (6,2) = 3/36 = 1/12. P(B | A) = (1/12) / (1/2) = 1/6.
+    例3：A bag has 3 red and 2 blue balls drawn without replacement. Given the first is red, find P(second is blue).
+    解：After a red is removed, 2 red and 2 blue remain. P(blue | first red) = 2/4 = 1/2.
+  国内对照：人教版 高一 必修三 条件概率（拓展）
+  考点：求条件概率（Extended）
+  可视化：GeoGebra「Conditional」
+  实验：无
+  易错点：分母是 P(A) 不是总数
+  Spike提示词：已知第一球是红，第二球是蓝的概率？
+  趣味叙事：Spike 叼条件：分母是「第一球红」的概率。
+
+== 8.4.5.2 树图条件 ==
+  英文术语：read tree conditional
+  国际定义：On a tree diagram, a conditional probability is read from the branch that follows the given event: P(B | A) is the probability written on the branch leading from A to B.
+  例题：
+    例1：Tree: first draw red (3/5), then blue after red (2/4). State P(blue | red).
+    解：The branch after "red" to "blue" shows 2/4 = 1/2, so P(blue | red) = 1/2.
+    例2：Tree for two coin tosses. After the first head, state P(second tail).
+    解：The branch after H to T shows 1/2, so P(tail | head) = 1/2.
+    例3：Tree: P(rain day 1) = 0.3, P(rain day 2 | rain day 1) = 0.6. Find P(rain both days) and state P(rain day 2 | rain day 1).
+    解：P(both) = 0.3 × 0.6 = 0.18. The conditional equals 0.6, read directly from the branch.
+  国内对照：人教版 高一 必修三 条件概率（拓展）
+  考点：用树图求条件概率
+  可视化：GeoGebra「Conditional」树图
+  实验：无
+  易错点：条件概率看后续分支比
+  Spike提示词：树图中已知第一步红，第二步蓝的概率？
+  趣味叙事：Spike 指分支：「沿『红』之后看『蓝』的比例！」
+
+== 8.5.1.1 并交概率 ==
+  英文术语：Venn + probability, P(A∪B), P(A∩B)
+  国际定义：For two events A and B from a Venn diagram, P(A ∪ B) = P(A) + P(B) − P(A ∩ B). The overlap is subtracted once so that it is not counted twice.
+  例题：
+    例1：P(A) = 0.4, P(B) = 0.5, P(A ∩ B) = 0.2. Find P(A ∪ B).
+    解：P(A ∪ B) = 0.4 + 0.5 − 0.2 = 0.7.
+    例2：A Venn diagram has 10 in A only, 6 in B only, 4 in the overlap, 5 outside, total 25. Find P(A ∪ B).
+    解：Count in A ∪ B = 10 + 6 + 4 = 20. P(A ∪ B) = 20/25 = 0.8.
+    例3：P(A) = 0.6, P(B) = 0.5, P(A ∪ B) = 0.9. Find P(A ∩ B).
+    解：0.9 = 0.6 + 0.5 − P(A ∩ B) → P(A ∩ B) = 0.2.
+  国内对照：人教版 高一 必修三 集合与概率
+  考点：在 Venn 中标概率；用 P(A∪B) = P(A)+P(B)−P(A∩B)
+  可视化：GeoGebra「Venn Prob」
+  实验：无
+  易错点：P(A∪B) = P(A) + P(B) − P(A∩B)，勿重复加重叠
+  Spike提示词：P(A)=0.4, P(B)=0.5, P(A∩B)=0.2，求 P(A∪B)？
+  趣味叙事：Spike 叼 Venn：0.4+0.5−0.2 = 0.7。
+
+== 8.5.1.2 条件与补 ==
+  英文术语：P(A|B) from Venn, P(A')
+  国际定义：From a Venn diagram, P(A | B) = P(A ∩ B) / P(B), and the complement of A is P(A') = 1 − P(A), the probability that A does not occur.
+  例题：
+    例1：P(A ∩ B) = 0.2 and P(B) = 0.5. Find P(A | B).
+    解：P(A | B) = 0.2 / 0.5 = 0.4.
+    例2：P(A) = 0.35. Find P(A').
+    解：P(A') = 1 − 0.35 = 0.65.
+    例3：A Venn diagram: B has 12 elements, the overlap A ∩ B has 5, total 30. Given a member is in B, find P(it is in A).
+    解：P(A | B) = 5/12.
+  国内对照：人教版 高一 必修三 Venn 图
+  考点：图中条件概率
+  可视化：GeoGebra「Venn Prob」
+  实验：无
+  易错点：条件概率分母是条件集大小
+  Spike提示词：已知在 B 中，属 A 的概率（用 Venn）？
+  趣味叙事：Spike 圈 B：「B 里红蓝各半，属 A 的就是重叠那半！」
+
+== 8.6.1.1 互斥 ==
+  英文术语：mutually exclusive (no overlap)
+  国际定义：Two events are mutually exclusive if they cannot happen at the same time, so P(A ∩ B) = 0. For mutually exclusive events, P(A ∪ B) = P(A) + P(B).
+  例题：
+    例1：A die is rolled. State P(odd and even).
+    解：A number cannot be both odd and even, so P(odd ∩ even) = 0. They are mutually exclusive.
+    例2：P(red) = 0.3 and P(blue) = 0.4, and the events are mutually exclusive. Find P(red or blue).
+    解：P(red or blue) = 0.3 + 0.4 = 0.7.
+    例3：Explain whether mutually exclusive implies exhaustive.
+    解：No. Mutually exclusive only means no overlap; together they may not cover all outcomes (a green ball could also exist).
+  国内对照：人教版 七下 互斥事件
+  考点：判断互斥
+  可视化：无
+  实验：无
+  易错点：互斥未必穷举
+  Spike提示词：P(红球)=0.3, P(蓝球)=0.4 互斥吗？
+  趣味叙事：Spike 叼互斥：不能同时红+蓝，但可能绿球，所以非穷举。
+
+== 8.6.1.2 穷举 ==
+  英文术语：exhaustive (cover all), P(A∪B)=1
+  国际定义：Events are exhaustive if they cover all possible outcomes, so the probability of their union is 1: P(A ∪ B) = 1, with every outcome lying in A or B or both.
+  例题：
+    例1：A die is rolled. Are "odd" and "even" exhaustive?
+    解：Every outcome is odd or even, so P(odd ∪ even) = 1. Yes, they are exhaustive.
+    例2：Are "odd" and "even" also mutually exclusive?
+    解：Yes, no number is both. So they are mutually exclusive AND exhaustive.
+    例3：P(pass) = 0.7 and P(fail) = 0.3. Show these events are exhaustive.
+    解：P(pass ∪ fail) = 0.7 + 0.3 = 1, so they cover all outcomes and are exhaustive (and mutually exclusive).
+  国内对照：人教版 七下 穷举事件
+  考点：判断穷举
+  可视化：无
+  实验：无
+  易错点：穷举未必互斥
+  Spike提示词：掷骰「奇数」「偶数」互斥且穷举吗？
+  趣味叙事：Spike 分两堆：「奇偶不重叠且全覆盖，双料达标！」
+
+== 9.1.1.1 定性与定量 ==
+  英文术语：qualitative (categorical), quantitative (numerical)
+  国际定义：Qualitative (categorical) data describe a quality or category, such as colour or gender. Quantitative data are numerical and represent a measurable or countable amount, such as height or age.
+  例题：
+    例1：Classify "colour of car" and "number of seats".
+    解：Colour of car is qualitative (categorical); number of seats is quantitative (numerical).
+    例2：Is "type of pet" qualitative or quantitative?
+    解：Qualitative — it names a category, not a number.
+    例3：A survey records "satisfaction rating 1 to 5". Is this qualitative or quantitative?
+    解：Quantitative (numerical); the values can be ordered and averaged, though they are discrete.
+  国内对照：人教版 八上 数据类型
+  考点：识别数据类型
+  可视化：无
+  实验：无
+  易错点：定量才做四则运算
+  Spike提示词：性别和体重分别是什么数据类型？
+  趣味叙事：Spike 叼标签：「颜色是定性，身高是定量，别混着加！」
+
+== 9.1.1.2 离散与连续 ==
+  英文术语：discrete, continuous
+  国际定义：Discrete data can take only separate, distinct values (usually counts). Continuous data can take any value within an interval (usually measurements), limited only by the precision of the measuring instrument.
+  例题：
+    例1：Classify "number of children" and "mass of a baby".
+    解：Number of children is discrete (counts). Mass is continuous (any value in a range).
+    例2：Is "age in whole years" discrete or continuous? Is "height" discrete or continuous?
+    解：Height is continuous. Age in completed years is treated as discrete, but true age is continuous.
+    例3：A stopwatch measures time to 0.1 s. Is the time continuous? Give a measured value.
+    解：Time is continuous; the instrument rounds it, e.g. to 12.3 s, but the true value could be 12.34 s.
+  国内对照：人教版 八上 数据类型
+  考点：判断离散/连续
+  可视化：无
+  实验：无
+  易错点：连续数据可取区间内任意值（如长度）
+  Spike提示词：年龄是离散还是连续？身高？
+  趣味叙事：Spike 叼尺：「身高能取 170.3、170.35… 连续；人数只能整数，离散！」
+
+== 9.1.2.1 抽样方式 ==
+  英文术语：random, systematic, biased
+  国际定义：In random sampling every member of the population has an equal chance of being chosen. In systematic sampling members are selected at regular intervals from an ordered list. A sample is biased if some members are more likely to be chosen than others.
+  例题：
+    例1：1000 students, need a sample of 100. Describe a random sample.
+    解：Number the students 1 to 1000 and use a random number generator to pick 100 distinct numbers; each student then has probability 100/1000 = 0.1 of being chosen.
+    例2：Use systematic sampling to pick 100 from 1000 students.
+    解：Interval k = 1000 / 100 = 10. Pick a random start between 1 and 10, then take every 10th student.
+    例3：A survey only asks students in the library. Is the sample biased? Explain.
+    解：Yes — library users are not representative of all students, so the sample is biased.
+  国内对照：人教版 八上 抽样
+  考点：选择合适抽样方法
+  可视化：无
+  实验：无
+  易错点：偏样会导致结论偏差
+  Spike提示词：1000 学生，要 100 样本怎么随机抽？
+  趣味叙事：Spike 摇号：「每人等可能中签，公平随机！」
+
+== 9.1.2.2 分层抽样 ==
+  英文术语：stratified sampling, proportional
+  国际定义：In stratified sampling the population is divided into strata (groups). The number sampled from each stratum is proportional to its size: sample from stratum = (size of stratum / total population) × total sample size.
+  例题：
+    例1：1000 students, 500 boys and 500 girls, sample 100. How many of each gender?
+    解：Boys = (500 / 1000) × 100 = 50. Girls = (500 / 1000) × 100 = 50.
+    例2：A school has 200 Year 7, 300 Year 8, 500 Year 9 students. Sample 100. Find each year's sample.
+    解：Y7 = (200 / 1000) × 100 = 20; Y8 = (300 / 1000) × 100 = 30; Y9 = (500 / 1000) × 100 = 50.
+    例3：A town is 40% under 18 and 60% adult. Sample 250 people. How many adults?
+    解：Adults = 0.6 × 250 = 150.
+  国内对照：人教版 八上 抽样
+  考点：分层比例计算
+  可视化：无
+  实验：无
+  易错点：分层按比例抽（各层样本 = 层比例 × 总样本）
+  Spike提示词：1000 学生，男女各半，要 100 样本怎么抽？
+  趣味叙事：Spike 叼分层：男女各抽 50。

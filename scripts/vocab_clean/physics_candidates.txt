@@ -1,0 +1,491 @@
+# physics — cleaned candidates (490)
+0001	above 20 kHz
+0002	absolute temperature
+0003	absorb or emit
+0004	absorption spectrum
+0005	acceleration
+0006	action
+0007	action-reaction vs balanced force
+0008	air
+0009	air resistance
+0010	alpha decay equation
+0011	alpha particle
+0012	alternating current AC
+0013	altitude
+0014	ammeter in series
+0015	ampere (A)
+0016	amplitude
+0017	apparent depth
+0018	Archimedes
+0019	arrangement
+0020	artificial satellite
+0021	asteroid belt
+0022	atmospheric pressure
+0023	atomic number Z
+0024	attract
+0025	average kinetic energy
+0026	average speed
+0027	away from normal
+0028	background radiation
+0029	balance
+0030	balance point
+0031	balanced
+0032	BE per nucleon
+0033	bend
+0034	beta decay equation
+0035	beta particle
+0036	Big Bang
+0037	binding energy
+0038	black hole
+0039	black or dull vs shiny
+0040	black-body
+0041	blue hot
+0042	boiling
+0043	boiling point
+0044	Boyle's law
+0045	Brownian motion
+0046	buoyancy
+0047	calculate heat
+0048	calculate KE
+0049	calculate weight
+0050	carbon
+0051	carbon dating
+0052	centre of mass
+0053	chain reaction
+0054	change speed
+0055	choose equation
+0056	circuit symbols
+0057	cleaning
+0058	clockwise
+0059	cm³
+0060	colour determined by frequency
+0061	comet
+0062	communicating vessels
+0063	communication
+0064	compare momentum
+0065	compression
+0066	compression vs rarefaction
+0067	concave lens
+0068	concave vs convex lens
+0069	concentration gradient
+0070	conduction
+0071	conductor
+0072	conservation
+0073	conservation of energy
+0074	conservation of momentum
+0075	constant speed
+0076	constant T
+0077	contact area
+0078	contract on cooling
+0079	control rod
+0080	convection
+0081	convection cell
+0082	conventional current
+0083	converge
+0084	conversion
+0085	convert to K
+0086	convex lens
+0087	coolant
+0088	coolant vs moderator
+0089	core
+0090	cosmic microwave background
+0091	cosmic velocities
+0092	crane
+0093	crest
+0094	critical angle
+0095	critical mass
+0096	cross-sectional area
+0097	current
+0098	curved line
+0099	cushion
+0100	decay curve
+0101	deceleration
+0102	decibel
+0103	decibel dB
+0104	decrease pressure
+0105	denser medium
+0106	density
+0107	density compare
+0108	density variation
+0109	deposition
+0110	depth
+0111	diffuse reflection
+0112	diffusion
+0113	direction
+0114	direction changes
+0115	dispersion
+0116	displacement
+0117	displacement ratio
+0118	distance
+0119	distance drop
+0120	distance-time graph
+0121	diverge
+0122	diverging
+0123	double insulation
+0124	double speed
+0125	drag
+0126	dynamo
+0127	earth wire
+0128	earthing
+0129	echo
+0130	efficiency
+0131	elastic collision
+0132	elastic deformation
+0133	elastic limit
+0134	electric current
+0135	electrical energy
+0136	electrical power
+0137	electromagnet
+0138	electromagnetic
+0139	electromagnetic induction
+0140	electromagnetic wave
+0141	electron
+0142	electron flow
+0143	energy saving
+0144	environment
+0145	equal pressure
+0146	equilibrium
+0147	evaporation
+0148	evaporation cooling
+0149	evaporation factors
+0150	evaporation vs boiling
+0151	evidence of molecules
+0152	exoplanet
+0153	expanding universe
+0154	expansion joint
+0155	explosion
+0156	f fixed
+0157	factors
+0158	far apart
+0159	faster
+0160	faster when hot
+0161	field lines
+0162	final horizontal
+0163	final velocity
+0164	finite
+0165	fission fragments
+0166	flat region
+0167	Fleming's left-hand
+0168	float
+0169	fluid
+0170	fluorescence
+0171	focal length f
+0172	force on wire
+0173	fossil fuel
+0174	Fraunhofer lines
+0175	free fall
+0176	free motion
+0177	freezing
+0178	frequency
+0179	frequency increases
+0180	friction
+0181	fuse
+0182	fusion ignition
+0183	gamma ray
+0184	gamma rays
+0185	gas
+0186	gas pressure
+0187	Geiger counter
+0188	generator
+0189	genetic
+0190	geostationary
+0191	GM tube
+0192	Goldilocks zone
+0193	good or bad conductor
+0194	gradient
+0195	gram
+0196	gravitational acceleration
+0197	gravitational field strength
+0198	gravitational force
+0199	gravitational potential energy
+0200	habitable zone
+0201	half-life
+0202	handle
+0203	He nucleus
+0204	heating
+0205	Hertzsprung–Russell diagram
+0206	high
+0207	Hooke's law
+0208	Hubble's law
+0209	image positions
+0210	impulse
+0211	increase
+0212	increase time
+0213	independent branches
+0214	induced EMF
+0215	inelastic collision
+0216	inertia
+0217	inertia is not force
+0218	infrared
+0219	initial velocity
+0220	insulator
+0221	ionisation
+0222	ionising damage
+0223	ionising power vs penetrating power
+0224	isolated system
+0225	isotope
+0226	joule
+0227	joule vs kWh
+0228	just above normal
+0229	KE conserved
+0230	KE lost
+0231	Kelvin
+0232	Kepler's third law
+0233	kilogram
+0234	kilowatt-hour
+0235	kinetic
+0236	kinetic energy
+0237	kinetic theory
+0238	known quantities
+0239	latent heat of fusion vs vaporisation
+0240	latent heat of vaporisation
+0241	launch speed
+0242	law of reflection
+0243	left for motor
+0244	length
+0245	light is transverse
+0246	limit of proportionality
+0247	linear region
+0248	liquid
+0249	liquid pressure
+0250	longest wavelength
+0251	longitudinal wave
+0252	loudness
+0253	low
+0254	low carbon
+0255	low centre
+0256	lower power
+0257	lubricate
+0258	luminosity vs temperature
+0259	magnet
+0260	magnitude
+0261	magnitude only
+0262	main sequence
+0263	mass
+0264	mass defect
+0265	mass number A
+0266	medical imaging
+0267	medium
+0268	melting
+0269	melting point
+0270	microwave communication
+0271	microwaves
+0272	mobile phones
+0273	moderator
+0274	molecular collisions
+0275	moment
+0276	momentum
+0277	motor effect
+0278	N to S outside
+0279	N vs kg
+0280	natural satellite
+0281	negative a
+0282	neutron
+0283	neutron star
+0284	Newton's first law
+0285	Newton's law of gravitation
+0286	Newton's second law
+0287	Newton's third law
+0288	no medium
+0289	no vacuum
+0290	no work
+0291	non-renewable
+0292	normal
+0293	not right
+0294	nuclear
+0295	nuclear fission
+0296	nuclear fusion
+0297	nucleon
+0298	Ohm's law
+0299	only gravity
+0300	optical fibre
+0301	orbit
+0302	overcurrent
+0303	parallel circuit: same voltage
+0304	parallel: equal voltages
+0305	particles in motion
+0306	pascal
+0307	Pascal's principle
+0308	path length
+0309	PE to KE
+0310	period
+0311	periscope
+0312	permanent
+0313	perpendicular distance
+0314	perpendicular force
+0315	phase change
+0316	photon
+0317	pitch
+0318	pivot
+0319	planet
+0320	plasma confinement
+0321	plastic deformation
+0322	polar orbit
+0323	pollution
+0324	potential
+0325	potential difference
+0326	power
+0327	power conserved
+0328	pressure
+0329	pressure law
+0330	principle of moments
+0331	prism
+0332	proton
+0333	protostar
+0334	R depends on material
+0335	radial velocity
+0336	radiation
+0337	radiator
+0338	radio waves
+0339	radioactive waste
+0340	radiotherapy
+0341	random path
+0342	rarefaction
+0343	rate of work
+0344	rating
+0345	rating choice
+0346	reaction
+0347	reactor core
+0348	real vs virtual image
+0349	reciprocal
+0350	recoil
+0351	recover
+0352	red cool
+0353	red giant
+0354	red lowest frequency
+0355	redshift
+0356	reduce
+0357	reduce waste
+0358	reference level
+0359	reflection
+0360	refraction
+0361	relay
+0362	remote control
+0363	renewable
+0364	repel
+0365	resistance
+0366	resultant force
+0367	retardation
+0368	rocket
+0369	rope wave
+0370	rough surface
+0371	S poles
+0372	safety
+0373	same level
+0374	same mass
+0375	same Z different N
+0376	satellite
+0377	scalar
+0378	scanning
+0379	screen
+0380	sea breeze
+0381	security
+0382	series break stops all current
+0383	series circuit: same current
+0384	series: voltages add
+0385	shallower
+0386	shared current
+0387	shared voltage
+0388	shielding
+0389	sign convention
+0390	sink
+0391	sliding
+0392	smoke detector (Am-241)
+0393	solenoid
+0394	solid
+0395	solid to gas
+0396	solve
+0397	solve Boyle
+0398	somatic
+0399	sonar
+0400	sound
+0401	specific heat capacity
+0402	specific latent heat
+0403	spectrum
+0404	speed
+0405	speed depends on medium
+0406	speed in solid>liquid>gas
+0407	speed of sound
+0408	speed vs velocity
+0409	speed-time graph
+0410	spring constant k
+0411	stability
+0412	standard diagram
+0413	static
+0414	step-down
+0415	step-up
+0416	sterilisation
+0417	stop
+0418	straight line
+0419	straight-line
+0420	string length
+0421	stuck
+0422	sublimation
+0423	supernova
+0424	surface
+0425	surface molecules
+0426	surface only
+0427	suvat
+0428	switch
+0429	tail
+0430	temp
+0431	temperature
+0432	temperature effect
+0433	tension
+0434	terminal velocity
+0435	thermal
+0436	thermal expansion
+0437	thermal radiation
+0438	thermal reactor
+0439	thickness gauge
+0440	time
+0441	time-distance-shielding
+0442	tokamak
+0443	total constant
+0444	total internal reflection
+0445	towards
+0446	tracer
+0447	transformer
+0448	transit method
+0449	transverse
+0450	transverse wave
+0451	trough
+0452	two limits
+0453	ultrasound
+0454	ultraviolet
+0455	unbalanced hits
+0456	unknown distance
+0457	unknown force
+0458	upthrust
+0459	useful
+0460	useful friction
+0461	v-t graph
+0462	vector
+0463	vector addition
+0464	velocity
+0465	velocity-squared
+0466	vibration
+0467	violet bends most
+0468	virtual image
+0469	visible light
+0470	volt (V)
+0471	voltage
+0472	voltmeter in parallel
+0473	volume
+0474	water anomaly
+0475	water molecule resonance
+0476	water wave bounce
+0477	watt
+0478	wave speed
+0479	wavelength
+0480	weight
+0481	weight vs mass
+0482	weightlessness
+0483	white dwarf
+0484	wide base
+0485	work conserved
+0486	work done
+0487	X-rays
+0488	zero resultant
+0489	½kx²
+0490	□ symbol

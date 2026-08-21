@@ -1,0 +1,547 @@
+# Mathematics — raw English terms extracted from knowledge base (546 unique)
+0001	000 cm³
+0002	1 significant figure
+0003	12-hour
+0004	2-set
+0005	24-hour clock
+0006	3-figure bearing
+0007	3-set
+0008	3D coordinates
+0009	3D right-angled triangle
+0010	8 regions
+0011	90° rotation formulas
+0012	acute
+0013	add
+0014	adjust to standard form
+0015	affected by outliers
+0016	algebraic notation
+0017	align decimal point
+0018	all possible outcomes
+0019	alternate angles
+0020	alternate segment
+0021	ambiguous case
+0022	amplitude 1
+0023	angle
+0024	angle at centre
+0025	angle in semicircle
+0026	angle of depression
+0027	angle of elevation
+0028	angle ∠ABC
+0029	anticlockwise
+0030	apply distance
+0031	apply trig twice
+0032	arc
+0033	area
+0034	area ratio
+0035	arithmetic sequence (AP)
+0036	arms
+0037	asymptotes
+0038	asymptotes at 90°
+0039	average of coordinates
+0040	average of two middle values
+0041	axes
+0042	axis labels
+0043	back-to-back stem-and-leaf
+0044	balance method
+0045	balance points
+0046	bar chart
+0047	base
+0048	base angles equal
+0049	bearing
+0050	biased
+0051	big minus small
+0052	bimodal
+0053	binomial product
+0054	bisector
+0055	bold a
+0056	box plot
+0057	box-and-whisker
+0058	bracket
+0059	brackets
+0060	branches
+0061	cancel common factor
+0062	cancel common factors
+0063	capacity
+0064	categorical data
+0065	categorical vs continuous
+0066	centre
+0067	centre of enlargement
+0068	certain (1)
+0069	change the sign when moving
+0070	change the subject
+0071	change the subject when it is in the denominator
+0072	check by estimation
+0073	check by expanding
+0074	check the solution
+0075	chord
+0076	class width
+0077	clockwise
+0078	co-interior (allied) angles
+0079	coefficient
+0080	collinear
+0081	column vector (x
+0082	combine
+0083	combined transformations
+0084	common cycle
+0085	common denominator
+0086	common difference d
+0087	common factor
+0088	common ratio r
+0089	compare AP and GP
+0090	compass
+0091	complement A'
+0092	complementary angles
+0093	complementary events
+0094	composite function
+0095	composite number
+0096	composition
+0097	compound
+0098	compound shape
+0099	concave up
+0100	conditional from table
+0101	cone
+0102	congruent
+0103	constant of proportionality k
+0104	continuous
+0105	converse of Pythagoras
+0106	coordinate
+0107	correlation does not imply causation
+0108	corresponding angles
+0109	corresponding sides proportional
+0110	cosine
+0111	cosine rule
+0112	cos⁻¹
+0113	count favourable
+0114	counting numbers
+0115	cross method
+0116	cross multiply
+0117	cross-classification
+0118	cross-section
+0119	cube
+0120	cube root
+0121	cubic
+0122	cubic centimetre (cm³)
+0123	cubic metre (m³)
+0124	cubic roots
+0125	cuboid
+0126	cumulative frequency curve
+0127	cumulative total
+0128	currency conversion
+0129	cylinder
+0130	decay
+0131	decide if a number is in the sequence
+0132	decimal
+0133	decimal places (d.p.)
+0134	decimal shift
+0135	decimal ↔ percent
+0136	decrease
+0137	degrees
+0138	denominator
+0139	dependent vs independent
+0140	diagonals
+0141	diameter
+0142	difference of two squares
+0143	difference of two squares with coefficients
+0144	direct proportion
+0145	directed numbers
+0146	discrete
+0147	distance
+0148	distribute
+0149	divide
+0150	divide algebraic fractions
+0151	divide fractions
+0152	divide into ratio
+0153	domain
+0154	dot notation
+0155	down
+0156	element ∈
+0157	empty set ∅
+0158	enlargement
+0159	equal gradient m
+0160	equal width
+0161	equation of a line
+0162	equation with a negative bracket
+0163	equations with brackets
+0164	equilateral
+0165	equilateral triangle
+0166	estimate √
+0167	estimated mean
+0168	estimation
+0169	evaluate
+0170	evaluate composite
+0171	even chance
+0172	even number of values
+0173	exact mean
+0174	exchange rate
+0175	exhaustive (cover all)
+0176	expand
+0177	expand carefully
+0178	expand double brackets
+0179	expand first
+0180	exponent
+0181	exponential
+0182	expression
+0183	exterior angle
+0184	extraneous solution
+0185	extrapolation
+0186	factor
+0187	factor pairs
+0188	factor pairs with signs
+0189	factor tree
+0190	factorise
+0191	factorise a quadratic
+0192	factorise ax² + bx + c
+0193	find endpoint from midpoint
+0194	find equation
+0195	find m then c
+0196	find n for a given term
+0197	find original
+0198	find unknown
+0199	finger method
+0200	five-number summary
+0201	FOIL with negatives
+0202	fraction
+0203	fraction ↔ decimal
+0204	fractional icon
+0205	fractional index
+0206	frequency
+0207	frequency polygon
+0208	frequency polygon vs histogram
+0209	from ogive
+0210	full turn 360°
+0211	fully factorised
+0212	function
+0213	gaps between bars
+0214	geometric sequence (GP)
+0215	given
+0216	gradient
+0217	gram (g)
+0218	greatest common divisor
+0219	grouped data
+0220	grouping
+0221	grouping error
+0222	growth
+0223	half icon
+0224	hierarchy
+0225	highest common factor (HCF)
+0226	histogram
+0227	hour
+0228	hyperbola
+0229	hypotenuse
+0230	impossible (0)
+0231	increase
+0232	independent
+0233	independent branches
+0234	index
+0235	index form
+0236	indices
+0237	input
+0238	integers
+0239	intercepts
+0240	interior angle
+0241	interpolation
+0242	intersection ∩
+0243	inverse function
+0244	inverse proportion
+0245	inverse trig
+0246	irrational numbers
+0247	isosceles
+0248	isosceles triangle
+0249	key
+0250	key value
+0251	kilogram (kg)
+0252	kite
+0253	largest equal groups
+0254	leading zeros
+0255	leaf
+0256	least common multiple
+0257	like
+0258	like terms
+0259	likely
+0260	line of best fit
+0261	line symmetry
+0262	linear graph
+0263	linear scale
+0264	linear vs exponential growth
+0265	lines of symmetry
+0266	litre (L)
+0267	local max
+0268	locus
+0269	lower quartile (Q1)
+0270	lower quartile Q1
+0271	magnitude
+0272	map
+0273	mapping
+0274	maximum
+0275	mean
+0276	mean affected by extreme values
+0277	median
+0278	median from stem-leaf
+0279	median Q2
+0280	metre (m)
+0281	middle value
+0282	midpoint
+0283	min
+0284	minimum
+0285	minute
+0286	mirror line
+0287	missing face
+0288	modal value
+0289	mode
+0290	most frequent
+0291	multimodal
+0292	multiply
+0293	multiply by a negative
+0294	multiply fractions
+0295	multiply through by the LCM
+0296	mutually exclusive (no overlap)
+0297	natural numbers
+0298	nearest
+0299	nearest integer
+0300	negative
+0301	negative correlation
+0302	negative cube root
+0303	negative distribution
+0304	negative index
+0305	negative integers
+0306	negative middle or constant term
+0307	negative n
+0308	negative scale factor
+0309	negative sign
+0310	neither positive nor negative
+0311	no correlation
+0312	no mode
+0313	not element ∉
+0314	nth term of a linear sequence
+0315	number line
+0316	number of values
+0317	number system
+0318	numerator
+0319	obtuse (by angles)
+0320	octants
+0321	ogive
+0322	one base
+0323	one symbol represents n
+0324	open and closed circles
+0325	open box
+0326	open cylinder
+0327	order
+0328	order matters
+0329	order of operations
+0330	ordered data
+0331	ordered leaves
+0332	origin
+0333	original whole
+0334	outer boundary
+0335	outlier
+0336	output
+0337	overlapping regions
+0338	P(A|B) from Venn
+0339	parabola
+0340	parallel
+0341	parallel (equal gradient)
+0342	parallel congruent ends
+0343	parallel lines
+0344	parallel through point
+0345	parallelogram
+0346	parts
+0347	percentage
+0348	percentage change
+0349	percentage of a quantity
+0350	perfect square
+0351	perimeter
+0352	perimeter of composite shape
+0353	period 180°
+0354	period 360°
+0355	perpendicular (product −1)
+0356	perpendicular bisector
+0357	perpendicular lines
+0358	pictogram
+0359	pie chart
+0360	place value
+0361	plot
+0362	plotted point
+0363	point
+0364	point-slope form
+0365	position vector
+0366	positive
+0367	positive correlation
+0368	positive integers
+0369	power
+0370	predecessor
+0371	prime factorisation
+0372	prime factors
+0373	prime number
+0374	prism
+0375	probability scale
+0376	proper subset ⊂
+0377	proportional
+0378	protractor
+0379	Pythagoras' theorem
+0380	quadrants
+0381	quadratic
+0382	qualitative (categorical)
+0383	quantitative (numerical)
+0384	radius
+0385	random
+0386	range ignores the middle
+0387	range swap
+0388	ratio
+0389	rational numbers
+0390	read centre and radius
+0391	read m and c from graph
+0392	read percentage from pie
+0393	read shape
+0394	read table
+0395	read tree conditional
+0396	real cube root
+0397	real numbers
+0398	rearrange a formula
+0399	reasonableness
+0400	reciprocal
+0401	rectangle
+0402	recurring decimal
+0403	reflection
+0404	reflection in axes
+0405	regions
+0406	regular polygon
+0407	repeating decimal
+0408	represent an inequality on a number line
+0409	reverse percentage
+0410	reverse the inequality sign
+0411	rhombus
+0412	right-angled
+0413	right-angled test
+0414	rise
+0415	roots
+0416	rotation
+0417	rotational symmetry
+0418	round to nearest integer
+0419	rounding
+0420	run
+0421	same gradient
+0422	same variables and powers
+0423	sample space
+0424	scalar multiplication
+0425	scale
+0426	scale drawing
+0427	scale factor
+0428	scale factor k
+0429	scalene (by sides)
+0430	scatter diagram
+0431	scientific notation
+0432	second (s)
+0433	sector
+0434	sector proportion
+0435	segment
+0436	set
+0437	set of points
+0438	sharing
+0439	Sieve of Eratosthenes
+0440	sign
+0441	significant figures (s.f.)
+0442	similar
+0443	similar shapes
+0444	simplest form
+0445	simplify an algebraic fraction
+0446	simplify expression
+0447	simplify fraction
+0448	simplify surds
+0449	simultaneous events
+0450	sin C
+0451	sine
+0452	sine rule
+0453	single bracket
+0454	single equivalent transformation
+0455	sin⁻¹
+0456	slope
+0457	slope-intercept form
+0458	small number
+0459	solve a linear equation
+0460	solve a linear inequality
+0461	solve fractional equations
+0462	special quadrilaterals
+0463	sphere
+0464	split into simple
+0465	square
+0466	square centimetre (cm²)
+0467	square metre (m²)
+0468	square root
+0469	standard deviation measures spread about the mean
+0470	standard deviation σ
+0471	standard form
+0472	standard form for s.f.
+0473	stem
+0474	stem-and-leaf diagram
+0475	step by step
+0476	stratified sampling
+0477	subset
+0478	subset ⊆
+0479	substitute into a formula
+0480	subtract indices
+0481	subtract to find area
+0482	successive percentage change
+0483	successor
+0484	sum of sides
+0485	supplementary angles
+0486	surds
+0487	swap x and y
+0488	symmetry points
+0489	systematic
+0490	table of values
+0491	tangent
+0492	tangent perpendicular to radius
+0493	tangent-chord angle
+0494	tan⁻¹
+0495	term
+0496	terminating decimal
+0497	time
+0498	time zone
+0499	tonne (t)
+0500	total number of outcomes
+0501	total number of trials
+0502	trailing zeros
+0503	translation
+0504	transpose
+0505	trapezium
+0506	tree diagram
+0507	trinomial
+0508	turning point
+0509	two-point form
+0510	two-way table
+0511	unequal class width
+0512	uniform
+0513	uniform cross-section
+0514	union ∪
+0515	units
+0516	universal set 𝓤
+0517	unlike terms
+0518	unlikely
+0519	up to 3 roots
+0520	upper quartile (Q3)
+0521	upper quartile Q3
+0522	use brackets for negative values
+0523	variable
+0524	variance σ²
+0525	vector
+0526	vector (a
+0527	vector addition
+0528	Venn + probability
+0529	Venn diagram
+0530	vertex
+0531	vertices
+0532	volume conversion
+0533	whole number
+0534	whole numbers
+0535	with replacement
+0536	x-axis
+0537	x-intercept
+0538	x-intercepts
+0539	y-axis
+0540	y-intercept
+0541	y-intercept 1
+0542	zero
+0543	zero gradient
+0544	zero index
+0545	|a| controls width
+0546	Σfrequency

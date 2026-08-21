@@ -1,0 +1,404 @@
+== 9.1.1.1 金属在自然界的存在形式 ==
+  练习题：
+    1. [1 mark] State whether gold is found native or combined in the Earth.
+        答：Native (as the uncombined element Au).
+    2. [1 mark] Give the name of one ore of iron.
+        答：Haematite (Fe₂O₃) or magnetite (Fe₃O₄).
+    3. [2 marks] Explain why aluminium is found only in ores, not native.
+        答：Aluminium is high in the reactivity series, so it is too reactive to exist uncombined; it is found as compounds such as Al₂O₃.
+    4. [2 marks] Name two metals that occur native and two that occur only in ores.
+        答：Native: Au, Pt (also Ag). In ores: Na, Al, Fe.
+    5. [2 marks] State the meaning of the term 'ore'.
+        答：An ore is a rock containing enough metal compound to make extraction worthwhile.
+    6. [2 marks] Explain why unreactive metals are found native.
+        答：They do not react with oxygen or water, so they remain as the free element.
+
+== 9.1.1.2 金属活动性顺序 ==
+  练习题：
+    1. [2 marks] Write the reactivity series from potassium to gold, including carbon and hydrogen.
+        答：K, Ca, Na, Mg, Al, C, Zn, Fe, Sn, Pb, (H), Cu, Hg, Ag, Pt, Au.
+    2. [1 mark] State which is more reactive, zinc or copper.
+        答：Zinc is more reactive.
+    3. [2 marks] Explain the position of hydrogen in the series.
+        答：Hydrogen is a reference: metals above it displace H from acids; those below do not.
+    4. [1 mark] Which metal is the least reactive in the series?
+        答：Gold (Au).
+    5. [2 marks] Put Mg, Fe and Cu in order of decreasing reactivity.
+        答：Mg > Fe > Cu.
+    6. [2 marks] State whether a metal above carbon can be extracted by reduction with carbon. Give a reason.
+        答：No; carbon cannot remove oxygen from an oxide more reactive than itself (e.g. Al₂O₃).
+
+== 9.1.1.3 活动性顺序的应用 ==
+  练习题：
+    1. [2 marks] Predict what happens when iron is placed in copper(II) sulfate solution. Write the equation.
+        答：Iron displaces copper: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s); blue fades, pink/brown Cu forms.
+    2. [1 mark] State whether silver reacts with dilute hydrochloric acid.
+        答：No, silver is below hydrogen so no reaction.
+    3. [2 marks] Magnesium is added to zinc sulfate solution. Write the equation.
+        答：Mg(s) + ZnSO₄(aq) → MgSO₄(aq) + Zn(s).
+    4. [2 marks] Explain why copper cannot displace iron from iron(II) sulfate.
+        答：Copper is below iron in the series, so it is less reactive and cannot displace Fe²⁺.
+    5. [2 marks] A metal X displaces Zn from ZnSO₄ but not Mg. Place X, Zn, Mg in reactivity order.
+        答：Mg > X > Zn.
+    6. [2 marks] State the observation when copper is added to silver nitrate solution.
+        答：The solution turns blue and grey/silver solid Ag deposits: Cu(s) + 2AgNO₃(aq) → Cu(NO₃)₂(aq) + 2Ag(s).
+
+== 9.1.2.1 还原法提取金属原理 ==
+  练习题：
+    1. [2 marks] Write the equation for reducing zinc oxide with carbon.
+        答：2ZnO(s) + C(s) → 2Zn(s) + CO₂(g).
+    2. [1 mark] State the meaning of 'reduction' in extracting metals.
+        答：Removal of oxygen from the metal oxide.
+    3. [2 marks] Name a reducing agent other than carbon.
+        答：Carbon monoxide (CO) or hydrogen (H₂).
+    4. [2 marks] Explain why aluminium oxide is not reduced by carbon.
+        答：Aluminium is above carbon in the reactivity series, so carbon cannot remove its oxygen; electrolysis is used.
+    5. [2 marks] Write the equation for reducing lead(II) oxide with carbon monoxide.
+        答：PbO(s) + CO(g) → Pb(l) + CO₂(g).
+    6. [2 marks] State whether reduction with carbon works for metals below aluminium. Give a reason.
+        答：Yes; these metals are less reactive than carbon, so carbon can remove their oxygen.
+
+== 9.1.2.2 高炉炼铁 ==
+  练习题：
+    1. [2 marks] Write the main reduction equation in the blast furnace.
+        答：Fe₂O₃(s) + 3CO(g) → 2Fe(l) + 3CO₂(g).
+    2. [2 marks] State the role of coke in the blast furnace.
+        答：It provides heat (by burning) and produces CO, the actual reducing agent.
+    3. [2 marks] Show that 80.0 g of Fe₂O₃ gives 56.0 g of Fe (Aᵣ: Fe = 56, O = 16).
+        答：Mᵣ(Fe₂O₃) = 160; Fe mass = (112/160) × 80.0 = 56.0 g.
+    4. [1 mark] Name the iron ore mainly used in the blast furnace.
+        答：Haematite (Fe₂O₃).
+    5. [2 marks] Explain why carbon monoxide, not carbon, directly reduces Fe₂O₃.
+        答：Coke first forms CO, which is a gas and contacts the ore better, reducing Fe₂O₃ to Fe.
+    6. [2 marks] State one product of the blast furnace other than iron.
+        答：Slag (calcium silicate) and waste gases (CO₂, CO, N₂).
+
+== 9.1.2.3 炼铁产物与炉渣 ==
+  练习题：
+    1. [2 marks] Write the equation for the formation of slag.
+        答：CaO(s) + SiO₂(s) → CaSiO₃(l).
+    2. [1 mark] State the approximate carbon content of pig iron.
+        答：About 4% carbon.
+    3. [2 marks] State the carbon content of steel and of cast iron.
+        答：Steel: 0.03–2% C; cast iron: >2% C.
+    4. [2 marks] Explain why slag floats on molten iron.
+        答：Slag is less dense than molten iron, so it rises to the top and is tapped off.
+    5. [2 marks] State the purpose of limestone in the blast furnace.
+        答：It decomposes to CaO, which reacts with sandy impurities to form slag.
+    6. [2 marks] Give one use of slag.
+        答：It is used in road building or as a building material.
+
+== 9.1.3.1 活泼金属电解提取 ==
+  练习题：
+    1. [2 marks] Write the equation for electrolysis of molten sodium chloride.
+        答：2NaCl(l) → 2Na(l) + Cl₂(g).
+    2. [2 marks] Explain why sodium is extracted by electrolysis, not carbon reduction.
+        答：Sodium is above carbon in the series, so carbon cannot reduce it; electrolysis forces decomposition.
+    3. [2 marks] State the product at the cathode during electrolysis of molten NaCl.
+        答：Sodium metal (Na(l)).
+    4. [1 mark] Name two metals extracted by electrolysis of their molten compounds.
+        答：Sodium, calcium, magnesium or aluminium (any two).
+    5. [2 marks] Explain why aqueous sodium chloride is not used to extract sodium.
+        答：Water would be reduced first and sodium would react with water to form NaOH and H₂.
+    6. [2 marks] State the term for loss of electrons at the anode.
+        答：Oxidation (e.g. 2Cl⁻ → Cl₂ + 2e⁻).
+
+== 9.1.3.2 铝的电解提取 ==
+  练习题：
+    1. [2 marks] Write the overall equation for aluminium extraction.
+        答：2Al₂O₃(l) → 4Al(l) + 3O₂(g).
+    2. [1 mark] State the purpose of cryolite.
+        答：It lowers the melting point of Al₂O₃, saving energy.
+    3. [2 marks] Write the half-equation at the cathode.
+        答：Al³⁺ + 3e⁻ → Al(l).
+    4. [2 marks] State the gas produced at the anode and what happens to the carbon anode.
+        答：Oxygen, O₂; it reacts with the carbon anode forming CO₂, so the anode wears away.
+    5. [2 marks] State the approximate melting point of Al₂O₃ with and without cryolite.
+        答：About 2000 °C alone, lowered to about 950 °C with cryolite.
+    6. [2 marks] Explain why aluminium oxide must be molten, not solid, for electrolysis.
+        答：Ions must be free to move to carry current; in the solid they are fixed in place.
+
+== 9.1.4.1 回收金属的意义 ==
+  练习题：
+    1. [2 marks] Give two reasons why recycling metals is better than extracting new metal.
+        答：Saves ore resources and uses much less energy, reducing pollution and landfill.
+    2. [1 mark] State whether metals lose their properties when recycled.
+        答：No, most metals keep their properties and can be recycled many times.
+    3. [2 marks] Explain one economic benefit of recycling aluminium.
+        答：It avoids the high cost of electrolysis, so recycling is cheaper than new extraction.
+    4. [2 marks] State one problem with recycling alloys.
+        答：Different metals must be sorted first; mixing lowers the quality of the recycled metal.
+    5. [2 marks] Name a metal that is widely recycled and one product made from it.
+        答：Aluminium; drinks cans (or steel; cars/buildings).
+    6. [2 marks] Explain how recycling reduces landfill.
+        答：Scrap metal is reused instead of discarded, so less waste is buried in landfill.
+
+== 9.2.1.1 合金定义 ==
+  练习题：
+    1. [2 marks] State whether an alloy is a compound or a mixture. Give a reason.
+        答：A mixture, because the components are not chemically bonded in fixed ratios.
+    2. [1 mark] Name the two main elements in steel.
+        答：Iron and carbon.
+    3. [2 marks] Give two examples of alloys and their elements.
+        答：Brass = Cu + Zn; bronze = Cu + Sn; steel = Fe + C.
+    4. [2 marks] Explain how an alloy is made.
+        答：By melting the main metal and mixing in other elements, then cooling.
+    5. [2 marks] State whether the elements in an alloy are in fixed proportions.
+        答：No; alloy composition can vary (not a fixed formula).
+    6. [2 marks] Explain why alloys are not pure substances.
+        答：They contain two or more elements mixed but not chemically bonded, so are mixtures.
+
+== 9.2.1.2 合金的性质 ==
+  练习题：
+    1. [2 marks] Explain, in terms of structure, why alloys are harder than pure metals.
+        答：Different-sized atoms disrupt the layers, so they cannot slide past each other easily.
+    2. [1 mark] State whether an alloy usually has a higher or lower melting point than its pure metal.
+        答：Usually lower.
+    3. [2 marks] State one property of alloys useful for jewellery and why.
+        答：Hardness/wear-resistance, so the item keeps its shape and shine.
+    4. [2 marks] Compare the malleability of an alloy with its pure metal.
+        答：The alloy is less malleable because the distorted layers resist bending.
+    5. [2 marks] Explain why pure gold is soft but 18-carat gold is harder.
+        答：Pure gold has regular layers that slide; added metals distort the layers, making it harder.
+    6. [2 marks] State one use of a low-melting alloy and why the low point matters.
+        答：Solder (Sn-Pb); it melts easily to join metals without heating them too much.
+
+== 9.2.2.1 钢（铁碳合金） ==
+  练习题：
+    1. [2 marks] State the carbon content of steel.
+        答：0.03–2% carbon.
+    2. [2 marks] State the carbon content of cast iron and steel; which is more brittle?
+        答：Cast iron >2% C, steel 0.03–2% C; cast iron is more brittle.
+    3. [1 mark] Name the element added to steel to make stainless steel.
+        答：Chromium (Cr).
+    4. [2 marks] Explain why high-carbon steel is harder but more brittle.
+        答：More carbon disrupts the iron layers, increasing hardness but reducing toughness.
+    5. [2 marks] State one use of low-carbon (mild) steel and why it suits that use.
+        答：Car bodies; it is malleable and can be shaped by pressing.
+    6. [2 marks] Explain the difference between steel and pure iron.
+        答：Steel is iron with controlled carbon (and other elements); pure iron is nearly carbon-free and softer.
+
+== 9.2.2.2 黄铜与青铜 ==
+  练习题：
+    1. [2 marks] Name the metals in brass and in bronze.
+        答：Brass = Cu + Zn; bronze = Cu + Sn.
+    2. [1 mark] Which alloy contains tin?
+        答：Bronze.
+    3. [2 marks] State one use of brass and why it is suitable.
+        答：Musical instruments/fittings; it is malleable and resists corrosion.
+    4. [2 marks] State one use of bronze and why it is suitable.
+        答：Statues/bearings; it is hard-wearing and resists corrosion.
+    5. [2 marks] Explain how brass differs from pure copper.
+        答：Adding zinc makes brass harder and stronger than pure copper.
+    6. [2 marks] State whether brass is a mixture or compound.
+        答：A mixture (Cu and Zn not chemically bonded in fixed ratio).
+
+== 9.2.2.3 铝合金与用途 ==
+  练习题：
+    1. [2 marks] State two properties that make aluminium alloys useful in aircraft.
+        答：Low density (light) and high strength.
+    2. [1 mark] Name one element added to aluminium to form an alloy.
+        答：Copper, magnesium or silicon.
+    3. [2 marks] Explain why aluminium resists corrosion.
+        答：It forms a thin, tough Al₂O₃ layer that blocks air and water.
+    4. [2 marks] Give one use of aluminium alloy other than aircraft and state why.
+        答：Drinks cans / window frames; light, strong and corrosion-resistant.
+    5. [2 marks] Compare the hardness of an aluminium alloy with pure aluminium.
+        答：The alloy is harder because added atoms distort the layers.
+    6. [2 marks] State why a low density matters for transport alloys.
+        答：Lighter vehicles use less fuel, improving efficiency.
+
+== 9.3.1.1 铁生锈需要水与氧气 ==
+  练习题：
+    1. [2 marks] Write the equation for the rusting of iron.
+        答：4Fe(s) + 3O₂(g) + 2xH₂O(l) → 2Fe₂O₃·xH₂O(s).
+    2. [2 marks] Describe an experiment to show both water and oxygen are needed for rusting.
+        答：Use three nails: (A) dry air, (B) boiled water + oil (no O₂), (C) water + air. Only C rusts.
+    3. [1 mark] State whether a nail in dry air rusts.
+        答：No; it lacks water.
+    4. [2 marks] State two things that speed up rusting.
+        答：Salt (ions) and acid increase the rate.
+    5. [2 marks] Explain why nail B (boiled water + oil) does not rust.
+        答：Boiling removes dissolved oxygen and oil blocks air, so no O₂ reaches the nail.
+    6. [2 marks] State the conditions needed for rust and what product forms.
+        答：Water + oxygen; hydrated iron(III) oxide, Fe₂O₃·xH₂O.
+
+== 9.3.1.2 铁锈的组成与特征 ==
+  练习题：
+    1. [2 marks] Give the formula of rust and describe its appearance.
+        答：Fe₂O₃·xH₂O; flaky, porous orange-brown solid.
+    2. [2 marks] Explain why rusting does not stop once it begins.
+        答：Rust is porous, so water and oxygen keep reaching the iron underneath.
+    3. [2 marks] Compare rust with the oxide layer on aluminium.
+        答：Rust is porous and unprotective; Al₂O₃ is dense and sticks, protecting the metal.
+    4. [1 mark] Is rust a compound or a mixture?
+        答：A hydrated compound (iron(III) oxide with water).
+    5. [2 marks] State why iron objects continue to lose mass as they rust.
+        答：Flaky rust falls away, exposing fresh iron, so corrosion spreads and metal is lost.
+    6. [2 marks] Explain why painting stops rust at a scratch but rust continues if untreated.
+        答：Paint blocks water/oxygen; at a scratch the exposed iron rusts and the porous rust spreads.
+
+== 9.3.2.1 涂覆保护法 ==
+  练习题：
+    1. [2 marks] State two coatings that prevent rust by barrier action.
+        答：Paint and grease (or plating with Zn/Sn/Cr).
+    2. [2 marks] Explain why tin, not zinc, is used to coat food cans.
+        答：Tin is non-toxic and does not react with food, forming a safe inner barrier.
+    3. [2 marks] State what happens if a painted iron surface is scratched to the metal.
+        答：Water and oxygen reach the iron, so that spot rusts.
+    4. [1 mark] Name a method of coating iron with a non-metal layer.
+        答：Painting, greasing or oiling.
+    5. [2 marks] Explain how plating with chrome protects iron.
+        答：Chrome forms a hard, unreactive barrier keeping out water and oxygen.
+    6. [2 marks] State why a tin can should not hold acidic food if the tin layer is broken.
+        答：Exposed iron rusts, and acid speeds the corrosion.
+
+== 9.3.2.2 牺牲阳极（镀锌/镁） ==
+  练习题：
+    1. [2 marks] Explain how zinc coating protects iron even when scratched.
+        答：Zinc is more reactive, so it oxidises first (sacrificially) and iron stays unreacted.
+    2. [1 mark] What is the name of zinc plating?
+        答：Galvanising.
+    3. [2 marks] Why are magnesium blocks attached to steel ship hulls?
+        答：Mg is more reactive than Fe, so it corrodes instead of the hull (sacrificial protection).
+    4. [2 marks] Write the oxidation half-equation for the sacrificial zinc anode.
+        答：Zn(s) → Zn²⁺(aq) + 2e⁻.
+    5. [2 marks] State which metal is sacrificed, Zn or Fe, and why.
+        答：Zn, because it is higher in the reactivity series and oxidises first.
+    6. [2 marks] Compare sacrificial protection with painting.
+        答：Painting is a barrier (fails if scratched); sacrificial protection still works when scratched.
+
+== 9.3.2.3 不锈钢与合金防锈 ==
+  练习题：
+    1. [2 marks] State the element that makes steel stainless and how it protects.
+        答：Chromium; it forms a dense Cr₂O₃ layer blocking water and oxygen.
+    2. [1 mark] Name one other element in stainless steel.
+        答：Nickel (Ni).
+    3. [2 marks] Explain how stainless steel differs from painted iron.
+        答：Stainless steel protects itself via its own oxide layer; paint is an external barrier.
+    4. [2 marks] State whether stainless steel can ever corrode.
+        答：Yes, strong acids/bases can damage the layer.
+    5. [2 marks] Explain why the chromium layer is called 'self-healing'.
+        答：If scratched, more Cr reacts with air to reform the oxide layer.
+    6. [2 marks] State one use of stainless steel and why it suits that use.
+        答：Cutlery/sinks; resists rust and is easy to clean.
+
+== 9.4.1.1 金属与稀酸反应通式 ==
+  练习题：
+    1. [2 marks] Write the equation for zinc with hydrochloric acid.
+        答：Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g).
+    2. [1 mark] State whether copper reacts with dilute sulfuric acid.
+        答：No; copper is below hydrogen.
+    3. [2 marks] Complete: Mg(s) + H₂SO₄(aq) → ……
+        答：MgSO₄(aq) + H₂(g).
+    4. [2 marks] State the gas produced when a metal above hydrogen reacts with dilute acid.
+        答：Hydrogen, H₂.
+    5. [2 marks] Explain why silver does not react with dilute HCl.
+        答：Silver is below hydrogen, so it cannot displace H⁺ from the acid.
+    6. [2 marks] Write the equation for iron with sulfuric acid.
+        答：Fe(s) + H₂SO₄(aq) → FeSO₄(aq) + H₂(g).
+
+== 9.4.1.2 反应剧烈程度 ==
+  练习题：
+    1. [2 marks] Put Mg, Zn, Fe in order of decreasing reaction rate with dilute HCl.
+        答：Mg > Zn > Fe.
+    2. [2 marks] A metal reacts faster than another with the same acid. What does this show?
+        答：It is more reactive.
+    3. [2 marks] Name two factors, other than reactivity, that change the rate with acid.
+        答：Acid concentration and temperature.
+    4. [1 mark] What gas measures the rate of a metal-acid reaction?
+        答：Hydrogen, H₂ (volume per unit time).
+    5. [2 marks] Explain why magnesium reacts faster than iron with the same acid.
+        答：Magnesium is higher in the reactivity series, so it loses electrons more readily.
+    6. [2 marks] State how to make the reaction slower without changing the metal.
+        答：Lower the acid concentration or the temperature.
+
+== 9.4.2.1 金属与水/水蒸气反应 ==
+  练习题：
+    1. [2 marks] Write the equation for iron with steam.
+        答：3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g).
+    2. [2 marks] Which of Cu, Na, Mg, Ca react with cold water?
+        答：Sodium and calcium; copper no, magnesium needs steam.
+    3. [2 marks] State the product of magnesium with steam.
+        答：Magnesium oxide and hydrogen: Mg(s) + H₂O(g) → MgO(s) + H₂(g).
+    4. [1 mark] Does copper react with steam?
+        答：No.
+    5. [2 marks] Explain why iron needs steam, not cold water, to react.
+        答：Iron is less reactive; it reacts only with the more energetic steam at high temperature.
+    6. [2 marks] State the product of calcium with water.
+        答：Calcium hydroxide and hydrogen: Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g).
+
+== 9.4.2.2 钾钠钙的剧烈反应 ==
+  练习题：
+    1. [2 marks] Write the equation for sodium with water and name the products.
+        答：2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). Products: sodium hydroxide and hydrogen.
+    2. [2 marks] Describe two observations when sodium is added to water.
+        答：It melts into a moving ball and fizzing (H₂) occurs; the solution turns phenolphthalein pink.
+    3. [1 mark] Why is sodium stored under oil?
+        答：To keep it from air and water.
+    4. [2 marks] Explain why the sodium-water solution turns phenolphthalein pink.
+        答：NaOH (an alkali) is formed, and phenolphthalein is pink in alkali.
+    5. [2 marks] Compare the vigour of potassium and sodium with water.
+        答：Potassium is more vigorous; it can ignite or explode, while sodium just melts and fizzes.
+    6. [2 marks] State the product of calcium with water and whether it is more or less vigorous than sodium.
+        答：Ca(OH)₂ + H₂; calcium is less vigorous than sodium.
+
+== 9.4.3.1 置换反应判断 ==
+  练习题：
+    1. [2 marks] Predict and write the equation for Zn in CuSO₄(aq).
+        答：Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s).
+    2. [2 marks] Will copper displace silver from AgNO₃? Write the equation.
+        答：Yes: Cu(s) + 2AgNO₃(aq) → Cu(NO₃)₂(aq) + 2Ag(s).
+    3. [2 marks] Explain why potassium cannot displace copper from solution directly.
+        答：K reacts with water first, forming KOH and H₂, so it cannot simply displace Cu²⁺.
+    4. [2 marks] State the observation when iron is placed in copper(II) sulfate.
+        答：Blue solution fades; pink/brown copper deposits on the iron.
+    5. [2 marks] Place Mg, Zn, Cu in order of ability to displace another metal.
+        答：Mg > Zn > Cu (most able to displace first).
+    6. [2 marks] Explain, using the series, whether silver displaces copper from CuSO₄.
+        答：No; Ag is below Cu, so it cannot displace Cu²⁺.
+
+== 9.4.3.2 铝表面氧化膜 ==
+  练习题：
+    1. [2 marks] Write the equation for the formation of the aluminium oxide layer.
+        答：4Al(s) + 3O₂(g) → 2Al₂O₃(s).
+    2. [2 marks] Explain why aluminium does not keep corroding like iron.
+        答：Al₂O₃ is dense and sticks to the surface, blocking air and water; rust is porous.
+    3. [2 marks] State whether Al₂O₃ is acidic, basic or amphoteric.
+        答：Amphoteric (reacts with both acids and bases).
+    4. [2 marks] Explain why aluminium seems unreactive though it is high in the series.
+        答：A thin oxide coat passivates it, hiding the reactive metal beneath.
+    5. [2 marks] State what happens if the oxide layer is scratched.
+        答：A new Al₂O₃ layer quickly reforms, protecting the metal again.
+    6. [2 marks] Give one use of aluminium that relies on its oxide layer.
+        答：Cooking foil / window frames; the layer resists corrosion.
+
+== 9.4.4.1 金属的导电与结构用途 ==
+  练习题：
+    1. [2 marks] Explain, in terms of electrons, why metals conduct electricity.
+        答：Delocalised electrons move through the metal under a voltage, carrying current.
+    2. [2 marks] Define 'malleable' and 'ductile'.
+        答：Malleable = hammered into shape; ductile = drawn into wire.
+    3. [1 mark] Name a metal used for electrical wires and why.
+        答：Copper (or aluminium); it conducts electricity well.
+    4. [2 marks] State whether an alloy conducts better or worse than its pure metal.
+        答：Usually worse, because distorted layers scatter electrons.
+    5. [2 marks] Give one use of metal that relies on malleability.
+        答：Car body panels (steel) or foil; can be shaped by hammering/pressing.
+    6. [2 marks] Explain why metals are good conductors of heat.
+        答：Delocalised electrons transfer kinetic energy quickly through the metal.
+
+== 9.4.4.2 金属腐蚀的经济成本 ==
+  练习题：
+    1. [2 marks] State two costs of metal corrosion to society.
+        答：Replacing/repairing structures, pipes, vehicles; lost production time.
+    2. [2 marks] Give one reason prevention is cheaper than the damage.
+        答：A cheap coating avoids far larger later replacement/repair costs.
+    3. [2 marks] Name one prevention method and its cost benefit.
+        答：Galvanising; small zinc cost protects steel for years.
+    4. [1 mark] Is the yearly cost of corrosion small or large?
+        答：Large (billions).
+    5. [2 marks] State why recycling also reduces corrosion cost.
+        答：Reusing metal avoids extraction and the energy/cost of new material.
+    6. [2 marks] Explain why design must balance protection cost against risk.
+        答：Over-protection wastes money; too little lets costly failures occur.

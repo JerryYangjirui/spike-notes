@@ -1,0 +1,485 @@
+== 5.1.1.1 原子结构 ==
+  英文术语：proton, neutron, electron, nucleon, atomic number Z, mass number A
+  国际定义：An atom consists of a tiny central nucleus containing protons and neutrons, surrounded by electrons in shells. The atomic number Z is the number of protons; the mass number A is the total number of protons and neutrons (nucleons). In a neutral atom the number of electrons equals the number of protons.
+  例题：
+    例1：A sodium atom has Z = 11 and A = 23. State the number of protons, neutrons and electrons.
+    解：protons = Z = 11; neutrons = A − Z = 23 − 11 = 12; electrons = protons = 11 (neutral atom).
+    例2：An ion has 17 protons and 18 electrons. State what this tells you about its charge.
+    解：Charge = protons − electrons = 17 − 18 = −1, so it is a chloride ion, Cl⁻.
+    例3：An oxygen-16 atom has Z = 8. State the number of neutrons and the number of electrons.
+    解：neutrons = A − Z = 16 − 8 = 8; electrons = 8 (neutral atom).
+  国内对照：人教版 八「原子的结构」
+  考点：由 A、Z 推中子数 = A − Z；原子/离子电子数判断
+  可视化：无
+  实验：PhET「Rutherford Scattering」看 α 散射证实核式模型
+  易错点：质量数 A 不是相对原子质量；离子电子数 ≠ 质子数
+  Spike提示词：某核 Z=11、A=23，求中子数并写出钠原子与钠离子的电子数。
+  趣味叙事：Spike 摇尾巴：「核里质子中子挤一团，外圈电子转圈圈，Z 是身份证号，A 是总重量！」
+
+== 5.1.1.2 同位素 ==
+  英文术语：isotope, same Z different N
+  国际定义：Isotopes of an element are atoms with the same number of protons (same atomic number Z) but a different number of neutrons (different mass number A). They have identical chemical properties because their electron arrangement is the same, but different nuclear properties.
+  例题：
+    例1：Carbon-12 and carbon-14 both have Z = 6. State the number of neutrons in each.
+    解：C-12: neutrons = 12 − 6 = 6. C-14: neutrons = 14 − 6 = 8. They differ by 2 neutrons.
+    例2：Explain why isotopes of an element have the same chemical properties.
+    解：Chemical reactions involve electrons; isotopes have the same proton number and the same electron arrangement, so their chemistry is identical.
+    例3：State one use of a radioactive isotope.
+    解：Carbon-14 is used in radioactive dating of formerly living material; technetium-99m is used as a medical tracer.
+  国内对照：人教版 九「同位素」
+  考点：同位素概念辨析；放射性同位素用途
+  可视化：无
+  实验：PhET「Radioactive Dating Game」用碳-14 定年
+  易错点：同位素化学性质几乎相同（电子排布同），仅核性质不同
+  Spike提示词：碳-12 与碳-14 的中子数差多少？为何化学性质相近？
+  趣味叙事：Spike 嗅了嗅：「同是碳兄弟，一个稳一个野，差在两颗中子，脾气大不同！」
+
+== 5.1.2.1 α 射线 ==
+  英文术语：alpha particle, He nucleus, ⁴₂He
+  国际定义：An alpha particle (α) is a helium nucleus, ⁴₂He, consisting of 2 protons and 2 neutrons. It has a relative charge of +2 and a large mass; it is strongly ionising but weakly penetrating (stopped by a sheet of paper).
+  例题：
+    例1：State the composition of an alpha particle and its penetrating power.
+    解：It is ⁴₂He (2 protons + 2 neutrons); it is stopped by paper and has the weakest penetration of the three radiations.
+    例2：A source emits alpha particles. State the material needed to stop them and why they are hazardous inside the body.
+    解：Paper stops them externally, but if ingested they are strongly ionising at close range and damage living cells.
+    例3：State the relative charge of an alpha particle.
+    解：+2 (two protons, no electrons).
+  国内对照：人教版 九「射线的种类」
+  考点：α 衰变质量数 −4、电荷数 −2；电离最强
+  可视化：无
+  实验：PhET「Alpha Decay」观察核放出 α
+  易错点：α 穿透最弱但体内危害大（电离强）
+  Spike提示词：写出镭-226 的 α 衰变方程。
+  趣味叙事：Spike 用纸挡住：「α 胖又慢，一张纸就拦住，可进了肚子最狠！」
+
+== 5.1.2.2 β 射线 ==
+  英文术语：beta particle, electron, ⁻¹₀e
+  国际定义：A beta-minus particle (β⁻) is a fast-moving electron, ⁻¹₀e, emitted when a neutron in the nucleus changes into a proton and an electron (plus an antineutrino). It has a relative charge of −1; its ionising power is moderate and it is stopped by a few millimetres of aluminium.
+  例题：
+    例1：In beta-minus decay a neutron changes. State the particles produced.
+    解：neutron → proton + electron (β⁻) + antineutrino. The atomic number Z increases by 1; A is unchanged.
+    例2：Carbon-14 decays by beta emission. State the product element and write the equation.
+    解：¹⁴₆C → ¹⁴₇N + ⁻¹₀e (+ antineutrino). Product is nitrogen-14.
+    例3：State the material that stops beta particles.
+    解：A few mm of aluminium (or a thin sheet of metal).
+  国内对照：人教版 九「β 射线」
+  考点：β 衰变质量数不变、电荷数 +1；穿透居中
+  可视化：无
+  实验：PhET「Beta Decay」观察中子转质子放电子
+  易错点：β 粒子来自核内中子衰变，非核外电子
+  Spike提示词：写出碳-14 的 β 衰变方程，产物是什么元素？
+  趣味叙事：Spike 追着电子跑：「β 是中子叛变成质子甩出的电子，穿透比 α 强一截！」
+
+== 5.1.2.3 γ 射线 ==
+  英文术语：gamma ray, photon, electromagnetic
+  国际定义：Gamma radiation (γ) is high-energy electromagnetic radiation (photons) emitted from an excited nucleus. It has no charge and negligible mass, so it does not change the atomic number Z or mass number A of the nucleus. It is weakly ionising but the most penetrating (stopped by thick lead or concrete).
+  例题：
+    例1：After an alpha decay a nucleus emits gamma radiation. State whether the element changes.
+    解：No. Gamma carries no charge and no nucleons, so Z and A are unchanged; the nucleus only loses excess energy.
+    例2：State the material best used to shield against gamma radiation.
+    解：Thick lead or several centimetres of concrete.
+    例3：Explain why gamma is often emitted together with alpha or beta decay.
+    解：The daughter nucleus is often left in an excited state; it drops to a lower energy state by emitting a gamma photon.
+  国内对照：人教版 九「γ 射线」
+  考点：γ 不改变 Z 与 A；穿透最强、电离最弱
+  可视化：无
+  实验：PhET「Alpha Decay / Beta Decay」观察伴随 γ
+  易错点：γ 是核从激发态回落时放的光子，不是粒子
+  Spike提示词：为何衰变后常伴随 γ？γ 会改变元素种类吗？
+  趣味叙事：Spike 缩成一团：「γ 是光子小飞刀，穿透最强，得用铅墙挡！」
+
+== 5.1.2.4 三种射线对比 ==
+  英文术语：ionising power vs penetrating power
+  国际定义：The three types of nuclear radiation differ in ionising and penetrating power. Alpha has the greatest ionising power and the least penetrating power (stopped by paper); gamma has the least ionising power and the greatest penetrating power (needs lead or concrete); beta is intermediate.
+  例题：
+    例1：Put alpha, beta and gamma in order of increasing penetrating power.
+    解：alpha < beta < gamma.
+    例2：Which radiation is most ionising? Which is most dangerous inside the body?
+    解：Alpha is most ionising; alpha is most dangerous inside the body because of strong ionisation at short range.
+    例3：State which radiation is not deflected by an electric field and why.
+    解：Gamma is neutral (no charge), so it is not deflected; alpha and beta are charged and are deflected.
+  国内对照：人教版 九「三种射线比较」
+  考点：排序（电离/穿透）；对应防护材料
+  可视化：无
+  实验：PhET「Alpha/Beta/Gamma 穿透演示」
+  易错点：电离与穿透成反比，易记反
+  Spike提示词：给 α、β、γ 按穿透力从弱到强排序。
+  趣味叙事：Spike 比划：「电离狠的跑不远，跑得远的电离软，物理里的跷跷板！」
+
+== 5.1.3.1 α 衰变方程 ==
+  英文术语：alpha decay equation
+  国际定义：In alpha decay the parent nucleus ᴬ_ZX emits an alpha particle ⁴₂He, giving a daughter nucleus ᴬ⁻⁴_Z⁻₂Y. Both mass number A and atomic number Z are conserved: A_parent = A_daughter + 4 and Z_parent = Z_daughter + 2.
+  例题：
+    例1：Write the alpha decay equation for uranium-238.
+    解：²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. Check: 238 = 234 + 4; 92 = 90 + 2.
+    例2：Radium-226 emits an alpha particle. Write the equation and name the product.
+    解：²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Product is radon-222.
+    例3：A nucleus ²¹⁰₈₄Po emits alpha. State the product's Z and A.
+    解：Z = 84 − 2 = 82; A = 210 − 4 = 206 (lead-206).
+  国内对照：人教版 九「衰变方程」
+  考点：配平 A 与 Z；推断产物元素
+  可视化：无
+  实验：PhET「Alpha Decay」实时看方程
+  易错点：漏写氦核的上标下标；Z 减 2 而非减 4
+  Spike提示词：铀-238 α 衰变后变成什么核？写出方程。
+  趣味叙事：Spike 啃着方程：「左搬右搬核子数守恒，丢个氦核，元素往前挪两格！」
+
+== 5.1.3.2 β 衰变方程 ==
+  英文术语：beta decay equation
+  国际定义：In beta-minus decay ᴬ_ZX → ᴬ_Z₊₁Y + ⁻¹₀e (+ antineutrino). The mass number A is unchanged and the atomic number increases by 1, because a neutron in the nucleus becomes a proton.
+  例题：
+    例1：Write the beta-minus decay equation for strontium-90.
+    解：⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁻¹₀e (+ antineutrino). Product is yttrium-90.
+    例2：Carbon-14 decays by beta emission. State the daughter's proton number.
+    解：Z increases by 1: 6 → 7, so the daughter is nitrogen (Z = 7).
+    例3：Show that mass number is conserved in ¹⁴₆C decay.
+    解：Left: A = 14. Right: 14 + 0 = 14. Conserved.
+  国内对照：人教版 九「β 衰变」
+  考点：Z 加 1、A 不变；中子数减 1
+  可视化：无
+  实验：PhET「Beta Decay」观察中子转质子
+  易错点：误以为 A 变；忘记反中微子（考纲常略写）
+  Spike提示词：写出锶-90 β 衰变方程，产物是哪种元素？
+  趣味叙事：Spike 翻跟头：「中子偷偷变质子，电子被甩出，元素右移一格！」
+
+== 5.1.4.1 半衰期定义 ==
+  英文术语：half-life, T½
+  国际定义：The half-life of a radioactive isotope is the time taken for the number of unstable nuclei in a sample (or its activity) to fall to half its initial value. After each half-life the remaining fraction is halved; the half-life is fixed for a given isotope and is not changed by temperature, pressure or chemical state.
+  例题：
+    例1：A sample has a half-life of 10 s. What fraction remains after 10 s and after 20 s?
+    解：After 1 half-life: 1/2. After 2 half-lives: 1/2 × 1/2 = 1/4.
+    例2：State whether heating a radioactive sample changes its half-life. Explain.
+    解：No. Half-life is a nuclear property and is independent of temperature and chemical environment.
+    例3：The activity of a source falls from 800 Bq to 400 Bq in 3 hours. State the half-life.
+    解：The activity halved in 3 hours, so T½ = 3 hours.
+  国内对照：人教版 九「半衰期」
+  考点：概念定义；半衰期不随外界条件改变
+  可视化：无
+  实验：PhET「Radioactive Dating Game」看指数衰减
+  易错点：半衰期是统计平均，不能用于单个原子；不受温度影响
+  Spike提示词：半衰期会不会因为加热而变短？为什么？
+  趣味叙事：Spike 数豆子：「每过一个 T½ 剩一半，像巧克力越分越少，跟火候无关！」
+
+== 5.1.4.2 半衰期计算 ==
+  英文术语：N = N₀ (1/2)ⁿ
+  国际定义：After n half-lives, where n = t / T½, the number of undecayed nuclei remaining is N = N₀ (1/2)ⁿ and the activity is A = A₀ (1/2)ⁿ.
+  例题：
+    例1：A sample has T½ = 20 min. What fraction remains after 80 min?
+    解：n = 80 / 20 = 4. Fraction = (1/2)⁴ = 1/16.
+    例2：A source has activity 640 Bq and T½ = 5 h. Find the activity after 15 h.
+    解：n = 15 / 5 = 3. A = 640 × (1/2)³ = 640 / 8 = 80 Bq.
+    例3：1000 nuclei, T½ = 2 days. How many remain after 6 days?
+    解：n = 6 / 2 = 3. N = 1000 × (1/2)³ = 1000 / 8 = 125 nuclei.
+  国内对照：人教版 九「半衰期计算」
+  考点：给定时间求剩余比例；指数衰减
+  可视化：无
+  实验：PhET「Radioactive Dating Game」验证
+  易错点：n 不一定是整数；用比例而非绝对量更稳
+  Spike提示词：T½=20 分钟，80 分钟后剩余几分之几？
+  趣味叙事：Spike 拍爪：「80 分是 4 个半期，剩 1/16，衰变像打折四折再四折！」
+
+== 5.1.4.3 半衰期图像与读数 ==
+  英文术语：decay curve, gradient
+  国际定义：A decay curve plots the number of undecayed nuclei (or activity) against time. It is an exponential decrease. The half-life can be read from the graph as the time for the value to fall from any point to half that value.
+  例题：
+    例1：On a decay curve the count falls from 400 to 200 counts/min between t = 2 min and t = 7 min. State T½.
+    解：The value halved over 7 − 2 = 5 min, so T½ = 5 min.
+    例2：A curve passes through (0, 800) and (4, 400). State the half-life and predict the value at t = 8 min.
+    解：T½ = 4 min. At t = 8 (two half-lives) value = 800 × (1/2)² = 200.
+    例3：Explain why the gradient of a decay curve is not constant.
+    解：The rate of decay is proportional to the number remaining, which decreases, so the gradient decreases continuously.
+  国内对照：人教版 九「衰变曲线」
+  考点：从曲线读 T½；斜率代表衰变速率
+  可视化：无
+  实验：PhET「Radioactive Dating Game」画曲线
+  易错点：曲线斜率处处不同；不能用某点瞬时值算 T½
+  Spike提示词：从给定衰变曲线读出 T½。
+  趣味叙事：Spike 追曲线：「曲线弯弯向下滑，找高度减半处的横坐标，就是半期！」
+
+== 5.1.5.1 探测器 ==
+  英文术语：Geiger counter, GM tube, ionisation
+  国际定义：A Geiger-Müller (GM) tube detects ionising radiation: radiation entering the tube ionises the gas, producing a pulse that is counted. A cloud chamber shows the tracks of ionising particles by condensation. The reading is a count rate (counts per second), not the true activity, and includes background radiation.
+  例题：
+    例1：State the principle by which a GM tube detects radiation.
+    解：Radiation ionises gas inside the tube; each ionisation produces a pulse that is counted, giving a count rate.
+    例2：A source gives a total count rate of 150 s⁻¹ and background is 30 s⁻¹. Find the count rate from the source alone.
+    解：Net = total − background = 150 − 30 = 120 s⁻¹.
+    例3：Name one other detector and what it shows.
+    解：A cloud chamber shows visible tracks of ionising particles by condensation of vapour.
+  国内对照：人教版 九「放射性的探测」
+  考点：GM 计数器原理；计数率单位
+  可视化：无
+  实验：PhET「Radioactive Dating Game」含计数器
+  易错点：计数率≠活度（含本底）；不同射线效率不同
+  Spike提示词：GM 计数器测到的是活度还是计数率？为何要扣本底？
+  趣味叙事：Spike 听哒哒声：「咔哒一下一个粒子，盖革管像数豆子的机器！」
+
+== 5.1.5.2 本底辐射 ==
+  英文术语：background radiation
+  国际定义：Background radiation is ionising radiation present all around us from natural sources (cosmic rays, radon gas in the air, rocks and soil) and human-made sources. To find the radiation from a source, subtract the background count rate from the total count rate.
+  例题：
+    例1：Total count rate = 80 s⁻¹, background = 20 s⁻¹. Find the source count rate.
+    解：80 − 20 = 60 s⁻¹.
+    例2：Name two sources of background radiation.
+    解：Cosmic rays from space and radon gas from the ground and rocks.
+    例3：Explain why background must be measured before using a GM tube on a source.
+    解：The GM tube counts all radiation; subtracting the background gives the true count rate due to the source.
+  国内对照：人教版 九「本底辐射」
+  考点：测量须扣本底；本底来源
+  可视化：无
+  实验：PhET「Radioactive Dating Game」对比有无源
+  易错点：净计数率 = 总计数率 − 本底
+  Spike提示词：总计数率 80/s、本底 20/s，源的真实计数率多少？
+  趣味叙事：Spike 缩鼻子：「空气里也有微量辐射，测源要先减掉这层底噪！」
+
+== 5.1.6.1 辐射危害 ==
+  英文术语：ionising damage, somatic / genetic
+  国际定义：Ionising radiation can break chemical bonds and damage DNA in cells, causing cell death or mutations. The greatest hazard is from radiation inside the body (swallowed or inhaled), where alpha is most dangerous because it is strongly ionising at very short range.
+  例题：
+    例1：Explain why an alpha source outside the body is less dangerous than a gamma source, but inside the body alpha is more dangerous.
+    解：Alpha cannot penetrate skin, so external alpha is harmless; but if ingested it is strongly ionising at close range. Gamma penetrates the body from outside but is weakly ionising.
+    例2：State two effects of radiation damage to cells.
+    解：Cell death and genetic mutations (which may lead to cancer).
+    例3：Which radiation is most hazardous if eaten? Give the reason.
+    解：Alpha, because it is the most strongly ionising and deposits all its energy in nearby tissue.
+  国内对照：人教版 九「放射性的危害」
+  考点：α 体内危害最大；随机性效应
+  可视化：无
+  实验：无
+  易错点：外部 α 不危险（穿不透皮），体内 α 极危险
+  Spike提示词：为何 α 源拿在手里比 γ 源更安全，吞下却更危险？
+  趣味叙事：Spike 戴墨镜：「α 出不了皮肤，可进肚子里横冲直撞，千万别吃！」
+
+== 5.1.6.2 防护措施 ==
+  英文术语：shielding, time-distance-shielding
+  国际定义：Radiation exposure is reduced by three principles: limit time of exposure, maximise distance from the source (intensity falls as 1/r²), and use shielding (lead or thick concrete for gamma, paper for alpha, aluminium for beta).
+  例题：
+    例1：A worker doubles the distance from a source. By what factor does the radiation intensity fall?
+    解：Intensity ∝ 1/r², so doubling r gives 1/2² = 1/4 of the original intensity.
+    例2：State the best shield for a gamma source.
+    解：Thick lead or thick concrete.
+    例3：Name the three protection principles.
+    解：Time, distance, shielding.
+  国内对照：人教版 九「放射性的防护」
+  考点：三原则应用；不同射线屏蔽材料
+  可视化：无
+  实验：无
+  易错点：距离平方反比常被忽略；铅挡 γ、纸挡 α
+  Spike提示词：距离加倍，辐射强度变几分之几？
+  趣味叙事：Spike 退后两步：「离远点强度变四分之一，最便宜的防护就是别凑近！」
+
+== 5.1.7.1 医疗与工业应用 ==
+  英文术语：tracer, radiotherapy, thickness gauge
+  国际定义：Radioisotopes are used as tracers (e.g. technetium-99m to image organs), in radiotherapy (gamma rays to kill cancer cells), and in industry (beta sources to measure the thickness of paper or metal foil, since absorption depends on thickness).
+  例题：
+    例1：Why is a beta source used to measure the thickness of aluminium foil rather than a gamma source?
+    解：Beta is partly absorbed by the foil, so the transmitted count changes with thickness; gamma is too penetrating and barely changes.
+    例2：State one medical use of gamma radiation and why it is suitable.
+    解：Radiotherapy to destroy tumours; gamma penetrates deep into tissue.
+    例3：Name an isotope used as a medical tracer.
+    解：Technetium-99m.
+  国内对照：人教版 九「放射性应用」
+  考点：各应用对应射线类型；优点
+  可视化：无
+  实验：PhET「Radioactive Dating Game」含示踪思路
+  易错点：治癌用 γ（穿透深）；测厚用 β（穿透随厚度变）
+  Spike提示词：测铝箔厚度为什么用 β 而非 γ？
+  趣味叙事：Spike 当医生：「γ 照进深处杀肿瘤，β 穿过薄箔知厚薄，射线各有用场！」
+
+== 5.1.7.2 考古与烟雾报警 ==
+  英文术语：carbon dating, smoke detector (Am-241)
+  国际定义：Carbon dating uses carbon-14, which is taken in by living things and decays after death with a known half-life; the remaining fraction gives the time since death (reliable up to about 50 000 years). Smoke detectors use an americium-241 alpha source to ionise air between two plates; smoke reduces the current and triggers the alarm.
+  例题：
+    例1：Can a bone 1 000 000 years old be dated by carbon-14? Explain.
+    解：No. After ~50 000 years almost no carbon-14 remains, so the method is unreliable for such an old sample.
+    例2：State the isotope used in a smoke detector and the radiation type emitted.
+    解：Americium-241, which emits alpha particles.
+    例3：Explain how a smoke detector works.
+    解：The alpha source ionises air, allowing a small current; smoke particles absorb ions, reducing the current and setting off the alarm.
+  国内对照：人教版 九「放射性应用」
+  考点：碳-14 适用年代上限（约 5 万年内）；烟感用 α
+  可视化：无
+  实验：PhET「Radioactive Dating Game」做碳定年
+  易错点：碳-14 只对曾存活的有机体有效；太老则所剩极少不可测
+  Spike提示词：一根百万年前的骨头能用碳-14 定年吗？
+  趣味叙事：Spike sniff 年代：「碳-14 只管五万年内的老骨头，更老的得换招！」
+
+== 5.2.1.1 裂变定义 ==
+  英文术语：nuclear fission, U-235 + n
+  国际定义：Nuclear fission is the splitting of a large unstable nucleus (e.g. uranium-235) into two smaller nuclei when it absorbs a neutron. The process releases energy and usually two or three further neutrons.
+  例题：
+    例1：Uranium-235 absorbs one neutron and undergoes fission. State how many neutrons are typically released.
+    解：Typically 2 or 3 further neutrons are released.
+    例2：State the mass numbers before and after a fission event in general terms.
+    解：The total mass number is conserved; the parent (with the captured neutron) splits into two fission fragments plus released neutrons.
+    例3：Explain why energy is released in fission.
+    解：The total mass of the products is slightly less than the mass of the reactants; the lost mass becomes energy (E = mc²).
+  国内对照：人教版 九「核裂变」
+  考点：裂变产物不固定；质量亏损转能量
+  可视化：无
+  实验：PhET「Nuclear Fission」「Chain Reaction」
+  易错点：裂变产物多为放射性碎片；每次并非放出固定核
+  Spike提示词：铀-235 吸收一个中子后通常放出几个中子？
+  趣味叙事：Spike 掰断大骨头：「重核一分为二，崩出中子还放热，骨头变小块！」
+
+== 5.2.1.2 链式反应 ==
+  英文术语：chain reaction, critical mass
+  国际定义：A chain reaction occurs when neutrons released by one fission cause further fissions, which release more neutrons, and so on. For a self-sustaining reaction the neutron population must be maintained; this requires at least the critical mass of fuel.
+  例题：
+    例1：Explain what is meant by critical mass.
+    解：The minimum mass of fissile material needed so that, on average, one neutron from each fission causes one further fission (steady rate).
+    例2：Why does a reactor control the number of neutrons?
+    解：Too few neutrons stops the chain; too many makes it uncontrolled. Control rods absorb excess neutrons to keep the rate steady.
+    例3：State what happens if the mass of fuel is below critical mass.
+    解：Too many neutrons escape or are absorbed without causing fission, so the chain reaction dies out.
+  国内对照：人教版 九「链式反应」
+  考点：临界质量概念；可控 vs 不可控
+  可视化：无
+  实验：PhET「Chain Reaction」演示自持
+  易错点：低于临界质量链式中止；中子逃逸/被俘获会断链
+  Spike提示词：为何反应堆要控制中子数量？临界质量是什么？
+  趣味叙事：Spike 多米诺：「一个裂变撞出几个，雪球越滚越大，临界质量才滚得动！」
+
+== 5.2.1.3 裂变产物与废料 ==
+  英文术语：fission fragments, radioactive waste
+  国际定义：Fission fragments are the smaller nuclei produced; they are usually neutron-rich and radioactive. The waste must be cooled and stored safely for a long time because the fragments remain hazardous.
+  例题：
+    例1：State the source of the radioactivity in nuclear waste.
+    解：The fission fragments are radioactive (neutron-rich), so the waste is hazardous, not only the original uranium.
+    例2：Explain why nuclear waste must be stored for a long time.
+    解：The fission fragments have long half-lives, so their activity falls only slowly and they remain dangerous for many years.
+    例3：Name one difficulty in disposing of nuclear waste.
+    解：It stays radioactive for thousands of years and must be isolated from people and the environment.
+  国内对照：人教版 九「核废料」
+  考点：废料放射性来源；处理难点
+  可视化：无
+  实验：无
+  易错点：废料危害来自碎片而非原始铀
+  Spike提示词：核废料的主要放射性来自哪里？
+  趣味叙事：Spike 捂鼻子：「碎块比原铀还野，得关进厚墙里冷静几十年！」
+
+== 5.2.2.1 反应堆结构 ==
+  英文术语：reactor core, moderator, control rod
+  国际定义：A thermal nuclear reactor contains fuel (e.g. uranium dioxide), a moderator (graphite or water) that slows fast neutrons so they are more likely to cause fission, and control rods (boron or cadmium) that absorb neutrons to control the rate. Heat is removed to produce steam that drives a turbine.
+  例题：
+    例1：State the role of the moderator and of the control rods.
+    解：The moderator slows neutrons to thermal speeds; control rods absorb neutrons to keep the chain reaction steady.
+    例2：What happens if control rods are pushed fully in?
+    解：They absorb many neutrons, so the fission rate falls and the reactor shuts down.
+    例3：Name the fuel commonly used in a thermal reactor.
+    解：Uranium-235 (as uranium dioxide, UO₂).
+  国内对照：人教版 九「核电站」
+  考点：各部件作用；热能→蒸汽→涡轮→电
+  可视化：无
+  实验：PhET「Nuclear Fission」含控制棒
+  易错点：慢化剂减速中子（非吸收）；控制棒吸收中子
+  Spike提示词：控制棒插深会怎样？慢化剂起什么作用？
+  趣味叙事：Spike 拉拉杆：「硼棒插深吃中子、火慢下来，慢化剂把中子劝慢好撞上！」
+
+== 5.2.2.2 控制与安全 ==
+  英文术语：thermal reactor, coolant
+  国际定义：A coolant (water or gas) carries heat from the core to generate electricity. Safety systems include control rods that can be fully inserted to shut down the reactor, and several containment barriers to prevent the release of radioactive material. Even after shut-down, decay heat must still be removed.
+  例题：
+    例1：Explain why cooling must continue after the reactor is shut down.
+    解：Fission fragments remain radioactive and produce decay heat; without cooling the core could overheat.
+    例2：State one safety barrier in a reactor.
+    解：The steel pressure vessel and concrete containment building prevent escape of radiation.
+    例3：State the function of the coolant.
+    解：It transfers thermal energy from the core to the heat exchanger / steam generator.
+  国内对照：人教版 九「反应堆安全」
+  考点：停堆机制；三道屏障
+  可视化：无
+  实验：无
+  易错点：停堆后衰变热仍需冷却；安全壳防泄漏
+  Spike提示词：停堆后为何还要继续冷却？
+  趣味叙事：Spike 守阀门：「熄火了余烬还烫，不冷却就炸锅，安全壳是最后一道墙！」
+
+== 5.2.2.3 冷却剂与慢化剂辨析 ==
+  英文术语：coolant vs moderator
+  国际定义：The coolant removes heat from the core (water, carbon dioxide or liquid metal). The moderator slows neutrons (water or graphite). In a pressurised water reactor both roles can be filled by the same water.
+  例题：
+    例1：State the difference between a moderator and a coolant.
+    解：The moderator slows neutrons to aid fission; the coolant carries heat away from the core.
+    例2：In a pressurised water reactor, what substance acts as both?
+    解：Water acts as both moderator and coolant.
+    例3：Why must the moderator not absorb too many neutrons?
+    解：If it absorbed many neutrons, too few would remain to sustain the chain reaction.
+  国内对照：人教版 九「反应堆部件」
+  考点：区分传热与减速功能
+  可视化：无
+  实验：PhET「Nuclear Fission」
+  易错点：把慢化剂当冷却剂；重水慢化但吸收少
+  Spike提示词：慢化剂与冷却剂功能有何不同？
+  趣味叙事：Spike 分两桶：「一桶降温一桶劝慢，别把冷水当减速带！」
+
+== 5.2.3.1 聚变定义 ==
+  英文术语：nuclear fusion, D + T → He + n
+  国际定义：Nuclear fusion is the joining of two light nuclei to form a heavier nucleus, releasing energy. For example, deuterium and tritium fuse: ²₁H + ³₁H → ⁴₂He + ¹₀n. Fusion needs very high temperature and pressure and releases more energy per kilogram than fission.
+  例题：
+    例1：Write the fusion equation for deuterium and tritium.
+    解：²₁H + ³₁H → ⁴₂He + ¹₀n + energy.
+    例2：State one condition needed for fusion to occur.
+    解：A very high temperature (millions of degrees) so nuclei have enough kinetic energy to overcome repulsion.
+    例3：State the source of the Sun's energy.
+    解：Nuclear fusion of hydrogen into helium in its core.
+  国内对照：人教版 九「核聚变」
+  考点：恒星能量来源；单位质量释放多于裂变
+  可视化：无
+  实验：PhET「Alpha Decay」仅示意；聚变无直接 PhET
+  易错点：聚变需上亿度点燃；产物 He 稳定
+  Spike提示词：太阳靠什么反应产能？聚变与裂变的产物有何不同？
+  趣味叙事：Spike 点火：「两个轻核抱一起变氦，放出大能量，太阳天天在办婚礼！」
+
+== 5.2.3.2 聚变电站前景 ==
+  英文术语：tokamak, plasma confinement
+  国际定义：Controlled fusion requires confining a very hot plasma, using magnetic confinement (tokamak) or inertial confinement. Its advantages are abundant fuel (from water), no long-lived radioactive waste, and no risk of a meltdown; the main difficulty is reaching and maintaining the ignition temperature.
+  例题：
+    例1：State two advantages of fusion over fission.
+    解：Fuel is abundant (from seawater) and it produces little long-lived radioactive waste; there is no chain-reaction meltdown risk.
+    例2：Name one method used to confine fusion plasma.
+    解：Magnetic confinement in a tokamak.
+    例3：State the main difficulty preventing commercial fusion power.
+    解：Reaching and sustaining the extremely high temperature needed for ignition.
+  国内对照：人教版 九「可控聚变」
+  考点：聚变优点（清洁、燃料丰）；难点（点火温度）
+  可视化：无
+  实验：无
+  易错点：尚未商业并网；与裂变安全特性不同
+  Spike提示词：为何聚变被认为比裂变更安全清洁？
+  趣味叙事：Spike 望聚变堆：「海水里全是燃料，又不留长寿命废料，可惜火太难点着！」
+
+== 5.2.4.1 E = mc² ==
+  英文术语：mass defect, E = mc², c = 3.0×10⁸ m/s
+  国际定义：The mass defect Δm is the difference between the total mass of the separate nucleons and the mass of the bound nucleus. The energy released is E = Δm c², where c = 3.0 × 10⁸ m/s. Because c² is very large, a tiny mass loss gives a huge energy release.
+  例题：
+    例1：A reaction has a mass defect of 0.1 u. Using 1 u·c² ≈ 931 MeV, find the energy released.
+    解：E = 0.1 × 931 MeV ≈ 93 MeV.
+    例2：A mass of 0.002 kg is converted to energy. Calculate E (c = 3.0 × 10⁸ m/s).
+    解：E = Δm c² = 0.002 × (3.0 × 10⁸)² = 0.002 × 9.0 × 10¹⁶ = 1.8 × 10¹⁴ J.
+    例3：Explain why a small mass loss gives a large energy.
+    解：c² ≈ 9 × 10¹⁶ m²/s² is enormous, so even a tiny Δm produces a very large E.
+  国内对照：人教版 九「质能方程」
+  考点：单位换算（1 u·c² ≈ 931 MeV）；能量巨大
+  可视化：无
+  实验：无
+  易错点：c² 极大故微小质量亏换巨大能量；勿漏平方
+  Spike提示词：质量亏损 0.1 u 约释放多少 MeV？
+  趣味叙事：Spike 瞪大眼：「丢一丁点质量，乘光速平方，爆出吓死狗的能量！」
+
+== 5.2.4.2 结合能概念 ==
+  英文术语：binding energy, BE per nucleon
+  国际定义：The binding energy of a nucleus is the energy needed to separate it into its individual protons and neutrons. The binding energy per nucleon is greatest for nuclei near iron, so both fusion (light nuclei) and fission (heavy nuclei) move towards greater stability and release energy.
+  例题：
+    例1：Explain why iron is the most stable nucleus.
+    解：Iron has the highest binding energy per nucleon, so the most energy is needed to break it apart.
+    例2：Why do both fission and fusion release energy?
+    解：Both move products towards higher binding energy per nucleon (towards the iron peak), releasing the difference as energy.
+    例3：On a binding-energy-per-nucleon graph, where is the peak?
+    解：Near iron (around mass number 56).
+  国内对照：人教版 九「结合能」
+  考点：结合能曲线形状；铁最稳
+  可视化：无
+  实验：无
+  易错点：平均结合能越大越稳定；铁峰解释两反应释能
+  Spike提示词：为何铁最稳定？聚变与裂变为何都放能？
+  趣味叙事：Spike 爬山坡：「结合能曲线像小山，铁在山顶最稳，两边都往山顶滚放能！」

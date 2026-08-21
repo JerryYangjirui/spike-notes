@@ -1,0 +1,337 @@
+== 3.3.1.1 质量分数计算 ==
+  练习题：
+    1. [2 marks] Calculate the percentage by mass of carbon in carbon dioxide, CO₂. (Aᵣ: C = 12, O = 16)
+        答：Mᵣ(CO₂) = 12 + 32 = 44. %C = (12 ÷ 44) × 100% = 27.3% (3 s.f.).
+    2. [2 marks] Calculate the percentage by mass of oxygen in water, H₂O. (Aᵣ: H = 1, O = 16)
+        答：Mᵣ(H₂O) = 18. %O = (16 ÷ 18) × 100% = 88.9% (3 s.f.).
+    3. [2 marks] A sample of calcium carbonate, CaCO₃, contains 40.0% calcium by mass. Find the mass of calcium in 50.0 g of the sample.
+        答：mass Ca = (40.0 ÷ 100) × 50.0 = 20.0 g.
+    4. [1 mark] Write the formula used to calculate the percentage by mass of an element in a compound.
+        答：% by mass = (mass of element in one mole ÷ Mᵣ of compound) × 100%.
+    5. [2 marks] Determine the percentage by mass of nitrogen in ammonium nitrate, NH₄NO₃. (Aᵣ: N = 14, H = 1, O = 16)
+        答：Mᵣ = 14 + 4 + 14 + 48 = 80. Mass of N = 28. %N = (28 ÷ 80) × 100% = 35.0%.
+    6. [2 marks] Explain why the total of all mass percentages in a compound equals 100%.
+        答：The percentages are fractions of the total mass, and all the mass belongs to the elements present, so they sum to 100%.
+
+== 3.3.1.2 质量分数应用 ==
+  练习题：
+    1. [2 marks] A fertiliser is 15% nitrogen by mass. Calculate the mass of nitrogen in 400 g of fertiliser.
+        答：mass N = (15 ÷ 100) × 400 = 60 g.
+    2. [2 marks] Sodium chloride, NaCl, is found to contain 39% sodium by mass. Using Aᵣ Na = 23, Cl = 35.5, show that this is correct to 3 s.f.
+        答：Mᵣ(NaCl) = 58.5. %Na = (23 ÷ 58.5) × 100% = 39.3%. This agrees with 39% (rounding).
+    3. [2 marks] A compound is analysed as 50% sulfur and 50% oxygen by mass. State whether the percentages are reasonable and explain.
+        答：Reasonable: S and O percentages sum to 100%, which is expected for a pure compound containing only those elements.
+    4. [1 mark] State one use of percentage composition in everyday chemistry.
+        答：Comparing the nutrient content of fertilisers (or checking the purity of a sample).
+    5. [2 marks] A 10.0 g sample of a metal oxide is 80.0% by mass metal. Calculate the mass of oxygen in the sample.
+        答：mass metal = 8.00 g; mass O = 10.0 − 8.00 = 2.00 g.
+    6. [2 marks] Explain how percentage composition can be used to detect an error in an analysis.
+        答：If the percentages of all elements do not sum to about 100%, a calculation or measurement error has occurred.
+
+== 3.3.2.1 实验式推导 ==
+  练习题：
+    1. [3 marks] A compound contains 40.0% C, 6.7% H and 53.3% O by mass. Calculate its empirical formula. (Aᵣ: C = 12, H = 1, O = 16)
+        答：moles: C = 40.0 ÷ 12 = 3.33, H = 6.7 ÷ 1 = 6.7, O = 53.3 ÷ 16 = 3.33. Ratio = 1 : 2 : 1. Empirical formula = CH₂O.
+    2. [2 marks] A compound has 3.0 g of carbon combining with 0.50 g of hydrogen. Find the empirical formula. (Aᵣ: C = 12, H = 1)
+        答：moles C = 3.0 ÷ 12 = 0.25, H = 0.50 ÷ 1 = 0.50. Ratio C:H = 1 : 2. Empirical formula = CH₂.
+    3. [2 marks] State the first step in finding an empirical formula from percentage composition.
+        答：Divide the mass (or %) of each element by its Aᵣ to get the mole ratio.
+    4. [3 marks] Magnesium oxide contains 60.3% magnesium and 39.7% oxygen by mass. Find its empirical formula. (Aᵣ: Mg = 24, O = 16)
+        答：moles Mg = 60.3 ÷ 24 = 2.51, O = 39.7 ÷ 16 = 2.48. Ratio ≈ 1 : 1. Empirical formula = MgO.
+    5. [2 marks] Explain why a mole ratio must be simplified to whole numbers for an empirical formula.
+        答：An empirical formula shows the simplest whole-number ratio of atoms, so the ratio must be integers (multiply if needed).
+
+== 3.3.2.2 约简技巧与易错 ==
+  练习题：
+    1. [1 mark] A mole ratio is found to be C : H = 1 : 1.5. What should be done to obtain whole numbers?
+        答：Multiply the whole ratio by 2, giving C : H = 2 : 3.
+    2. [2 marks] A ratio C : H : O = 1 : 1.33 : 1 is obtained. Determine the empirical formula.
+        答：Multiply by 3: C : H : O = 3 : 4 : 3. Empirical formula = C₃H₄O₃.
+    3. [1 mark] State the rule for simplifying a mole ratio to an empirical formula.
+        答：Divide all values by the smallest, then multiply by a small integer if a non-integer remains.
+    4. [2 marks] A mole ratio N : O = 2 : 5 is found. State the empirical formula and whether further simplification is needed.
+        答：Both are whole numbers with no common factor, so no simplification needed; empirical formula = N₂O₅.
+    5. [2 marks] A ratio is C : H = 1 : 2.5. Give the empirical formula.
+        答：Multiply by 2: C : H = 2 : 5. Empirical formula = C₂H₅.
+
+== 3.3.3.1 分子式推导 ==
+  练习题：
+    1. [2 marks] A compound has empirical formula CH₂ and Mᵣ = 42. Find its molecular formula. (Aᵣ: C = 12, H = 1)
+        答：empirical mass = 14. n = 42 ÷ 14 = 3. Molecular formula = (CH₂)₃ = C₃H₆.
+    2. [2 marks] Benzene has empirical formula CH and Mᵣ = 78. Determine its molecular formula. (Aᵣ: C = 12, H = 1)
+        答：empirical mass = 13. n = 78 ÷ 13 = 6. Molecular formula = (CH)₆ = C₆H₆.
+    3. [1 mark] Write the relationship between molecular formula, empirical formula and n.
+        答：molecular formula = (empirical formula)ₙ, where n = Mᵣ ÷ empirical-formula mass.
+    4. [2 marks] A compound has empirical formula HO and Mᵣ = 34. Find the molecular formula. (Aᵣ: H = 1, O = 16)
+        答：empirical mass = 17. n = 34 ÷ 17 = 2. Molecular formula = H₂O₂.
+    5. [2 marks] Explain why n must be a whole number.
+        答：A molecule contains a whole number of atoms of each element, so the multiple of the empirical formula must be an integer.
+
+== 3.3.3.2 n 整数验证 ==
+  练习题：
+    1. [2 marks] An empirical formula has mass 15 and Mᵣ = 42. State whether n is reasonable and explain.
+        答：n = 42 ÷ 15 = 2.8, not a whole number, so it is not reasonable; re-check the empirical formula or Mᵣ.
+    2. [2 marks] Empirical formula mass = 14 and Mᵣ = 56. Find n and the molecular formula if the empirical formula is CH₂.
+        答：n = 56 ÷ 14 = 4. Molecular formula = (CH₂)₄ = C₄H₈.
+    3. [1 mark] State the condition that the value of n must satisfy.
+        答：n must be a positive whole number.
+    4. [2 marks] A student finds n = 3.5 from their data. State what this indicates.
+        答：An error in the empirical formula or the Mᵣ value, because n cannot be a fraction.
+    5. [2 marks] Empirical formula mass = 16 (CH₄) and a compound has Mᵣ = 48. Find n and the molecular formula.
+        答：n = 48 ÷ 16 = 3. Molecular formula = (CH₄)₃ = C₃H₁₂.
+
+== 3.3.4.1 结晶水合物 ==
+  练习题：
+    1. [1 mark] Write the formula of hydrated copper(II) sulfate containing five water molecules per formula unit.
+        答：CuSO₄·5H₂O.
+    2. [2 marks] State the colour change when hydrated copper(II) sulfate is heated, and name the product.
+        答：Blue changes to white; the product is anhydrous copper(II) sulfate, CuSO₄(s).
+    3. [2 marks] Explain how anhydrous copper(II) sulfate can be used to test for water.
+        答：Anhydrous CuSO₄ is white; it turns blue when it re-forms the hydrated salt CuSO₄·5H₂O, showing water is present.
+    4. [1 mark] State what the dots in CuSO₄·5H₂O represent.
+        答：Water of crystallisation (5 water molecules per formula unit).
+    5. [2 marks] Write the equation for heating blue hydrated copper(II) sulfate.
+        答：CuSO₄·5H₂O(s) → CuSO₄(s) + 5H₂O(g).
+
+== 3.3.4.2 结晶水数计算 ==
+  练习题：
+    1. [3 marks] 1.25 g of CuSO₄·xH₂O loses 0.45 g of water on heating. Find x. (Mᵣ: CuSO₄ = 159.5, H₂O = 18.0)
+        答：mass CuSO₄ = 0.80 g; moles CuSO₄ = 0.80 ÷ 159.5 = 5.02 × 10⁻³; moles H₂O = 0.45 ÷ 18.0 = 2.50 × 10⁻²; ratio = 1 : 4.98 ≈ 1 : 5; x = 5.
+    2. [3 marks] 4.76 g of MgSO₄·xH₂O gives 2.32 g of anhydrous MgSO₄ on heating. Find x. (Mᵣ: MgSO₄ = 120, H₂O = 18.0)
+        答：mass H₂O = 2.44 g; moles MgSO₄ = 2.32 ÷ 120 = 0.0193; moles H₂O = 2.44 ÷ 18.0 = 0.136; ratio = 1 : 7.0; x = 7.
+    3. [2 marks] State the relationship used to find x from the masses.
+        答：x = (moles of H₂O) ÷ (moles of anhydrous salt), giving the mole ratio salt : water = 1 : x.
+    4. [2 marks] Explain why x must be a whole number.
+        答：A crystal contains a fixed, whole number of water molecules per formula unit.
+
+== 4.1.1.1 电解与电解质条件 ==
+  练习题：
+    1. [2 marks] State whether solid sodium chloride conducts electricity. Give a reason.
+        答：No, because in the solid the ions are fixed in the lattice and cannot move to carry charge.
+    2. [2 marks] Explain why molten lead(II) bromide conducts electricity.
+        答：When molten the ionic lattice breaks down and Pb²⁺ and Br⁻ ions are free to move and carry current.
+    3. [1 mark] Define an electrolyte.
+        答：A substance that conducts electricity when molten or in aqueous solution because it contains mobile ions.
+    4. [2 marks] Explain why a solution of sugar does not conduct electricity.
+        答：Sugar does not ionise in water, so there are no mobile ions to carry charge.
+    5. [2 marks] State two conditions needed for a substance to be electrolysed.
+        答：It must be molten or in aqueous solution, and it must contain freely moving ions.
+    6. [2 marks] Explain why solid copper(II) sulfate does not conduct but its aqueous solution does.
+        答：Solid CuSO₄ has fixed ions; in solution the ions are free to move, so the solution conducts.
+
+== 4.1.1.2 电离与导电 ==
+  练习题：
+    1. [2 marks] Explain why sodium chloride solution conducts but pure water is a poor conductor.
+        答：NaCl solution has free Na⁺ and Cl⁻ ions carrying charge; pure water has almost no ions, so little current flows.
+    2. [1 mark] State the particles that carry current through an electrolyte.
+        答：Mobile ions (not electrons, unlike in metals).
+    3. [2 marks] Give one example of a non-electrolyte and explain its behaviour.
+        答：Sugar solution: sugar does not form ions, so the solution does not conduct electricity.
+    4. [2 marks] Explain, in terms of ions, how an electrolyte conducts in aqueous solution.
+        答：The solute ionises into ions that move in opposite directions under the voltage, carrying charge through the solution.
+    5. [2 marks] State whether a solid ionic compound contains ions. Explain why this alone is not enough for conduction.
+        答：Yes, it contains ions, but they are fixed in the lattice and cannot move, so it does not conduct.
+
+== 4.1.2.1 阴阳极接线 ==
+  练习题：
+    1. [1 mark] Which electrode is connected to the positive terminal of the supply in electrolysis?
+        答：The anode.
+    2. [2 marks] State the polarity of the cathode and the direction in which electrons enter the cell.
+        答：The cathode is negative; electrons flow from the supply into the cathode.
+    3. [1 mark] Complete: The anode is the ______ electrode.
+        答：positive.
+    4. [2 marks] Explain why the anode must be connected to the positive terminal.
+        答：The positive terminal attracts electrons away from the anode, so anions lose electrons there (oxidation).
+    5. [2 marks] State one difference between electrode polarity in electrolysis and in a chemical cell.
+        答：In electrolysis the anode is positive; in a chemical cell the anode is negative (polarity is reversed).
+
+== 4.1.2.2 电子流向与电流 ==
+  练习题：
+    1. [2 marks] State the direction of electron flow in the external wire of an electrolysis cell.
+        答：Electrons flow from the anode, through the wire to the positive terminal, then through the supply to the cathode.
+    2. [1 mark] State the direction of conventional current relative to electron flow.
+        答：Conventional current flows in the opposite direction to electron flow.
+    3. [2 marks] Explain how electron flow in electrolysis differs from that in a chemical cell.
+        答：In electrolysis the power supply drives the electrons (non-spontaneous); in a cell electrons flow out of the negative electrode spontaneously.
+    4. [2 marks] State where electrons leave the electrolyte and where they enter it.
+        答：Electrons leave at the anode (anions lose e⁻) and enter at the cathode (cations gain e⁻).
+
+== 4.1.3.1 阳极氧化 ==
+  练习题：
+    1. [2 marks] Write the half-equation for the anode reaction during electrolysis of molten NaCl.
+        答：2Cl⁻(l) → Cl₂(g) + 2e⁻.
+    2. [1 mark] State the type of reaction that occurs at the anode.
+        答：Oxidation.
+    3. [2 marks] Explain why oxidation occurs at the anode.
+        答：The anode is positive and attracts anions, which lose electrons there, so they are oxidised.
+    4. [2 marks] Write the anode half-equation for molten lead(II) bromide.
+        答：2Br⁻(l) → Br₂(g) + 2e⁻.
+    5. [2 marks] State the half-equation for oxide ions at the anode in molten Al₂O₃.
+        答：2O²⁻(l) → O₂(g) + 4e⁻.
+
+== 4.1.3.2 阴极还原 ==
+  练习题：
+    1. [2 marks] Write the half-equation for the cathode reaction during electrolysis of molten NaCl.
+        答：Na⁺(l) + e⁻ → Na(l).
+    2. [1 mark] State the type of reaction that occurs at the cathode.
+        答：Reduction.
+    3. [2 marks] Write the cathode half-equation when copper(II) ions are discharged.
+        答：Cu²⁺(aq) + 2e⁻ → Cu(s).
+    4. [2 marks] Explain why reduction occurs at the cathode.
+        答：The cathode is negative and attracts cations, which gain electrons there, so they are reduced.
+
+== 4.1.4.1 熔融电解产物 ==
+  练习题：
+    1. [2 marks] State the products at each electrode during electrolysis of molten PbBr₂.
+        答：Cathode: Pb(l); Anode: Br₂(g).
+    2. [2 marks] Write the overall equation for electrolysis of molten NaCl.
+        答：2NaCl(l) → 2Na(l) + Cl₂(g).
+    3. [2 marks] Explain why no hydrogen is produced during molten electrolysis.
+        答：There is no water present, so no H⁺/OH⁻ to compete; only the ions of the compound are discharged.
+    4. [2 marks] State the cathode product when molten magnesium oxide is electrolysed.
+        答：Mg(l) (from Mg²⁺ + 2e⁻ → Mg).
+
+== 4.1.4.2 电极半反应式 ==
+  练习题：
+    1. [2 marks] Write the two half-equations for electrolysis of molten MgCl₂.
+        答：Cathode: Mg²⁺ + 2e⁻ → Mg(l); Anode: 2Cl⁻(l) → Cl₂(g) + 2e⁻.
+    2. [3 marks] Write a balanced half-equation for formation of O₂ from O²⁻ at the anode in molten Al₂O₃.
+        答：2O²⁻(l) → O₂(g) + 4e⁻.
+    3. [2 marks] State why half-equations must balance for charge as well as atoms.
+        答：Electrons lost at the anode must equal electrons gained at the cathode to conserve charge.
+    4. [2 marks] Write the cathode half-equation for electrolysis of molten calcium chloride.
+        答：Ca²⁺(l) + 2e⁻ → Ca(l).
+
+== 4.1.5.1 离子迁移方向 ==
+  练习题：
+    1. [2 marks] State the direction of migration of Cu²⁺ and Cl⁻ during electrolysis of CuCl₂(aq).
+        答：Cu²⁺ moves to the cathode; Cl⁻ moves to the anode.
+    2. [2 marks] Explain, in terms of charge, why sulfate ions move towards the anode.
+        答：The anode is positive and SO₄²⁻ is negative, so it is attracted to the positive electrode.
+    3. [1 mark] Complete: Cations migrate to the ______.
+        答：cathode.
+    4. [2 marks] State the migration direction of H⁺ and OH⁻ in water electrolysis.
+        答：H⁺ (cation) moves to the cathode; OH⁻ (anion) moves to the anode.
+
+== 4.1.5.2 迁移与电中性 ==
+  练习题：
+    1. [2 marks] Explain why ion migration is necessary for electrolysis to continue.
+        答：Inside the electrolyte, charge is carried by moving ions; without migration the circuit would be incomplete and current would stop.
+    2. [2 marks] Describe how migration and discharge together maintain neutrality.
+        答：Cations discharge at the cathode and anions at the anode; moving ions continuously replace charge, keeping the solution neutral.
+    3. [2 marks] State what would happen if ions did not migrate in the electrolyte.
+        答：The internal circuit would be broken, no charge would be carried, and electrolysis would stop.
+
+== 4.2.1.1 水溶液电解竞争 ==
+  练习题：
+    1. [2 marks] State the likely products at inert electrodes during electrolysis of aqueous NaCl.
+        答：Cathode: H₂(g); Anode: Cl₂(g); NaOH remains in solution.
+    2. [2 marks] Explain why Na is not produced at the cathode in electrolysis of NaCl(aq).
+        答：Na⁺ is from a very reactive metal and is not discharged; H⁺ from water is reduced to H₂ instead.
+    3. [2 marks] State the two species from water that compete for discharge in aqueous electrolysis.
+        答：H⁺(aq) at the cathode and OH⁻(aq) at the anode.
+    4. [2 marks] Explain why the products of aqueous electrolysis can differ from those of molten electrolysis.
+        答：In aqueous solution H⁺ and OH⁻ from water compete, so different products (e.g. H₂, O₂) can form.
+    5. [2 marks] Predict the cathode product in electrolysis of KBr(aq) with inert electrodes.
+        答：H₂(g) (K⁺ is too reactive to discharge; H⁺ is reduced).
+
+== 4.2.1.2 H⁺/OH⁻ 竞争放电 ==
+  练习题：
+    1. [2 marks] State the products of electrolysis of Na₂SO₄(aq) with inert electrodes.
+        答：Cathode: H₂(g); Anode: O₂(g); water is electrolysed.
+    2. [3 marks] Write the half-equations at each electrode for electrolysis of Na₂SO₄(aq).
+        答：Cathode: 2H⁺(aq) + 2e⁻ → H₂(g); Anode: 4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻.
+    3. [2 marks] Explain whether water takes part in electrolysis of Na₂SO₄(aq).
+        答：Yes; H⁺ and OH⁻ come from water and are discharged, so water is decomposed.
+    4. [2 marks] State why Na⁺ and SO₄²⁻ are not discharged in this electrolysis.
+        答：Na⁺ is too reactive (H⁺ discharges instead); SO₄²⁻ is not discharged (OH⁻ forms O₂ instead).
+
+== 4.2.2.1 阴极放电顺序 ==
+  练习题：
+    1. [2 marks] State the cathode product when CuSO₄(aq) is electrolysed with inert electrodes.
+        答：Cu(s) is deposited: Cu²⁺(aq) + 2e⁻ → Cu(s).
+    2. [2 marks] Explain why H₂, not Na, forms at the cathode in electrolysis of NaOH(aq).
+        答：Na⁺ is very reactive and not discharged; H⁺(aq) is reduced: 2H⁺ + 2e⁻ → H₂.
+    3. [2 marks] State which is discharged first at the cathode: a metal below hydrogen or a reactive metal ion.
+        答：A metal below hydrogen in the reactivity series is discharged first (or H₂ forms if the metal is above hydrogen).
+    4. [2 marks] Predict the cathode product in electrolysis of AgNO₃(aq).
+        答：Ag(s): Ag⁺(aq) + e⁻ → Ag(s) (silver is below hydrogen).
+
+== 4.2.2.2 阳极放电顺序 ==
+  练习题：
+    1. [2 marks] State the anode product when NaCl(aq) is electrolysed with inert electrodes, and give the half-equation.
+        答：Cl₂(g): 2Cl⁻(aq) → Cl₂(g) + 2e⁻.
+    2. [2 marks] State the anode product for Na₂SO₄(aq) and explain.
+        答：O₂(g); no halide is present, so OH⁻ is oxidised: 4OH⁻ → O₂ + 2H₂O + 4e⁻.
+    3. [2 marks] State which ions are discharged in preference to OH⁻ at the anode.
+        答：Halide ions (Cl⁻, Br⁻, I⁻).
+    4. [2 marks] Explain why SO₄²⁻ is not discharged at the anode.
+        答：Sulfate is an oxo-anion and is not discharged; instead OH⁻ is oxidised to O₂.
+
+== 4.2.3.1 电镀装置 ==
+  练习题：
+    1. [3 marks] Describe the apparatus to electroplate an iron key with silver.
+        答：Iron key = cathode (−); silver anode = silver electrode (+); electrolyte = AgNO₃(aq) (contains Ag⁺). Ag⁺ + e⁻ → Ag coats the key.
+    2. [1 mark] State the polarity of the object being plated.
+        答：Negative (it is the cathode).
+    3. [2 marks] State what the electrolyte must contain in electroplating.
+        答：Ions of the metal being used as the coating.
+    4. [2 marks] Explain why the key is made the cathode, not the anode.
+        答：At the cathode metal ions are reduced and deposited on the object, forming the coating.
+
+== 4.2.3.2 电镀原理 ==
+  练习题：
+    1. [2 marks] Write the half-equations at each electrode during silver plating.
+        答：Anode: Ag(s) → Ag⁺(aq) + e⁻; Cathode: Ag⁺(aq) + e⁻ → Ag(s).
+    2. [2 marks] Explain why the anode in electroplating is made of the coating metal.
+        答：It dissolves to replace the ions used at the cathode, keeping the electrolyte concentration steady.
+    3. [2 marks] State what controls the thickness of the plated layer.
+        答：The amount of electric charge passed (current × time).
+    4. [2 marks] Explain why the electrolyte concentration stays constant in silver plating.
+        答：Ag dissolves at the anode at the same rate Ag⁺ is deposited at the cathode, so [Ag⁺] is unchanged.
+
+== 4.2.4.1 铜精炼装置 ==
+  练习题：
+    1. [3 marks] State the electrode reactions in the purification of copper.
+        答：Anode: Cu(s) → Cu²⁺(aq) + 2e⁻; Cathode: Cu²⁺(aq) + 2e⁻ → Cu(s).
+    2. [2 marks] Predict the change in mass of the pure copper cathode during refining.
+        答：It increases because Cu²⁺ is reduced and deposited as Cu(s).
+    3. [2 marks] State the materials used for the anode and cathode in copper refining.
+        答：Impure copper anode; pure copper cathode.
+    4. [2 marks] State the electrolyte used in copper refining.
+        答：Copper(II) sulfate solution, CuSO₄(aq).
+
+== 4.2.4.2 杂质去向 ==
+  练习题：
+    1. [2 marks] State where gold and zinc from impure copper end up during refining.
+        答：Gold (less reactive than Cu) → anode slime; zinc (more reactive) → dissolves as Zn²⁺ in solution.
+    2. [2 marks] Explain why silver collects as anode slime rather than depositing at the cathode.
+        答：Silver is less reactive than copper, so it is not oxidised at the anode and falls as solid slime.
+    3. [2 marks] State the value of the anode slime.
+        答：It contains precious metals (Ag, Au, Pt) worth recovering.
+    4. [2 marks] Explain why more reactive impurities remain in solution.
+        答：They are oxidised at the anode as ions but are not reduced at the cathode (copper discharges preferentially).
+
+== 4.2.5.1 水电解产物 ==
+  练习题：
+    1. [2 marks] Write the overall equation for electrolysis of acidified water and state the gas volume ratio.
+        答：2H₂O(l) → 2H₂(g) + O₂(g); volume H₂ : O₂ = 2 : 1.
+    2. [2 marks] Explain why dilute sulfuric acid is added before electrolysing water.
+        答：Pure water conducts poorly; the acid supplies ions (H⁺, SO₄²⁻) to carry current, but water is decomposed.
+    3. [2 marks] State the gas produced at the cathode and the anode in water electrolysis.
+        答：Cathode: H₂(g); Anode: O₂(g).
+    4. [2 marks] State one test for each gas collected in water electrolysis.
+        答：H₂ pops with a lit splint; O₂ relights a glowing splint.
+
+== 4.2.5.2 体积比与验证 ==
+  练习题：
+    1. [2 marks] 10 cm³ of gas is collected at the anode during water electrolysis. State the gas and the cathode volume.
+        答：Anode gas = O₂; cathode gas = H₂ with volume 2 × 10 = 20 cm³.
+    2. [2 marks] Explain how the 2 : 1 volume ratio confirms the formula H₂O.
+        答：It shows H : O atoms are in a 2 : 1 ratio, giving the formula H₂O.
+    3. [2 marks] Describe a test to confirm the gas at the cathode is hydrogen.
+        答：Hold a lit splint to it; hydrogen gives a squeaky pop.
+    4. [2 marks] State whether the 2 : 1 ratio refers to mass or volume, and why this matters.
+        答：It is a volume ratio, not mass; confusing it with mass would give the wrong composition.
+    5. [2 marks] If 30 cm³ of hydrogen is collected at the cathode, state the volume and name of the gas at the anode.
+        答：Anode gas = O₂ with volume 30 ÷ 2 = 15 cm³.

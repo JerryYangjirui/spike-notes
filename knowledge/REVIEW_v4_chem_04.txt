@@ -1,0 +1,503 @@
+== 5.1.1.1 放热反应定义 ==
+  英文术语：exothermic, releases heat, ΔH < 0
+  国际定义：An exothermic reaction is a chemical reaction that transfers heat energy to the surroundings, causing the temperature of the surroundings to rise. The enthalpy change ΔH = H(products) − H(reactants) is negative (ΔH < 0). Typical examples are combustion, neutralisation and many combination reactions.
+  例题：
+    例1：Write down the sign of ΔH for the combustion of methane, CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l).
+    解：Combustion releases heat to the surroundings, so the reaction is exothermic and ΔH < 0.
+    例2：2.00 g of magnesium, Mg(s), is burned in oxygen. The temperature of 200 g of water rises by 18.0 °C. Calculate the heat released, q, given c = 4.18 J g⁻¹ °C⁻¹.
+    解：q = m c ΔT = 200 × 4.18 × 18.0 = 15048 J = 15.0 kJ (3 s.f.). Heat leaves the reaction and enters the water, so the reaction is exothermic.
+    例3：State whether the reaction H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l) is exothermic or endothermic.
+    解：Neutralisation is always exothermic, so ΔH < 0 and heat is released to the surroundings.
+  国内对照：人教版 九 第七单元「燃料及其利用」
+  考点：识别放热反应；能量图产物低于反应物
+  可视化：GeoGebra「Energy Profile」嵌入
+  实验：PhET「Energy Forms and Changes」
+  易错点：放热≠反应不需加热引发；ΔH 为负
+  Spike提示词：燃烧是放热还是吸热？能量图怎么画
+  趣味叙事：Spike 点燃气球：「燃烧放热，能量图反应物高产物低，Jerry 烤火暖烘烘！」
+
+== 5.1.1.2 放热能量图 ==
+  英文术语：energy diagram exothermic, products lower, ΔH negative
+  国际定义：In the energy level diagram of an exothermic reaction, the reactants lie at a higher enthalpy level than the products. The enthalpy change ΔH = H(products) − H(reactants) is negative, representing heat released to the surroundings.
+  例题：
+    例1：Sketch the energy level diagram for 2H₂(g) + O₂(g) → 2H₂O(l). Label the reactants, products and ΔH.
+    解：Vertical axis = enthalpy, horizontal axis = reaction progress. Place reactants (2H₂ + O₂) higher than products (2H₂O). Draw a downward arrow from reactants to products and label it ΔH < 0.
+    例2：For an exothermic reaction, H(reactants) = 520 kJ mol⁻¹ and H(products) = 360 kJ mol⁻¹. Calculate ΔH.
+    解：ΔH = H(products) − H(reactants) = 360 − 520 = −160 kJ mol⁻¹. Negative, so exothermic.
+    例3：Explain why the products appear below the reactants on an exothermic energy level diagram.
+    解：The reaction releases energy, so the products store less enthalpy than the reactants; the difference is given out as heat, giving ΔH < 0.
+  国内对照：人教版 九 第七单元「燃料及其利用」
+  考点：画/读放热能量图；标注 ΔH 为负
+  可视化：GeoGebra「Energy Profile」嵌入
+  实验：PhET「Energy Forms and Changes」
+  易错点：纵轴是能量；放热产物在下方
+  Spike提示词：画氢气燃烧的能量图，标出反应物和产物高低
+  趣味叙事：Spike 画台阶：「反应从高台跳低台放热，台阶图说话！」
+
+== 5.1.2.1 吸热反应定义 ==
+  英文术语：endothermic, absorbs heat, ΔH > 0
+  国际定义：An endothermic reaction is a chemical reaction that takes in heat energy from the surroundings, causing the temperature of the surroundings to fall. The enthalpy change ΔH = H(products) − H(reactants) is positive (ΔH > 0). Examples include thermal decomposition and photosynthesis.
+  例题：
+    例1：State the sign of ΔH for the thermal decomposition CaCO₃(s) → CaO(s) + CO₂(g), which cools the surroundings.
+    解：The reaction absorbs heat, so it is endothermic and ΔH > 0.
+    例2：A student adds 5.00 g of NH₄NO₃(s) to 100 g of water; the temperature falls by 6.0 °C. Calculate the heat absorbed, q, given c = 4.18 J g⁻¹ °C⁻¹.
+    解：q = m c ΔT = 100 × 4.18 × 6.0 = 2508 J = 2.5 kJ (2 s.f.). Heat is taken in from the water, so the reaction is endothermic.
+    例3：State one everyday example of an endothermic process.
+    解：Photosynthesis absorbs light energy, or the cooling felt when ammonium nitrate dissolves in water, both are endothermic (ΔH > 0).
+  国内对照：人教版 九 第七单元「燃料及其利用」
+  考点：识别吸热反应；产物总能量高于反应物
+  可视化：GeoGebra「Energy Profile」嵌入
+  实验：PhET「Energy Forms and Changes」
+  易错点：吸热反应总能量产物>反应物；需持续供能
+  Spike提示词：碳酸钙高温分解成生石灰是吸热吗？能量图什么样
+  趣味叙事：Spike 烤石灰石：「越烧越吃热，能量图产物高高在上，环境反而凉了！」
+
+== 5.1.2.2 吸热能量图 ==
+  英文术语：energy diagram endothermic, products higher, ΔH positive
+  国际定义：In the energy level diagram of an endothermic reaction, the products lie at a higher enthalpy level than the reactants. The enthalpy change ΔH = H(products) − H(reactants) is positive, representing heat absorbed from the surroundings.
+  例题：
+    例1：Sketch the energy level diagram for CaCO₃(s) → CaO(s) + CO₂(g). Label the reactants, products and ΔH.
+    解：Vertical axis = enthalpy. Place reactants (CaCO₃) lower than products (CaO + CO₂). Draw an upward arrow from reactants to products and label it ΔH > 0.
+    例2：For an endothermic reaction, H(reactants) = 300 kJ mol⁻¹ and H(products) = 470 kJ mol⁻¹. Calculate ΔH.
+    解：ΔH = H(products) − H(reactants) = 470 − 300 = +170 kJ mol⁻¹. Positive, so endothermic.
+    例3：Explain why an endothermic energy level diagram shows the products above the reactants.
+    解：The reaction takes in energy, so the products store more enthalpy than the reactants; the difference is absorbed from the surroundings, giving ΔH > 0.
+  国内对照：人教版 九 第七单元「燃料及其利用」
+  考点：画/读吸热能量图；标注 ΔH 为正
+  可视化：GeoGebra「Energy Profile」嵌入
+  实验：PhET「Energy Forms and Changes」
+  易错点：纵轴是能量不是时间；吸热产物在上方
+  Spike提示词：画碳酸钙分解的能量图并标 ΔH 正负
+  趣味叙事：Spike 爬坡：「从低台爬高台吸热，ΔH 正数，环境掏腰包供能！」
+
+== 5.1.3.1 断键与成键能量 ==
+  英文术语：bond energy, break needs, make releases
+  国际定义：Breaking a chemical bond requires energy (endothermic), while forming a bond releases energy (exothermic). The overall enthalpy change is approximately the energy needed to break bonds minus the energy released when new bonds form: ΔH ≈ Σ(bonds broken) − Σ(bonds formed).
+  例题：
+    例1：State whether breaking an H–H bond is exothermic or endothermic, and explain why.
+    解：Breaking a bond is endothermic because energy must be supplied to overcome the attraction between the bonded atoms.
+    例2：For the reaction H₂(g) + Cl₂(g) → 2HCl(g), state which bonds are broken and which are formed.
+    解：Bonds broken: one H–H and one Cl–Cl. Bonds formed: two H–Cl bonds.
+    例3：Explain why a reaction with ΔH ≈ Σ(bonds broken) − Σ(bonds formed) < 0 is overall exothermic.
+    解：If more energy is released in forming bonds than is used in breaking bonds, the net energy change is negative, so heat is released overall (exothermic).
+  国内对照：人教版 九 第七单元「燃料及其利用」、高中 选择性必修1「反应热」
+  考点：用键能估算 ΔH；判断吸/放热
+  可视化：GeoGebra「Bond Energy」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：断键一定吸能、成键一定放能；别符号搞反
+  Spike提示词：用键能怎么判断一个反应是吸热还是放热
+  趣味叙事：Spike 掰断又接上：「拆键花钱、接键赚钱，赚多于花就放热，稳赚！」
+
+== 5.1.3.2 用键能估算 ΔH ==
+  英文术语：ΔH estimate, bonds broken − formed
+  国际定义：The enthalpy change of a reaction can be estimated from mean bond energies: ΔH ≈ Σ(bond energies of bonds broken) − Σ(bond energies of bonds formed). If the energy to break bonds exceeds the energy released in forming bonds, ΔH > 0 (endothermic); otherwise ΔH < 0 (exothermic). Units are kJ mol⁻¹.
+  例题：
+    例1：Use the bond energies H–H = 436, Cl–Cl = 243, H–Cl = 431 kJ mol⁻¹ to calculate ΔH for H₂(g) + Cl₂(g) → 2HCl(g).
+    解：Bonds broken: 436 + 243 = 679 kJ mol⁻¹. Bonds formed: 2 × 431 = 862 kJ mol⁻¹. ΔH = 679 − 862 = −183 kJ mol⁻¹. Exothermic.
+    例2：For 2H₂(g) + O₂(g) → 2H₂O(g), use H–H = 436, O=O = 498, O–H = 464 kJ mol⁻¹ to estimate ΔH.
+    解：Bonds broken: 2×436 + 498 = 1370. Bonds formed: 4×464 = 1856. ΔH = 1370 − 1856 = −486 kJ mol⁻¹.
+    例3：State the units of ΔH calculated from bond energies and why the value is an estimate.
+    解：Units are kJ mol⁻¹. The value is an estimate because mean bond energies are average values that vary slightly with the molecule.
+  国内对照：人教版 高中 选择性必修1「反应热」
+  考点：列键能算式求 ΔH；判断方向
+  可视化：GeoGebra「Bond Energy」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：注意每种键的个数；单位 kJ/mol
+  Spike提示词：反应断 2 mol H-H、成 4 mol H-Cl，估算 ΔH 方向
+  趣味叙事：Spike 列账单：「拆俩氢氢花 872，接四个氢氯赚 1452，净赚放热!」
+
+== 5.1.4.1 能量图读法 ==
+  英文术语：energy level diagram, reactants, products, ΔH
+  国际定义：An energy level diagram has reaction progress on the horizontal axis and enthalpy on the vertical axis. For an exothermic reaction the reactants are higher than the products; for an endothermic reaction the reverse is true. The enthalpy change is ΔH = H(products) − H(reactants).
+  例题：
+    例1：On an energy level diagram, what does the vertical axis represent and where are the reactants placed for an exothermic reaction?
+    解：The vertical axis represents enthalpy. For an exothermic reaction the reactants are placed higher than the products.
+    例2：The enthalpy of reactants is 250 kJ mol⁻¹ and of products is 190 kJ mol⁻¹. State whether the reaction is exothermic or endothermic.
+    解：ΔH = 190 − 250 = −60 kJ mol⁻¹ < 0, so the reaction is exothermic.
+    例3：Explain why the peak in an energy level diagram does not affect the sign of ΔH.
+    解：ΔH depends only on the initial (reactants) and final (products) enthalpy levels; the peak is the activation energy, which does not change ΔH.
+  国内对照：人教版 九 第七单元「燃料及其利用」
+  考点：画/读能量图；标注 ΔH 与活化能
+  可视化：GeoGebra「Energy Profile」嵌入
+  实验：PhET「Energy Forms and Changes」
+  易错点：纵轴是能量不是时间；ΔH 看始终态不在意峰
+  Spike提示词：画氢气燃烧的能量图，标出反应物和产物的高低
+  趣味叙事：Spike 画台阶：「反应从高台跳低台放热，从低爬高台吸热，台阶图说话！」
+
+== 5.1.4.2 ΔH 与活化能标注 ==
+  英文术语：ΔH, activation energy, Ea, peak
+  国际定义：On an energy level diagram, ΔH is the vertical difference between the enthalpy of the products and the reactants (the overall energy change). The activation energy Ea is the extra energy needed to reach the peak (transition state) from the reactants. A catalyst lowers the peak but does not change ΔH.
+  例题：
+    例1：On the energy level diagram, H(reactants) = 400, peak = 550, H(products) = 300 kJ mol⁻¹. State the value of Ea and of ΔH.
+    解：Ea = peak − H(reactants) = 550 − 400 = 150 kJ mol⁻¹. ΔH = 300 − 400 = −100 kJ mol⁻¹.
+    例2：Explain the difference between the arrow for ΔH and the arrow for Ea on an energy level diagram.
+    解：The ΔH arrow links reactants and products (overall energy change); the Ea arrow links reactants and the peak (energy barrier to start the reaction).
+    例3：A catalyst is added. State what changes on the diagram.
+    解：The peak is lowered, so Ea is smaller; ΔH and the positions of reactants and products are unchanged.
+  国内对照：人教版 九 第七单元「燃料及其利用」
+  考点：区分 ΔH 与 Ea；在图上定位
+  可视化：GeoGebra「Energy Profile」嵌入
+  实验：PhET「Energy Forms and Changes」
+  易错点：Ea 是峰高，ΔH 是始终差；催化剂降峰不高改始终
+  Spike提示词：能量图上 ΔH 和 Ea 分别指哪段？
+  趣味叙事：Spike 指图：「ΔH 是头尾落差，Ea 是爬山高度，两码事！」
+
+== 5.1.5.1 活化能定义 ==
+  英文术语：activation energy, Ea, energy barrier
+  国际定义：The activation energy, Ea, is the minimum energy that colliding particles must possess for a reaction to occur. It is the height of the energy barrier (the peak of the energy level diagram). A catalyst provides an alternative pathway with a lower Ea but does not change ΔH or the position of equilibrium.
+  例题：
+    例1：Define activation energy, Ea.
+    解：Ea is the minimum energy that reacting particles must have for a collision to lead to a successful reaction; it is the height of the peak above the reactants on an energy level diagram.
+    例2：On a diagram, H(reactants) = 200 and peak = 360 kJ mol⁻¹. Calculate Ea.
+    解：Ea = peak − H(reactants) = 360 − 200 = 160 kJ mol⁻¹.
+    例3：State how a catalyst affects Ea and ΔH.
+    解：A catalyst lowers Ea by providing an alternative pathway, but it does not change ΔH.
+  国内对照：人教版 九 第七单元「燃料及其利用」、高中 选择性必修1「化学反应速率」
+  考点：能量图标 Ea；催化剂对 Ea/ΔH 的不同影响
+  可视化：GeoGebra「Activation Energy」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：催化剂降 Ea 不改 ΔH；Ea 是峰高不是始终差
+  Spike提示词：催化剂怎么影响活化能和反应热？画能量图说明
+  趣味叙事：Spike 挖隧道：「催化剂像在山腰挖洞，坡低了好爬，但山顶山脚高度不变！」
+
+== 5.1.5.2 催化剂不改 ΔH ==
+  英文术语：catalyst, lower Ea only, ΔH unchanged
+  国际定义：A catalyst increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy, allowing more particles to react. It is not used up. Because the initial and final states are unchanged, the catalyst does not alter the enthalpy change ΔH or the position of equilibrium.
+  例题：
+    例1：A catalyst lowers the peak of an energy level diagram from 500 to 380 kJ mol⁻¹ while reactants stay at 300 and products at 200 kJ mol⁻¹. State Ea with and without the catalyst, and ΔH.
+    解：Without catalyst Ea = 500 − 300 = 200; with catalyst Ea = 380 − 300 = 80 kJ mol⁻¹. ΔH = 200 − 300 = −100 kJ mol⁻¹ in both cases.
+    例2：Explain why adding a catalyst does not change the total heat released by a reaction.
+    解：The catalyst only changes the pathway (lower Ea); the reactants and products are the same, so ΔH is unchanged and the same heat is released.
+    例3：State whether a catalyst changes the amount of product formed at equilibrium.
+    解：No. A catalyst reaches equilibrium faster but the equilibrium position and yield are unchanged.
+  国内对照：人教版 高中 选择性必修1「化学反应速率」
+  考点：理解催化剂只改速率不改能量结果
+  可视化：GeoGebra「Activation Energy」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：催化剂不省能量、不改产率；只加速达平衡
+  Spike提示词：加催化剂后反应放出的总热量变吗？
+  趣味叙事：Spike 比终点：「抄近路到山顶，到的还是同一个顶，总热量一分不少！」
+
+== 5.2.1.1 碰撞理论 ==
+  英文术语：collision theory, successful collision, frequency
+  国际定义：The collision theory states that for a reaction to occur, particles must collide. A reaction only proceeds when collisions have sufficient energy (at least the activation energy, Ea) and the correct orientation. The rate of reaction is proportional to the frequency of successful collisions.
+  例题：
+    例1：State the two conditions required for a collision to be successful.
+    解：The colliding particles must have energy ≥ Ea and must collide with the correct orientation.
+    例2：Explain, using collision theory, why raising the temperature increases the rate.
+    解：Higher temperature gives particles more kinetic energy, so a larger fraction of collisions exceed Ea, increasing the frequency of successful collisions and so the rate.
+    例3：Not every collision between H₂ and I₂ leads to reaction. Give one reason.
+    解：Some collisions lack enough energy (below Ea) or occur with the wrong orientation, so they are unsuccessful.
+  国内对照：人教版 九 第七单元「燃烧与灭火」、高中 选择性必修1「反应速率」
+  考点：用碰撞理论解释速率变化；有效碰撞两条件（Extended）
+  可视化：GeoGebra「Collision」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：不是所有碰撞都反应；需能量+取向双达标
+  Spike提示词：为什么不是每次分子碰撞都发生反应
+  趣味叙事：Spike 撞积木：「光撞不够，得撞对地方、撞够猛，才拼成新分子！」
+
+== 5.2.1.2 有效碰撞条件 ==
+  英文术语：successful collision, energy + orientation
+  国际定义：A successful (effective) collision requires two conditions to be met simultaneously: (1) the colliding particles have energy equal to or greater than the activation energy, Ea; and (2) the particles collide with the correct spatial orientation. If either condition fails, the collision is unsuccessful.
+  例题：
+    例1：A collision has enough energy but the molecules are the wrong way round. State whether it is successful.
+    解：No. It is unsuccessful because the correct orientation is missing, even though the energy is sufficient.
+    例2：Explain how increasing concentration raises the rate in terms of these two conditions.
+    解：Concentration does not change the energy or orientation per collision, but more particles per volume means more collisions per second, raising the frequency of successful collisions.
+    例3：State what is meant by the activation energy in the context of a successful collision.
+    解：It is the minimum kinetic energy that colliding particles must have for the collision to result in a reaction.
+  国内对照：人教版 高中 选择性必修1「反应速率」
+  考点：分析两条件对速率的影响；解释无效碰撞（Extended）
+  可视化：GeoGebra「Collision」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：取向错也白撞；能量够但歪了无效
+  Spike提示词：怎样提高有效碰撞比例？
+  趣味叙事：Spike 对齐撞：「能量够还须对准角度，歪着撞像钥匙插反，门不开！」
+
+== 5.2.2.1 升温加快速率 ==
+  英文术语：temperature ↑, faster, more energetic collisions
+  国际定义：Increasing the temperature gives particles more kinetic energy, so a larger proportion of collisions have energy ≥ Ea and the frequency of collisions increases. Both effects raise the frequency of successful collisions, so the reaction rate increases. Lowering the temperature has the opposite effect.
+  例题：
+    例1：Explain, in terms of collision theory, why heating a mixture of Mg and HCl(aq) speeds up the production of H₂.
+    解：Heating raises particle kinetic energy, so more collisions exceed Ea and collisions occur more often; the frequency of successful collisions rises, increasing the rate.
+    例2：A reaction at 20 °C has rate 0.10 mol dm⁻³ s⁻¹. Predict and explain the rate at 50 °C.
+    解：The rate will be higher (typically several times greater) because more particles have energy ≥ Ea and collision frequency increases with temperature.
+    例3：State one effect of lowering the temperature on the rate.
+    解：The rate decreases because fewer collisions have energy ≥ Ea and collision frequency falls.
+  国内对照：人教版 九 第七单元「燃烧与灭火」、高中 选择性必修1「反应速率」
+  考点：解释温度对速率的影响；画速率-时间图（Extended）
+  可视化：GeoGebra「Rate Graph」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：升温加快正逆两向；对平衡位置另论（属 Topic 6）
+  Spike提示词：为什么加热反应更快？用碰撞理论说
+  趣味叙事：Spike 加温：「粒子跑得又急又猛，撞上就成，反应嗖嗖快！」
+
+== 5.2.2.2 速率-时间图 ==
+  英文术语：rate-time graph, jump on heating
+  国际定义：On a rate–time graph, a sudden increase in temperature causes the rate to jump immediately to a higher value (a step up) and remain there until the reactants are used up. A decrease in temperature causes a step down. The change is instantaneous, not gradual.
+  例题：
+    例1：A reaction proceeds at constant rate. At t = 30 s the temperature is raised. Sketch the rate–time graph.
+    解：Draw a horizontal line, then at t = 30 s draw a vertical step up to a higher horizontal line. The rate changes instantly to the new value.
+    例2：Explain why the step on a rate–time graph is vertical, not sloped, when temperature changes suddenly.
+    解：The temperature change is applied instantly, so the collision energy and frequency change at once, making the rate jump immediately.
+    例3：What happens to the rate–time graph as one reactant is used up?
+    解：The rate falls towards zero as the concentration of the limiting reactant decreases to zero.
+  国内对照：人教版 高中 选择性必修1「反应速率」
+  考点：画/读速率-时间图；解释阶跃（Extended）
+  可视化：GeoGebra「Rate Graph」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：温度改变是瞬时跳变，不是平滑过渡
+  Spike提示词：反应进行中突然升温，速率-时间图怎么变？
+  趣味叙事：Spike 画曲线：「啪一下窜高，像踩油门，曲线跳一截！」
+
+== 5.2.3.1 浓度影响 ==
+  英文术语：concentration ↑, more particles, more collisions
+  国际定义：Increasing the concentration (or, for gases, the pressure) means more reactant particles in a given volume, so the frequency of collisions increases and the reaction rate rises. Decreasing concentration or pressure lowers the rate. The mass or amount of solid present does not affect the rate.
+  例题：
+    例1：Explain, using collision theory, why increasing the concentration of HCl(aq) in Mg + 2HCl(aq) → MgCl₂(aq) + H₂(g) increases the rate.
+    解：More HCl particles per unit volume means more frequent collisions with Mg, raising the frequency of successful collisions and the rate.
+    例2：Adding more zinc lumps to excess acid does not change the rate. Explain why.
+    解：The rate depends on the acid concentration, not the total mass of solid zinc; adding more solid does not change the concentration.
+    例3：State what happens to the rate when the solution is diluted.
+    解：Dilution lowers the concentration, so collisions become less frequent and the rate decreases.
+  国内对照：人教版 九 第七单元、高中 选择性必修1「反应速率」
+  考点：解释浓度/压强对速率影响；实验变量控制（Extended）
+  可视化：GeoGebra「Rate Graph」嵌入
+  实验：PhET「Concentration」
+  易错点：是单位体积粒子数（浓度）不是总量；固体量不影响速率
+  Spike提示词：往酸里加更多锌粒速率会一直变快吗？为什么
+  趣味叙事：Spike 灌浓汤：「汤里料多碰得勤，反应快；可固体块数多不等于浓度高！」
+
+== 5.2.3.2 压强影响 ==
+  英文术语：pressure ↑, gas, same as concentration
+  国际定义：For reactions involving gases, increasing the pressure compresses the gas into a smaller volume, which increases the concentration of gas particles. This raises the collision frequency and therefore the reaction rate. Pressure has little effect on reactions involving only solids or liquids.
+  例题：
+    例1：Explain, in terms of collision theory, why compressing a gas-phase reaction mixture increases the rate.
+    解：Compression raises the gas concentration (more particles per unit volume), so collisions are more frequent and the rate increases.
+    例2：State whether increasing pressure affects the rate of CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l).
+    解：Only the gas CO₂ is affected; the main rate-determining collisions are between solid CaCO₃ and aqueous HCl, so pressure has little effect.
+    例3：A gas mixture at 2 atm is compressed to 4 atm at constant temperature. What happens to the collision frequency?
+    解：The concentration doubles, so the collision frequency doubles and the rate increases.
+  国内对照：人教版 高中 选择性必修1「反应速率」
+  考点：解释压强对气体速率影响；与浓度关系（Extended）
+  可视化：GeoGebra「Rate Graph」嵌入
+  实验：PhET「Concentration」
+  易错点：压强只影响有气体参与的反应；固体/液体几乎不受影响
+  Spike提示词：压缩盛有气体的反应器，速率为何变快？
+  趣味叙事：Spike 压活塞：「气被挤密，分子撞得更勤，反应提速！」
+
+== 5.2.4.1 表面积影响 ==
+  英文术语：surface area, powdered, more exposed
+  国际定义：Increasing the surface area of a solid reactant (e.g. by powdering it) exposes more particles to the surroundings, increasing the frequency of successful collisions and so increasing the reaction rate. A powdered solid reacts faster than a single lump of the same mass.
+  例题：
+    例1：Explain why powdered calcium carbonate reacts faster with acid than marble chips of the same mass.
+    解：Powder has a much larger surface area, so more CaCO₃ particles are exposed to acid at once, giving more frequent successful collisions and a higher rate.
+    例2：State what happens to the rate if a lump is cut into smaller pieces.
+    解：The surface area increases, so the rate increases.
+    例3：Does powdering change the concentration of the acid? Explain.
+    解：No. Powdering only changes the solid's exposed surface area, not the acid concentration.
+  国内对照：人教版 九 第七单元、高中 选择性必修1「反应速率」
+  考点：解释粉碎/块状对速率影响；与浓度区分（Extended）
+  可视化：GeoGebra「Surface Area」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：表面积影响接触机会，不改变单位浓度
+  Spike提示词：为什么把反应物研碎反应更快？用碰撞理论说
+  趣味叙事：Spike 把大奶酪砸碎：「表面积大了，分子碰撞机会多，反应嗖嗖快，Jerry 来不及偷！」
+
+== 5.2.4.2 表面积与浓度区分 ==
+  英文术语：surface area vs concentration, contact, amount
+  国际定义：Surface area affects the number of solid particles exposed and available to collide (contact opportunity), whereas concentration affects the number of particles per unit volume. Both increase the collision frequency, but they act by different mechanisms: powdering a solid does not change its concentration.
+  例题：
+    例1：A student powders a solid reactant and also doubles the concentration of the other solution. State the effect of each change on the rate.
+    解：Powdering increases surface area → more exposed particles → faster rate. Doubling concentration → more particles per volume → faster rate. Both increase the rate by different mechanisms.
+    例2：Explain why changing a lump of Zn to Zn powder does not change the acid concentration.
+    解：The amount of Zn and the volume of acid are unchanged, so the acid concentration is unchanged; only the solid's exposed surface area increases.
+    例3：Which factor explains why a crushed tablet dissolves faster in water?
+    解：Larger surface area exposes more solid to water, increasing contact and the rate of dissolving.
+  国内对照：人教版 高中 选择性必修1「反应速率」
+  考点：区分二者；综合控制变量（Extended）
+  可视化：GeoGebra「Surface Area」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：研碎不改浓度，只增接触面
+  Spike提示词：把石灰石块状改粉末，速率变快是因为浓度变大吗？
+  趣味叙事：Spike 对比：「粉没变浓，只是露脸多，接触机会蹭蹭涨！」
+
+== 5.2.5.1 催化剂特征 ==
+  英文术语：catalyst, lowers Ea, not used up
+  国际定义：A catalyst is a substance that changes the rate of a chemical reaction without being used up; it is chemically unchanged at the end. Most catalysts increase the rate by providing an alternative pathway of lower activation energy, Ea. Examples include MnO₂ in the decomposition of H₂O₂ and enzymes in biological reactions.
+  例题：
+    例1：State two features of a catalyst.
+    解：A catalyst is not used up during the reaction, and it changes the rate (usually increasing it) by lowering the activation energy Ea.
+    例2：MnO₂ catalyses 2H₂O₂(aq) → 2H₂O(l) + O₂(g). State whether its mass changes.
+    解：No. A catalyst is not consumed, so the mass of MnO₂ is the same at the end.
+    例3：Name one biological catalyst and the reaction it speeds up.
+    解：An enzyme such as catalase speeds up the decomposition of hydrogen peroxide.
+  国内对照：人教版 九 第七单元、高中 选择性必修1「反应速率」
+  考点：催化剂特征；不改产率/平衡；常见例子（MnO₂、酶）（Extended）
+  可视化：GeoGebra「Catalyst」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：催化剂不改产率只加快；不改 ΔH 与平衡位置
+  Spike提示词：二氧化锰催化双氧水分解，它反应后质量变吗
+  趣味叙事：Spike 叼铁催化剂：「不参加 finale 但加速全场，像导演不演戏却控场！」
+
+== 5.2.5.2 催化剂不改产率 ==
+  英文术语：yield unchanged, equilibrium same, speed only
+  国际定义：A catalyst speeds up both the forward and reverse reactions equally, so equilibrium is reached sooner. However, because it does not change the relative stability of reactants and products, the position of equilibrium and the final yield of product are unchanged.
+  例题：
+    例1：A catalyst is added to a reversible reaction at equilibrium. State what changes and what does not.
+    解：The rate at which equilibrium is reached increases. The equilibrium position and the final yield of product do not change.
+    例2：For N₂ + 3H₂ ⇌ 2NH₃, adding Fe catalyst doubles the rate. Does the amount of NH₃ at equilibrium change?
+    解：No. The catalyst only shortens the time to reach equilibrium; the equilibrium yield of NH₃ is unchanged.
+    例3：Explain in one sentence why a catalyst does not increase the yield.
+    解：A catalyst lowers Ea for both directions equally, so it changes only the rate, not the equilibrium constant or the final yield.
+  国内对照：人教版 高中 选择性必修1「反应速率」
+  考点：解释催化剂不影响产量；只省时间（Extended）
+  可视化：GeoGebra「Catalyst」嵌入
+  实验：PhET「Reactions and Rates」
+  易错点：催化剂不提高产率；仅加速到达平衡
+  Spike提示词：加了催化剂，反应最终得到的产物量会更多吗？
+  趣味叙事：Spike 摆钟：「早到终点但不多吃，产量一样，只是省了等！」
+
+== 6.1.1.1 电子得失视角 ==
+  英文术语：oxidation, reduction, OIL RIG, electron transfer
+  国际定义：Oxidation is the loss of electrons (OIL: Oxidation Is Loss) and reduction is the gain of electrons (RIG: Reduction Is Gain). These terms also describe gain of oxygen (oxidation) and loss of oxygen (reduction). Oxidation and reduction always occur together in a redox reaction.
+  例题：
+    例1：For Mg(s) + 1/2 O₂(g) → MgO(s), state whether Mg is oxidised or reduced and why.
+    解：Mg loses 2e⁻ to form Mg²⁺, so Mg is oxidised (OIL: Oxidation Is Loss).
+    例2：Write the change in oxidation terms for O₂ → 2O²⁻.
+    解：Each O atom gains 2e⁻ to form O²⁻, so oxygen is reduced (RIG: Reduction Is Gain).
+    例3：State why oxidation and reduction must happen at the same time.
+    解：Electrons lost by one substance are gained by another, so loss and gain occur together (a redox pair).
+  国内对照：人教版 九 第八单元「金属活动性」、高中 选择性必修1「氧化还原反应」
+  考点：用 OIL RIG 判断氧化/还原；写电子得失
+  可视化：3Dmol「电子转移示意」
+  实验：无
+  易错点：氧化与还原同时发生；失电子被氧化
+  Spike提示词：Mg 和 O₂ 反应，镁被氧化还是还原？为什么
+  趣味叙事：Spike 喊 OIL RIG：「Oxidation Is Loss，丢电子的被氧化，记牢不迷路！」
+
+== 6.1.1.2 得氧失氧视角 ==
+  英文术语：gain oxygen, lose oxygen, redox old view
+  国际定义：In the older, oxygen-based view, oxidation is the gain of oxygen (e.g. C → CO₂) and reduction is the loss of oxygen (e.g. CuO → Cu). This description is consistent with the electron-transfer view, because gaining oxygen generally means losing electrons.
+  例题：
+    例1：In C(s) + O₂(g) → CO₂(g), state which substance is oxidised in the oxygen view.
+    解：Carbon gains oxygen to form CO₂, so carbon is oxidised.
+    例2：In CuO(s) + H₂(g) → Cu(s) + H₂O(g), state which substance is reduced.
+    解：CuO loses oxygen to form Cu, so copper(II) oxide is reduced.
+    例3：Explain why gaining oxygen is the same as losing electrons.
+    解：Oxygen is electronegative and takes electron density from the other element, so the element that gains oxygen effectively loses electrons (is oxidised).
+  国内对照：人教版 九 第八单元「金属活动性」、高中 选择性必修1「氧化还原反应」
+  考点：用得氧/失氧判断；联系电子观
+  可视化：3Dmol「得氧失氧」
+  实验：无
+  易错点：得氧≠得电子；二者是同一过程两说法
+  Spike提示词：CuO 被 H₂ 还原成 Cu，谁失氧、谁得氧？
+  趣味叙事：Spike 抢氧：「氢抢走氧，铜失氧被还原，氧跑去跟氢成水！」
+
+== 6.1.2.1 redox 识别 ==
+  英文术语：redox, simultaneous, electron transfer
+  国际定义：A redox reaction is a reaction in which electrons are transferred from one substance to another. One substance loses electrons (is oxidised) while another gains electrons (is reduced). Where there is no transfer of electrons, the reaction is not a redox reaction.
+  例题：
+    例1：State whether Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s) is a redox reaction and why.
+    解：Yes. Zn loses 2e⁻ (oxidised) and Cu²⁺ gains 2e⁻ (reduced); electrons are transferred, so it is redox.
+    例2：Is NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l) a redox reaction? Explain.
+    解：No. There is no change in electron transfer (it is a neutralisation); no species is oxidised or reduced.
+    例3：State the total number of electrons lost and gained in any redox reaction.
+    解：The number of electrons lost must equal the number gained (charge is conserved).
+  国内对照：人教版 高中 选择性必修1「氧化还原反应」
+  考点：识别 redox；找出氧化剂/还原剂
+  可视化：3Dmol「氧化还原示意」
+  实验：无
+  易错点：得失电子数必相等；无电子转移则非 redox
+  Spike提示词：Zn + CuSO₄ 是 redox 吗？谁被氧化谁被还原
+  趣味叙事：Spike 喊 OIL RIG：「锌丢电子给铜，铜被救出来，一个失一个得，redox 成双！」
+
+== 6.1.2.2 氧化剂与还原剂 ==
+  英文术语：oxidising agent, reducing agent, electron acceptor/donor
+  国际定义：An oxidising agent is a substance that causes another substance to be oxidised; it is itself reduced (gains electrons). A reducing agent is a substance that causes another to be reduced; it is itself oxidised (loses electrons).
+  例题：
+    例1：In Zn + Cu²⁺ → Zn²⁺ + Cu, identify the oxidising agent.
+    解：Cu²⁺ gains electrons to become Cu, so Cu²⁺ is the oxidising agent (it is itself reduced).
+    例2：In the same reaction, identify the reducing agent and explain.
+    解：Zn loses electrons to form Zn²⁺, so Zn is the reducing agent (it is itself oxidised).
+    例3：Complete: An oxidising agent is ________ (reduced/oxidised) in the reaction.
+    解：An oxidising agent is reduced (it gains electrons).
+  国内对照：人教版 高中 选择性必修1「氧化还原反应」
+  考点：判断氧化剂/还原剂；角色对应
+  可视化：3Dmol「氧化还原角色」
+  实验：无
+  易错点：氧化剂被还原、还原剂被氧化（易混）
+  Spike提示词：在 Zn + Cu²⁺ → Zn²⁺ + Cu 中，谁是氧化剂？
+  趣味叙事：Spike 分角色：「铜离子抢电子当氧化剂，锌舍电子当还原剂，戏码分明！」
+
+== 6.1.3.1 半反应写法 ==
+  英文术语：half-equation, oxidation half, reduction half
+  国际定义：A half-equation shows either the oxidation process or the reduction process separately, with electrons written in the equation. The two half-equations are balanced for electrons; when added together, the electrons cancel to give the overall ionic equation.
+  例题：
+    例1：Write the oxidation half-equation for zinc in Zn + Cu²⁺ → Zn²⁺ + Cu.
+    解：Zn → Zn²⁺ + 2e⁻ (zinc loses 2 electrons; oxidation).
+    例2：Write the reduction half-equation for copper(II) ions in the same reaction.
+    解：Cu²⁺ + 2e⁻ → Cu (copper(II) ions gain 2 electrons; reduction).
+    例3：State why electrons must appear in a half-equation.
+    解：A half-equation shows the transfer of electrons for one process, so electrons are written explicitly to balance charge.
+  国内对照：人教版 高中 选择性必修1「氧化还原反应」
+  考点：写离子半反应；电子配平；合并总式
+  可视化：3Dmol「半反应示意」
+  实验：无
+  易错点：两半反应电子数须相等才能相加；带电荷要配平
+  Spike提示词：把 Zn + Cu²⁺ → Zn²⁺ + Cu 写成两个半反应
+  趣味叙事：Spike 分两半写：「丢电子一式、捡电子一式，电子对消合体成总方程！」
+
+== 6.1.3.2 半反应合并 ==
+  英文术语：combine half-equations, cancel electrons
+  国际定义：To obtain the overall equation, balance the oxidation and reduction half-equations so that the number of electrons lost equals the number gained, then add them and cancel the electrons. The total charge on each side of the final equation must balance.
+  例题：
+    例1：Combine Fe → Fe²⁺ + 2e⁻ and Cl₂ + 2e⁻ → 2Cl⁻ to give the overall equation.
+    解：Electrons already balance (2 each). Add: Fe + Cl₂ → Fe²⁺ + 2Cl⁻, i.e. Fe + Cl₂ → FeCl₂.
+    例2：Combine Mg → Mg²⁺ + 2e⁻ and Ag⁺ + e⁻ → Ag.
+    解：Double the silver half-equation: 2Ag⁺ + 2e⁻ → 2Ag. Add: Mg + 2Ag⁺ → Mg²⁺ + 2Ag.
+    例3：Check the charge balance of Mg + 2Ag⁺ → Mg²⁺ + 2Ag.
+    解：Left charge = +2, right charge = +2. Charges balance, so the equation is correct.
+  国内对照：人教版 高中 选择性必修1「氧化还原反应」
+  考点：合并半反应；验证电荷守恒
+  可视化：3Dmol「半反应合并」
+  实验：无
+  易错点：电子数不等不能抵消；合并后检查电荷
+  Spike提示词：Fe → Fe²⁺ + 2e⁻ 与 2e⁻ + Cl₂ → 2Cl⁻ 合并得什么
+  趣味叙事：Spike 合体：「俩电子一消，Fe 加 Cl₂ 变俩氯离子，总式成型！」
+
+== 6.1.4.1 活动性顺序 ==
+  英文术语：reactivity series, K Na Ca Mg Al Zn Fe Sn Pb H Cu Ag Au
+  国际定义：The reactivity series places metals in order of decreasing reactivity: K, Na, Ca, Mg, Al, Zn, Fe, Sn, Pb, (H), Cu, Ag, Au. A metal higher in the series can displace a metal (or hydrogen) lower in the series from its compound.
+  例题：
+    例1：State the order of reactivity of Fe, Cu and Zn from most to least reactive.
+    解：Zn > Fe > Cu (zinc is most reactive, copper least reactive of the three).
+    例2：Can iron displace copper from copper(II) sulfate? Use the series to explain.
+    解：Yes. Fe is above Cu in the reactivity series, so Fe displaces Cu²⁺: Fe + CuSO₄ → FeSO₄ + Cu.
+    例3：Which metal in the series reacts most violently with water, and which is least reactive?
+    解：K (potassium) is the most reactive; Au (gold) is the least reactive.
+  国内对照：人教版 九 第八单元「金属活动性顺序」
+  考点：用顺序判反应/置换；氢前金属与酸放 H₂
+  可视化：3Dmol「活动性顺序」
+  实验：无
+  易错点：Al 虽表面氧化膜仍活泼；顺序含 H 作分界
+  Spike提示词：铁和铜谁更活泼？能用铁从硫酸铜里置换铜吗
+  趣味叙事：Spike 排座次：「钾钠钙镁铝锌铁，氢后铜银金，前欺后、强换弱，座次定反应！」
+
+== 6.1.4.2 活动性的应用 ==
+  英文术语：displacement, acid reaction, H before
+  国际定义：Metals above hydrogen in the reactivity series react with dilute acids to produce hydrogen gas, H₂. A metal higher in the series displaces a less reactive metal from its salt solution (e.g. Fe + CuSO₄ → FeSO₄ + Cu). Metals below hydrogen do not react with dilute acids to give H₂.
+  例题：
+    例1：Write the equation for zinc reacting with dilute sulfuric acid.
+    解：Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g). Zinc is above H, so H₂ is produced.
+    例2：Can copper displace zinc from zinc sulfate? Explain using the series.
+    解：No. Cu is below Zn in the series, so copper cannot displace a more reactive metal; no reaction occurs.
+    例3：State whether magnesium or silver reacts with dilute hydrochloric acid, and write the product for the one that does.
+    解：Magnesium (above H) reacts: Mg + 2HCl → MgCl₂ + H₂. Silver (below H) does not react.
+  国内对照：人教版 九 第八单元「金属的化学性质」
+  考点：预测金属能否与酸/盐反应；判断产物
+  可视化：3Dmol「活动性应用」
+  实验：无
+  易错点：顺序中氢后金属不与稀酸放 H₂；置换需前换后
+  Spike提示词：铜能置换硫酸锌里的锌吗？为什么
+  趣味叙事：Spike 摇铃：「铜坐氢后，够不着锌，逆序不置换，老实待着！」

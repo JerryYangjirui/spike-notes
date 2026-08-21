@@ -1,0 +1,3231 @@
+== SpikeNotes · IGCSE Physics 0625 知识点库（四层结构 v3.0） ==
+考纲：CAIE IGCSE Physics 0625 (2025–2026)
+角色：Spike 牌 AI 助教（斗牛梗实验室看守，咬定公式不松口）
+用法：每行字段供 Stage 2 转 JSON；lab 字段标注 PhET 仿真名（科罗拉多大学开源，可 iframe 嵌入）
+国内对照基准：人教版（全国通用版）
+版本：v3.0 四层结构版——Topic → Group → Sub-group → Knowledge point
+四层结构：Topic（大章）→ Group（分组，仅说明）→ Sub-group（子分组，仅说明）→ Knowledge point（9 字段齐全的叶子卡）
+
+============================================================
+== Topic 1: Motion, forces and energy ==
+  说明：本 Topic 覆盖 CAIE 0625 Topic 1：运动、力与能量（运动学 suvat、牛顿三定律、质量与重量、功与机械能、动量）。
+============================================================
+
+== 1.1 Motion (speed, velocity, acceleration) ==
+  说明：以下 1.1.1 ~ 1.1.10 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 1.1.1 Distance and displacement ==
+  说明：路程、位移与标量矢量的定义及辨析
+
+== 1.1.1.1 distance（路程） ==
+  英文术语：distance, path length, scalar
+  国际定义：Distance = 物体运动轨迹的实际总长度，是标量（只有大小，无方向），单位 m。
+  国内对照：人教版 八上 第一章「机械运动」
+  考点：路程只算路径总长；与位移区分
+  可视化：GeoGebra「Distance Path」轨迹长度
+  实验：PhET「The Moving Man」
+  易错点：路程是标量，永远 ≥ 位移大小；绕圈路程不为零
+  Spike提示词：Tom 绕花园追 Jerry 一圈回到起点，路程是多少？
+  趣味叙事：Spike 量 Tom 跑过的脚印总长：「绕一圈累惨，路程一大串，可 displacement 是 0！」
+
+== 1.1.1.2 displacement（位移） ==
+  英文术语：displacement, straight-line, vector
+  国际定义：Displacement = 起点指向终点的有向线段（大小+方向），是矢量，单位 m。
+  国内对照：人教版 八上 第一章「机械运动」
+  考点：位移含方向；回到原点位移为 0
+  可视化：GeoGebra「Displacement Vector」矢量箭头
+  实验：PhET「The Moving Man」
+  易错点：位移为 0 不等于没运动；只与始末位置有关
+  Spike提示词：向东走 3m 再向西走 3m，位移多少？
+  趣味叙事：Spike 拉直线量回家距离：「来回收拾，位移归零，白忙活一场！」
+
+== 1.1.1.3 scalar vs vector（标量矢量辨析） ==
+  英文术语：scalar, vector, magnitude, direction
+  国际定义：标量只有大小（distance, speed, mass）；矢量有大小+方向（displacement, velocity, force）。
+  国内对照：人教版 八上「机械运动」、八下「力」
+  考点：判断给定量是标量还是矢量；矢量运算带方向
+  可视化：GeoGebra「Scalar vs Vector」对照
+  实验：PhET「The Moving Man」
+  易错点：标量无方向故不能相加减成矢量；矢量须按平行四边形合成
+  Spike提示词：速度和速率、质量和重量，哪个是矢量？
+  趣味叙事：Spike 举牌：「速度是矢量会拐弯，速率是标量只管快慢，Tom 别搞混！」
+
+== 1.1.2 Speed ==
+  说明：平均速度的定义、公式与单位换算
+
+== 1.1.2.1 定义与公式 ==
+  英文术语：speed, average speed, v = s/t
+  国际定义：Speed = distance / time，即 v = s / t（标量，单位 m/s）。
+  国内对照：人教版 八上 第一章「机械运动」
+  考点：用 v = s/t 计算平均速度；识别标量
+  可视化：GeoGebra「Speed Calculator」速算
+  实验：PhET「The Moving Man」
+  易错点：speed 是标量无方向；瞬时与平均易混
+  Spike提示词：Tom 用 10s 跑了 50m，平均速度多少？
+  趣味叙事：Spike 掐秒表：「50 除以 10 等于 5 m/s，追 Jerry 还差得远！」
+
+== 1.1.2.2 单位换算 ==
+  英文术语：m/s, km/h, conversion
+  国际定义：1 m/s = 3.6 km/h；换算时 1 km/h = 1/3.6 m/s ≈ 0.278 m/s。
+  国内对照：人教版 八上「机械运动」
+  考点：m/s ↔ km/h 互化；统一单位再算
+  可视化：GeoGebra「Unit Converter」换单位
+  实验：无
+  易错点：km/h 转 m/s 要除以 3.6；易把倍数弄反
+  Spike提示词：72 km/h 等于多少 m/s？
+  趣味叙事：Spike 翻单位表：「72 除以 3.6 得 20，Tom 飙车 20 m/s，超速啦！」
+
+== 1.1.3 Velocity ==
+  说明：速度（矢量）与速率（标量）的区别
+
+== 1.1.3.1 定义与方向 ==
+  英文术语：velocity, displacement/time, vector
+  国际定义：Velocity = displacement / time（矢量，含方向），与 speed 区别在带方向。
+  国内对照：人教版 八上「机械运动」、高一 速度
+  考点：区分速度(矢量)与速率(标量)；同速不同向是不同速度
+  可视化：GeoGebra「Velocity Arrow」方向箭头
+  实验：PhET「The Moving Man」
+  易错点：速度方向改变即速度改变（如匀速圆周运动）
+  Spike提示词：向东 5 m/s 和向西 5 m/s 是同一速度吗？
+  趣味叙事：Spike 指路牌：「大小一样可方向反了，这俩速度不是一回事，Tom 别迷向！」
+
+== 1.1.3.2 速率 vs 速度 ==
+  英文术语：speed vs velocity, magnitude only
+  国际定义：速率 = 速度的大小（标量）；速度 = 速率 + 方向（矢量）。
+  国内对照：人教版 八上「机械运动」
+  考点：用同一运动说明两者数值可相等但物理意义不同
+  可视化：GeoGebra「Speed vs Velocity」对照
+  实验：PhET「The Moving Man」
+  易错点：说"速度 5 m/s"时缺方向不完整；说"速率"才只指大小
+  Spike提示词：匀速圆周运动速率变不变？速度变不变？
+  趣味叙事：Spike 转圈追尾巴：「速率一直 5，速度方向老变，所以速度在变！」
+
+== 1.1.4 Acceleration ==
+  说明：加速度定义、符号与减速情形
+
+== 1.1.4.1 定义与公式 ==
+  英文术语：acceleration, a = (v − u)/t, vector
+  国际定义：Acceleration = change in velocity / time，即 a = (v − u) / t（矢量，单位 m/s²）。
+  国内对照：人教版 八上「速度的变化」、高一 加速度
+  考点：用 a=(v−u)/t 计算；单位 m/s²
+  可视化：GeoGebra「Acceleration Plot」图像
+  实验：PhET「The Moving Man」
+  易错点：a 与 v 方向无关；a 大不代表 v 大
+  Spike提示词：车从 20 m/s 在 4s 内停住，加速度多少？
+  趣味叙事：Spike 踩刹车：「从 20 掉到 0 用 4 秒，加速度 −5，方向和我跑的反着！」
+
+== 1.1.4.2 减速与方向 ==
+  英文术语：deceleration, retardation, negative a
+  国际定义：减速即加速度与速度方向相反，a 取负值；加速度方向由合力定。
+  国内对照：人教版 八上「速度的变化」
+  考点：判断加速/减速看 a 与 v 是否同向；减速度即负加速度
+  可视化：GeoGebra「Deceleration」示意
+  实验：PhET「The Moving Man」
+  易错点：加速度为负不等于在减速（要看相对速度方向）
+  Spike提示词：向东运动但加速度向西，是加速还是减速？
+  趣味叙事：Spike 倒着推 Tom：「我推反方向，他慢下来，这叫减速，加速度向西！」
+
+== 1.1.5 Distance–time graphs ==
+  说明：距离-时间图的斜率与运动状态判读
+
+== 1.1.5.1 斜率即速度 ==
+  英文术语：distance-time graph, gradient = speed
+  国际定义：Distance–time 图斜率(gradient) = 速度；水平线表示静止（斜率为 0）。
+  国内对照：人教版 八上「运动的图像」
+  考点：读图求速度（斜率）；线越陡速度越大
+  可视化：GeoGebra「Distance-Time Graph」图像
+  实验：PhET「The Moving Man」「Graphing Motion」
+  易错点：斜率是速度不是距离；水平段表示静止
+  Spike提示词：距离-时间图上一根水平线说明 Tom 在干嘛？
+  趣味叙事：Spike 指着平线：「这段斜率 0，Tom 趴窝发呆呢，速度为零！」
+
+== 1.1.5.2 运动状态判读 ==
+  英文术语：constant speed, curved line, stop
+  国际定义：直线段=匀速；曲线段=变速；折线转折处速度突变。
+  国内对照：人教版 八上「运动的图像」
+  考点：判断静止/匀速/加速；分段求速度
+  可视化：GeoGebra「D-T States」状态
+  实验：PhET「Graphing Motion」
+  易错点：曲线向下不代表向回走（距离只增不减）
+  Spike提示词：距离-时间图向下弯说明在倒退吗？
+  趣味叙事：Spike 摇图：「距离只会涨不会跌，弯下去只是减速，Tom 没倒车！」
+
+== 1.1.6 Speed–time graphs ==
+  说明：速度-时间图的斜率与面积含义
+
+== 1.1.6.1 斜率即加速度 ==
+  英文术语：speed-time graph, gradient = acceleration
+  国际定义：Speed–time 图斜率 = 加速度；水平线表示匀速（a=0）。
+  国内对照：人教版 八上「速度-时间图像」、高一 运动学
+  考点：读图求加速度（斜率）
+  可视化：GeoGebra「Speed-Time Graph」图像
+  实验：PhET「Graphing Motion」
+  易错点：斜率是加速度不是速度；正斜率加速负斜率减速
+  Spike提示词：speed-time 图斜率为负说明什么？
+  趣味叙事：Spike 画斜线：「往下坡是减速，往上坡是加速，斜率说了算！」
+
+== 1.1.6.2 面积即距离 ==
+  英文术语：area under graph = distance
+  国际定义：Speed–time 图线下方面积 = 行驶距离(distance)。
+  国内对照：人教版 八上「速度-时间图像」
+  考点：用面积求路程；分段图形求和
+  可视化：GeoGebra「Area = Distance」面积
+  实验：PhET「Graphing Motion」
+  易错点：面积代表距离不是速度；梯形面积 = 平均速×时间
+  Spike提示词：speed-time 图里一块矩形面积代表什么？
+  趣味叙事：Spike 数格子：「底下面积才是真跑的距离，Tom 别数斜线当路程！」
+
+== 1.1.7 Equations of uniformly accelerated motion ==
+  说明：匀加速运动公式族总览与挑选策略
+
+== 1.1.7.1 公式族总览（suvat） ==
+  英文术语：suvat, v=u+at, s=ut+½at², v²=u²+2as
+  国际定义：匀加速直线运动四式：v=u+at、s=ut+½at²、v²=u²+2as，及 s=(u+v)t/2。
+  国内对照：人教版 高一 匀变速直线运动
+  考点：记住四个公式及其已知量；统一单位
+  可视化：GeoGebra「Kinematics: suvat」总览
+  实验：PhET「The Moving Man」
+  易错点：四式只在匀加速且直线成立；符号要一致（取方向为正）
+  Spike提示词：匀加速运动你能写出哪几个公式？
+  趣味叙事：Spike 拍四张公式卡：「一套 suvat 全家福，做题先亮卡！」
+
+== 1.1.7.2 v = u + at 应用 ==
+  英文术语：final velocity, initial velocity, v=u+at
+  国际定义：已知初速 u、加速度 a、时间 t 求末速 v：v = u + at。
+  国内对照：人教版 高一 匀变速直线运动
+  考点：代入求末速；减速用负 a
+  可视化：GeoGebra「Kinematics: v=u+at」图像
+  实验：PhET「The Moving Man」
+  易错点：u 不为零时漏加初速；减速用负 a
+  Spike提示词：Jerry 以 2 m/s 起跑，加速 1 m/s² 跑 3s，末速多少？
+  趣味叙事：Spike 推 Jerry 起跑：「初速 2 加 1×3，末速 5，溜得更快啦！」
+
+== 1.1.7.3 如何挑选公式 ==
+  英文术语：choose equation, known quantities
+  国际定义：缺时间 t 用 v²=u²+2as；缺位移 s 用 v=u+at；缺末速用 s=(u+v)t/2。
+  国内对照：人教版 高一 匀变速直线运动
+  考点：按题给已知量选公式；避免多余未知
+  可视化：GeoGebra「Pick Formula」决策树
+  实验：无
+  易错点：给了 t 才用含 t 的式子；单位先统一再代
+  Spike提示词：已知 u、a、s 求 v，该用哪条公式？
+  趣味叙事：Spike 翻卡：「没给时间就别硬套 v=u+at，掏出 v²=u²+2as 最省事！」
+
+== 1.1.8 Equation s = ut + ½at² ==
+  说明：位移公式的形式与自由落体应用
+
+== 1.1.8.1 公式与应用 ==
+  英文术语：displacement, s = ut + ½at²
+  国际定义：匀加速位移公式 s = ut + ½at²（s 位移）；初速为零时 s = ½at²。
+  国内对照：人教版 高一 匀变速直线运动
+  考点：求位移；自由落体 h = ½gt²
+  可视化：GeoGebra「Kinematics: s=ut+½at²」图像
+  实验：PhET「The Moving Man」
+  易错点：½ 常漏；t² 不是 t；单位统一
+  Spike提示词：Tom 从静止以 2 m/s² 加速 5s，跑了多远？
+  趣味叙事：Spike 算骨头落地：「½×2×25 = 25 米，Tom 扑空摔得响！」
+
+== 1.1.8.2 自由落体代入 ==
+  英文术语：free fall, h = ½gt², g = 9.8
+  国际定义：自由落体初速为 0、a=g，故下落高度 h = ½gt²（取 g = 9.8 m/s²）。
+  国内对照：人教版 八下「重力」、高一 自由落体
+  考点：把 g=9.8 代入位移公式求 h 或 t
+  可视化：GeoGebra「Free Fall h」图像
+  实验：PhET「The Moving Man」（竖直）「Projectile Motion」
+  易错点：g 统一取 9.8 N/kg；忽略空气阻力是理想情况
+  Spike提示词：苹果从静止自由下落 2s，下落多高（g=9.8）？
+  趣味叙事：Spike 接苹果：「½×9.8×4 ≈ 19.6 米，差点砸中 Tom 的脑袋！」
+
+== 1.1.9 Equation v² = u² + 2as ==
+  说明：不含时间的运动公式与刹车距离
+
+== 1.1.9.1 公式与应用 ==
+  英文术语：velocity-squared, v² = u² + 2as
+  国际定义：不含时间公式 v² = u² + 2as（用于不知 t 时求末速或位移）。
+  国内对照：人教版 高一 匀变速直线运动
+  考点：缺时间时用此式；求刹车距离
+  可视化：GeoGebra「Kinematics: v²=u²+2as」图像
+  实验：无
+  易错点：符号易错（减速 s 与 a 反向）；与另两式混淆
+  Spike提示词：车以 20 m/s 刹停，减速度 5 m/s²，刹车距离多少？
+  趣味叙事：Spike 量刹车痕：「0 = 400 − 2×5×s，s = 40 米，Tom 早该刹！」
+
+== 1.1.9.2 符号与方向 ==
+  英文术语：sign convention, deceleration
+  国际定义：取运动方向为正，则减速时 a 为负，v²=u²+2as 中 2as 项为负。
+  国内对照：人教版 高一 匀变速直线运动
+  考点：统一正方向后判断 a、s 符号
+  可视化：GeoGebra「Sign Rule」符号
+  实验：无
+  易错点：方向与正方向相反的量代负号；平方后符号消失
+  Spike提示词：向上抛的球到最高点前，a 取正还是负？
+  趣味叙事：Spike 抛骨头：「取向上为正，重力往下，a = −9.8，球慢下来！」
+
+== 1.1.10 Free fall and gravity ==
+  说明：自由落体、重力与终端速度
+
+== 1.1.10.1 自由落体 ==
+  英文术语：free fall, g = 9.8 m/s², only gravity
+  国际定义：自由落体只受重力，加速度 g = 9.8 m/s²（向下）；v = gt，h = ½gt²。
+  国内对照：人教版 八下「重力」、高一 自由落体
+  考点：g 取值统一 9.8；竖直上抛/下落分段
+  可视化：GeoGebra「Free Fall」图像
+  实验：PhET「The Moving Man」（竖直）「Projectile Motion」
+  易错点：g 方向向下；空气阻力忽略是理想情况
+  Spike提示词：物体从静止落下 3s，速度和下落高度各多少（g=9.8）？
+  趣味叙事：Spike 接住掉落的骨头：「3 秒速 29.4，落了 44.1 米，砸中 Tom 准疼！」
+
+== 1.1.10.2 重力与 g 的取值 ==
+  英文术语：gravitational acceleration, g = 9.8 N/kg
+  国际定义：地球表面重力加速度 g ≈ 9.8 N/kg（≈9.8 m/s²）；同一地点恒定，随高度略减。
+  国内对照：人教版 八下「重力」
+  考点：统一取 g=9.8；理解 N/kg 与 m/s² 等价
+  可视化：GeoGebra「g Field」示意
+  实验：PhET「Gravity and Orbits」
+  易错点：题目未给 g 时统一用 9.8；月球 g 约 1.6
+  Spike提示词：地球上 g 取多少？为什么单位既写 N/kg 又写 m/s²？
+  趣味叙事：Spike 翻天体表：「地球 9.8，月球 1.6，单位俩写法一回事，Tom 别晕！」
+
+== 1.1.10.3 终端速度 ==
+  英文术语：terminal velocity, air resistance
+  国际定义：下落时阻力随速度增大，当阻力=重力时合力为 0，速度恒定=终端速度。
+  国内对照：人教版 八下「摩擦力」拓展、高一 牛顿定律应用
+  考点：受力变化过程；v-t 图最终水平
+  可视化：GeoGebra「Terminal Velocity」图像
+  实验：PhET「The Moving Man」（下落）「Projectile Motion」
+  易错点：终端速度时仍下落只是匀速；不是加速度为 0 才开始
+  Spike提示词：跳伞者开伞前后终端速度怎么变？
+  趣味叙事：Spike 张开耳朵当降落伞：「阻力上来顶住重力，速度稳住，软着陆不摔成饼！」
+
+== 1.2 Forces and Newton's laws ==
+  说明：以下 1.2.1 ~ 1.2.6 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 1.2.1 Resultant force and vector addition ==
+  说明：合力、矢量合成与平衡条件
+
+== 1.2.1.1 合力与矢量合成 ==
+  英文术语：resultant force, vector addition, equilibrium
+  国际定义：合力 = 各力之矢量和；同线力直接相加减；非同线用平行四边形/三角形法。
+  国内对照：人教版 八下 第八章「二力平衡」「力的合成」
+  考点：同线力求合力；用平行四边形容非同线力
+  可视化：GeoGebra「Force Addition」合成
+  实验：PhET「Forces and Motion」
+  易错点：力是矢量要带方向；非同线不能代数相加
+  Spike提示词：向左 10N 向右 4N 拉 Tom，合力多大朝哪？
+  趣味叙事：Spike 两头拽 Tom：「10 减 4，合力 6N 向左，老鼠赢啦！」
+
+== 1.2.1.2 平衡条件 ==
+  英文术语：equilibrium, zero resultant
+  国际定义：物体静止或匀速直线运动时合力为 0（平衡）；二力平衡须等大、反向、共线。
+  国内对照：人教版 八下 第八章「二力平衡」
+  考点：判断平衡状态；列平衡方程
+  可视化：GeoGebra「Equilibrium」示意
+  实验：PhET「Forces and Motion」
+  易错点：平衡≠不受力，而是合力为 0；二力须共线
+  Spike提示词：Tom 被左右各 5N 拉住不动，合力多少？
+  趣味叙事：Spike 两边按牢：「合力 0，Tom 卡在中间动弹不得，平衡！」
+
+== 1.2.2 Newton's first law (inertia) ==
+  说明：惯性定律与平衡态解释
+
+== 1.2.2.1 定律内容 ==
+  英文术语：Newton's first law, inertia, equilibrium
+  国际定义：物体不受外力(或合力为 0)时，保持静止或匀速直线运动——惯性。
+  国内对照：人教版 八下 第八章「牛顿第一定律」
+  考点：解释惯性现象；平衡态判断
+  可视化：GeoGebra「Inertia Demo」演示
+  实验：PhET「Forces and Motion」
+  易错点：惯性是属性不是力；质量大惯性大
+  Spike提示词：为什么 Jerry 急刹会前倾？用牛顿第一定律解释。
+  趣味叙事：Spike 急停推车：「车想保持原速往前冲，这就是惯性，Jerry 别飞出去！」
+
+== 1.2.2.2 常见易错 ==
+  英文术语：inertia is not force, mass
+  国际定义：惯性是物体保持运动状态的属性，不是一种力；只与质量有关，与速度无关。
+  国内对照：人教版 八下 第八章「牛顿第一定律」
+  考点：辨析"惯性力"说法错误；理解质量决定惯性
+  可视化：GeoGebra「Inertia Myth」纠错
+  实验：PhET「Forces and Motion」
+  易错点：不能说"受到惯性力"；速度快不代表惯性大
+  Spike提示词：大卡车和小单车谁惯性大？和速度有关吗？
+  趣味叙事：Spike 拍胖卡车：「质量大才难刹，惯性看质量不看车速，Tom 别赖速度！」
+
+== 1.2.3 Newton's second law (F = ma) ==
+  说明：F=ma 的计算与比例关系
+
+== 1.2.3.1 公式与应用 ==
+  英文术语：Newton's second law, resultant force, F = ma
+  国际定义：F = ma：合力 = 质量 × 加速度（a 与 F 同向，单位 N = kg·m/s²）。
+  国内对照：人教版 八下 第八章「牛顿第二定律」
+  考点：用 F=ma 计算 a 或 F；m 不变 a∝F
+  可视化：GeoGebra「F=ma」图像
+  实验：PhET「Forces and Motion」
+  易错点：F 是合力不是某个分力；单位 N=kg·m/s²
+  Spike提示词：2kg 的 Tom 受 10N 合力，加速度多少？
+  趣味叙事：Spike 推车：「10 除以 2，加速度 5，越重越难推，质量是个倔脾气！」
+
+== 1.2.3.2 比例关系 ==
+  英文术语：a ∝ F, a ∝ 1/m
+  国际定义：质量一定 a 与合力成正比；合力一定 a 与质量成反比。
+  国内对照：人教版 八下 第八章「牛顿第二定律」
+  考点：判断 a、F、m 的比例变化
+  可视化：GeoGebra「F-ma Ratio」比例
+  实验：PhET「Forces and Motion」
+  易错点：F 变大 a 变大（m 不变）；m 变大 a 变小（F 不变）
+  Spike提示词：推力加倍质量不变，加速度怎么变？
+  趣味叙事：Spike 加力：「推力翻两倍，加速度也翻两倍，Tom 飞出去！」
+
+== 1.2.4 Newton's third law (action–reaction) ==
+  说明：作用力与反作用力的特征
+
+== 1.2.4.1 定律内容 ==
+  英文术语：Newton's third law, action, reaction
+  国际定义：作用力与反作用力大小相等、方向相反、作用在不同物体上、同时产生。
+  国内对照：人教版 八下 第八章「牛顿第三定律」
+  考点：成对出现；作用对象不同；与平衡力区分
+  可视化：GeoGebra「Action-Reaction」示意
+  实验：PhET「Forces and Motion」
+  易错点：作用力反作用力作用在不同物体，不能抵消
+  Spike提示词：Tom 推墙，墙也推 Tom，为什么墙不动 Tom 退？
+  趣味叙事：Spike 推墙：「墙反推我一样大，可墙连地质量大不挪窝，我倒退两步！」
+
+== 1.2.4.2 与平衡力区分 ==
+  英文术语：action-reaction vs balanced force
+  国际定义：一对平衡力作用在同一物体、可抵消；一对作用力反作用力作用在不同物体、不可抵消。
+  国内对照：人教版 八下 第八章「牛顿第三定律」
+  考点：判断是"平衡力"还是"作用反作用"
+  可视化：GeoGebra「Force Pairs」对比
+  实验：PhET「Forces and Motion」
+  易错点：同物→平衡；异物→作用反作用；二者不混淆
+  Spike提示词：书静止在桌上，书受的重力和桌支持力是作用反作用吗？
+  趣味叙事：Spike 摆书：「这俩都压书上，是平衡力；书压桌和桌顶书才是反作用！」
+
+== 1.2.5 Friction ==
+  说明：摩擦力的方向、类型与减小方法
+
+== 1.2.5.1 方向与类型 ==
+  英文术语：friction, static, sliding, drag
+  国际定义：摩擦力阻碍相对运动/趋势，方向与相对运动方向相反；分静摩擦与滑动摩擦。
+  国内对照：人教版 八下 第八章「摩擦力」
+  考点：判断摩擦方向；静摩擦 vs 滑动摩擦
+  可视化：GeoGebra「Friction」示意
+  实验：PhET「Friction」「Ramp: Forces and Motion」
+  易错点：摩擦方向总阻碍相对运动不是运动方向简单相反
+  Spike提示词：Tom 向右跑，地面对他的摩擦朝哪？
+  趣味叙事：Spike 蹭地板：「我想往右跑，地就向左拽我，没摩擦连站都站不稳！」
+
+== 1.2.5.2 有益与有害 ==
+  英文术语：useful friction, lubricate, reduce
+  国际定义：摩擦有益（抓地、刹车）也有害（损耗、发热）；可加润滑剂/滚珠减小。
+  国内对照：人教版 八下 第八章「摩擦力」
+  考点：举例摩擦利弊；说减小摩擦方法
+  可视化：GeoGebra「Friction Use」对照
+  实验：PhET「Friction」
+  易错点：滑动摩擦一般小于最大静摩擦；滚动摩擦更小
+  Spike提示词：怎么减小门轴的摩擦？
+  趣味叙事：Spike 上油：「滴点润滑剂，门轴顺滑不吱呀，Tom 偷溜无声！」
+
+== 1.2.6 Terminal velocity ==
+  说明：终端速度的形成与图像
+
+== 1.2.6.1 形成过程 ==
+  英文术语：terminal velocity, air resistance, balanced
+  国际定义：下落初段加速度向下渐减；当阻力=重力合力为 0，速度恒定=终端速度。
+  国内对照：人教版 八下「摩擦力」拓展、高一 牛顿定律应用
+  考点：描述受力变化；终端速度时匀速
+  可视化：GeoGebra「Terminal Velocity」过程
+  实验：PhET「The Moving Man」（下落）「Projectile Motion」
+  易错点：终端速度时仍下落只是匀速；不是从一开始匀速
+  Spike提示词：雨滴下落先加速后匀速，为什么？
+  趣味叙事：Spike 扮雨滴：「阻力追上重力就稳速，不加速不减速，飘飘落地！」
+
+== 1.2.6.2 v-t 图像 ==
+  英文术语：v-t graph, final horizontal
+  国际定义：终端速度的 v-t 图先上升后变水平（斜率趋 0），水平段即终端速度。
+  国内对照：人教版 高一 牛顿定律应用
+  考点：从 v-t 图读终端速度；判断加速阶段
+  可视化：GeoGebra「Terminal v-t」图像
+  实验：PhET「The Moving Man」（下落）
+  易错点：水平段表示匀速非静止；高度对应终端速度值
+  Spike提示词：终端速度的 v-t 图最终为什么是平的？
+  趣味叙事：Spike 画平顶：「速度到顶不涨了，图线躺平，这就是终端速度！」
+
+== 1.3 Mass, weight, density ==
+  说明：以下 1.3.1 ~ 1.3.5 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 1.3.1 Mass ==
+  说明：质量的定义、属性与测量
+
+== 1.3.1.1 定义与属性 ==
+  英文术语：mass, kilogram, inertia
+  国际定义：Mass = 物体含物质的多少（kg），是惯性量度，不随位置改变。
+  国内对照：人教版 七下 / 八下「质量」
+  考点：质量是属性；与重量区分；天平测质量
+  可视化：GeoGebra「Mass Balance」天平
+  实验：PhET「Balancing Act」
+  易错点：质量不随位置、状态变化；是标量
+  Spike提示词：同一根骨头在地球和月球质量一样吗？
+  趣味叙事：Spike 称骨头：「换星球质量不变，这是物质的老底，跑不掉！」
+
+== 1.3.1.2 测量与单位 ==
+  英文术语：balance, kilogram, gram
+  国际定义：质量用天平/电子秤测；单位 kg、g（1 kg = 1000 g）。
+  国内对照：人教版 七下 / 八下「质量」
+  考点：选仪器测质量；单位换算
+  可视化：GeoGebra「Mass Scale」刻度
+  实验：PhET「Balancing Act」
+  易错点：弹簧秤测的是重量(力)不是质量；天平测质量不受重力影响
+  Spike提示词：月球上用天平称质量，结果变吗？
+  趣味叙事：Spike 摆天平：「两边同减重，比值不变，月球上照样称准！」
+
+== 1.3.2 Weight ==
+  说明：重量的定义、公式与测量
+
+== 1.3.2.1 定义与公式 ==
+  英文术语：weight, gravitational force, W = mg
+  国际定义：Weight = 重力 = mg（单位 N），方向竖直向下，随 g 位置而变。
+  国内对照：人教版 七下 / 八下「重力」
+  考点：W=mg 计算；用弹簧秤测；与质量区分
+  可视化：GeoGebra「Weight Scale」示意
+  实验：PhET「The Moving Man」（重力）「Gravity and Orbits」
+  易错点：重量随 g 变；重量单位是 N 不是 kg
+  Spike提示词：2kg 的 Tom 在地球上(g=9.8)重多少牛？
+  趣味叙事：Spike 叼秤：「2 乘 9.8，19.6 牛，月亮上只有约 3.3 牛，偷更省力！」
+
+== 1.3.2.2 重量 vs 质量 ==
+  英文术语：weight vs mass, N vs kg
+  国际定义：质量是物质量（kg，不变）；重量是重力（N，随 g 变）；W=mg 联系二者。
+  国内对照：人教版 七下 / 八下「重力」
+  考点：辨析质量与重量；单位不同
+  可视化：GeoGebra「Mass vs Weight」对照
+  实验：PhET「Gravity and Orbits」
+  易错点：日常口语"体重多少斤"指质量，物理重量是 N
+  Spike提示词：Tom 在月球重量变小，质量变吗？
+  趣味叙事：Spike 跳月球：「重量轻了，质量没变，Tom 还是那只胖梗！」
+
+== 1.3.3 Gravitational field strength (g) ==
+  说明：g 的含义、取值与计算
+
+== 1.3.3.1 定义与取值 ==
+  英文术语：gravitational field strength, g, N/kg
+  国际定义：g = 单位质量所受重力，地球约 9.8 N/kg；g = W/m。
+  国内对照：人教版 八下「重力」(g 的含义)
+  考点：g 的取值与位置；W=mg 中 g 的角色
+  可视化：GeoGebra「g Field」示意
+  实验：PhET「Gravity and Orbits」
+  易错点：g 不是恒定 9.8（月球约 1.6）；单位 N/kg
+  Spike提示词：月球 g≈1.6，Tom 在月球重量是地球的几分之几？
+  趣味叙事：Spike 翻天体表：「月球引力弱，Tom 一蹦三丈高，减肥特效！」
+
+== 1.3.3.2 计算与应用 ==
+  英文术语：g = W/m, calculate weight
+  国际定义：由 W=mg 反推 g = W/m；已知质量与重量可求当地 g。
+  国内对照：人教版 八下「重力」
+  考点：用 g=W/m 求场强；比较不同星球
+  可视化：GeoGebra「g Compare」对比
+  实验：PhET「Gravity and Orbits」
+  易错点：g 在同星球表面近似恒定；高度升高略减
+  Spike提示词：某星球上一物重 30N 质量 5kg，该星球 g 多少？
+  趣味叙事：Spike 算账：「30 除以 5 得 6，这星球比地球温柔！」
+
+== 1.3.4 Density ==
+  说明：密度定义、公式与单位换算
+
+== 1.3.4.1 定义与公式 ==
+  英文术语：density, mass, volume, ρ = m/V
+  国际定义：Density = mass / volume，ρ = m / V（kg/m³ 或 g/cm³）。
+  国内对照：人教版 八下「密度」
+  考点：ρ=m/V 计算；物质鉴别
+  可视化：GeoGebra「Density Explorer」演示
+  实验：PhET「Density」
+  易错点：密度是物质属性，与 m、V 无关；单位换算
+  Spike提示词：100g 体积 50cm³ 的金属密度多少？
+  趣味叙事：Spike 量奶酪：「100 除以 50，密度 2，沉不沉看跟水比！」
+
+== 1.3.4.2 单位换算 ==
+  英文术语：kg/m³, g/cm³, 1 g/cm³ = 1000 kg/m³
+  国际定义：1 g/cm³ = 1000 kg/m³；换算时小数点移三位。
+  国内对照：人教版 八下「密度」
+  考点：kg/m³ ↔ g/cm³ 互化
+  可视化：GeoGebra「Density Unit」换单位
+  实验：无
+  易错点：水的密度 1 g/cm³ = 1000 kg/m³；别漏乘 1000
+  Spike提示词：铁密度 7.9 g/cm³ 等于多少 kg/m³？
+  趣味叙事：Spike 翻表：「7.9 乘 1000 得 7900，铁比水重八倍！」
+
+== 1.3.5 Floating and sinking ==
+  说明：沉浮条件与浮力
+
+== 1.3.5.1 密度判据 ==
+  英文术语：float, sink, density compare
+  国际定义：物体密度 < 液体密度则上浮，> 则下沉；等于则悬浮。
+  国内对照：人教版 八下「浮力」
+  考点：用密度比较判断沉浮
+  可视化：GeoGebra「Buoyancy」示意
+  实验：PhET「Buoyancy」
+  易错点：沉浮看密度比不是体积；空心可增大排开水
+  Spike提示词：木块密度 0.6，水是 1.0，木块浮还是沉？
+  趣味叙事：Spike 丢木球：「0.6 小于 1，咕咚浮上来，Jerry 的救生圈稳了！」
+
+== 1.3.5.2 浮力方向 ==
+  英文术语：upthrust, buoyancy, Archimedes
+  国际定义：浮力向上，大小等于排开液体所受重力（阿基米德原理）。
+  国内对照：人教版 八下「浮力」
+  考点：浮力方向竖直向上；用阿基米德原理解释
+  可视化：GeoGebra「Upthrust」示意
+  实验：PhET「Buoyancy」
+  易错点：浮力是向上托的力；与重力反向
+  Spike提示词：浸没水中的球受哪几个力？浮力朝哪？
+  趣味叙事：Spike 托球：「水从下往上顶，浮力向上，和重力唱反调！」
+
+== 1.4 Energy, work, power ==
+  说明：以下 1.4.1 ~ 1.4.7 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 1.4.1 Energy forms and conservation ==
+  说明：能量形式、守恒与能流图
+
+== 1.4.1.1 能量形式 ==
+  英文术语：kinetic, potential, thermal, conservation
+  国际定义：常见形式：动能、重力势能、弹性势能、内能、化学能、电能、光能、声能、核能。
+  国内对照：人教版 八下「机械能」「能量守恒」
+  考点：列举能量形式；判断转化方向
+  可视化：GeoGebra「Energy Bar」条形
+  实验：PhET「Energy Skate Park」「Energy Forms and Changes」
+  易错点：混淆能量"形式"与"转移"；同种能量不同形式
+  Spike提示词：Jerry 滑梯顶到底，能量怎么变？
+  趣味叙事：Spike 守骨头山顶（PE 最大），滚下变 KE：「能量不丢只变身，山顶最值钱！」
+
+== 1.4.1.2 能量守恒 ==
+  英文术语：conservation of energy, total constant
+  国际定义：能量既不能创生也不能消灭，只能转化/转移，总量不变。
+  国内对照：人教版 八下「能量守恒」
+  考点：用守恒列式；解释"损耗"
+  可视化：GeoGebra「Energy Flow」能流图
+  实验：PhET「Energy Skate Park」
+  易错点：能量"消耗"是转移不是消失；形式间转化
+  Spike提示词：摩擦生热，能量守恒吗？
+  趣味叙事：Spike 搓手：「机械能变内能，总量没少，只是搬家了！」
+
+== 1.4.2 Kinetic energy (KE = ½mv²) ==
+  说明：动能公式、影响因素与计算
+
+== 1.4.2.1 公式与因素 ==
+  英文术语：kinetic energy, KE = ½mv²
+  国际定义：动能 KE = ½mv²；与质量、速度平方成正比。
+  国内对照：人教版 八下「动能」
+  考点：KE=½mv² 计算；速度影响更大(平方)
+  可视化：GeoGebra「KE Plot」图像
+  实验：PhET「Energy Skate Park」
+  易错点：漏 ½；v 平方故提速动能暴涨
+  Spike提示词：速度翻倍，动能变几倍？
+  趣味叙事：Spike 加速撞门：「速度翻两倍，动能翻四倍，门更惨！」
+
+== 1.4.2.2 计算与应用 ==
+  英文术语：calculate KE, double speed
+  国际定义：由 m、v 求 KE=½mv²；比较不同物体动能大小。
+  国内对照：人教版 八下「动能」
+  考点：代入求动能；解释限速意义
+  可视化：GeoGebra「KE Compare」对比
+  实验：PhET「Energy Skate Park」
+  易错点：先平方再乘 ½m；单位用 kg、m/s
+  Spike提示词：2kg 球以 3 m/s 运动，动能多少？
+  趣味叙事：Spike 算球：「½×2×9 = 9 焦，撞上 Tom 疼九分！」
+
+== 1.4.3 Gravitational potential energy (GPE = mgh) ==
+  说明：重力势能公式、参考面与计算
+
+== 1.4.3.1 公式与因素 ==
+  英文术语：gravitational potential energy, GPE = mgh
+  国际定义：重力势能 GPE = mgh（相对参考面）；高度越高、质量越大则越大。
+  国内对照：人教版 八下「重力势能」
+  考点：GPE=mgh 计算；与高度的线性关
+  可视化：GeoGebra「GPE Plot」图像
+  实验：PhET「Energy Skate Park」
+  易错点：用 gh 不是 g；参考面选择影响数值
+  Spike提示词：2kg 球升高 5m(g=9.8)，GPE 增多少？
+  趣味叙事：Spike 把骨头举高：「2×9.8×5 = 98 焦，举得越高越值钱！」
+
+== 1.4.3.2 参考面与转化 ==
+  英文术语：reference level, PE to KE
+  国际定义：GPE 取决于相对参考面的高度；下落时 GPE 转 KE，总量守恒。
+  国内对照：人教版 八下「重力势能」
+  考点：选参考面；用守恒算末速
+  可视化：GeoGebra「PE-KE Swap」转化
+  实验：PhET「Energy Skate Park」
+  易错点：参考面不同 GPE 值不同但变化量同；底部常取 0
+  Spike提示词：滑梯底取参考面，顶的 GPE 怎么算？
+  趣味叙事：Spike 定底线：「从底往上量 h，顶端才有 PE，滑下来全变 KE！」
+
+== 1.4.4 Work done (W = Fd) ==
+  说明：做功条件、公式与单位
+
+== 1.4.4.1 定义与公式 ==
+  英文术语：work done, W = Fd, joule
+  国际定义：做功 W = F × d（力与沿力方向位移的乘积，单位 J）；力垂直位移不做功。
+  国内对照：人教版 八下「功」
+  考点：W=Fd 计算；条件(同向位移)；单位 J=N·m
+  可视化：GeoGebra「Work Done」示意
+  实验：PhET「Energy Skate Park」
+  易错点：力与位移垂直不做功；提重物水平走不做功
+  Spike提示词：用 20N 推箱走 3m，做了多少功？
+  趣味叙事：Spike 推车三米：「20 乘 3，60 焦，推到位才算数！」
+
+== 1.4.4.2 不做功的情形 ==
+  英文术语：no work, perpendicular force
+  国际定义：力与位移垂直（如手提重物水平走）或无力位移(静止)时做功为 0。
+  国内对照：人教版 八下「功」
+  考点：判断何时不做功；辨析"劳累"≠做功
+  可视化：GeoGebra「No Work」对照
+  实验：无
+  易错点：人累不等于对物体做功；垂直力不做功
+  Spike提示词：Tom 抱着重骨头站着不动，他对骨头做功吗？
+  趣味叙事：Spike 抱骨头抖腿：「累是累，可没位移，功是 0，白费劲！」
+
+== 1.4.5 Power (P = E/t) ==
+  说明：功率定义、公式与快慢辨析
+
+== 1.4.5.1 定义与公式 ==
+  英文术语：power, P = E/t, watt
+  国际定义：功率 P = energy / time = E / t（单位 W=J/s），表示做功快慢。
+  国内对照：人教版 八下「功率」
+  考点：P=E/t 计算；快慢非多少
+  可视化：GeoGebra「Power Meter」表
+  实验：PhET「Energy Skate Park」
+  易错点：功率大=快不是多；P 也可写 Fv
+  Spike提示词：100J 能量 5s 用完，功率多少？
+  趣味叙事：Spike 抢骨头：「100 除 5，20 瓦，吃得快不代表吃得多！」
+
+== 1.4.5.2 推导式 P = Fv ==
+  英文术语：P = Fv, rate of work
+  国际定义：由 W=Fd、v=d/t 得 P = Fv（力 × 速度）。
+  国内对照：人教版 八下「功率」
+  考点：用 P=Fv 计算；恒力匀速时
+  可视化：GeoGebra「P=Fv」关系
+  实验：无
+  易错点：P=Fv 要求 v 与 F 同向；单位 W
+  Spike提示词：以 10N 力推车匀速 2 m/s，功率多少？
+  趣味叙事：Spike 推车匀速：「10 乘 2 等于 20 瓦，稳稳输出！」
+
+== 1.4.6 Efficiency ==
+  说明：效率定义、计算与提高
+
+== 1.4.6.1 定义与计算 ==
+  英文术语：efficiency, useful/total × 100%
+  国际定义：效率 = 有用输出能量 / 输入总能量 ×100%；总有损耗(热、声)，故 <100%。
+  国内对照：人教版 八下「机械效率」
+  考点：效率计算；识别有用/无用输出
+  可视化：GeoGebra「Efficiency Sankey」桑基
+  实验：PhET「Energy Forms and Changes」
+  易错点：效率<1；用能量或功率比皆可
+  Spike提示词：输入 200J 输出有用 120J，效率多少？
+  趣味叙事：Spike 查电表：「120 除 200 得 60%，其余变热散了，省着点！」
+
+== 1.4.6.2 提高方法 ==
+  英文术语：reduce waste, lubricate
+  国际定义：减少摩擦/热损、用更光滑部件可提高效率；但永远 <100%。
+  国内对照：人教版 八下「机械效率」
+  考点：说提高机械效率的方法
+  可视化：GeoGebra「Efficiency Up」对照
+  实验：PhET「Energy Forms and Changes」
+  易错点：效率不可能达 100%（必有损耗）
+  Spike提示词：怎么让滑梯传输效率更高？
+  趣味叙事：Spike 打蜡滑梯：「少摩擦少发热，更多 PE 变 KE，效率上去了！」
+
+== 1.4.7 Energy resources ==
+  说明：可再生/不可再生分类、优缺点与环境
+
+== 1.4.7.1 分类 ==
+  英文术语：renewable, non-renewable, fossil fuel
+  国际定义：可再生能源(太阳、风、水、地热、生物质)可重复；不可再生(煤、油、气、核)有限。
+  国内对照：人教版 九「能源与可持续发展」
+  考点：分类；核燃料属不可再生
+  可视化：无
+  实验：PhET「Energy Forms and Changes」
+  易错点：核燃料属不可再生；可再生≠无限(看利用速率)
+  Spike提示词：风和煤哪个可再生？为什么？
+  趣味叙事：Spike 指风车：「风刮不完是可再生，煤挖一点少一点，留着点给 Tom！」
+
+== 1.4.7.2 优缺点与环境 ==
+  英文术语：environment, pollution, carbon
+  国际定义：化石燃料污染大、有碳排；可再生较清洁但受天气/地理限制、初投高。
+  国内对照：人教版 九「能源与可持续发展」
+  考点：比较能源优缺点；环境影响
+  可视化：无
+  实验：PhET「Energy Forms and Changes」
+  易错点：可再生也可能有生态影响（如大坝）；并非零成本
+  Spike提示词：太阳能的缺点是什么？
+  趣味叙事：Spike 看乌云：「太阳板没太阳就歇菜，还得配电池，clean 但看天吃饭！」
+
+== 1.4.7.3 核能定位 ==
+  英文术语：nuclear, finite, low carbon
+  国际定义：核裂变能巨大且低碳，但燃料铀有限、有废料处理难题，归不可再生。
+  国内对照：人教版 九「核能」
+  考点：核燃料归类；利弊权衡
+  可视化：无
+  实验：PhET「Nuclear Fission」
+  易错点：核能≠可再生；废料需长期处置
+  Spike提示词：核电站的铀用完了能再生吗？
+  趣味叙事：Spike 叼铀块：「挖一点少一点，不可再生，但一块顶一山煤！」
+
+== 1.5 Moments & pressure ==
+  说明：以下 1.5.1 ~ 1.5.7 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 1.5.1 Moment of a force (M = F × d) ==
+  说明：力矩定义、力臂与单位
+
+== 1.5.1.1 定义与公式 ==
+  英文术语：moment, pivot, perpendicular distance
+  国际定义：力矩 = 力 × 垂距，M = F × d（d 为支点到力作用线的垂直距离，单位 N·m）。
+  国内对照：人教版 九「杠杆」
+  考点：M=Fd；力臂是垂直距离
+  可视化：GeoGebra「Lever & Moment」杠杆
+  实验：PhET「Balancing Act」
+  易错点：d 是垂直距离不是杆长；单位 N·m 非 J
+  Spike提示词：20N 力垂直作用在距支点 2m，力矩多少？
+  趣味叙事：Spike 撬骨头：「20 乘 2 得 40 牛米，离支点越远越省力！」
+
+== 1.5.1.2 力臂与方向 ==
+  英文术语：perpendicular distance, clockwise
+  国际定义：力臂 = 支点到力作用线的垂线段长；力矩有顺时针/逆时针方向。
+  国内对照：人教版 九「杠杆」
+  考点：画力臂；判断力矩转向
+  可视化：GeoGebra「Moment Arm」力臂
+  实验：PhET「Balancing Act」
+  易错点：力斜拉时 d = L·sinθ 不是杆长 L；方向别漏
+  Spike提示词：力斜着推杆，力臂怎么取？
+  趣味叙事：Spike 斜推杆：「得量垂直那段，斜着推白费劲，力臂短！」
+
+== 1.5.2 Principle of moments ==
+  说明：力矩平衡条件与应用
+
+== 1.5.2.1 平衡条件 ==
+  英文术语：principle of moments, equilibrium
+  国际定义：杠杆平衡时，顺时针力矩之和 = 逆时针力矩之和。
+  国内对照：人教版 九「杠杆平衡条件」
+  考点：列力矩等式求未知力/距
+  可视化：GeoGebra「Moment Balance」平衡
+  实验：PhET「Balancing Act」
+  易错点：两边都要乘各自垂距；平衡≠两边力相等
+  Spike提示词：跷跷板一边 20N 距 2m，另一边 40N 距多少平衡？
+  趣味叙事：Spike 调力臂：「40×d = 20×2，d=1，轻轻挪近也能压住大猫！」
+
+== 1.5.2.2 应用解题 ==
+  英文术语：unknown force, unknown distance
+  国际定义：已知一侧力矩，由平衡求另一侧未知力或距离。
+  国内对照：人教版 九「杠杆平衡条件」
+  考点：代入求未知；单位统一
+  可视化：GeoGebra「Moment Solve」解题
+  实验：PhET「Balancing Act」
+  易错点：先判转向再列等式；统一单位 N、m
+  Spike提示词：左侧 30N·m 顺时针，右侧 10N 力，距支点多远平衡？
+  趣味叙事：Spike 配重：「30 = 10×d，d=3 米，Tom 站远点才压住！」
+
+== 1.5.3 Centre of mass ==
+  说明：质心位置与稳定性
+
+== 1.5.3.1 质心定义 ==
+  英文术语：centre of mass, balance point
+  国际定义：质心 = 物体质量集中作用点；规则均匀物体质心在几何中心。
+  国内对照：人教版 八下「重力」(重心) 拓展
+  考点：确定质心位置；悬挂法找质心
+  可视化：GeoGebra「Centre of Mass」示意
+  实验：PhET「Balancing Act」
+  易错点：质心不一定在物体内部（如圆环）
+  Spike提示词：均匀球的质心在哪？甜甜圈呢？
+  趣味叙事：Spike 找圈心：「球心在正中，甜甜圈质心在洞中央，悬空也行！」
+
+== 1.5.3.2 稳定性 ==
+  英文术语：stability, wide base, low centre
+  国际定义：支撑面内垂线过质心则稳定；降低重心/增大底面积增稳。
+  国内对照：人教版 八下「重力」(重心) 拓展
+  考点：稳定性与支撑面/重心高矮
+  可视化：GeoGebra「Stability」示意
+  实验：PhET「Balancing Act」
+  易错点：倾倒看垂线出界；宽底低重心更稳
+  Spike提示词：为什么宽底盘的 Spike 不易被推倒？
+  趣味叙事：Spike 叉腿站：「重心低、底脚宽，垂线还在脚里，推不倒的斗牛梗！」
+
+== 1.5.4 Pressure (P = F/A) ==
+  说明：压强定义、公式与增减方法
+
+== 1.5.4.1 定义与公式 ==
+  英文术语：pressure, P = F/A, pascal
+  国际定义：压强 P = F / A（单位 Pa = N/m²）；同力下面积越小压强越大。
+  国内对照：人教版 八下「压强」
+  考点：P=F/A 计算；减小/增大压强方法
+  可视化：GeoGebra「Pressure Calc」算
+  实验：PhET「Under Pressure」
+  易错点：压强不是压力；A 是接触面积
+  Spike提示词：100N 站 0.02m²，鞋底压强多少？
+  趣味叙事：Spike 穿尖鞋：「100 除 0.02 = 5000 帕，尖跟能扎穿地板，Tom 快跑！」
+
+== 1.5.4.2 增减压强 ==
+  英文术语：increase/decrease pressure, contact area
+  国际定义：增大压强→减小接触面积(尖、刀刃)；减小压强→增大面积(滑雪板、履带)。
+  国内对照：人教版 八下「压强」
+  考点：生活实例判断增减压强
+  可视化：GeoGebra「Pressure Use」对照
+  实验：PhET「Under Pressure」
+  易错点：压力不变时改面积才改压强；先判 F 变不变
+  Spike提示词：坦克为什么用宽履带？
+  趣味叙事：Spike 踩泥：「履带摊开面积，压强小，不陷泥里，Tom 学学！」
+
+== 1.5.5 Pressure in liquids (P = ρgh) ==
+  说明：液体压强公式与特性
+
+== 1.5.5.1 公式与因素 ==
+  英文术语：liquid pressure, P = ρgh, depth
+  国际定义：液体压强随深度增大：P = ρgh（与深度、密度有关，与容器形状无关）。
+  国内对照：人教版 八下「液体压强」
+  考点：P=ρgh；同深各向相同
+  可视化：GeoGebra「Liquid Pressure」图像
+  实验：PhET「Under Pressure」
+  易错点：只与深度和密度有关；大气压另算
+  Spike提示词：水下 10m(水ρ=1000,g=9.8)压强多少(不计大气)？
+  趣味叙事：Spike 潜水：「1000×9.8×10 ≈ 9.8e4 帕，越深越挤，耳朵鼓成球！」
+
+== 1.5.5.2 连通器 ==
+  英文术语：communicating vessels, same level
+  国际定义：连通器中同种静止液体，各容器液面等高；与形状无关。
+  国内对照：人教版 八下「液体压强」
+  考点：连通器原理；液面等高判断
+  可视化：GeoGebra「Communicator」连通器
+  实验：PhET「Under Pressure」
+  易错点：仅同种液体静止时等高；气体压强另论
+  Spike提示词：U 形管两边液面为什么一样高？
+  趣味叙事：Spike 看 U 管：「同种水同深度压强等，液面自然拉平，茶壶同理！」
+
+== 1.5.6 Hydraulics (Pascal's principle) ==
+  说明：帕斯卡原理与液压机
+
+== 1.5.6.1 帕斯卡原理 ==
+  英文术语：Pascal's principle, equal pressure
+  国际定义：密闭液体压强处处相等，小面积小力 → 大面积大力（压力倍增）。
+  国内对照：人教版 八下「压强」(液压机)
+  考点：p 相等列 F₁/A₁=F₂/A₂
+  可视化：GeoGebra「Hydraulics」示意
+  实验：PhET「Under Pressure」
+  易错点：放大的是力不是功；位移反比于面积
+  Spike提示词：小活塞 0.01m² 推 10N，大活塞 0.1m² 出多大推力？
+  趣味叙事：Spike 压千斤顶：「压强相等，面积大十倍推力大十倍，小老鼠顶起大猫车！」
+
+== 1.5.6.2 功守恒视角 ==
+  英文术语：work conserved, displacement ratio
+  国际定义：液压机大活塞移动距离小，小活塞移动距离大，输入功≈输出功。
+  国内对照：人教版 八下「压强」(液压机)
+  考点：理解力放大的代价是距离缩小
+  可视化：GeoGebra「Hydraulic Work」功
+  实验：无
+  易错点：力大则位移小，功不凭空多
+  Spike提示词：液压机放大了力，为什么不算永动机？
+  趣味叙事：Spike 压杆：「推力大十倍，走得短十倍，功还是那么多，没白捡！」
+
+== 1.5.7 Gas pressure ==
+  说明：气体压强成因与大气压
+
+== 1.5.7.1 成因与体积 ==
+  英文术语：gas pressure, molecular collisions
+  国际定义：气体压强来自分子撞击器壁；体积减小→分子更密→压强增大。
+  国内对照：人教版 八下「大气压强」
+  考点：气体压强成因；与体积关系
+  可视化：GeoGebra「Gas Pressure」示意
+  实验：PhET「Gas Properties」
+  易错点：压强来自碰撞不是"挤出来"；真空无压强
+  Spike提示词：为什么挤压气球压强变大？
+  趣味叙事：Spike 捏气球：「分子挤一起撞墙更勤，压强飙升，砰！」
+
+== 1.5.7.2 大气压 ==
+  英文术语：atmospheric pressure, altitude
+  国际定义：大气受重力产生大气压；海拔越高空气越稀，大气压越低。
+  国内对照：人教版 八下「大气压强」
+  考点：大气压存在证据；随高度变化
+  可视化：GeoGebra「Atmosphere」示意
+  实验：PhET「Gas Properties」
+  易错点：真空无气压；海拔高气压低
+  Spike提示词：为什么海拔越高大气压越低？
+  趣味叙事：Spike 上山顶：「空气薄了撞墙少，大气压掉，骨头轻飘飘！」
+
+== 1.6 Springs & elasticity ==
+  说明：以下 1.6.1 ~ 1.6.4 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 1.6.1 Hooke's law (F = kx) ==
+  说明：胡克定律、劲度系数与限度
+
+== 1.6.1.1 公式与 k ==
+  英文术语：Hooke's law, spring constant k, F = kx
+  国际定义：在弹性限度内，弹簧伸长 ∝ 所受拉力：F = k x（k 为劲度系数，x 伸长）。
+  国内对照：人教版 八下「弹力」、高中 胡克定律
+  考点：F=kx 计算；k 越大越硬
+  可视化：GeoGebra「Spring Plot」图像
+  实验：PhET「Hooke's Law」「Masses and Springs」
+  易错点：x 是伸长不是总长；超出限度不适用
+  Spike提示词：弹簧挂 2N 伸长 10cm，k 多少(N/m)？
+  趣味叙事：Spike 拉尾巴弹簧：「2 除 0.1 = 20 N/m，硬得很，别乱拽！」
+
+== 1.6.1.2 限度内适用 ==
+  英文术语：elastic limit, linear region
+  国际定义：胡克定律只在弹性限度内成立；超过限度 F-x 不再是直线。
+  国内对照：人教版 八下「弹力」
+  考点：识别限度；限度内才用 F=kx
+  可视化：GeoGebra「Hooke Limit」范围
+  实验：PhET「Masses and Springs」
+  易错点：超限度后 F=kx 失效；x 是相对原长的伸长
+  Spike提示词：弹簧拉过头后 F=kx 还成立吗？
+  趣味叙事：Spike 拉爆皮筋：「过了线就歪了，公式罢工，别硬套！」
+
+== 1.6.2 Elastic limit ==
+  说明：弹性限度与永久变形
+
+== 1.6.2.1 定义 ==
+  英文术语：elastic limit, limit of proportionality
+  国际定义：弹性限度 = 撤力后恢复原状的最大受力；超过则塑性形变永久保留。
+  国内对照：人教版 八下「弹力」拓展
+  考点：识别限度；限度 vs 比例极限区别(考纲常统称)
+  可视化：GeoGebra「Elastic Limit」示意
+  实验：PhET「Masses and Springs」
+  易错点：限度内可恢复；超过则永久变形
+  Spike提示词：弹簧拉过头松手回不到原长，为什么？
+  趣味叙事：Spike 拉爆皮筋：「过了弹性限度，分子间结构歪了，回不去了，喵！」
+
+== 1.6.2.2 与比例极限 ==
+  英文术语：limit of proportionality, two limits
+  国际定义：比例极限(力-伸长成正比的端点) ≤ 弹性限度(还能完全恢复)；考纲常统称"elastic limit"。
+  国内对照：人教版 高中 胡克定律
+  考点：考纲按弹性限度处理即可
+  可视化：GeoGebra「Two Limits」对比
+  实验：PhET「Masses and Springs」
+  易错点：二者严格不同但 IGCSE 常混用
+  Spike提示词：比例极限和弹性限度一样吗？
+  趣味叙事：Spike 画两道线：「一条管正比，一条管恢复，IGCSE 懒得分，都叫限度！」
+
+== 1.6.3 Force–extension graph ==
+  说明：力-伸长图的斜率与面积
+
+== 1.6.3.1 斜率即 k ==
+  英文术语：gradient = k, straight line
+  国际定义：弹性限度内 F-x 图是过原点直线，斜率 = k；曲线拐点即弹性限度。
+  国内对照：人教版 高中 胡克定律图像
+  考点：读图求 k；判断限度
+  可视化：GeoGebra「F-x Graph」图像
+  实验：PhET「Hooke's Law」
+  易错点：斜率是 k 不是 1/k；弯了就超限度
+  Spike提示词：F-x 图直线斜率代表什么？
+  趣味叙事：Spike 描线：「斜率就是 k，越陡越硬，拐弯就超限，看图说话！」
+
+== 1.6.3.2 面积即弹性势能 ==
+  英文术语：area = elastic PE, ½kx²
+  国际定义：F-x 图线下方面积 = 弹性势能 = ½kx²（限度内）。
+  国内对照：人教版 高中 弹性势能
+  考点：用面积求弹性势能
+  可视化：GeoGebra「Spring Energy」面积
+  实验：PhET「Hooke's Law」
+  易错点：面积对应能量；三角形面积 ½×底×高
+  Spike提示词：弹簧拉长 x 存了多少弹性势能？
+  趣味叙事：Spike 数三角：「½ k x²，拉得越长存得越多，松手全还给你！」
+
+== 1.6.4 Elastic vs plastic deformation ==
+  说明：弹性形变与塑性形变辨析
+
+== 1.6.4.1 弹性形变 ==
+  英文术语：elastic deformation, recover
+  国际定义：弹性形变：撤力复原（如限度内弹簧）。
+  国内对照：人教版 八下「弹力」
+  考点：识别弹性形变；举例
+  可视化：无
+  实验：PhET「Masses and Springs」
+  易错点：弹性≠一定回原长，须在限度内
+  Spike提示词：拉弹簧(限内)松手会怎样？
+  趣味叙事：Spike 松手弹回：「限度内像橡皮筋，撤力啪地复原，弹性！」
+
+== 1.6.4.2 塑性形变 ==
+  英文术语：plastic deformation, permanent
+  国际定义：塑性形变：撤力保留形变(永久)，如橡皮泥、弯折的金属。
+  国内对照：人教版 八下「弹力」
+  考点：区分两类形变；举例
+  可视化：无
+  实验：PhET「Masses and Springs」
+  易错点：橡皮泥是塑性；弹簧限内是弹性
+  Spike提示词：捏橡皮泥和拉弹簧(限内)哪个能复原？
+  趣味叙事：Spike 揉泥团：「橡皮泥捏扁留痕是塑性，弹簧松开弹回是弹性，别搞混！」
+
+== 1.7 Momentum (Extended) ==
+  说明：以下 1.7.1 ~ 1.7.4 为子分组（sub-group），每个子分组下挂细分知识点叶子卡（属 Topic 1 运动/力/能量）
+
+== 1.7.1 Momentum (p = mv) ==
+  说明：动量定义、方向与比较
+
+== 1.7.1.1 定义与方向 ==
+  英文术语：momentum, p = mv, vector
+  国际定义：Momentum p = mass × velocity（p = mv）；是矢量，方向与速度相同；单位 kg·m/s。
+  国内对照：人教版 高中 选择性必修一 第一章「动量」
+  考点：计算动量（含方向）；比较不同物体动量大小
+  可视化：GeoGebra「Momentum Vector」矢量
+  实验：PhET「Collision Lab」
+  易错点：动量是矢量，反向运动动量取负；静止物体动量为 0
+  Spike提示词：质量 2kg 的 Jerry 以 3m/s 向右跑，动量多少？向左呢？
+  趣味叙事：Spike 拦下冲来的 Tom：「质量乘速度就是动量，你越重越快，撞上越疼，动量守恒可救不了你！」
+
+== 1.7.1.2 大小比较 ==
+  英文术语：compare momentum, magnitude
+  国际定义：比较动量看 |mv|；大质量小速度可与小质量大速度动量相近。
+  国内对照：人教版 高中 选择性必修一「动量」
+  考点：判断谁动量更大；单位统一
+  可视化：GeoGebra「Momentum Compare」对比
+  实验：PhET「Collision Lab」
+  易错点：动量大小比绝对值；方向单独标
+  Spike提示词：大象慢走和老鼠飞奔，谁动量可能更大？
+  趣味叙事：Spike 比大象：「质量碾压，慢也动量惊人，老鼠再快也输！」
+
+== 1.7.2 Conservation of momentum ==
+  说明：动量守恒条件与应用
+
+== 1.7.2.1 守恒条件 ==
+  英文术语：conservation of momentum, isolated system
+  国际定义：在不受外力（或合外力为 0）的系统中，碰撞前后总动量守恒：Σp_before = Σp_after。
+  国内对照：人教版 高中 选择性必修一 第一章「动量守恒定律」
+  考点：用动量守恒算碰撞后共同速度
+  可视化：GeoGebra「Collision Momentum」图
+  实验：PhET「Collision Lab」
+  易错点：只在系统合外力为 0 时守恒；反冲是典型应用
+  Spike提示词：静止的 Tom 和 Jerry 互推，总动量怎么变？
+  趣味叙事：Spike 和 Jerry 在冰面互推：「你推我一下，我推你一下，总动量从 0 还是 0，谁也跑不掉！」
+
+== 1.7.2.2 反冲应用 ==
+  英文术语：recoil, rocket, explosion
+  国际定义：系统原静止，一部分向某方向动，另一部分必反向动以保持总动量 0（反冲）。
+  国内对照：人教版 高中 选择性必修一「反冲」
+  考点：解释火箭、喷气、爆炸反冲
+  可视化：GeoGebra「Recoil」示意
+  实验：PhET「Collision Lab」
+  易错点：反冲前后总动量仍 0；方向相反
+  Spike提示词：火箭向下喷气为什么向上飞？
+  趣味叙事：Spike 喷气：「气往下跑，箭往上窜，动量守恒的报复！」
+
+== 1.7.3 Elastic and inelastic collisions ==
+  说明：弹性与非弹性碰撞的动能
+
+== 1.7.3.1 弹性碰撞 ==
+  英文术语：elastic collision, KE conserved
+  国际定义：弹性碰撞动能守恒（如理想小球）；碰后各自速度按质量分配。
+  国内对照：人教版 高中 选择性必修一「碰撞」
+  考点：判断弹性碰撞；动能守恒
+  可视化：GeoGebra「Collision Type」图
+  实验：PhET「Collision Lab」
+  易错点：弹性碰撞动量和动能都守恒；理想近似
+  Spike提示词：两个相同钢球正碰，像什么碰撞？
+  趣味叙事：Spike 碰钢球：「弹来弹去动能没丢，动量动能双守，弹性！」
+
+== 1.7.3.2 非弹性碰撞 ==
+  英文术语：inelastic collision, KE lost, stuck
+  国际定义：非弹性碰撞动能不守恒（部分转热/形变），完全非弹性碰撞后共速。
+  国内对照：人教版 高中 选择性必修一「碰撞」
+  考点：算碰后速度；非弹性动能损失
+  可视化：GeoGebra「Inelastic」图
+  实验：PhET「Collision Lab」
+  易错点：动量在任何碰撞都守恒；动能只在弹性碰撞守恒
+  Spike提示词：橡皮泥相撞和钢球相撞，哪个动能守恒？
+  趣味叙事：Spike 拿橡皮泥：「黏一起动能没了是非弹性，钢球弹开动能还在是弹性！」
+
+== 1.7.4 Impulse (FΔt = mΔv) ==
+  说明：冲量、动量定理与缓冲
+
+== 1.7.4.1 动量定理 ==
+  英文术语：impulse, FΔt = mΔv
+  国际定义：冲量 = 力 × 作用时间 = 动量变化：F × Δt = m × Δv。
+  国内对照：人教版 高中 选择性必修一「动量定理」
+  考点：用 FΔt = mΔv 算受力/时间
+  可视化：GeoGebra「Impulse」图
+  实验：PhET「Collision Lab」（拓展）
+  易错点：冲量等于动量变化；方向同力
+  Spike提示词：给球 20 kg·m/s 动量变化用 4s，平均力多少？
+  趣味叙事：Spike 慢推球：「20 除 4 得 5 牛，悠着推就省力！」
+
+== 1.7.4.2 缓冲应用 ==
+  英文术语：cushion, increase time
+  国际定义：延长作用时间可减小受力（F = mΔv/Δt）；安全气囊、屈膝即此理。
+  国内对照：人教版 高中 选择性必修一「动量定理」
+  考点：解释缓冲（安全气囊、跳落屈膝）
+  可视化：GeoGebra「Cushion」示意
+  实验：无
+  易错点：缓冲靠延长时间减小力；动量变化相同
+  Spike提示词：为什么跳落时屈膝比直腿安全？
+  趣味叙事：Spike 戴安全气囊：「落地膝盖一弯，时间变长力变小，骨头保住啦，Jerry 学学！」
+
+============================================================
+== Topic 2: Thermal physics ==
+  说明：本 Topic 覆盖 CAIE 0625 Topic 2：物态变化、分子动理论、热传递、比热与潜热、气体定律。
+============================================================
+
+== 2.1 States of matter & kinetic theory ==
+  说明：以下 2.1.1 ~ 2.1.5 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 2.1.1 Kinetic theory / particle model ==
+  说明：粒子模型与温度、动能关系
+
+== 2.1.1.1 粒子模型 ==
+  英文术语：kinetic theory, particles in motion
+  国际定义：物质由不断运动的粒子构成；粒子间有间隙。
+  国内对照：人教版 九「分子热运动」「内能」
+  考点：用粒子模型解释三态；升温粒子动能增
+  可视化：GeoGebra「Particle Model」演示
+  实验：PhET「States of Matter」「Gas Properties」
+  易错点：粒子永不停息运动；升温是动能增不是粒子变大
+  Spike提示词：加热时粒子怎么变？用粒子模型说。
+  趣味叙事：Spike 摇盒子：「温度一高粒子蹦更欢，能量全是动能，Jerry 别靠近热锅！」
+
+== 2.1.1.2 温度与平均动能 ==
+  英文术语：temperature, average kinetic energy
+  国际定义：温度是粒子平均动能的标志；温度越高，粒子平均动能越大。
+  国内对照：人教版 九「内能」
+  考点：理解温度含义；解释热胀冷缩微观
+  可视化：GeoGebra「Temp vs KE」图
+  实验：PhET「States of Matter」
+  易错点：温度是平均量，不是单个粒子动能；高温=平均快
+  Spike提示词：两杯同物质不同温度，粒子平均动能谁大？
+  趣味叙事：Spike 量两杯：「热水杯粒子平均更野，温度就是这股平均劲！」
+
+== 2.1.2 Solids, liquids and gases ==
+  说明：三态粒子排布与特征
+
+== 2.1.2.1 固液粒子 ==
+  英文术语：solid, liquid, arrangement
+  国际定义：固体粒子紧密规则振动；液体粒子靠近可流动，有固定体积无定形。
+  国内对照：人教版 八上「物态变化」
+  考点：固体/液体粒子排布与运动差异；体积形状
+  可视化：GeoGebra「States of Matter」图
+  实验：PhET「States of Matter」
+  易错点：液体有固定体积无定形；固体有固定形状体积
+  Spike提示词：固态和液态粒子排布差在哪？
+  趣味叙事：Spike 排兵：「固态挤一团规规矩矩，液态挨着却能淌，Tom 抓液态 Jerry 抓个滑！」
+
+== 2.1.2.2 气体粒子 ==
+  英文术语：gas, far apart, free motion
+  国际定义：气体粒子远距自由飞，充满容器，无固定体积与形状。
+  国内对照：人教版 八上「物态变化」
+  考点：气体粒子间距最大；可压缩
+  可视化：GeoGebra「Gas Particles」图
+  实验：PhET「States of Matter」「Gas Properties」
+  易错点：气体间距最大；易压缩因间隙大
+  Spike提示词：气态和固态粒子间距差多少？
+  趣味叙事：Spike 排兵：「固态挤一团，气态满天飞，Tom 想抓气态 Jerry 抓个空！」
+
+== 2.1.3 Brownian motion ==
+  说明：布朗运动的观察与解释
+
+== 2.1.3.1 现象观察 ==
+  英文术语：Brownian motion, random path
+  国际定义：悬浮微粒被液体/气体分子无规则撞击而做曲折运动，证实质子存在与运动。
+  国内对照：人教版 八下「分子热运动」(扩散现象)
+  考点：描述布朗运动；说明分子在不停运动
+  可视化：GeoGebra「Brownian Motion」图
+  实验：PhET「Diffusion」
+  易错点：看到的是微粒不是分子；曲折因撞击不平衡
+  Spike提示词：花粉在水里走折线说明什么？
+  趣味叙事：Spike 盯显微镜：「花粉被水分子乱撞走弯路，证明小不点们真在动！」
+
+== 2.1.3.2 与分子运动 ==
+  英文术语：evidence of molecules, unbalanced hits
+  国际定义：布朗运动间接证明分子存在且永不停息；微粒越大轨迹越平直。
+  国内对照：人教版 八下「分子热运动」
+  考点：用布朗运动论证分子动理论
+  可视化：GeoGebra「Brownian Why」解释
+  实验：PhET「Diffusion」
+  易错点：分子本身看不见；看见的是被撞的微粒
+  Spike提示词：为什么花粉颗粒越小抖动越明显？
+  趣味叙事：Spike 比颗粒：「小的被水分子撞得东倒西歪，大的稳如老狗，反差萌！」
+
+== 2.1.4 Diffusion ==
+  说明：扩散的条件与速率
+
+== 2.1.4.1 定义与条件 ==
+  英文术语：diffusion, concentration gradient
+  国际定义：扩散 = 粒子从高浓度自发向低浓度 spread，因粒子无规则运动。
+  国内对照：人教版 八下「分子热运动」
+  考点：解释气味扩散；固液气皆可
+  可视化：GeoGebra「Diffusion」图
+  实验：PhET「Diffusion」「Gas Properties」
+  易错点：扩散不需外力；真空中不发生(无粒子)
+  Spike提示词：用粒子模型解释 Jerry 的香水味飘到 Tom 那。
+  趣味叙事：Spike 摇香水分子：「自个儿从高浓度溜向低浓度，Tom 鼻子先遭殃！」
+
+== 2.1.4.2 温度的影响 ==
+  英文术语：faster when hot, temperature effect
+  国际定义：温度越高分子运动越剧烈，扩散越快。
+  国内对照：人教版 八下「分子热运动」
+  考点：解释"热汤更香"；比较快慢
+  可视化：GeoGebra「Diffusion Hot」对照
+  实验：PhET「Diffusion」
+  易错点：扩散快慢受温度影响；仍不需外力
+  Spike提示词：冷水和热水滴墨水，哪边扩散快？
+  趣味叙事：Spike 滴墨：「热水粒子疯跑，墨散得快，冷汤慢慢晕，Tom 等急了！」
+
+== 2.1.5 Change of state ==
+  说明：物态变化、吸放热与图像
+
+== 2.1.5.1 六变化与吸放热 ==
+  英文术语：melting, boiling, freezing, evaporation, sublimation
+  国际定义：熔/沸吸热(温度不变)，凝/液放热；升华=固→气直转，凝华=气→固直转。
+  国内对照：人教版 八上「熔化和凝固」「汽化和液化」「升华和凝华」
+  考点：识别六变化及吸放热；熔点/沸点图
+  可视化：GeoGebra「Phase Change」图
+  实验：PhET「States of Matter: Basics」
+  易错点：熔化过程温度不变但吸热；升华直接固→气
+  Spike提示词：0°C 冰变 0°C 水为什么吸很多热却不升温？
+  趣味叙事：Spike 守冰水混合物：「温度卡 0° 不动，能量全拿去拆冰晶了，Jerry 别急！」
+
+== 2.1.5.2 熔化/沸腾图像 ==
+  英文术语：melting point, boiling point, flat region
+  国际定义：熔化/沸腾图像中有一段温度水平段（相变），水平段时长取决于质量与潜热。
+  国内对照：人教版 八上「熔化和凝固」
+  考点：读熔化/沸腾曲线；认熔点沸点
+  可视化：GeoGebra「Phase Graph」曲线
+  实验：PhET「States of Matter: Basics」
+  易错点：水平段表示相变吸热温度不变；不是测错了
+  Spike提示词：熔化图像为什么有一段是平的？
+  趣味叙事：Spike 画平线：「冰在换装，能量全喂晶格，温度先请假，平着走！」
+
+== 2.1.5.3 升华与凝华 ==
+  英文术语：sublimation, deposition, solid↔gas
+  国际定义：升华 = 固→气（如干冰、樟脑）；凝华 = 气→固（如霜）。
+  国内对照：人教版 八上「升华和凝华」
+  考点：识别升华/凝华；举例
+  可视化：GeoGebra「Sublimation」图
+  实验：PhET「States of Matter: Basics」
+  易错点：升华跳过液态；冬天窗户霜是凝华
+  Spike提示词：樟脑丸越来越小是什么变化？霜呢？
+  趣味叙事：Spike 闻樟脑：「固体直接飞成气，升华！窗户白霜是气直接冻成固，凝华！」
+
+== 2.2 Thermal expansion & transfer ==
+  说明：以下 2.2.1 ~ 2.2.5 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 2.2.1 Thermal expansion ==
+  说明：热膨胀现象与应用
+
+== 2.2.1.1 现象与气体 ==
+  英文术语：thermal expansion, contract on cooling
+  国际定义：大多数物质受热膨胀、遇冷收缩；固体/液体/气体皆然(气体最明显)。
+  国内对照：人教版 八上「温度」拓展
+  考点：膨胀现象解释；应用(温度计、铁轨缝)
+  可视化：GeoGebra「Thermal Expansion」图
+  实验：PhET「Energy Forms and Changes」
+  易错点：水 4°C 密度最大反常；0–4°C 反膨胀
+  Spike提示词：为什么铁轨要留缝隙？
+  趣味叙事：Spike 量铁轨：「夏天一热就胀，不留缝能拱起，火车得翻！」
+
+== 2.2.1.2 应用与反常 ==
+  英文术语：expansion joint, water anomaly
+  国际定义：利用膨胀做温度计、双金属片；注意水 4°C 密度最大（冷胀热缩反常）。
+  国内对照：人教版 八上「温度」拓展
+  考点：举应用；解释水的反常膨胀
+  可视化：GeoGebra「Water Anomaly」图
+  实验：PhET「Energy Forms and Changes」
+  易错点：水 0–4°C 反膨胀；由此冬天冰浮水面
+  Spike提示词：为什么冬天湖面结冰但底下鱼还活？
+  趣味叙事：Spike 戳冰面：「4°C 水最沉在底，冰浮上面保温，鱼在底下开派对！」
+
+== 2.2.2 Conduction ==
+  说明：热传导的机制与导体
+
+== 2.2.2.1 机制与导体 ==
+  英文术语：conduction, conductor, insulator
+  国际定义：传导 = 热量经物质粒子碰撞从高温传向低温，固体(尤其金属)最快。
+  国内对照：人教版 九「内能」(热传递)
+  考点：区分导体/绝缘体；金属导热好因自由电子
+  可视化：GeoGebra「Conduction」图
+  实验：PhET「Conduction」「Heat Transfer」
+  易错点：传导需物质接触；真空不能传导
+  Spike提示词：摸铁勺和木勺哪个烫？为什么？
+  趣味叙事：Spike 摸铁勺烫手跳脚：「金属自由电子跑得快，热量秒到，木勺慢半拍！」
+
+== 2.2.2.2 应用辨析 ==
+  英文术语：good/bad conductor, handle
+  国际定义：金属、石是好导体；木、塑料、空气是不良导体（隔热）。
+  国内对照：人教版 九「内能」(热传递)
+  考点：生活实例判断导体/绝缘体
+  可视化：GeoGebra「Conductor Use」对照
+  实验：PhET「Conduction」
+  易错点：好导体≠好隔热；锅柄用不良导体
+  Spike提示词：锅柄为什么用塑料或木？
+  趣味叙事：Spike 握木柄：「不良导体挡热，手不烫，塑料柄也是这道理！」
+
+== 2.2.3 Convection ==
+  说明：对流的条件与实例
+
+== 2.2.3.1 机制 ==
+  英文术语：convection, current, fluid
+  国际定义：对流 = 流体(液/气)受热密度变小上升、冷处下沉形成循环。
+  国内对照：人教版 九「内能」(对流)
+  考点：对流的流体条件；生活中的对流(暖气、风)
+  可视化：GeoGebra「Convection」图
+  实验：PhET「Heat Transfer」
+  易错点：对流只发生在流体；靠整体流动传热
+  Spike提示词：热水瓶里热水怎么把热量送到上面？
+  趣味叙事：Spike 看热水冒泡：「热的轻往上飘，冷的沉下去，循环一圈全锅暖！」
+
+== 2.2.3.2 生活实例 ==
+  英文术语：radiator, sea breeze, convection cell
+  国际定义：暖气片加热空气形成对流使全屋暖；海陆风也是对流。
+  国内对照：人教版 九「内能」(对流)
+  考点：解释自然/生活对流现象
+  可视化：GeoGebra「Convection Life」图
+  实验：PhET「Heat Transfer」
+  易错点：对流需流体流动；固体靠传导非对流
+  Spike提示词：夏天海风从海吹向陆，为什么？
+  趣味叙事：Spike 吹海风：「陆地升温快空气上升，海风补位，对流把凉气送来！」
+
+== 2.2.4 Radiation ==
+  说明：热辐射无需介质与表面影响
+
+== 2.2.4.1 无需介质 ==
+  英文术语：radiation, infrared, no medium
+  国际定义：热辐射 = 以红外线电磁波形式传播热量，不需介质，真空中也可(如太阳)。
+  国内对照：人教版 九「内能」(热辐射)
+  考点：辐射不需介质；表面黑粗吸收强、亮滑反射强
+  可视化：GeoGebra「Radiation」图
+  实验：PhET「Energy Forms and Changes」
+  易错点：辐射不需介质；深色表面吸收/发射更强
+  Spike提示词：为什么太空里太阳还能把地球烤热？
+  趣味叙事：Spike 晒太阳暖：「红外波满天飞不用空气，真空也照热，Jerry 躲阴影里！」
+
+== 2.2.4.2 表面影响 ==
+  英文术语：black/dull vs shiny, absorb/emits
+  国际定义：表面黑、粗糙的物体吸热和辐射都强；亮、光滑的表面反射强、吸收弱。
+  国内对照：人教版 九「内能」(热辐射)
+  考点：解释保温瓶/太阳能板表面选择
+  可视化：GeoGebra「Surface Effect」对照
+  实验：PhET「Energy Forms and Changes」
+  易错点：深色吸+放都强；亮面主要反射
+  Spike提示词：保温瓶内胆为什么镀亮面？
+  趣味叙事：Spike 摸亮胆：「亮面把辐射弹回去，热量跑不掉，汤暖到明天！」
+
+== 2.2.5 Specific heat capacity (Q = mcΔT) ==
+  说明：比热容定义、计算与意义
+
+== 2.2.5.1 定义与公式 ==
+  英文术语：specific heat capacity, Q = mcΔT
+  国际定义：比热容 c = 单位质量升高 1°C 吸热；Q = m c ΔT。
+  国内对照：人教版 九「比热容」
+  考点：Q=mcΔT 计算；c 大=升温慢储热多
+  可视化：GeoGebra「Specific Heat」图
+  实验：PhET「Energy Forms and Changes」
+  易错点：c 是物质属性；水 c 大故海边温差小
+  Spike提示词：为什么海边昼夜温差比沙漠小？用比热容解释。
+  趣味叙事：Spike 泡海水：「水比热大，白天吸热不烫夜放不冷，沿海最舒服！」
+
+== 2.2.5.2 计算与应用 ==
+  英文术语：calculate heat, ΔT = Q/mc
+  国际定义：由 Q = mcΔT 求升温 ΔT = Q/(mc)；同 Q 下 c 大则升温小。
+  国内对照：人教版 九「比热容」
+  考点：代入求 Q 或 ΔT；单位统一
+  可视化：GeoGebra「SHC Calc」算
+  实验：PhET「Energy Forms and Changes」
+  易错点：ΔT 是温差不是末温；统一 kg 与 J
+  Spike提示词：2kg 水吸 4.2e4 J，升温多少（c=4200）？
+  趣味叙事：Spike 算水：「42000 除 (2×4200) = 5°C，温吞水慢慢热！」
+
+== 2.3 Latent heat & gas laws ==
+  说明：以下 2.3.1 ~ 2.3.5 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 2.3.1 Specific latent heat (E = mL) ==
+  说明：比潜热定义、公式与相变
+
+== 2.3.1.1 定义与公式 ==
+  英文术语：specific latent heat, E = mL, phase change
+  国际定义：比潜热 L = 单位质量物态变化吸热；E = m L（温度不变）。
+  国内对照：人教版 八上「熔化和凝固」拓展、九「比热容」衔接
+  考点：E=mL 计算；熔/沸过程温度恒定
+  可视化：GeoGebra「Latent Heat」图
+  实验：PhET「States of Matter: Basics」
+  易错点：潜热过程温度不变；熔/汽潜热数值不同
+  Spike提示词：2kg 冰熔化(熔潜热 3.34e5 J/kg)吸多少热？
+  趣味叙事：Spike 量冰化水：「2 乘 33.4 万，巨热但温度不动，全去拆晶格！」
+
+== 2.3.1.2 熔化 vs 汽化潜热 ==
+  英文术语：latent heat of fusion vs vaporisation
+  国际定义：熔化潜热(固→液)一般远小于汽化潜热(液→气)。
+  国内对照：人教版 八上「熔化和凝固」「汽化和液化」
+  考点：两者区别；汽化需热更多
+  可视化：GeoGebra「Phase Energy」图
+  实验：PhET「States of Matter: Basics」
+  易错点：汽化潜热 >> 熔化潜热；水蒸发也吸热
+  Spike提示词：同质量水沸腾比熔化多吸多少热？
+  趣味叙事：Spike 烧水：「烧开比化冰费热多了，汽潜热是熔潜热的好几倍！」
+
+== 2.3.2 Latent heat of vaporisation ==
+  说明：汽化潜热与蒸发制冷
+
+== 2.3.2.1 汽化潜热 ==
+  英文术语：latent heat of vaporisation, L_v
+  国际定义：单位质量液体变气体吸收的热量（汽化潜热），远大于熔化潜热。
+  国内对照：人教版 八上「汽化和液化」
+  考点：用汽化潜热算沸腾吸热
+  可视化：GeoGebra「Vaporisation」图
+  实验：PhET「States of Matter: Basics」
+  易错点：沸腾时温度不变仍吸汽化潜热；量很大
+  Spike提示词：1kg 100°C 水变汽吸多少热（L_v=2.26e6）？
+  趣味叙事：Spike 烧开水：「2.26 百万焦，比烧开本身还多，汽化的代价高！」
+
+== 2.3.2.2 蒸发致冷 ==
+  英文术语：evaporation cooling, surface molecules
+  国际定义：液面动能大的分子逃脱成汽，带走平均动能，液体降温（蒸发制冷）。
+  国内对照：人教版 八上「汽化和液化」
+  考点：解释出汗/酒精降温；蒸发任何温度发生
+  可视化：GeoGebra「Evap Cool」图
+  实验：PhET「States of Matter: Basics」
+  易错点：蒸发任何温度都行；沸腾才剧烈汽化
+  Spike提示词：为什么夏天洒水地面凉？
+  趣味叙事：Spike 洒水：「水分子逃跑带走热，地面降几度，Tom 乘凉！」
+
+== 2.3.3 Boyle's law (P₁V₁ = P₂V₂) ==
+  说明：玻意耳定律条件与应用
+
+== 2.3.3.1 定律内容 ==
+  英文术语：Boyle's law, P ∝ 1/V, constant T
+  国际定义：温度不变时，一定质量气体 P ∝ 1/V，即 P₁V₁ = P₂V₂。
+  国内对照：人教版 高中 气体定律
+  考点：定温下 P-V 反变；套公式
+  可视化：GeoGebra「Boyle's Law」图
+  实验：PhET「Gas Properties」
+  易错点：仅适用于定温定质量；P 与 V 成反比非正比
+  Spike提示词：气体体积压到一半(定温)，压强变几倍？
+  趣味叙事：Spike 压活塞：「体积减半压强翻倍，P₁V₁ 不变，挤就硬扛！」
+
+== 2.3.3.2 应用解题 ==
+  英文术语：solve Boyle, same mass
+  国际定义：已知初态 P₁V₁ 求末态 P₂ 或 V₂（定温定质量）。
+  国内对照：人教版 高中 气体定律
+  考点：代入 P₁V₁=P₂V₂ 求未知
+  可视化：GeoGebra「Boyle Solve」算
+  实验：PhET「Gas Properties」
+  易错点：质量与温度须不变；先统一单位
+  Spike提示词：P₁=100kPa V₁=2L，压到 V₂=0.5L，P₂ 多少？
+  趣味叙事：Spike 压小：「体积 1/4，压强翻四倍到 400kPa，憋炸啦！」
+
+== 2.3.4 Pressure–temperature law (P₁/T₁ = P₂/T₂) ==
+  说明：压强-温度定律与绝对温标
+
+== 2.3.4.1 定律与开尔文 ==
+  英文术语：pressure law, absolute temperature, Kelvin
+  国际定义：体积不变时，一定质量气体 P ∝ T(绝对温度 K)；P₁/T₁ = P₂/T₂，T(K)=t(°C)+273。
+  国内对照：人教版 高中 气体定律
+  考点：用绝对温度；定容 P-T 正比
+  可视化：GeoGebra「Pressure-Temp」图
+  实验：PhET「Gas Properties」
+  易错点：必须用 K 不是 °C；体积恒定才成立
+  Spike提示词：27°C 气体压强 1atm，升温到 327°C(定容)压强多少？
+  趣味叙事：Spike 升温罐子：「300K 到 600K 翻倍，压强也翻倍，别让罐炸！」
+
+== 2.3.4.2 应用解题 ==
+  英文术语：convert to K, solve
+  国际定义：解题先 t→K 加 273，再用 P₁/T₁=P₂/T₂ 求未知压强或温度。
+  国内对照：人教版 高中 气体定律
+  考点：温标换算后代入公式
+  可视化：GeoGebra「PT Solve」算
+  实验：PhET「Gas Properties」
+  易错点：忘了加 273 直接用 °C 会错；体积不变
+  Spike提示词：定容气体 200K、50kPa，升到 400K 压强？
+  趣味叙事：Spike 翻倍温：「K 翻倍压强翻倍成 100kPa，温度这把推手猛！」
+
+== 2.3.5 Evaporation ==
+  说明：蒸发条件、因素与致冷（补充）
+
+== 2.3.5.1 因素 ==
+  英文术语：evaporation factors, temperature/surface/air
+  国际定义：蒸发快慢受温度、表面积、空气流动影响；温度高、面积大、通风快则快。
+  国内对照：人教版 八上「汽化和液化」
+  考点：列举加快蒸发的方法；解释现象
+  可视化：GeoGebra「Evap Factors」图
+  实验：PhET「States of Matter: Basics」
+  易错点：蒸发任何温度都行；不是非到沸点
+  Spike提示词：怎么让湿衣服干得快？
+  趣味叙事：Spike 晾衣：「摊开、晒阳、吹风，三管齐下，Jerry 的衣服秒干！」
+
+== 2.3.5.2 与沸腾区分 ==
+  英文术语：evaporation vs boiling, surface only
+  国际定义：蒸发只在液面、任何温度缓慢进行；沸腾在内部和表面、达沸点剧烈进行。
+  国内对照：人教版 八上「汽化和液化」
+  考点：区分蒸发与沸腾
+  可视化：GeoGebra「Evap vs Boil」对照
+  实验：PhET「States of Matter: Basics」
+  易错点：两者都汽化但条件不同；蒸发不限于沸点
+  Spike提示词：蒸发和沸腾有什么不同？
+  趣味叙事：Spike 比水：「蒸发是悄悄溜，沸腾是咕嘟冒，一个温吞一个炸裂！」
+
+============================================================
+== Topic 3: Waves ==
+  说明：本 Topic 覆盖 CAIE 0625 Topic 3：波的性质、光（反射折射与透镜）、声波、电磁谱。
+============================================================
+
+== 3.1 Wave properties ==
+  说明：以下 3.1.1 ~ 3.1.6 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 3.1.1 Amplitude, wavelength, frequency, period ==
+  说明：波的四个基本量与关系
+
+== 3.1.1.1 四量定义 ==
+  英文术语：amplitude, wavelength, frequency, period
+  国际定义：振幅=最大位移；波长 λ=相邻同相位点距；频率 f=每秒波数(Hz)；周期 T=1/f。
+  国内对照：人教版 八上「声现象」「光现象」、高中 机械波
+  考点：读波图识四量；单位(Hz, s, m)
+  可视化：GeoGebra「Wave Plotter」图像
+  实验：PhET「Wave on a String」「Waves」
+  易错点：振幅是位移非波长；f 单位 Hz=1/s
+  Spike提示词：频率 2Hz 周期多少？波长怎么量？
+  趣味叙事：Spike 甩绳：「每秒甩 2 下周期 0.5 秒；一个波峰到下一个是波长！」
+
+== 3.1.1.2 频率与周期互倒 ==
+  英文术语：T = 1/f, reciprocal
+  国际定义：周期与频率互为倒数：T = 1/f，f = 1/T。
+  国内对照：人教版 八上「声现象」
+  考点：由 f 求 T 或反之；理解"每秒次数"
+  可视化：GeoGebra「T-f」关系
+  实验：PhET「Wave on a String」
+  易错点：T 越短波越快；f 翻倍 T 减半
+  Spike提示词：频率 4Hz 的周期是多少？
+  趣味叙事：Spike 掐表：「一秒四下，一下 0.25 秒，T 和 f 互为倒数，绝配！」
+
+== 3.1.2 Wave speed (v = fλ) ==
+  说明：波速公式与决定因素
+
+== 3.1.2.1 公式 ==
+  英文术语：wave speed, v = fλ, medium
+  国际定义：波速 v = 频率 f × 波长 λ；波速由介质定，频率由波源定。
+  国内对照：人教版 八上「声」「光」、高中 波速
+  考点：v=fλ 计算；单位统一
+  可视化：GeoGebra「Wave Speed」图
+  实验：PhET「Wave on a String」
+  易错点：频率由源定不变；波速随介质变故 λ 变
+  Spike提示词：频率 2Hz 波长 3m 的波速多少？
+  趣味叙事：Spike 甩绳造波：「2 乘 3 等于 6 m/s，乘起来就是跑多快！」
+
+== 3.1.2.2 介质影响 ==
+  英文术语：speed depends on medium, f fixed
+  国际定义：同一波源进入不同介质 f 不变，v 变故 λ 变（v=fλ）。
+  国内对照：人教版 八上「声」「光」
+  考点：解释入水波长变；频率恒定
+  可视化：GeoGebra「Medium Effect」图
+  实验：PhET「Wave on a String」
+  易错点：换介质 f 不变；v 变导致 λ 变
+  Spike提示词：声音从空气入水，频率变吗？波长呢？
+  趣味叙事：Spike 钻水：「呼喊频率不变，水里跑得快波长拉长，Tom 听不真！」
+
+== 3.1.3 Transverse waves ==
+  说明：横波特征与实例
+
+== 3.1.3.1 特征 ==
+  英文术语：transverse wave, crest, trough
+  国际定义：横波 = 质点振动方向垂直传播方向；有波峰(crest)与波谷(trough)，如光、绳波。
+  国内对照：人教版 高中 机械波
+  考点：识别横波；峰/谷；实例
+  可视化：GeoGebra「Transverse Wave」图
+  实验：PhET「Wave on a String」
+  易错点：横波靠剪切，一般不能在气体液体中长距离传
+  Spike提示词：甩动的绳子是横波还是纵波？
+  趣味叙事：Spike 上下甩绳：「质点上下抖、波左右跑，垂直就是横波，峰谷分明！」
+
+== 3.1.3.2 实例辨析 ==
+  英文术语：light is transverse, rope wave
+  国际定义：光、绳波、地震 S 波都是横波；质点不随波迁移，只上下振动。
+  国内对照：人教版 高中 机械波
+  考点：判断给定波是否横波；澄清"质点随波走"误区
+  可视化：GeoGebra「Transverse Demo」演示
+  实验：PhET「Wave on a String」
+  易错点：质点只在原地振动不随波前进
+  Spike提示词：绳波上的红点会跟着波跑到对岸吗？
+  趣味叙事：Spike 点红绳：「红点只上下蹦，不挪窝，波过去它还在原地，骗不了你！」
+
+== 3.1.4 Longitudinal waves ==
+  说明：纵波特征与实例
+
+== 3.1.4.1 特征 ==
+  英文术语：longitudinal wave, compression, rarefaction
+  国际定义：纵波 = 质点振动方向平行传播方向；有密部(compression)与疏部(rarefaction)，如声波。
+  国内对照：人教版 高中 机械波
+  考点：识别纵波；密/疏部；实例(声)
+  可视化：GeoGebra「Longitudinal Wave」图
+  实验：PhET「Wave Interference」
+  易错点：纵波无峰谷只有疏密；声音是纵波
+  Spike提示词：声波是横波还是纵波？怎么看疏密？
+  趣味叙事：Spike 喊一嗓子：「空气一会挤密一会拉疏，顺着传，这就是纵波！」
+
+== 3.1.4.2 疏密辨析 ==
+  英文术语：compression vs rarefaction, density variation
+  国际定义：密部=质点最密集处(压强高)；疏部=质点最稀处(压强低)；二者交替传播。
+  国内对照：人教版 高中 机械波
+  考点：区分密部与疏部；对应压强
+  可视化：GeoGebra「Compression」图
+  实验：PhET「Wave Interference」
+  易错点：密部不是"波峰"；纵波无上下峰谷
+  Spike提示词：弹簧上的纵波密部和疏部像什么？
+  趣味叙事：Spike 压弹簧：「一圈挤密一圈拉疏，像毛毛虫一节节拱过去！」
+
+== 3.1.5 Reflection of waves ==
+  说明：波的反射定律
+
+== 3.1.5.1 定律 ==
+  英文术语：reflection, angle of incidence = reflection
+  国际定义：波遇障碍反射，反射角=入射角；波速波长不变，方向折回。
+  国内对照：人教版 八上「光的反射」
+  考点：反射定律；水波/声波反射实例
+  可视化：GeoGebra「Wave Reflection」图
+  实验：PhET「Wave on a String」「Bending Light」
+  易错点：反射角=入射角都是对法线；波速不变
+  Spike提示词：光线以 30° 入射镜面，反射角多少？
+  趣味叙事：Spike 朝镜子吠：「进去 30 出来 30，对称反弹，Tom 被自己的叫声吓一跳！」
+
+== 3.1.5.2 实例 ==
+  英文术语：echo, water wave bounce
+  国际定义：回声是声波反射；水波撞墙反弹；光反射成镜像。
+  国内对照：人教版 八上「光的反射」「声」
+  考点：列举反射实例；解释回声
+  可视化：GeoGebra「Reflection Cases」图
+  实验：PhET「Wave on a String」
+  易错点：反射前后波速频率不变；仅方向变
+  Spike提示词：对着山崖喊为什么有回声？
+  趣味叙事：Spike 对崖吼：「声波撞山弹回，延迟到达耳朵，echo 来啦！」
+
+== 3.1.6 Refraction of waves ==
+  说明：波的折射成因与偏折
+
+== 3.1.6.1 成因 ==
+  英文术语：refraction, change speed, bend
+  国际定义：波从一介质入另一介质速度变则传播方向偏折(折射)；入慢介质弯向法线。
+  国内对照：人教版 八上「光的折射」
+  考点：折射成因(变速)；频率不变波长变；偏折方向
+  可视化：GeoGebra「Wave Refraction」图
+  实验：PhET「Bending Light」「Waves」
+  易错点：折射时频率不变；入密介质(慢)弯向法线
+  Spike提示词：光从空气进水中为什么弯？
+  趣味叙事：Spike 戳水面试光：「进水变慢拐向法线，像 Tom 跑进泥地脚一歪！」
+
+== 3.1.6.2 偏折方向 ==
+  英文术语：towards/away from normal, denser medium
+  国际定义：从光疏→光密(慢)弯向法线；光密→光疏(快)弯离法线。
+  国内对照：人教版 八上「光的折射」
+  考点：判断偏折方向；画折射光路
+  可视化：GeoGebra「Bend Direction」图
+  实验：PhET「Bending Light」
+  易错点：看介质疏密而非"空气/水"标签；频率不变
+  Spike提示词：光从玻璃射入空气，弯向还是弯离法线？
+  趣味叙事：Spike 出玻璃：「玻璃密空气疏，光提速拐离法线，像 Jerry 窜出泥地！」
+
+== 3.2 Light & optics ==
+  说明：以下 3.2.1 ~ 3.2.6 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 3.2.1 Law of reflection ==
+  说明：反射定律与法线
+
+== 3.2.1.1 定律 ==
+  英文术语：law of reflection, normal, i = r
+  国际定义：反射定律：入射角 = 反射角(i = r)，三线共面，均对法线。
+  国内对照：人教版 八上「光的反射」
+  考点：画反射光路；i=r；法线垂直界面
+  可视化：GeoGebra「Optics Ray」图
+  实验：PhET「Bending Light」
+  易错点：角是相对法线不是界面；镜面/漫反射都守律
+  Spike提示词：入射 40° 平行镜面法线，反射角多少？
+  趣味叙事：Spike 照镜整毛：「40 进 40 出，对称美，斗牛梗也爱照镜子！」
+
+== 3.2.1.2 漫反射 ==
+  英文术语：diffuse reflection, rough surface
+  国际定义：粗糙表面使反射光朝各方向（漫反射），仍满足 i=r，故能从各角度看清。
+  国内对照：人教版 八上「光的反射」
+  考点：区分镜面与漫反射；都遵守反射定律
+  可视化：GeoGebra「Diffuse」图
+  实验：PhET「Bending Light」
+  易错点：漫反射也守 i=r；只是表面不平导致多方向
+  Spike提示词：白纸和镜子都反光，有什么不同？
+  趣味叙事：Spike 晃纸：「纸面糙，光四散漫反射，各角度都看得见，镜子只给你镜像！」
+
+== 3.2.2 Refraction at a boundary ==
+  说明：界面折射与视深
+
+== 3.2.2.1 偏折规则 ==
+  英文术语：refraction, normal, denser medium
+  国际定义：折射：光从光疏入光密弯向法线，从光密入光疏弯离法线；入射/折射角对法线。
+  国内对照：人教版 八上「光的折射」
+  考点：判断偏折方向；画折射光路
+  可视化：GeoGebra「Refraction Ray」图
+  实验：PhET「Bending Light」
+  易错点：弯向/离法线看介质疏密；频率不变
+  Spike提示词：筷子插水里为什么看着弯？
+  趣味叙事：Spike 捞筷子：「光出水拐离法线，看着错位，假象骗了眼！」
+
+== 3.2.2.2 视深变浅 ==
+  英文术语：apparent depth, shallower
+  国际定义：从空气看水中的物，因折射看起来比实际浅（视深 < 实深）。
+  国内对照：人教版 八上「光的折射」
+  考点：解释视深变浅；钓鱼对准实像下方
+  可视化：GeoGebra「Apparent Depth」图
+  实验：PhET「Bending Light」
+  易错点：看到的是虚像偏浅；实际位置更深
+  Spike提示词：叉鱼要对准看到的鱼还是更下面？
+  趣味叙事：Spike 举叉：「看到的鱼偏浅，真鱼在底下，叉下去才中，Tom 总叉空！」
+
+== 3.2.3 Total internal reflection ==
+  说明：全反射条件与应用
+
+== 3.2.3.1 条件 ==
+  英文术语：total internal reflection, critical angle, optical fibre
+  国际定义：光从光密→光疏且入射角>临界角时发生全反射，无折射光；应用于光纤、棱镜。
+  国内对照：人教版 高中 全反射
+  考点：全反射两条件；临界角；应用
+  可视化：GeoGebra「TIR」图
+  实验：PhET「Bending Light」
+  易错点：必须光密到光疏且角>临界；否则只是折射
+  Spike提示词：光线从水进空气，什么条件下全反射？
+  趣味叙事：Spike 打激光进水：「角够大光全弹回，光纤就这么传信号，Jerry 偷看不成！」
+
+== 3.2.3.2 应用 ==
+  英文术语：optical fibre, periscope, prism
+  国际定义：光纤靠全反射传光信号；单反棱镜、潜望镜也用全反射/反射。
+  国内对照：人教版 高中 全反射
+  考点：说明光纤原理；举应用
+  可视化：GeoGebra「Fibre」图
+  实验：PhET「Bending Light」
+  易错点：光纤内壁全反射，光不漏出；需光密包层
+  Spike提示词：光纤为什么能拐弯传光？
+  趣味叙事：Spike 绕光纤：「光在芯里全反射弹着走，管子再弯也跑不掉，信号蹦到底！」
+
+== 3.2.4 Converging (convex) lens ==
+  说明：凸透镜成像规律
+
+== 3.2.4.1 会聚与焦距 ==
+  英文术语：convex lens, focal length f, converge
+  国际定义：凸透镜会聚光线；焦点到镜心距为焦距 f；平行光会聚于焦点。
+  国内对照：人教版 八上「透镜」、高中 透镜成像
+  考点：认焦点焦距；画会聚光路
+  可视化：GeoGebra「Convex Lens」图
+  实验：PhET「Geometric Optics」
+  易错点：凸透镜对光会聚；焦距越小会聚越强
+  Spike提示词：平行光射向凸透镜会聚到哪？
+  趣味叙事：Spike 聚阳光：「一束平行光全收进焦点，蚂蚁灼个小洞，斗牛梗的放大镜！」
+
+== 3.2.4.2 成像规律 ==
+  英文术语：image positions, u>2f, f<u<2f, u<f
+  国际定义：u>2f 倒立缩小实像；f<u<2f 倒立放大实像；u<f 正立放大虚像。
+  国内对照：人教版 八上「透镜」、高中 透镜成像
+  考点：按物距判断像的性质大小
+  可视化：GeoGebra「Lens Image」图
+  实验：PhET「Geometric Optics」
+  易错点：u>2f 才缩小实像；虚像不能屏接
+  Spike提示词：物体放在 2 倍焦距外，成什么像？
+  趣味叙事：Spike 调投影：「远于 2f 出倒立小实像，幕布正好接，Tom 上镜变小喽！」
+
+== 3.2.4.3 实像与虚像 ==
+  英文术语：real vs virtual image, screen
+  国际定义：实像由实际光线会聚，可投屏；虚像由反向延长线相交，不能投屏（如放大镜）。
+  国内对照：人教版 八上「透镜」
+  考点：区分实/虚像；能否用屏接收
+  可视化：GeoGebra「Real Virtual」对照
+  实验：PhET「Geometric Optics」
+  易错点：虚像看得见但屏接不到；u<f 出虚像
+  Spike提示词：放大镜成的像是实像还是虚像？
+  趣味叙事：Spike 举放大镜：「放大的 Jerry 是虚像，屏上接不到，只能眼睛看！」
+
+== 3.2.5 Diverging (concave) lens ==
+  说明：凹透镜成像与矫正
+
+== 3.2.5.1 成像规律 ==
+  英文术语：concave lens, diverging, virtual image
+  国际定义：凹透镜发散光线，恒成正立缩小虚像。
+  国内对照：人教版 八上「透镜」
+  考点：凹透镜成像总是正立缩小虚；矫正近视
+  可视化：GeoGebra「Concave Lens」图
+  实验：PhET「Geometric Optics」
+  易错点：凹透镜只成虚像；用于近视镜
+  Spike提示词：近视为什么要戴凹透镜？
+  趣味叙事：Spike 戴凹镜：「发散一下把像往后推回视网膜，看清 Jerry 的小爪！」
+
+== 3.2.5.2 与凸镜对比 ==
+  英文术语：concave vs convex lens, diverge/converge
+  国际定义：凹透镜发散、恒虚像；凸透镜会聚、可实可虚，取决于物距。
+  国内对照：人教版 八上「透镜」
+  考点：对比两类透镜作用与像
+  可视化：GeoGebra「Lens Compare」对照
+  实验：PhET「Geometric Optics」
+  易错点：别把凹透镜当凹面镜；透镜透射成像
+  Spike提示词：凸透镜和凹透镜对平行光分别怎么处理？
+  趣味叙事：Spike 比两镜：「凸的收拢成点，凹的散开成扇，作用正相反！」
+
+== 3.2.6 Dispersion of light ==
+  说明：色散成因与光谱
+
+== 3.2.6.1 成因 ==
+  英文术语：dispersion, spectrum, prism
+  国际定义：色散 = 白光经棱镜因各色折射率不同而分成七色光谱。
+  国内对照：人教版 八上「光的色散」
+  考点：白光复合成七色；折射率差异
+  可视化：GeoGebra「Dispersion」图
+  实验：PhET「Color Vision」「Bending Light」
+  易错点：紫光折射最强偏折最大；白光是混合光
+  Spike提示词：为什么棱镜能把白光拆成七色？
+  趣味叙事：Jerry 用棱镜拆白光成七色，Spike 叼彩虹：「折射率不同各走各道，Tom 追进光里迷路！」
+
+== 3.2.6.2 七色顺序 ==
+  英文术语：ROYGBIV, violet bends most
+  国际定义：从红到紫：红橙黄绿蓝靛紫；红光折射率最小、紫光最大。
+  国内对照：人教版 八上「光的色散」
+  考点：背七色顺序；知红折射最小紫最大
+  可视化：GeoGebra「Spectrum Order」图
+  实验：PhET「Color Vision」
+  易错点：紫偏最多红偏最少；顺序别反
+  Spike提示词：彩虹里红光在外还是紫光在外？
+  趣味叙事：Spike 指彩虹：「红在外紫在内，紫光拐得最狠，排队有规矩！」
+
+== 3.3 Sound ==
+  说明：以下 3.3.1 ~ 3.3.5 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 3.3.1 Sound needs a medium ==
+  说明：声的产生、传播与介质
+
+== 3.3.1.1 产生与传播 ==
+  英文术语：sound, vibration, medium
+  国际定义：声音由物体振动产生，以纵波经介质(固/液/气)传播；真空不传声。
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：声源振动；介质要求；真空无声
+  可视化：GeoGebra「Sound Wave」图
+  实验：PhET「Sound」
+  易错点：真空不能传声；固体传声最快
+  Spike提示词：Spike 在太空汪汪，Jerry 能听见吗？
+  趣味叙事：Spike 在太空汪汪(无声)，Jerry 偷笑：「真空不传声，你的吠叫白费力气！」
+
+== 3.3.1.2 介质速度 ==
+  英文术语：speed in solid>liquid>gas, no vacuum
+  国际定义：声速：固体 > 液体 > 气体；真空为 0；空气中约 340 m/s。
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：比较各介质声速；解释真空无声
+  可视化：GeoGebra「Sound Speed」图
+  实验：PhET「Sound」
+  易错点：介质越密通常越快；真空不传声
+  Spike提示词：声音在铁轨和空气里哪个传得快？
+  趣味叙事：Spike 贴铁轨：「固体里声速飞起，Tom 把耳朵贴轨早听见火车！」
+
+== 3.3.2 Pitch and frequency ==
+  说明：音调与频率关系
+
+== 3.3.2.1 定义 ==
+  英文术语：pitch, frequency, high/low
+  国际定义：音调 = 频率；频率高→音调高，频率低→音调低。
+  国内对照：人教版 八上「声音的特性」
+  考点：音调由频率定；实例(弦长短)
+  可视化：GeoGebra「Pitch」图
+  实验：PhET「Sound」
+  易错点：音调高=频率高不是响度大
+  Spike提示词：老鼠叫和狮子吼谁音调高？
+  趣味叙事：Spike 比嗓：「Jerry 吱吱频率高音调尖，狮子轰隆频率低，可别被响度骗！」
+
+== 3.3.2.2 影响因素 ==
+  英文术语：string length, tension, frequency
+  国际定义：弦越短/越紧/越细，振动频率越高，音调越高。
+  国内对照：人教版 八上「声音的特性」
+  考点：解释乐器调音；弦长与音调
+  可视化：GeoGebra「String Pitch」图
+  实验：PhET「Sound」
+  易错点：短弦频率高；紧弦频率高
+  Spike提示词：吉他按弦越靠上（越短）音调怎么变？
+  趣味叙事：Spike 按弦：「越短抖越快，频率高，音调尖，Jerry 弹高音吓 Tom！」
+
+== 3.3.3 Loudness and amplitude ==
+  说明：响度与振幅关系
+
+== 3.3.3.1 定义 ==
+  英文术语：loudness, amplitude, decibel
+  国际定义：响度 = 振幅；振幅大→响度大；用分贝(dB)量度。
+  国内对照：人教版 八上「声音的特性」
+  考点：响度由振幅定；与音调区分
+  可视化：GeoGebra「Amplitude-Loudness」图
+  实验：PhET「Sound」
+  易错点：响度看振幅不是频率；大不代表高音
+  Spike提示词：把音量开大改变了振幅还是频率？
+  趣味叙事：Spike 吼大嗓门：「振幅鼓成球，响度爆表，频率没变还是那只梗！」
+
+== 3.3.3.2 分贝与距离 ==
+  英文术语：decibel dB, distance drop
+  国际定义：响度用分贝(dB)表示；离声源越远，振幅衰减，响度越小。
+  国内对照：人教版 八上「声音的特性」
+  考点：理解 dB；距离对响度影响
+  可视化：GeoGebra「dB」图
+  实验：PhET「Sound」
+  易错点：dB 是对数标度；远则响度降
+  Spike提示词：为什么离音响越远声音越小？
+  趣味叙事：Spike 退后：「振幅一路衰减，离得远响度掉，Tom 躲远偷懒听不清！」
+
+== 3.3.4 Echo and speed of sound ==
+  说明：回声测距与声速
+
+== 3.3.4.1 回声测距 ==
+  英文术语：echo, speed of sound, d = vt/2
+  国际定义：回声 = 声波反射；测距 d = v t / 2（t 为往返时间）；空气中声速约 340 m/s。
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：回声测距；声速受温度影响
+  可视化：GeoGebra「Echo」图
+  实验：PhET「Sound」
+  易错点：往返路程要除以 2；声速空气约 340
+  Spike提示词：对着崖壁喊 340m/s 声速，0.6s 听到回声，崖多远？
+  趣味叙事：Spike 对崖吼：「340×0.6÷2=102 米，回声打转，Tom 别数单程！」
+
+== 3.3.4.2 声速因素 ==
+  英文术语：speed depends on medium/temp, 340 m/s
+  国际定义：声速随介质与温度变；空气约 340 m/s（15°C），温度升则略增。
+  国内对照：人教版 八上「声音的产生与传播」
+  考点：记住空气中声速；知其与温度关系
+  可视化：GeoGebra「Sound Speed」图
+  实验：PhET「Sound」
+  易错点：声速随温度升高略增；固体中最快
+  Spike提示词：冬天和夏天空气中声速一样吗？
+  趣味叙事：Spike 比温度：「夏天暖空气声速略快，Tom 的骂声传得更利索！」
+
+== 3.3.5 Ultrasound ==
+  说明：超声定义与应用
+
+== 3.3.5.1 定义与特点 ==
+  英文术语：ultrasound, above 20 kHz
+  国际定义：超声 = 频率高于人耳上限(>20 kHz)；方向性好、穿透强。
+  国内对照：人教版 八上「声的利用」
+  考点：超声定义与频率；vs 可听声
+  可视化：无
+  实验：PhET「Sound」
+  易错点：超声人耳听不到但存在；方向性好
+  Spike提示词：超声为什么能给人做 B 超？
+  趣味叙事：Spike 照 B 超：「高频短波钻得深又清晰，Tom 肚里偷藏的骨头现形啦！」
+
+== 3.3.5.2 应用 ==
+  英文术语：scanning, cleaning, sonar
+  国际定义：超声用于医学成像、清洗精密件、声呐测距；动物(蝙蝠)用回声定位。
+  国内对照：人教版 八上「声的利用」
+  考点：列举超声应用；说明原理
+  可视化：无
+  实验：PhET「Sound」
+  易错点：超声方向性好故成像清晰；非"音量更大"
+  Spike提示词：超声波清洗眼镜利用什么？
+  趣味叙事：Spike 洗墨镜：「高频震出小泡泡炸污垢，眼镜亮晶晶，Tom 偷戴也清楚！」
+
+== 3.4 Electromagnetic spectrum (Extended) ==
+  说明：以下 3.4.1 ~ 3.4.7 为子分组（sub-group），每个子分组下挂细分知识点叶子卡（属 Topic 3 波）
+
+== 3.4.1 Nature & order of the EM spectrum ==
+  说明：电磁波本质、顺序与共性
+
+== 3.4.1.1 本质与共性 ==
+  英文术语：electromagnetic wave, transverse, c=3×10⁸
+  国际定义：电磁波是横波，真空中都以 c ≈ 3×10⁸ m/s 传播；不需介质。
+  国内对照：人教版 高中 电磁波、八上「光现象」
+  考点：电磁波不需介质；真空中同速 c
+  可视化：GeoGebra「EM Spectrum」图
+  实验：无
+  易错点：所有电磁波真空同速；都是横波
+  Spike提示词：无线电和 γ 在真空里谁跑得快？
+  趣味叙事：Spike 拉尺：「真空里都 3e8，谁也不抢跑，齐头并进！」
+
+== 3.4.1.2 七波段顺序 ==
+  英文术语：order: radio→γ, frequency up
+  国际定义：按频率递增（波长递减）：无线电波、微波、红外线、可见光、紫外线、X 射线、γ 射线。
+  国内对照：人教版 高中 电磁波
+  考点：记住七波段顺序；频率↑波长↓
+  可视化：GeoGebra「EM Order」图
+  实验：无
+  易错点：γ 频率最高能量最大；可见光仅占很小一段
+  Spike提示词：按频率从低到高排出七种电磁波
+  趣味叙事：Spike 拉出一条彩虹尺：「从无线电到 γ，频率一路飙升，Tom 站在可见光小段里刚好看清 Jerry！」
+
+== 3.4.2 Radio waves ==
+  说明：无线电波的特征与用途
+
+== 3.4.2.1 特征与用途 ==
+  英文术语：radio waves, longest wavelength, communication
+  国际定义：频率最低、波长最长的电磁波；用于广播、电视、通信。
+  国内对照：人教版 八下 信息的传递（科普）
+  考点：无线电波用途；波长最长
+  可视化：无
+  实验：无
+  易错点：波长最长、频率最低、能量最低
+  Spike提示词：为什么收音机用无线电波而不是 X 射线？
+  趣味叙事：Spike 拧收音机：「最长波长最会绕弯钻墙，Tom 的摇滚乐全靠它传！」
+
+== 3.4.3 Microwaves ==
+  说明：微波的特征与用途
+
+== 3.4.3.1 加热原理 ==
+  英文术语：microwaves, water molecule resonance
+  国际定义：微波使极性分子（水）共振振动生热；用于微波炉加热。
+  国内对照：人教版 八下 信息的传递（科普）
+  考点：微波加热原理；卫星通信
+  可视化：无
+  实验：无
+  易错点：微波炉用微波使水振动生热；干物不热
+  Spike提示词：微波炉为什么能热食物却不太热盘子？
+  趣味叙事：Spike 热奶酪：「微波专逗水分子跳舞生热，干盘子没水就凉着，Jerry 别烫嘴！」
+
+== 3.4.3.2 通信用途 ==
+  英文术语：satellite, mobile phones
+  国际定义：微波用于卫星通信、移动电话；方向性强、带宽大。
+  国内对照：人教版 八下 信息的传递（科普）
+  考点：卫星/手机用微波；比无线电频段高
+  可视化：无
+  实验：无
+  易错点：微波频段高于无线电；需直视/卫星中继
+  Spike提示词：手机信号主要靠哪种电磁波？
+  趣味叙事：Spike 举手机：「微波频段传数据，卫星接力，Tom 自拍秒发！」
+
+== 3.4.4 Infrared ==
+  说明：红外线的特征与用途
+
+== 3.4.4.1 特征与用途 ==
+  英文术语：infrared, thermal radiation, remote
+  国际定义：频率高于微波、低于可见光；物体散热以红外辐射形式；用于热成像、遥控。
+  国内对照：人教版 八上 光现象（不可见光）
+  考点：红外是热辐射；遥控器/夜视
+  可视化：无
+  实验：无
+  易错点：所有热物体都发红外；不可见
+  Spike提示词：为什么遥控器用红外而不是可见光？
+  趣味叙事：Spike 举遥控器：「看不见的红外一按，电视就听令，Tom 抢不到信号！」
+
+== 3.4.5 Visible light ==
+  说明：可见光波段与色散
+
+== 3.4.5.1 波段范围 ==
+  英文术语：visible light, 400–700 nm, ROYGBIV
+  国际定义：人眼可见的狭窄波段（约 400–700 nm）；白光由七色组成（红橙黄绿蓝靛紫）。
+  国内对照：人教版 八上 第五章「光现象」
+  考点：光的色散；七色顺序；不同色频率不同
+  可视化：GeoGebra「Visible Spectrum」图
+  实验：PhET「Color Vision」
+  易错点：红光频率最低波长最长；紫光频率最高
+  Spike提示词：彩虹为什么是红到紫排列？
+  趣味叙事：Spike 拆白光：「棱镜一斜，七色排队出场，红在尾紫在头，Tom 追进光里迷路！」
+
+== 3.4.5.2 颜色与频率 ==
+  英文术语：colour = frequency, red lowest
+  国际定义：光的颜色由频率决定；红光频率最低、紫光最高。
+  国内对照：人教版 八上 第五章「光现象」
+  考点：颜色对应频率；不依赖介质
+  可视化：GeoGebra「Colour Freq」图
+  实验：PhET「Color Vision」
+  易错点：颜色由频率定（入介质频率不变色不变）
+  Spike提示词：红光进水里还是红色吗？
+  趣味叙事：Spike 戳水红：「频率没变，红还是红，只是慢一拍拐个弯！」
+
+== 3.4.6 Ultraviolet ==
+  说明：紫外线的特征与防护
+
+== 3.4.6.1 特征与危害 ==
+  英文术语：ultraviolet, UV, sterilise
+  国际定义：频率高于可见光；来自太阳；可使荧光物质发光、杀菌，但过量伤皮肤/眼。
+  国内对照：人教版 八上 光现象（不可见光）
+  考点：紫外杀菌/荧光；危害（晒伤、皮肤癌）
+  可视化：无
+  实验：无
+  易错点：能量高于可见光；过量有害需防护
+  Spike提示词：为什么晒太阳能杀菌但也伤皮肤？
+  趣味叙事：Spike 涂防晒：「紫外杀菌是好帮手，晒多了把你烤成红虾，Jerry 记得躲！」
+
+== 3.4.7 X-rays and gamma rays ==
+  说明：X/γ 射线特征、用途与防护
+
+== 3.4.7.1 X 射线 ==
+  英文术语：X-ray, medical imaging,安检
+  国际定义：X 射线频率很高、穿透强；用于医学影像、安检。
+  国内对照：人教版 高中 电磁波（科普）
+  考点：X 射线用途；防护
+  可视化：无
+  实验：无
+  易错点：X 来自电子层跃迁；穿透组织但被骨挡
+  Spike提示词：医院拍片用哪种波？为什么能看骨头？
+  趣味叙事：Spike 穿铅衣：「X 光穿肉不穿骨，骨头挡住显影，Tom 的偷藏全露馅！」
+
+== 3.4.7.2 γ 射线 ==
+  英文术语：gamma ray γ, nuclear, radiotherapy
+  国际定义：γ 射线来自原子核，频率最高、能量最大；用于杀菌、肿瘤放疗；需厚铅防护。
+  国内对照：人教版 高中 电磁波（科普）
+  考点：γ 用途；危害与防护；频率最高
+  可视化：无
+  实验：无
+  易错点：γ 来自原子核，X 来自电子层；二者都高能有害
+  Spike提示词：放疗用哪种波？为什么要防护？
+  趣味叙事：Spike 穿铅衣：「γ 光杀肿瘤，能量太猛得躲远，Tom 别乱照！」
+
+============================================================
+== Topic 4: Electricity and magnetism ==
+  说明：本 Topic 覆盖 CAIE 0625 Topic 4：电路、电学量、电表、电机与发电、电子学基础。
+============================================================
+
+== 4.1 Electric circuits ==
+  说明：以下 4.1.1 ~ 4.1.7 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 4.1.1 Electric current (I = Q/t) ==
+  说明：电流定义、方向与测量
+
+== 4.1.1.1 定义与公式 ==
+  英文术语：electric current, I = Q/t, ampere
+  国际定义：电流 I = 电荷量 Q / 时间 t，即 I = Q/t（单位 A = C/s）。
+  国内对照：人教版 九「电流和电路」
+  考点：I=Q/t 计算；串联处处相等
+  可视化：GeoGebra「Current」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电流方向是正电荷流向(与电子反)；串联 I 相等
+  Spike提示词：10C 电荷 2s 过截面，电流多少？
+  趣味叙事：Spike 数电子：「10 除 2 得 5 安，电荷排队过门，电流汹汹！」
+
+== 4.1.1.2 方向与电子流 ==
+  英文术语：conventional current, electron flow
+  国际定义：约定电流方向为正电荷移动方向（外电路正极→负极），与电子实际流向相反。
+  国内对照：人教版 九「电流和电路」
+  考点：辨析约定方向与电子流；画电流方向
+  可视化：GeoGebra「Current Direction」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电子从负到正；约定电流从正到负
+  Spike提示词：导线里电子往哪跑？约定电流呢？
+  趣味叙事：Spike 指线：「电子从负极溜向正极，约定电流反着走，老规矩不改！」
+
+== 4.1.2 Potential difference (voltage) ==
+  说明：电压定义、串联分压与并联等压
+
+== 4.1.2.1 定义与公式 ==
+  英文术语：potential difference, voltage, V = J/C
+  国际定义：电势差(电压) V = 单位电荷能量差，单位 V = J/C；电源提供推动电荷的"压力"。
+  国内对照：人教版 九「电压」
+  考点：电压作用；用电压表测
+  可视化：GeoGebra「Voltage」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电压是两点差不是某点；并联各支路等压
+  Spike提示词：三节电池串联多少伏(每节1.5V)？
+  趣味叙事：Spike 叠电池：「1.5 加 1.5 加 1.5 = 4.5 伏，串联电压叠罗汉！」
+
+== 4.1.2.2 串并联电压 ==
+  英文术语：series divide, parallel equal
+  国际定义：串联总电压=各分压之和；并联各支路电压相等(=电源电压)。
+  国内对照：人教版 九「串联和并联」
+  考点：判断串/并联电压关系
+  可视化：GeoGebra「Voltage Split」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联各支路等压；串联分压与阻成正比
+  Spike提示词：两灯并联接 6V 电源，每灯电压多少？
+  趣味叙事：Spike 接并联：「并联像两户同水压，每灯都满 6 伏，亮堂堂！」
+
+== 4.1.3 Resistance and Ohm's law (V = IR) ==
+  说明：电阻、欧姆定律与线性元件
+
+== 4.1.3.1 电阻与欧姆定律 ==
+  英文术语：resistance, R = V/I, Ohm's law
+  国际定义：电阻 R = V / I；欧姆定律 V = IR（定温下 R 恒定，I 与 V 成正比）。
+  国内对照：人教版 九「欧姆定律」
+  考点：V=IR 计算；线性元件
+  可视化：GeoGebra「Ohm's Law」图
+  实验：PhET「Ohm's Law」「Circuit Construction Kit (DC)」
+  易错点：R 不是由 V/I 决定(是属性)；非线性元件不守比
+  Spike提示词：灯两端 6V 流 2A，电阻多少？
+  趣味叙事：Spike 掐表：「6 除 2 = 3 欧，R 是料的脾气，不随电压随便变！」
+
+== 4.1.3.2 电阻的影响因素 ==
+  英文术语：R depends on material/length/area/temp
+  国际定义：R 由材料、长度(正比)、横截面积(反比)、温度决定；与加在其上的 V、I 无关。
+  国内对照：人教版 九「欧姆定律」拓展
+  考点：判断 R 随长度/截面/温度变化
+  可视化：GeoGebra「R Factors」图
+  实验：PhET「Ohm's Law」
+  易错点：R 是导体属性，不是 V/I 算出来的"可变值"
+  Spike提示词：把电阻丝拉长，电阻变大还是变小？
+  趣味叙事：Spike 拉丝：「越长越细电阻涨，像细管子堵水，电流更费劲！」
+
+== 4.1.4 Series circuits ==
+  说明：串联电流、电压与断点
+
+== 4.1.4.1 电流与电压 ==
+  英文术语：series, same current, split voltage
+  国际定义：串联：电流处处相等(I 同)，总电压=各分压之和，总阻=各阻之和。
+  国内对照：人教版 九「串联和并联」
+  考点：串联电流相等；电压相加；总阻相加
+  可视化：GeoGebra「Series Circuit」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串联 I 相等不是 V 相等；总阻相加
+  Spike提示词：串联两灯电流一样吗？一盏灭了另一盏呢？
+  趣味叙事：Spike 串灯：「电流一条道，处处相等；Tom 掐断一处全黑，串联脆弱！」
+
+== 4.1.4.2 断点影响 ==
+  英文术语：one breaks, all off
+  国际定义：串联一处断开，整条路电流为 0，所有用电器停止工作。
+  国内对照：人教版 九「串联和并联」
+  考点：解释串联"一断全断"
+  可视化：GeoGebra「Series Break」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串联任一处断全路断；无旁路
+  Spike提示词：圣诞灯串一盏坏了全灭，为什么？
+  趣味叙事：Spike 拔灯：「一串线断全黑，圣诞树罢工，Tom 偷笑没人看见！」
+
+== 4.1.5 Parallel circuits ==
+  说明：并联电压、电流与总阻
+
+== 4.1.5.1 电压与电流 ==
+  英文术语：parallel, same voltage, split current
+  国际定义：并联：各支路电压相等(V 同)，总电流=各支路电流之和，总阻 < 任一支路。
+  国内对照：人教版 九「串联和并联」
+  考点：并联等压；电流分叉；总阻变小
+  可视化：GeoGebra「Parallel Circuit」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联总阻变小；一支路断其余照常
+  Spike提示词：两 6Ω 电阻并联总阻多少？
+  趣味叙事：Spike 接电线：「并联像多条逃跑通道，总电阻更小电流更猛，小心短路！」
+
+== 4.1.5.2 互不影响 ==
+  英文术语：independent branches
+  国际定义：并联各支路独立，一条支路断不影响其他支路正常工作。
+  国内对照：人教版 九「串联和并联」
+  考点：解释家庭电路用并联；支路独立
+  可视化：GeoGebra「Parallel Indep」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联断一支路其余照常；与串联相反
+  Spike提示词：家里一盏灯坏了，其他灯还亮，为什么？
+  趣味叙事：Spike 关一灯：「并联各走各道，这盏灭那盏亮，互不连坐！」
+
+== 4.1.6 Resistors in series and parallel ==
+  说明：等效电阻公式
+
+== 4.1.6.1 串联总阻 ==
+  英文术语：R_total = R₁+R₂+…
+  国际定义：串联 R_total = R₁+R₂+…；总阻大于任一。
+  国内对照：人教版 九「电阻的串联和并联」
+  考点：套公式求等效电阻
+  可视化：GeoGebra「Combined R」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串联直接相加；总阻变大
+  Spike提示词：3Ω 与 6Ω 串联等效电阻多少？
+  趣味叙事：Spike 叠电阻：「3+6=9 欧，串一起更拦路，电流更慢！」
+
+== 4.1.6.2 并联总阻 ==
+  英文术语：1/R_total = 1/R₁ + 1/R₂
+  国际定义：并联 1/R_total = 1/R₁ + 1/R₂ + …（两电阻 R总=R₁R₂/(R₁+R₂)）。
+  国内对照：人教版 九「电阻的串联和并联」
+  考点：求并联等效电阻；判断总阻变化
+  可视化：GeoGebra「Combined R」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：并联用倒数和；两电阻别直接相加
+  Spike提示词：3Ω 与 6Ω 并联等效电阻多少？
+  趣味叙事：Spike 算并联：「1/3+1/6=1/2，等效 2 欧，比单个还小，通道多了！」
+
+== 4.1.7 Circuit diagrams & measuring instruments ==
+  说明：电路图符号与电表接法
+
+== 4.1.7.1 符号与画图 ==
+  英文术语：circuit symbol, standard symbols
+  国际定义：用标准符号（电池、电阻、灯泡、开关等）画电路图；交叉连接点画点。
+  国内对照：人教版 九「电流和电路」「电压」
+  考点：识别符号；画规范电路图
+  可视化：GeoGebra「Circuit Diagram」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：符号要规范；节点才画实心点
+  Spike提示词：画电池+开关+灯串联的电路图。
+  趣味叙事：Spike 画圈：「电池灯泡开关排好，接点打点，图一清二楚！」
+
+== 4.1.7.2 电表接法 ==
+  英文术语：ammeter series, voltmeter parallel
+  国际定义：电流表串联测电流(理想内阻 0)，电压表并联测电压(理想内阻∞)。
+  国内对照：人教版 九「电流和电路」「电压」
+  考点：表接法(串/并)；量程
+  可视化：GeoGebra「Meter Hook」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：电流表误并联会短路；电压表须并联
+  Spike提示词：测灯电流电表怎么接？测电压呢？
+  趣味叙事：Spike 接表：「电流串着走，电压并着量，接反了表针反转可丢脸！」
+
+== 4.2 Electric power & energy ==
+  说明：以下 4.2.1 ~ 4.2.5 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 4.2.1 Electrical power (P = VI) ==
+  说明：电功率公式与推导
+
+== 4.2.1.1 公式 ==
+  英文术语：electrical power, P = VI, watt
+  国际定义：电功率 P = V I（也可 P = I²R = V²/R）；表示耗电快慢。
+  国内对照：人教版 九「电功率」
+  考点：P=VI 计算；推导式选用
+  可视化：GeoGebra「Power Calc」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：P 大不一定 I 大(还看 V)；用对推导式
+  Spike提示词：1000W 电器 220V 电流多少？
+  趣味叙事：Spike 看铭牌：「1000 除 220 ≈ 4.5 安，功率大电流也得跟上！」
+
+== 4.2.1.2 推导式 ==
+  英文术语：P = I²R = V²/R
+  国际定义：由 V=IR 代入得 P = I²R（串联用）或 P = V²/R（并联用）。
+  国内对照：人教版 九「电功率」
+  考点：按已知量选 P=VI / I²R / V²R
+  可视化：GeoGebra「Power Derive」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串选用 I²R（I 同）；并选用 V²/R（V 同）
+  Spike提示词：一样电压下两灯，电阻大的更亮还是暗？
+  趣味叙事：Spike 比灯：「并联同压，P=V²/R，电阻大的反而暗，R 越小越亮！」
+
+== 4.2.2 Electrical energy (E = VIt) ==
+  说明：电能公式与单位
+
+== 4.2.2.1 公式 ==
+  英文术语：electrical energy, E = VIt, joule
+  国际定义：电能 E = V I t（也可 E = Pt）；单位焦(J)，日常用千瓦时(kWh)。
+  国内对照：人教版 九「电功」「电功率」
+  考点：E=VIt 计算；与功率关系
+  可视化：GeoGebra「Energy Calc」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：E=Pt 单位要统一；J 与 kWh 别混
+  Spike提示词：220V 5A 用 10s 耗多少焦？
+  趣味叙事：Spike 算电费：「220×5×10 = 11000 焦，积少成多，骨头电费也惊人！」
+
+== 4.2.2.2 焦与千瓦时 ==
+  英文术语：joule vs kWh, 1 kWh = 3.6e6 J
+  国际定义：1 kWh = 3.6×10⁶ J；电能计费用 kWh（度）。
+  国内对照：人教版 九「电功」
+  考点：J ↔ kWh 换算；算电费
+  可视化：GeoGebra「J-kWh」图
+  实验：无
+  易错点：1 kWh = 3.6e6 J；计费用 kWh
+  Spike提示词：1.08e7 J 等于多少度电？
+  趣味叙事：Spike 翻表：「除以 3.6e6 得 3 度，电表跳三格，Tom 肉疼！」
+
+== 4.2.3 Kilowatt-hour and cost ==
+  说明：千瓦时与电费计算
+
+== 4.2.3.1 电费计算 ==
+  英文术语：kilowatt-hour, cost = kW × h × price
+  国际定义：电费 = 功率(kW) × 时间(h) × 单价；1 kWh = 1 度。
+  国内对照：人教版 九「电功率」(电能计量)
+  考点：kWh 换算；算电费；节能
+  可视化：GeoGebra「kWh Cost」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：时间用小时功率用 kW；别用 W 直接乘
+  Spike提示词：1000W 电器 2 小时耗几度电？
+  趣味叙事：Spike 掐表：「1 千瓦×2 小时 = 2 度，钱包瘦身两格，Tom 关灯！」
+
+== 4.2.3.2 节能 ==
+  英文术语：energy saving, lower power
+  国际定义：省电=降功率或缩时间；LED 比白炽省，因同亮度功率小。
+  国内对照：人教版 九「电功率」
+  考点：提节能措施；比较耗电
+  可视化：GeoGebra「Save Energy」图
+  实验：无
+  易错点：省电看能量=Pt 不是只看功率
+  Spike提示词：怎么让电视少耗电？
+  趣味叙事：Spike 关电视：「功率不变就缩短时长，或换低功耗屏，度度皆辛苦！」
+
+== 4.2.4 Fuses and safety ==
+  说明：保险丝与过流保护
+
+== 4.2.4.1 保险丝原理 ==
+  英文术语：fuse, overcurrent, rating
+  国际定义：保险丝=额定电流内导通、超流熔断切断电路的保护元件；额定电流略大于工作电流。
+  国内对照：人教版 九「安全用电」
+  考点：选保险丝(额定电流)；过流保护原理
+  可视化：GeoGebra「Fuse」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：保险丝串联在火线；额定电流选恰当非越大越好
+  Spike提示词：电路正常 3A，选几安保险丝合适？
+  趣味叙事：Tom 开太多电器跳闸，Spike 叼保险丝：「超 5A 就断，保护你别被电成爆炸头！」
+
+== 4.2.4.2 选用原则 ==
+  英文术语：rating choice, just above normal
+  国际定义：保险丝额定电流应略大于正常工作电流，远小于危险电流，才能及时断。
+  国内对照：人教版 九「安全用电」
+  考点：判断保险丝规格是否合适
+  可视化：GeoGebra「Fuse Pick」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：过大不起保护；过小常误断
+  Spike提示词：工作 2A，买 13A 保险丝行吗？
+  趣味叙事：Spike 摇头：「13A 太大，短路也不断，该用 3A 才灵敏，安全第一条！」
+
+== 4.2.5 Earthing and double insulation ==
+  说明：接地与双重绝缘
+
+== 4.2.5.1 地线作用 ==
+  英文术语：earthing, earth wire, safety
+  国际定义：地线将金属外壳意外漏电导入大地防触电；金属壳电器必须有地线。
+  国内对照：人教版 九「安全用电」
+  考点：地线作用；触电防护
+  可视化：无
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：地线防外壳带电；接在地线端子
+  Spike提示词：洗衣机金属壳为什么要接地线？
+  趣味叙事：Spike 接底线：「漏电一键导入大地，摸壳不麻，Tom 洗澡也安全！」
+
+== 4.2.5.2 双重绝缘 ==
+  英文术语：double insulation, □ symbol
+  国际定义：双重绝缘设备(回字标)外壳非导体或有两层绝缘，无需地线也安全。
+  国内对照：人教版 九「安全用电」
+  考点：识别双重绝缘标识；免接地原因
+  可视化：无
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：双重绝缘(回字标)可免接地；塑料外壳辅助
+  Spike提示词：塑料壳吹风机还要地线吗？
+  趣味叙事：Spike 举吹风机：「双层绝缘回字标，漏电也传不到手，免接地照样安全！」
+
+== 4.3 Magnetism & electromagnetism ==
+  说明：以下 4.3.1 ~ 4.3.7 为子分组（sub-group），每个子分组下挂细分知识点叶子卡
+
+== 4.3.1 Magnets and magnetic fields ==
+  说明：磁极作用与磁场方向
+
+== 4.3.1.1 磁极作用 ==
+  英文术语：magnet, N/S poles, attract/repel
+  国际定义：磁体有两极(N/S)，同极相斥异极相吸；磁场用磁感线表示，方向 N→S 外。
+  国内对照：人教版 九「磁现象」
+  考点：磁极作用；画磁感线
+  可视化：GeoGebra「Field Lines」图
+  实验：PhET「Magnet and Compass」
+  易错点：磁场方向是小磁针 N 极受力向；磁感线闭合
+  Spike提示词：两根 N 极相对会怎样？
+  趣味叙事：Spike 举两磁：「N 对 N 互相推，谁也不让，斗牛梗最懂顶牛！」
+
+== 4.3.1.2 磁场方向 ==
+  英文术语：field lines, N to S outside
+  国际定义：磁感线从 N 极出、S 极进（外部 N→S）；疏密表强弱，不可相交。
+  国内对照：人教版 九「磁现象」
+  考点：判断磁场方向；读磁感线疏密
+  可视化：GeoGebra「Field Dir」图
+  实验：PhET「Magnet and Compass」
+  易错点：内部 S→N；方向是 N 极受力方向
+  Spike提示词：小磁针在条形磁体外面指向哪？
+  趣味叙事：Spike 放指南针：「针尖 N 顺着磁感线从 N 溜到 S，指路不迷向！」
+
+== 4.3.2 Electromagnet (solenoid) ==
+  说明：电磁铁强弱因素与特性
+
+== 4.3.2.1 结构与强弱 ==
+  英文术语：electromagnet, solenoid, core
+  国际定义：螺线管通电产生磁场；加铁芯成电磁铁，电流越大/匝数越多磁性越强，断电消失。
+  国内对照：人教版 九「电生磁」
+  考点：电磁铁强弱因素；可开关
+  可视化：GeoGebra「Solenoid」图
+  实验：PhET「Faraday's Law」
+  易错点：断电磁性消失；铁芯增磁非永磁
+  Spike提示词：怎么让电磁铁吸力更强？
+  趣味叙事：Spike 绕线圈通电极化：「电流大、匝数多，磁力暴涨，松手就断电变回乖狗！」
+
+== 4.3.2.2 应用 ==
+  英文术语：relay, crane, switch
+  国际定义：电磁铁用于继电器、电磁起重机、门铃；可远程控制通断。
+  国内对照：人教版 九「电磁铁」应用
+  考点：举电磁铁应用；说明可控优点
+  可视化：GeoGebra「Electro Use」图
+  实验：PhET「Faraday's Law」
+  易错点：优势在"通电才有磁性"可控；非永磁
+  Spike提示词：废品站用电磁铁吊废铁有什么好处？
+  趣味叙事：Spike 吊铁块：「通电吸起断电就掉，装卸不用手，懒人福音！」
+
+== 4.3.3 Motor effect (force on a current) ==
+  说明：电动机效应与力方向
+
+== 4.3.3.1 效应 ==
+  英文术语：motor effect, force on wire
+  国际定义：通电导线在磁场中受磁力(电动机效应)；力方向⊥电流与磁场。
+  国内对照：人教版 九「电动机」(磁场对电流的作用)
+  考点：电动机效应；力方向判定
+  可视化：GeoGebra「Motor Effect」图
+  实验：PhET「Magnet and Compass」
+  易错点：力垂直电流与磁场；电→力(电动机)
+  Spike提示词：通电导线在磁场里为什么会被推走？
+  趣味叙事：Spike 通电动线：「电生磁和原磁场掐架，把线推出去，这就是电动机踢腿！」
+
+== 4.3.3.2 力的大小 ==
+  英文术语：F ∝ B I L, factors
+  国际定义：磁力大小 ∝ 磁场强度 B × 电流 I × 导线长 L；垂直时最大。
+  国内对照：人教版 九「电动机」
+  考点：判断磁力大小因素；垂直放置
+  可视化：GeoGebra「Force Size」图
+  实验：PhET「Magnet and Compass」
+  易错点：导线与磁场平行时力为 0；垂直最大
+  Spike提示词：导线平行磁场放，受磁力吗？
+  趣味叙事：Spike 平行摆线：「顺着磁场躺平，不被推，得立起来才受力！」
+
+== 4.3.4 Fleming's left-hand rule ==
+  说明：左手定则判定受力方向
+
+== 4.3.4.1 三指对应 ==
+  英文术语：Fleming's left-hand, F/B/I
+  国际定义：左手定则：拇(力 F)、食(磁场 B)、中(电流 I)三向互垂，定电动机受力方向。
+  国内对照：人教版 九「磁场对电流的作用」
+  考点：用左手定则判力方向；三指对应
+  可视化：GeoGebra「Left Hand Rule」图
+  实验：无
+  易错点：左手(电动机)不是右手；三指互垂
+  Spike提示词：用左手定则判断线圈边受力朝哪？
+  趣味叙事：Spike 摆左手：「拇力食磁中电流，三指一掐方向现，别用错手闹笑话！」
+
+== 4.3.4.2 常见误区 ==
+  英文术语：left for motor, not right
+  国际定义：电动机(电→力)用左手；发电机(力→电)才用右手，别混淆。
+  国内对照：人教版 九「磁场对电流的作用」
+  考点：区分左右手定则适用场景
+  可视化：GeoGebra「Hand Rule」对照
+  实验：无
+  易错点：电动机=左手；发电机=右手
+  Spike提示词：判断电动机受力该伸左手还是右手？
+  趣味叙事：Spike 伸左手：「电动机吃电出力，左手负责，右手留给发电机！」
+
+== 4.3.5 Electromagnetic induction ==
+  说明：电磁感应与发电机效应
+
+== 4.3.5.1 感应电流条件 ==
+  英文术语：electromagnetic induction, induced EMF
+  国际定义：闭合线圈切割磁感线(或磁通变化)产生感应电流(电动势)；发电机效应，磁→电。
+  国内对照：人教版 九「磁生电」
+  考点：感应电流条件；磁→电
+  可视化：GeoGebra「Induction」图
+  实验：PhET「Faraday's Law」「Generator」
+  易错点：要切割/磁通变；发电机磁生电(反于电动机)
+  Spike提示词：摇线圈为什么能发电？
+  趣味叙事：Spike 摇线圈：「磁感线被切，电就生出来，反过来把机械变电能，Tom 跑步机原理！」
+
+== 4.3.5.2 影响因素 ==
+  英文术语：faster/more turns = stronger
+  国际定义：切割越快、匝数越多、磁场越强，感应电动势越大。
+  国内对照：人教版 九「磁生电」
+  考点：判断感应电流大小因素
+  可视化：GeoGebra「Induction Size」图
+  实验：PhET「Faraday's Law」
+  易错点：快慢影响大小；方向由楞次定律/右手定则
+  Spike提示词：摇线圈更快，感应电流怎么变？
+  趣味叙事：Spike 加速摇：「切得勤电动势大，电流更猛，发电机飙功率！」
+
+== 4.3.6 Generator / dynamo ==
+  说明：发电机原理与交流电
+
+== 4.3.6.1 原理 ==
+  英文术语：generator, dynamo, mechanical→electric
+  国际定义：发电机利用电磁感应将机械能转为电能；线圈转产生交流电(AC)。
+  国内对照：人教版 九「磁生电」(发电机)
+  考点：发电机原理；与电动机反
+  可视化：GeoGebra「Generator」图
+  实验：PhET「Generator」「Faraday's Law」
+  易错点：发电机磁→电(电动机电→力)；输出交流
+  Spike提示词：电动机和发电机能量转化有什么相反？
+  趣味叙事：Spike 转手柄发电：「机械能进电能出，和电动机反着来，转得越快越来电！」
+
+== 4.3.6.2 交流电 ==
+  英文术语：alternating current AC, direction changes
+  国际定义：交流发电机输出电流方向周期性改变(AC)；家用市电为 AC。
+  国内对照：人教版 九「磁生电」(发电机)
+  考点：区分 AC 与 DC；理解方向交替
+  可视化：GeoGebra「AC Wave」图
+  实验：PhET「Generator」
+  易错点：发电机出 AC；电池出 DC(单向)
+  Spike提示词：电池和发电机输出的电有什么不同？
+  趣味叙事：Spike 比电流：「电池直流一根筋，发电机交流来回窜，方向蹦迪！」
+
+== 4.3.7 Transformer ==
+  说明：变压器原理与应用
+
+== 4.3.7.1 变压原理 ==
+  英文术语：transformer, Vp/Vs = Np/Ns
+  国际定义：变压器靠互感改变交流电压：Vp/Vs = Np/Ns；理想无功率损，仅用于交流。
+  国内对照：人教版 九「电磁继电器 扬声器 变压器」
+  考点：电压比=匝数比；升压/降压
+  可视化：GeoGebra「Transformer」图
+  实验：PhET「Generator」(配合)
+  易错点：只用于交流；升压则电流降(功率守恒)
+  Spike提示词：原线圈 100 匝副 200 匝，是升压还是降压？
+  趣味叙事：Spike 数匝数：「副边匝多一倍，电压翻倍，变压器像电的变速器！」
+
+== 4.3.7.2 升压与降压 ==
+  英文术语：step-up, step-down, power conserved
+  国际定义：副边匝多→升压(step-up)，匝少→降压(step-down)；理想 P 入=P 出故升压电流降。
+  国内对照：人教版 九「变压器」
+  考点：判断升/降压；理解电流反比
+  可视化：GeoGebra「Step Up/Down」图
+  实验：PhET「Generator」
+  易错点：升压放电压必降电流；仅交流有效
+  Spike提示词：变压器升压后电流怎么变？
+  趣味叙事：Spike 升压：「电压翻倍电流减半，功率守恒，输电省损耗！」
+
+== Topic 5: 原子核物理与放射性（Nuclear physics） ==
+  说明：本 Topic 覆盖 CAIE 0625 Topic 5：放射性、裂变与聚变。统一用原子序数 Z（质子数）与质量数 A（核子数）记法；衰变方程须守恒电荷数与核子数。
+
+== 5.1 放射性 Radioactivity ==
+  说明：放射性是不稳定原子核自发释放射线、变成另一种核的现象；用半衰期描述衰变快慢。三类射线穿透力与电离力差异是高频考点。
+
+== 5.1.1 原子结构与同位素 Atomic structure & isotopes ==
+  说明：原子由核内质子、中子与核外电子组成；同位素质子数相同、中子数不同，化学性质几乎一致。
+
+== 5.1.1.1 原子结构 ==
+  英文术语：proton, neutron, electron, nucleon, atomic number Z, mass number A
+  国际定义：质子数 Z = 核电荷数；质量数 A = 质子数 + 中子数；中性原子电子数 = 质子数。
+  国内对照：人教版 八「原子的结构」
+  考点：由 A、Z 推中子数 = A − Z；原子/离子电子数判断
+  可视化：无
+  实验：PhET「Rutherford Scattering」看 α 散射证实核式模型
+  易错点：质量数 A 不是相对原子质量；离子电子数 ≠ 质子数
+  Spike提示词：某核 Z=11、A=23，求中子数并写出钠原子与钠离子的电子数。
+  趣味叙事：Spike 摇尾巴：「核里质子中子挤一团，外圈电子转圈圈，Z 是身份证号，A 是总重量！」
+
+== 5.1.1.2 同位素 ==
+  英文术语：isotope, same Z different N
+  国际定义：同位素为同元素（同 Z）但中子数不同（A 不同）的原子，如碳-12 与碳-14。
+  国内对照：人教版 九「同位素」
+  考点：同位素概念辨析；放射性同位素用途
+  可视化：无
+  实验：PhET「Radioactive Dating Game」用碳-14 定年
+  易错点：同位素化学性质几乎相同（电子排布同），仅核性质不同
+  Spike提示词：碳-12 与碳-14 的中子数差多少？为何化学性质相近？
+  趣味叙事：Spike 嗅了嗅：「同是碳兄弟，一个稳一个野，差在两颗中子，脾气大不同！」
+
+== 5.1.2 三种射线 Alpha / Beta / Gamma ==
+  说明：α 为氦核、β 为电子、γ 为高能光子；三者电离能力与穿透力相反。
+
+== 5.1.2.1 α 射线 ==
+  英文术语：alpha particle, He nucleus, ⁴₂He
+  国际定义：α 粒子即氦核 ⁴₂He（2 质子 + 2 中子）；电离强、穿透弱（纸可挡）。
+  国内对照：人教版 九「射线的种类」
+  考点：α 衰变质量数 −4、电荷数 −2；电离最强
+  可视化：无
+  实验：PhET「Alpha Decay」观察核放出 α
+  易错点：α 穿透最弱但体内危害大（电离强）
+  Spike提示词：写出镭-226 的 α 衰变方程。
+  趣味叙事：Spike 用纸挡住：「α 胖又慢，一张纸就拦住，可进了肚子最狠！」
+
+== 5.1.2.2 β 射线 ==
+  英文术语：beta particle, electron, ⁻¹₀e
+  国际定义：β⁻ 为高速电子（来自中子→质子 + 电子 + 反中微子）；穿透中强（铝板挡）。
+  国内对照：人教版 九「β 射线」
+  考点：β 衰变质量数不变、电荷数 +1；穿透居中
+  可视化：无
+  实验：PhET「Beta Decay」观察中子转质子放电子
+  易错点：β 粒子来自核内中子衰变，非核外电子
+  Spike提示词：写出碳-14 的 β 衰变方程，产物是什么元素？
+  趣味叙事：Spike 追着电子跑：「β 是中子叛变成质子甩出的电子，穿透比 α 强一截！」
+
+== 5.1.2.3 γ 射线 ==
+  英文术语：gamma ray, photon, electromagnetic
+  国际定义：γ 为高能电磁波（光子），不带电、无质量；常伴随 α/β 放出；穿透最强（铅/厚混凝土）。
+  国内对照：人教版 九「γ 射线」
+  考点：γ 不改变 Z 与 A；穿透最强、电离最弱
+  可视化：无
+  实验：PhET「Alpha Decay / Beta Decay」观察伴随 γ
+  易错点：γ 是核从激发态回落时放的光子，不是粒子
+  Spike提示词：为何衰变后常伴随 γ？γ 会改变元素种类吗？
+  趣味叙事：Spike 缩成一团：「γ 是光子小飞刀，穿透最强，得用铅墙挡！」
+
+== 5.1.2.4 三种射线对比 ==
+  英文术语：ionising power vs penetrating power
+  国际定义：α 电离最强穿透最弱；γ 电离最弱穿透最强；β 居中。
+  国内对照：人教版 九「三种射线比较」
+  考点：排序（电离/穿透）；对应防护材料
+  可视化：无
+  实验：PhET「Alpha/Beta/Gamma 穿透演示」
+  易错点：电离与穿透成反比，易记反
+  Spike提示词：给 α、β、γ 按穿透力从弱到强排序。
+  趣味叙事：Spike 比划：「电离狠的跑不远，跑得远的电离软，物理里的跷跷板！」
+
+== 5.1.3 衰变方程 Decay equations ==
+  说明：衰变方程须左右守恒质量数 A 与电荷数 Z（核子数、质子数不变）。
+
+== 5.1.3.1 α 衰变方程 ==
+  英文术语：alpha decay equation
+  国际定义：写法 ᴬ_Z X → ᴬ⁻⁴_Z⁻₂ Y + ⁴₂He；左右 A、Z 各自相等。
+  国内对照：人教版 九「衰变方程」
+  考点：配平 A 与 Z；推断产物元素
+  可视化：无
+  实验：PhET「Alpha Decay」实时看方程
+  易错点：漏写氦核的上标下标；Z 减 2 而非减 4
+  Spike提示词：铀-238 α 衰变后变成什么核？写出方程。
+  趣味叙事：Spike 啃着方程：「左搬右搬核子数守恒，丢个氦核，元素往前挪两格！」
+
+== 5.1.3.2 β 衰变方程 ==
+  英文术语：beta decay equation
+  国际定义：β⁻ 写法 ᴬ_Z X → ᴬ_Z₊₁ Y + ⁻¹₀e + 反中微子；A 不变、Z +1。
+  国内对照：人教版 九「β 衰变」
+  考点：Z 加 1、A 不变；中子数减 1
+  可视化：无
+  实验：PhET「Beta Decay」观察中子转质子
+  易错点：误以为 A 变；忘记反中微子（考纲常略写）
+  Spike提示词：写出锶-90 β 衰变方程，产物是哪种元素？
+  趣味叙事：Spike 翻跟头：「中子偷偷变质子，电子被甩出，元素右移一格！」
+
+== 5.1.4 半衰期 Half-life ==
+  说明：半衰期是放射性核数目减半所需时间；与温度、压强、化学状态无关。
+
+== 5.1.4.1 半衰期定义 ==
+  英文术语：half-life, T½
+  国际定义：半衰期 T½ 是样品中放射性核数目衰变到一半所需时间；每次过 T½ 剩 1/2。
+  国内对照：人教版 九「半衰期」
+  考点：概念定义；半衰期不随外界条件改变
+  可视化：无
+  实验：PhET「Radioactive Dating Game」看指数衰减
+  易错点：半衰期是统计平均，不能用于单个原子；不受温度影响
+  Spike提示词：半衰期会不会因为加热而变短？为什么？
+  趣味叙事：Spike 数豆子：「每过一个 T½ 剩一半，像巧克力越分越少，跟火候无关！」
+
+== 5.1.4.2 半衰期计算 ==
+  英文术语：N = N₀ (1/2)ⁿ
+  国际定义：经 n = t / T½ 个半衰期，剩余 N = N₀·(1/2)ⁿ；活度同比例下降。
+  国内对照：人教版 九「半衰期计算」
+  考点：给定时间求剩余比例；指数衰减
+  可视化：无
+  实验：PhET「Radioactive Dating Game」验证
+  易错点：n 不一定是整数；用比例而非绝对量更稳
+  Spike提示词：T½=20 分钟，80 分钟后剩余几分之几？
+  趣味叙事：Spike 拍爪：「80 分是 4 个半期，剩 1/16，衰变像打折四折再四折！」
+
+== 5.1.4.3 半衰期图像与读数 ==
+  英文术语：decay curve, gradient
+  国际定义：衰变曲线 N–t 为指数下降；任取一段减半对应的时间即 T½。
+  国内对照：人教版 九「衰变曲线」
+  考点：从曲线读 T½；斜率代表衰变速率
+  可视化：无
+  实验：PhET「Radioactive Dating Game」画曲线
+  易错点：曲线斜率处处不同；不能用某点瞬时值算 T½
+  Spike提示词：从给定衰变曲线读出 T½。
+  趣味叙事：Spike 追曲线：「曲线弯弯向下滑，找高度减半处的横坐标，就是半期！」
+
+== 5.1.5 探测与本底 Detection & background ==
+  说明：用盖革计数器探测电离辐射；本底辐射来自环境与宇宙射线，须扣除。
+
+== 5.1.5.1 探测器 ==
+  英文术语：Geiger counter, GM tube, ionisation
+  国际定义：盖革-米勒管靠射线电离气体产生脉冲计数；云室靠凝结径迹显示。
+  国内对照：人教版 九「放射性的探测」
+  考点：GM 计数器原理；计数率单位
+  可视化：无
+  实验：PhET「Radioactive Dating Game」含计数器
+  易错点：计数率≠活度（含本底）；不同射线效率不同
+  Spike提示词：GM 计数器测到的是活度还是计数率？为何要扣本底？
+  趣味叙事：Spike 听哒哒声：「咔哒一下一个粒子，盖革管像数豆子的机器！」
+
+== 5.1.5.2 本底辐射 ==
+  英文术语：background radiation
+  国际定义：本底辐射来自宇宙射线、土壤岩石中的天然放射性（如氡）；无处不在。
+  国内对照：人教版 九「本底辐射」
+  考点：测量须扣本底；本底来源
+  可视化：无
+  实验：PhET「Radioactive Dating Game」对比有无源
+  易错点：净计数率 = 总计数率 − 本底
+  Spike提示词：总计数率 80/s、本底 20/s，源的真实计数率多少？
+  趣味叙事：Spike 缩鼻子：「空气里也有微量辐射，测源要先减掉这层底噪！」
+
+== 5.1.6 危害与防护 Hazards & safety ==
+  说明：电离辐射损伤活细胞；防护三原则——时间、距离、屏蔽。
+
+== 5.1.6.1 辐射危害 ==
+  英文术语：ionising damage, somatic / genetic
+  国际定义：电离辐射打断裂键、损 DNA，致细胞死亡或突变；体内照射（食入/吸入）最危险。
+  国内对照：人教版 九「放射性的危害」
+  考点：α 体内危害最大；随机性效应
+  可视化：无
+  实验：无
+  易错点：外部 α 不危险（穿不透皮），体内 α 极危险
+  Spike提示词：为何 α 源拿在手里比 γ 源更安全，吞下却更危险？
+  趣味叙事：Spike 戴墨镜：「α 出不了皮肤，可进肚子里横冲直撞，千万别吃！」
+
+== 5.1.6.2 防护措施 ==
+  英文术语：shielding, time-distance-shielding
+  国际定义：防护靠缩短受照时间、增大距离（强度∝1/r²）、用铅/混凝土屏蔽。
+  国内对照：人教版 九「放射性的防护」
+  考点：三原则应用；不同射线屏蔽材料
+  可视化：无
+  实验：无
+  易错点：距离平方反比常被忽略；铅挡 γ、纸挡 α
+  Spike提示词：距离加倍，辐射强度变几分之几？
+  趣味叙事：Spike 退后两步：「离远点强度变四分之一，最便宜的防护就是别凑近！」
+
+== 5.1.7 放射性应用 Uses ==
+  说明：放射性用于医疗诊断治疗、工业探伤与测厚、考古定年。
+
+== 5.1.7.1 医疗与工业应用 ==
+  英文术语：tracer, radiotherapy, thickness gauge
+  国际定义：示踪剂（如 Technetium-99m）显影；γ 刀治癌；β 源测薄膜厚度。
+  国内对照：人教版 九「放射性应用」
+  考点：各应用对应射线类型；优点
+  可视化：无
+  实验：PhET「Radioactive Dating Game」含示踪思路
+  易错点：治癌用 γ（穿透深）；测厚用 β（穿透随厚度变）
+  Spike提示词：测铝箔厚度为什么用 β 而非 γ？
+  趣味叙事：Spike 当医生：「γ 照进深处杀肿瘤，β 穿过薄箔知厚薄，射线各有用场！」
+
+== 5.1.7.2 考古与烟雾报警 ==
+  英文术语：carbon dating, smoke detector (Am-241)
+  国际定义：碳-14 定年靠生物死后停止摄入、按 T½ 衰减；镅-241 α 源用于电离式烟感。
+  国内对照：人教版 九「放射性应用」
+  考点：碳-14 适用年代上限（约 5 万年内）；烟感用 α
+  可视化：无
+  实验：PhET「Radioactive Dating Game」做碳定年
+  易错点：碳-14 只对曾存活的有机体有效；太老则所剩极少不可测
+  Spike提示词：一根百万年前的骨头能用碳-14 定年吗？
+  趣味叙事：Spike  sniff 年代：「碳-14 只管五万年内的老骨头，更老的得换招！」
+
+== 5.2 裂变与聚变 Fission & fusion ==
+  说明：裂变是重核分裂、聚变是轻核结合，均释放核能；均可用 E=mc² 估算质量亏损对应的能量。
+
+== 5.2.1 核裂变 Nuclear fission ==
+  说明：重核（如铀-235）吸收中子裂成两个中等核并放出 2–3 个中子与能量。
+
+== 5.2.1.1 裂变定义 ==
+  英文术语：nuclear fission, U-235 + n
+  国际定义：重核俘获中子后分裂为两个较轻裂变碎片，释放能量与额外中子。
+  国内对照：人教版 九「核裂变」
+  考点：裂变产物不固定；质量亏损转能量
+  可视化：无
+  实验：PhET「Nuclear Fission」「Chain Reaction」
+  易错点：裂变产物多为放射性碎片；每次并非放出固定核
+  Spike提示词：铀-235 吸收一个中子后通常放出几个中子？
+  趣味叙事：Spike 掰断大骨头：「重核一分为二，崩出中子还放热，骨头变小块！」
+
+== 5.2.1.2 链式反应 ==
+  英文术语：chain reaction, critical mass
+  国际定义：裂变放出的中子引发更多裂变，自持进行即为链式反应；临界质量维持不增不减。
+  国内对照：人教版 九「链式反应」
+  考点：临界质量概念；可控 vs 不可控
+  可视化：无
+  实验：PhET「Chain Reaction」演示自持
+  易错点：低于临界质量链式中止；中子逃逸/被俘获会断链
+  Spike提示词：为何反应堆要控制中子数量？临界质量是什么？
+  趣味叙事：Spike 多米诺：「一个裂变撞出几个，雪球越滚越大，临界质量才滚得动！」
+
+== 5.2.1.3 裂变产物与废料 ==
+  英文术语：fission fragments, radioactive waste
+  国际定义：裂变碎片多为中子过剩的放射性核，需长期冷却与封存。
+  国内对照：人教版 九「核废料」
+  考点：废料放射性来源；处理难点
+  可视化：无
+  实验：无
+  易错点：废料危害来自碎片而非原始铀
+  Spike提示词：核废料的主要放射性来自哪里？
+  趣味叙事：Spike 捂鼻子：「碎块比原铀还野，得关进厚墙里冷静几十年！」
+
+== 5.2.2 核反应堆 Nuclear reactor ==
+  说明：反应堆用控制棒吸收中子、慢化剂减速中子，使链式反应可控发电。
+
+== 5.2.2.1 反应堆结构 ==
+  英文术语：reactor core, moderator, control rod
+  国际定义：堆芯含燃料（UO₂）、慢化剂（石墨/水）减速中子、控制棒（硼/镉）吸中子调速。
+  国内对照：人教版 九「核电站」
+  考点：各部件作用；热能→蒸汽→涡轮→电
+  可视化：无
+  实验：PhET「Nuclear Fission」含控制棒
+  易错点：慢化剂减速中子（非吸收）；控制棒吸收中子
+  Spike提示词：控制棒插深会怎样？慢化剂起什么作用？
+  趣味叙事：Spike 拉拉杆：「硼棒插深吃中子、火慢下来，慢化剂把中子劝慢好撞上！」
+
+== 5.2.2.2 控制与安全 ==
+  英文术语：thermal reactor, coolant
+  国际定义：冷却剂（水/气体）带走裂变热发电；停堆靠全插控制棒；有多重安全壳。
+  国内对照：人教版 九「反应堆安全」
+  考点：停堆机制；三道屏障
+  可视化：无
+  实验：无
+  易错点：停堆后衰变热仍需冷却；安全壳防泄漏
+  Spike提示词：停堆后为何还要继续冷却？
+  趣味叙事：Spike 守阀门：「熄火了余烬还烫，不冷却就炸锅，安全壳是最后一道墙！」
+
+== 5.2.2.3 冷却剂与慢化剂辨析 ==
+  英文术语：coolant vs moderator
+  国际定义：冷却剂传热（water/CO₂），慢化剂降速（water/graphite）；轻水堆二者同为水。
+  国内对照：人教版 九「反应堆部件」
+  考点：区分传热与减速功能
+  可视化：无
+  实验：PhET「Nuclear Fission」
+  易错点：把慢化剂当冷却剂；重水慢化但吸收少
+  Spike提示词：慢化剂与冷却剂功能有何不同？
+  趣味叙事：Spike 分两桶：「一桶降温一桶劝慢，别把冷水当减速带！」
+
+== 5.2.3 核聚变 Nuclear fusion ==
+  说明：轻核（如氘、氚）结合成较重核，释放比裂变更大的单位质量能量。
+
+== 5.2.3.1 聚变定义 ==
+  英文术语：nuclear fusion, D + T → He + n
+  国际定义：轻核在极高温度压力下结合（如 ²₁H + ³₁H → ⁴₂He + ¹₀n），释巨大能量。
+  国内对照：人教版 九「核聚变」
+  考点：恒星能量来源；单位质量释放多于裂变
+  可视化：无
+  实验：PhET「Alpha Decay」仅示意；聚变无直接 PhET
+  易错点：聚变需上亿度点燃；产物 He 稳定
+  Spike提示词：太阳靠什么反应产能？聚变与裂变的产物有何不同？
+  趣味叙事：Spike 点火：「两个轻核抱一起变氦，放出大能量，太阳天天在办婚礼！」
+
+== 5.2.3.2 聚变电站前景 ==
+  英文术语：tokamak, plasma confinement
+  国际定义：受控聚变需磁约束（托卡马克）或惯性约束维持等离子体；燃料取之不尽、废料少。
+  国内对照：人教版 九「可控聚变」
+  考点：聚变优点（清洁、燃料丰）；难点（点火温度）
+  可视化：无
+  实验：无
+  易错点：尚未商业并网；与裂变安全特性不同
+  Spike提示词：为何聚变被认为比裂变更安全清洁？
+  趣味叙事：Spike 望聚变堆：「海水里全是燃料，又不留长寿命废料，可惜火太难点着！」
+
+== 5.2.4 质能方程 Mass–energy ==
+  说明：核反应的质量亏损 Δm 按 E = mc² 转为能量；c 为光速。
+
+== 5.2.4.1 E = mc² ==
+  英文术语：mass defect, E = mc², c = 3.0×10⁸ m/s
+  国际定义：质量亏损 Δm = 反应前总静质量 − 反应后总静质量；释放能 E = Δm·c²。
+  国内对照：人教版 九「质能方程」
+  考点：单位换算（1 u·c² ≈ 931 MeV）；能量巨大
+  可视化：无
+  实验：无
+  易错点：c² 极大故微小质量亏换巨大能量；勿漏平方
+  Spike提示词：质量亏损 0.1 u 约释放多少 MeV？
+  趣味叙事：Spike 瞪大眼：「丢一丁点质量，乘光速平方，爆出吓死狗的能量！」
+
+== 5.2.4.2 结合能概念 ==
+  英文术语：binding energy, BE per nucleon
+  国际定义：结合能是把核拆成自由核子所需能量；平均结合能峰值在铁附近，聚变/裂变均趋向更高结合能。
+  国内对照：人教版 九「结合能」
+  考点：结合能曲线形状；铁最稳
+  可视化：无
+  实验：无
+  易错点：平均结合能越大越稳定；铁峰解释两反应释能
+  Spike提示词：为何铁最稳定？聚变与裂变为何都放能？
+  趣味叙事：Spike 爬山坡：「结合能曲线像小山，铁在山顶最稳，两边都往山顶滚放能！」
+
+== Topic 6: 天体物理（Space physics） ==
+  说明：本 Topic 覆盖 CAIE 0625 Topic 6：太阳系、轨道运动、万有引力与恒星演化。用万有引力与圆周运动理解卫星；用大爆炸与红移理解宇宙膨胀。
+
+== 6.1 太阳系与轨道 Solar system & orbits ==
+  说明：太阳系由太阳、八大行星及其卫星、小行星带、彗星组成；行星沿近似圆轨道绕日运动，向心力由万有引力提供。
+
+== 6.1.1 太阳系组成 Solar system ==
+  说明：太阳占系统质量 99.8%；行星按距日远近分内行星（岩质）与外行星（气态）；卫星绕行星。
+
+== 6.1.1.1 行星与卫星 ==
+  英文术语：planet, natural satellite, orbit
+  国际定义：行星绕恒星、卫星绕行星作轨道运动；轨道近似椭圆（开普勒第一定律）。
+  国内对照：人教版 八「太阳系」
+  考点：区分行星/卫星/恒星；轨道形状
+  可视化：无
+  实验：PhET「Gravity and Orbits」「My Solar System」
+  易错点：月球绕地球而非直接绕太阳；彗星轨道极扁
+  Spike提示词：月球绕什么转？行星与恒星的区别？
+  趣味叙事：Spike 追月亮：「月亮抱着地球转圈，地球抱着太阳转圈，套圈圈的天体舞！」
+
+== 6.1.1.2 小行星带与彗星 ==
+  英文术语：asteroid belt, comet, tail
+  国际定义：小行星带在火星—木星间；彗星由冰尘组成，近太阳时气体蒸发形成背离太阳的尾。
+  国内对照：人教版 八「彗星与小行星」
+  考点：彗尾总背向太阳（太阳风/辐射压）；周期彗星
+  可视化：无
+  实验：PhET「Gravity and Orbits」示意轨道
+  易错点：彗尾朝太阳相反方向，非运动反方向
+  Spike提示词：彗星的尾巴为何总背离太阳？
+  趣味叙事：Spike 看扫把星：「冰球靠近太阳化蒸汽，被太阳风吹成背向的大尾巴！」
+
+== 6.1.2 轨道运动 Orbital motion ==
+  说明：绕行天体的向心力由万有引力提供；轨道半径越大，线速度越小、周期越长。
+
+== 6.1.2.1 圆周轨道向心力 ==
+  英文术语：centripetal force = gravity, v = √(GM/r)
+  国际定义：对圆轨道，GMm/r² = mv²/r，故 v = √(GM/r)；轨道越高速度越小。
+  国内对照：人教版 八「万有引力与航天」
+  考点：由引力公式推导轨道速度；半径与速度反比
+  可视化：无
+  实验：PhET「Gravity and Orbits」调半径看速度
+  易错点：轨道高≠快；v 反比于 √r 而非 r
+  Spike提示词：卫星轨道升高，线速度怎么变？
+  趣味叙事：Spike 转圈：「离太阳远要慢悠悠，离得近才跑得快，引力拽着节奏走！」
+
+== 6.1.2.2 轨道周期与半径 ==
+  英文术语：Kepler third law, T² ∝ r³
+  国际定义：开普勒第三定律：T²/r³ = 常量（同一中心天体）；半径越大周期越长。
+  国内对照：人教版 八「开普勒定律」
+  考点：T²∝r³ 应用；比较不同轨道周期
+  可视化：无
+  实验：PhET「My Solar System」验证
+  易错点：仅对同一中心天体常量相同；与卫星质量无关
+  Spike提示词：地球轨道半径是火星的 0.53 倍，周期比约多少？
+  趣味叙事：Spike 算周期：「圈越大转一圈越久，平方比等于半径立方比，开普勒的尺子！」
+
+== 6.1.2.3 同步轨道与极轨 ==
+  英文术语：geostationary, polar orbit
+  国际定义：地球同步轨道周期 24 h、在赤道上空、相对地面静止；极轨过两极，用于全球观测。
+  国内对照：人教版 八「同步卫星」
+  考点：同步卫星条件；用途差异
+  可视化：无
+  实验：PhET「Gravity and Orbits」放同步卫星
+  易错点：同步轨道唯一半径（约 42000 km）；必须在赤道面
+  Spike提示词：同步卫星为何必须在赤道上空？
+  趣味叙事：Spike 定格：「同步星悬赤道正上方，跟着地球同步转，像钉在天上的灯！」
+
+== 6.1.3 引力与卫星 Gravity & satellites ==
+  说明：万有引力随距离平方衰减；卫星靠引力作向心力；第一宇宙速度是环绕最小发射速度。
+
+== 6.1.3.1 万有引力 ==
+  英文术语：Newton's law of gravitation, F = GMm/r²
+  国际定义：两质点引力 F = G·Mm/r²，G 为引力常量；随距离平方反比减小。
+  国内对照：人教版 八「万有引力定律」
+  考点：平方反比；地球表面 g = GM/R²
+  可视化：无
+  实验：PhET「Gravity and Orbits」显示引力大小
+  易错点：r 为两质心距；地表 g 随高度略减
+  Spike提示词：距地心加倍，引力变几分之几？
+  趣味叙事：Spike 拉橡皮筋：「离远一倍力气变四分之一，引力像越拉越松的皮筋！」
+
+== 6.1.3.2 人造卫星 ==
+  英文术语：artificial satellite, launch speed
+  国际定义：卫星发射速度达第一宇宙速度（≈7.9 km/s）可环绕；更高进入椭圆/逃逸轨道。
+  国内对照：人教版 八「宇宙速度」
+  考点：三个宇宙速度含义；速度与轨道类型
+  可视化：无
+  实验：PhET「Gravity and Orbits」调发射速度
+  易错点：第一宇宙速度是最小环绕速度也是最大地表环绕速度
+  Spike提示词：低于第一宇宙速度发射会怎样？
+  趣味叙事：Spike 抛球：「不够快就掉回来，够快就绕着地球滚，再快就溜去火星！」
+
+== 6.1.4 失重与宇宙速度 Weightlessness & cosmic velocity ==
+  说明：轨道上宇航员处于完全失重（自由落体）；三大宇宙速度界定环绕、逃逸与飞离太阳系。
+
+== 6.1.4.1 失重原理 ==
+  英文术语：weightlessness, free fall
+  国际定义：轨道上飞船与人均以相同加速度落向地球，相互无支承力，表现为失重（非无重力）。
+  国内对照：人教版 八「失重」
+  考点：失重≠无引力；轨道上是持续自由落体
+  可视化：无
+  实验：PhET「Gravity and Orbits」示意
+  易错点：失重时仍有重力提供向心力
+  Spike提示词：太空站里宇航员为何飘着？那里没有重力吗？
+  趣味叙事：Spike 飘起来：「一直在掉只是掉不中，和电梯自由下落一样，飘的是自由！」
+
+== 6.1.4.2 三大宇宙速度 ==
+  英文术语：cosmic velocities, 7.9 / 11.2 / 16.7 km/s
+  国际定义：第一（环绕）≈7.9、第二（逃逸地球）≈11.2、第三（逃逸太阳）≈16.7 km/s。
+  国内对照：人教版 八「宇宙速度」
+  考点：三速度临界意义；对应轨道
+  可视化：无
+  实验：PhET「Gravity and Orbits」
+  易错点：三个速度递增；第二速度是脱离地球非太阳
+  Spike提示词：速度 10 km/s 发射会怎样？达到 11.2 呢？
+  趣味叙事：Spike 数速度：「7.9 绕圈、11.2 逃地球、16.7 逃太阳，三级火箭跳板！」
+
+== 6.2 恒星与宇宙 Stars & universe ==
+  说明：恒星由气体云引力坍缩点燃核聚变发光；经历主序、红巨星到白矮星/超新星等归宿；宇宙在大爆炸后持续膨胀。
+
+== 6.2.1 恒星演化 Stellar evolution ==
+  说明：质量决定归宿：中小质量→红巨星→白矮星；大质量→超新星→中子星或黑洞。
+
+== 6.2.1.1 主序星与形成 ==
+  英文术语：protostar, main sequence, fusion ignition
+  国际定义：分子云坍缩升温，核心达千万度点燃氢聚变成氦，进入稳定主序阶段。
+  国内对照：人教版 八「恒星的演化」
+  考点：主序靠氢聚变维持；平衡来自引力与辐射压
+  可视化：无
+  实验：无
+  易错点：主序期占恒星寿命大部分；坍缩释放引力势能
+  Spike提示词：恒星为何能稳定发光数十亿年？
+  趣味叙事：Spike 点火：「云团塌成火球，氢变氦放热顶住引力，稳稳烧很久！」
+
+== 6.2.1.2 红巨星与白矮星 ==
+  英文术语：red giant, white dwarf
+  国际定义：氢耗尽后核心收缩、外壳膨胀成红巨星；中小质量抛壳留白矮星（电子简并支撑）。
+  国内对照：人教版 八「红巨星与白矮星」
+  考点：质量决定归宿；白矮星靠简并压
+  可视化：无
+  实验：无
+  易错点：白矮星不再聚变；会慢慢冷却
+  Spike提示词：太阳最终会变成黑洞吗？
+  趣味叙事：Spike 叹气：「太阳太小，只膨成红巨星光秃秃剩白矮星，变不成黑洞！」
+
+== 6.2.1.3 超新星与致密残骸 ==
+  英文术语：supernova, neutron star, black hole
+  国际定义：大质量恒星铁核坍缩引爆超新星；残骸为中子星或黑洞（引力强到光逃不出）。
+  国内对照：人教版 八「超新星与黑洞」
+  考点：质量阈值区分归宿；黑洞定义
+  可视化：无
+  实验：无
+  易错点：黑洞非「洞」而是极致密天体；视界内光不出
+  Spike提示词：黑洞为什么看不见？中子星是什么？
+  趣味叙事：Spike 被吸住：「大质量星炸完塌成奇点，连光都跑不掉，黑咕隆咚的怪球！」
+
+== 6.2.1.4 赫罗图 H–R diagram ==
+  英文术语：Hertzsprung–Russell diagram, luminosity vs temperature
+  国际定义：赫罗图以表面温度（横，反向）对光度（纵）作图；主序星沿对角线分布。
+  国内对照：人教版 八「赫罗图」
+  考点：主序带位置；红巨星在右上、白矮星在左下
+  可视化：无
+  实验：无
+  易错点：横轴温度常向左增大；不在主序的多为演化后期
+  Spike提示词：红巨星在赫罗图的哪个区域？
+  趣味叙事：Spike 贴图：「温度对光度画点，主序排斜线，红巨星蹲右上角！」
+
+== 6.2.2 恒星光谱与温度 Spectrum & temperature ==
+  说明：恒星颜色与表面温度相关；光谱吸收线揭示元素组成。
+
+== 6.2.2.1 颜色与温度 ==
+  英文术语：black-body, blue hot / red cool
+  国际定义：恒星近似黑体，越热越偏蓝白、越冷越偏红；表面温度决定颜色。
+  国内对照：人教版 八「恒星温度与颜色」
+  考点：蓝星比红星热；温度区间
+  可视化：无
+  实验：无
+  易错点：颜色是表面温度非年龄；蓝星虽热但寿命短
+  Spike提示词：蓝星和红星哪个更热？寿命更长吗？
+  趣味叙事：Spike 看火色：「蓝白像旺火更烫，红黄像余烬偏凉，恒星也看脸色！」
+
+== 6.2.2.2 吸收光谱 ==
+  英文术语：absorption spectrum, Fraunhofer lines
+  国际定义：连续谱被恒星大气元素吸收形成暗线；暗线位置对应特定元素。
+  国内对照：人教版 八「吸收光谱」
+  考点：用谱线辨元素；红移测速度
+  可视化：无
+  实验：无
+  易错点：暗线=吸收非发射；每条线对应特定原子跃迁
+  Spike提示词：恒星光谱里的暗线代表什么？
+  趣味叙事：Spike 读条码：「亮带上的一道道暗杠，是元素盖的印章，认章知成分！」
+
+== 6.2.3 宇宙学 Cosmology ==
+  说明：观测表明星系普遍红移，说明宇宙在膨胀；大爆炸模型与宇宙微波背景支持该结论。
+
+== 6.2.3.1 大爆炸模型 ==
+  英文术语：Big Bang, expanding universe
+  国际定义：宇宙起源于约 138 亿年前极高密度高温态的膨胀；时空与物质同生。
+  国内对照：人教版 八「宇宙的起源」
+  考点：大爆炸要点；宇宙年龄数量级
+  可视化：无
+  实验：无
+  易错点：大爆炸非「炸于某点」而是空间自身膨胀
+  Spike提示词：大爆炸是发生在某处的爆炸吗？
+  趣味叙事：Spike 吹气球：「不是炸一个点，是整个空间像气球被吹大，哪儿都在膨胀！」
+
+== 6.2.3.2 红移与哈勃定律 ==
+  英文术语：redshift, Hubble's law, v = H₀d
+  国际定义：星系谱线向红端移动表明退行；退行速度 v 与距离 d 成正比（哈勃定律 v=H₀d）。
+  国内对照：人教版 八「星系红移」
+  考点：红移→退行→膨胀；哈勃定律
+  可视化：无
+  实验：无
+  易错点：红移是多普勒（空间膨胀）非单纯运动；越远退行越快
+  Spike提示词：红移说明星系在靠近还是远离我们？
+  趣味叙事：Spike 拉弹簧：「光波被拉长变红，像救护车远去声调低，星系在撤退！」
+
+== 6.2.3.3 宇宙微波背景 ==
+  英文术语：cosmic microwave background, CMB
+  国际定义：CMB 是大爆炸余辉，各方向几乎均匀的温度约 2.7 K 微波辐射，支持热密起源。
+  国内对照：人教版 八「宇宙背景辐射」
+  考点：CMB 意义；作为大爆炸证据
+  可视化：无
+  实验：无
+  易错点：CMB 非来自恒星而是宇宙早期
+  Spike提示词：宇宙微波背景辐射为何被视为大爆炸证据？
+  趣味叙事：Spike 听噪声：「全天空均匀的微温微波，是百亿年前那声‘砰’的余温！」
+
+== 6.2.4 系外行星与未来 Exoplanets & future ==
+  说明：用凌星法与视向速度法发现系外行星；搜寻宜居带与地外生命是前沿。
+
+== 6.2.4.1 系外行星探测 ==
+  英文术语：exoplanet, transit method, radial velocity
+  国际定义：凌星法测亮度周期性微降；视向速度法测恒星谱线周期摆动推伴星质量。
+  国内对照：人教版 八「系外行星」
+  考点：两种主流方法原理；宜居带概念
+  可视化：无
+  实验：无
+  易错点：凌星法需轨道面侧对；亮度降极微小
+  Spike提示词：凌星法怎么发现系外行星？
+  趣味叙事：Spike 盯亮度：「行星掠过星面前，星光微微暗一下，像蚊子飞过灯泡！」
+
+== 6.2.4.2 宜居带与生命搜寻 ==
+  英文术语：habitable zone, Goldilocks zone
+  国际定义：宜居带是距恒星适中、表面可存液态水的区域；搜寻类地行星与生物标志气体。
+  国内对照：人教版 八「地外生命」
+  考点：液态水条件；生物标志（如 O₂、CH₄）
+  可视化：无
+  实验：无
+  易错点：宜居≠必有生命；带内还看大气与质量
+  Spike提示词：为什么宜居带和液态水有关？
+  趣味叙事：Spike 找水坑：「不远不近温吞地带，水不冻不沸，生命才舒服，恰好的 zone！」
+
+== 文档结束 · SpikeNotes IGCSE Physics 0625 ==
+  提示：lab 字段的 PhET 仿真均可 iframe 嵌入课程页；GeoGebra 用于函数图像/力学图。Stage 2 解析字段：[topic,id,en_term,def_intl,cn_ref,exam,viz,lab,pitfall,spike_prompt,story]

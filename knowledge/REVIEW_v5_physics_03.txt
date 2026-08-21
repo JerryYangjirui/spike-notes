@@ -1,0 +1,314 @@
+== 2.1.1.1 粒子模型 ==
+  练习题：
+    1. [2 marks] State what the kinetic theory says about the particles in all matter.
+        答：All matter is made up of tiny particles that are in continuous random motion.
+    2. [2 marks] A gas is compressed into a smaller volume. State what happens to the gaps between its particles.
+        答：The gaps between the particles become smaller as the particles are pushed closer together.
+    3. [1 mark] Write down the state of matter in which particles are farthest apart.
+        答：Gas.
+    4. [2 marks] Explain, using the particle model, why a gas fills the whole of its container.
+        答：Gas particles move randomly in all directions and are far apart, so they spread out until they occupy all the available space.
+    5. [2 marks] State whether the number of particles changes when a solid melts. Explain.
+        答：No, the number of particles stays the same; only their arrangement and movement change.
+    6. [2 marks] Describe the motion of particles in a solid at room temperature.
+        答：The particles vibrate about fixed positions in a regular pattern; they do not change places.
+
+== 2.1.1.2 温度与平均动能 ==
+  练习题：
+    1. [2 marks] State what temperature measures in terms of particles.
+        答：Temperature is a measure of the average kinetic energy of the particles in a substance.
+    2. [1 mark] Which has the greater average kinetic energy of its particles: water at 30 °C or water at 70 °C?
+        答：Water at 70 °C.
+    3. [2 marks] Explain why heating a substance raises its temperature.
+        答：Heating gives the particles more energy, so their average speed of motion increases and their average kinetic energy rises, which is measured as a higher temperature.
+    4. [2 marks] A gas contains one very fast particle among many slow ones. Explain why this does not mean the gas has a high temperature.
+        答：Temperature depends on the average kinetic energy of all particles, not on one individual particle.
+    5. [1 mark] Write down whether the average kinetic energy of particles increases or decreases when a substance cools.
+        答：Decreases.
+    6. [2 marks] Two blocks of the same metal have different masses but are at the same temperature. Compare their average particle kinetic energy.
+        答：They are the same, because temperature (not mass) determines the average kinetic energy.
+
+== 2.1.2.1 固液粒子 ==
+  练习题：
+    1. [2 marks] State two differences between the arrangement of particles in a solid and in a liquid.
+        答：Solid particles are in a regular pattern and vibrate in fixed positions; liquid particles are close but irregularly arranged and can move past one another.
+    2. [1 mark] Which state has a fixed shape: solid, liquid or gas?
+        答：Solid.
+    3. [2 marks] Explain why a liquid has a fixed volume but no fixed shape.
+        答：Liquid particles are close together, so the liquid keeps the same volume, but they can slide past each other, so the liquid takes the shape of its container.
+    4. [2 marks] A solid metal block is heated until it melts. State what happens to the shape and to the particle arrangement.
+        答：The fixed shape is lost; the regular arrangement breaks down and the particles can move around each other.
+    5. [1 mark] Write down one property that is the same for solids and liquids but not for gases.
+        答：They both have a fixed volume.
+    6. [2 marks] Explain why solids cannot be poured like liquids.
+        答：Solid particles are held in fixed positions and cannot slide past each other, so a solid keeps its shape and does not flow.
+
+== 2.1.2.2 气体粒子 ==
+  练习题：
+    1. [1 mark] State whether gas particles are close together or far apart.
+        答：Far apart.
+    2. [2 marks] Explain why a gas is much easier to compress than a liquid.
+        答：Gas particles have large gaps between them, so these gaps can be reduced; liquid particles are already close, leaving little room to compress.
+    3. [2 marks] A gas is moved from a small container to a larger empty one. State and explain what happens to the gas.
+        答：It expands to fill the larger container because gas particles have no fixed volume and spread out to occupy all available space.
+    4. [2 marks] Explain, in terms of particles, why a gas exerts pressure on the walls of its container.
+        答：Gas particles move randomly and collide with the walls, each collision exerting a force; the total force per unit area is the pressure.
+    5. [1 mark] Write down whether a gas has a fixed shape.
+        答：No.
+    6. [2 marks] State and explain one way in which gas particles differ from solid particles.
+        答：Gas particles are far apart and move freely in all directions, whereas solid particles are close together and only vibrate about fixed positions.
+
+== 2.1.3.1 现象观察 ==
+  练习题：
+    1. [2 marks] Describe the motion of smoke particles seen under a microscope in still air.
+        答：They move in a continuous, irregular, zig-zag (random) path.
+    2. [2 marks] State what Brownian motion proves about the molecules of the fluid.
+        答：It proves indirectly that the invisible molecules are themselves in continuous random motion.
+    3. [2 marks] Explain why the suspended particles move in a zig-zag path rather than in a straight line.
+        答：They are struck unevenly by molecules moving in random directions, so the net force keeps changing direction.
+    4. [1 mark] Write down what is actually seen in a Brownian motion experiment: the molecules or the suspended particles?
+        答：The suspended particles.
+    5. [2 marks] Two smoke particles of different sizes are observed. State which shows larger movement and why.
+        答：The smaller particle, because fewer molecules hit it at a time so unbalanced collisions displace it more.
+    6. [2 marks] State one condition needed for Brownian motion to be observed.
+        答：There must be suspended visible particles in a fluid whose molecules are in random motion (e.g. smoke in air).
+
+== 2.1.3.2 与分子运动 ==
+  练习题：
+    1. [2 marks] Explain how Brownian motion provides evidence that molecules exist.
+        答：The visible particles could not wander randomly on their own; they must be pushed by invisible molecules, so molecules exist and move.
+    2. [2 marks] State how the speed of Brownian motion changes with temperature and explain why.
+        答：It increases with temperature because molecules have more kinetic energy and move faster, striking the particle more vigorously.
+    3. [1 mark] Write down whether we can see the molecules themselves in a light microscope during Brownian motion.
+        答：No.
+    4. [2 marks] Explain why smaller suspended particles show more obvious Brownian motion.
+        答：They are hit by fewer molecules at once, so the collisions are more unbalanced and produce a larger net movement.
+    5. [2 marks] A gas is warmed from 20 °C to 80 °C. State the effect on the Brownian motion of a suspended particle and give the reason.
+        答：The motion becomes faster because the molecules have greater average kinetic energy and collide more often and harder.
+    6. [2 marks] State the difference between what is seen and what is concluded in a Brownian motion experiment.
+        答：We see the random path of suspended particles; we conclude that invisible molecules are in continuous random motion.
+
+== 2.1.4.1 定义与条件 ==
+  练习题：
+    1. [2 marks] Define diffusion.
+        答：Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, due to their random motion.
+    2. [2 marks] Explain why diffusion does not need stirring or a fan.
+        答：It occurs because the particles themselves are in continuous random motion, so they spread out without any external push.
+    3. [1 mark] State whether diffusion can occur in a vacuum.
+        答：No.
+    4. [2 marks] A drop of ink is placed at the bottom of a beaker of still water. Describe the final result.
+        答：The ink molecules diffuse through the water until they are evenly spread, giving a uniform coloured solution.
+    5. [2 marks] Explain how the smell of perfume spreads across a still room.
+        答：Perfume molecules move randomly and diffuse from the high-concentration region near the source to lower-concentration regions farther away.
+    6. [2 marks] State one reason why diffusion happens faster when the concentration difference is larger.
+        答：A larger concentration difference gives a steeper gradient, so the net movement from high to low concentration is faster.
+
+== 2.1.4.2 温度的影响 ==
+  练习题：
+    1. [2 marks] State how the rate of diffusion changes with temperature and explain why.
+        答：It increases with temperature because the particles have more kinetic energy and move faster, so they mix more quickly.
+    2. [2 marks] Drops of food colouring are added to cold and hot water. In which does the colour spread faster? Explain.
+        答：In the hot water, because higher temperature gives the particles greater kinetic energy so they move and diffuse faster.
+    3. [1 mark] Write down why you can smell hot soup from farther away than cold soup.
+        答：Hot soup's vapour molecules have more kinetic energy and diffuse faster through the air.
+    4. [2 marks] State one other factor, besides temperature, that affects the rate of diffusion.
+        答：The concentration difference (or the mass or size of the particles); a larger concentration difference speeds diffusion.
+    5. [2 marks] Explain why diffusion still requires no external force even at high temperature.
+        答：The particles are already in random motion; temperature only changes their speed, not the fact that no external push is needed.
+    6. [2 marks] A gas diffuses through another gas. State and explain the effect of lowering the temperature.
+        答：The rate of diffusion decreases because the particles have less kinetic energy and move more slowly.
+
+== 2.1.5.1 六变化与吸放热 ==
+  练习题：
+    1. [2 marks] State whether each of these takes in or gives out energy: melting, freezing, boiling.
+        答：Melting takes in energy; freezing gives out energy; boiling takes in energy.
+    2. [2 marks] 0 °C ice is heated and becomes 0 °C water. State what happens to the temperature and to the energy supplied.
+        答：The temperature stays at 0 °C; the energy is used to break the bonds between the ice particles, not to raise the temperature.
+    3. [1 mark] Name the change from gas directly to solid.
+        答：Deposition (or desublimation).
+    4. [2 marks] Explain why evaporation is a cooling process.
+        答：The fastest particles leave as gas, taking energy with them, so the average kinetic energy of the remaining liquid falls and it cools.
+    5. [2 marks] State whether condensation takes in or gives out energy and give a household example.
+        答：Condensation gives out energy; for example steam condensing on a cold window releases heat.
+    6. [2 marks] Name the change when solid iodine turns directly into a gas.
+        答：Sublimation.
+
+== 2.1.5.2 熔化/沸腾图像 ==
+  练习题：
+    1. [2 marks] On a heating curve, what does a horizontal (flat) section represent?
+        答：A change of state at constant temperature (melting or boiling), where energy breaks forces between particles instead of raising temperature.
+    2. [2 marks] A substance has a flat section at 100 °C on its heating curve. State what is happening and name the temperature.
+        答：It is boiling; 100 °C is the boiling point.
+    3. [1 mark] Write down what happens to the temperature while a pure solid is melting.
+        答：It stays constant (at the melting point).
+    4. [2 marks] A larger mass of the same substance is heated at the same rate. State the effect on the length of the flat section.
+        答：The flat section is longer because more energy (Q = mL) is needed to melt the larger mass.
+    5. [2 marks] Explain why the temperature does not rise during boiling even though heating continues.
+        答：The supplied energy is used to separate the liquid particles into a gas, not to increase their average kinetic energy.
+    6. [2 marks] State one piece of information a heating curve gives about a substance.
+        答：Its melting point and boiling point (the temperatures of the flat sections).
+
+== 2.1.5.3 升华与凝华 ==
+  练习题：
+    1. [2 marks] Define sublimation and give one example.
+        答：Sublimation is the direct change from solid to gas without becoming liquid; dry ice (solid carbon dioxide) is an example.
+    2. [2 marks] Frost forms on a cold window. Name the change and state its direction.
+        答：Deposition (desublimation): water vapour changes directly to solid ice.
+    3. [1 mark] Write down whether sublimation passes through the liquid state.
+        答：No.
+    4. [2 marks] Explain the difference between sublimation and evaporation.
+        答：Sublimation is solid to gas directly; evaporation is liquid to gas. Sublimation skips the liquid state.
+    5. [2 marks] State whether sublimation takes in or gives out energy.
+        答：It takes in energy (endothermic).
+    6. [2 marks] Name the reverse of sublimation and give its direction.
+        答：Deposition (desublimation): gas changes directly to solid.
+
+== 2.2.1.1 现象与气体 ==
+  练习题：
+    1. [2 marks] State what happens to most substances when they are heated, and explain in terms of particles.
+        答：They expand because heating gives particles more kinetic energy, so they move further apart on average.
+    2. [1 mark] Which expands most for the same temperature rise: solid, liquid or gas?
+        答：Gas.
+    3. [2 marks] Explain why gaps are left between railway rails.
+        答：In hot weather the rails expand; the gaps allow this without the rails buckling or pushing the track out of line.
+    4. [2 marks] A metal rod is 1.000 m long at 0 °C and 1.002 m long at 100 °C. Calculate its expansion.
+        答：Expansion = 1.002 − 1.000 = 0.002 m (2 mm).
+    5. [2 marks] State one use of thermal expansion in a measuring device.
+        答：A liquid-in-glass thermometer uses expansion of the liquid (e.g. mercury) to show temperature.
+    6. [2 marks] Explain why a balloon shrinks when taken from a warm room to a cold one.
+        答：Cooling makes the gas particles move closer together (contract), so the gas volume and the balloon shrink.
+
+== 2.2.1.2 应用与反常 ==
+  练习题：
+    1. [2 marks] Explain how a bimetallic strip bends when heated.
+        答：The two metals expand by different amounts; the one that expands more becomes longer on the outside, so the strip curves towards the other.
+    2. [2 marks] State what is unusual about the expansion of water between 0 °C and 4 °C.
+        答：Water expands as it cools from 4 °C to 0 °C (anomalous expansion); it is densest at about 4 °C.
+    3. [2 marks] Explain why ice floats on water.
+        答：Ice is less dense than liquid water because of water's anomalous expansion, so it floats.
+    4. [2 marks] Explain how the anomalous expansion of water lets fish survive under ice.
+        答：The 4 °C water (densest) sinks and stays at the bottom above 0 °C, while ice floats on top and insulates it, keeping the bottom liquid.
+    5. [1 mark] Write down the temperature at which water has its maximum density.
+        答：About 4 °C.
+    6. [2 marks] State one everyday device that uses thermal expansion and name the part that expands.
+        答：A bimetallic strip in a thermostat; the two different metals expand by different amounts.
+
+== 2.2.2.1 机制与导体 ==
+  练习题：
+    1. [2 marks] Define conduction and state whether it needs a medium.
+        答：Conduction is transfer of thermal energy through a substance by particle vibration and collision (and free electrons in metals); it needs the material to be in contact and cannot occur in a vacuum.
+    2. [2 marks] Explain why metals are better conductors than wood.
+        答：Metals have free electrons that carry energy quickly; wood has no free electrons and transfers energy only slowly by particle vibration.
+    3. [1 mark] State whether conduction can happen in a vacuum.
+        答：No.
+    4. [2 marks] One end of a metal rod is heated. Describe how energy travels to the cold end.
+        答：Particles at the hot end vibrate more and collide with neighbours, passing energy along; in the metal, free electrons also carry energy quickly.
+    5. [2 marks] State the difference between a conductor and an insulator.
+        答：A conductor transfers thermal energy quickly; an insulator transfers it slowly (e.g. wood, plastic, air).
+    6. [2 marks] Explain, in terms of particles, why conduction is slow in a non-metal solid.
+        答：Energy passes only by vibration and collision of fixed particles, with no free electrons to speed it up.
+
+== 2.2.2.2 应用辨析 ==
+  练习题：
+    1. [2 marks] A pot is metal with a plastic handle. Explain the choice of each material.
+        答：Metal is a good conductor to heat the food; plastic is a poor conductor (insulator) so the handle stays cool and safe to hold.
+    2. [1 mark] State which is the better insulator: air or aluminium.
+        答：Air.
+    3. [2 marks] Explain how a wool sweater reduces heat loss from the body.
+        答：Wool and the trapped air in it are poor conductors, so they slow the conduction of heat away from the body.
+    4. [2 marks] State whether a good conductor is also a good insulator. Give a reason.
+        答：No; a good conductor transfers heat quickly, the opposite of an insulator, which transfers heat slowly.
+    5. [2 marks] Give two examples of good thermal conductors.
+        答：Metals such as copper and aluminium (or stone).
+    6. [2 marks] Explain why the walls of a cold store are filled with trapped air or foam.
+        答：Trapped air or foam is a poor conductor, so it reduces heat conduction into the cold store.
+
+== 2.2.3.1 机制 ==
+  练习题：
+    1. [2 marks] Define convection and state the type of substance in which it occurs.
+        答：Convection is transfer of thermal energy in a fluid (liquid or gas) by the bulk movement of the fluid itself.
+    2. [2 marks] Describe how a convection current is set up when water is heated from below.
+        答：Heated water expands, becomes less dense and rises; cooler denser water sinks to replace it, forming a circulating current.
+    3. [1 mark] State whether convection can occur in a solid.
+        答：No.
+    4. [2 marks] Explain why convection cannot occur in a solid.
+        答：Convection needs the fluid to flow; solid particles are fixed in place and cannot move in bulk, so heat there travels only by conduction.
+    5. [2 marks] State why heated air rises.
+        答：Heating makes the air expand and become less dense than the surrounding cooler air, so it rises.
+    6. [2 marks] Explain how a radiator warms a whole room using convection.
+        答：Air near the radiator is heated, rises, cools and sinks, setting up convection currents that carry heat around the room.
+
+== 2.2.3.2 生活实例 ==
+  练习题：
+    1. [2 marks] Explain a sea breeze on a hot day using convection.
+        答：Land heats faster than the sea; air over the land rises and cooler air from the sea moves in, giving a breeze from sea to land.
+    2. [2 marks] Explain why a radiator is placed near the floor, not the ceiling.
+        答：Warm air rises, so a low radiator lets heated air rise and form convection currents that warm the whole room.
+    3. [2 marks] State one reason why convection cannot explain the Sun heating the Earth.
+        答：Convection needs a fluid; space is a vacuum, so the Sun's heat reaches Earth by radiation.
+    4. [1 mark] Write down the name of the circulating flow of fluid that carries heat in convection.
+        答：A convection current.
+    5. [2 marks] Explain how winds are an example of convection on a large scale.
+        答：Uneven heating of the Earth's surface makes air rise in warm regions and sink in cool ones, and air flows to replace it, forming winds.
+    6. [2 marks] A room is heated only by a heater at the ceiling. State one problem and why.
+        答：Warm air stays near the ceiling and does not circulate down, leaving the lower room cold because convection currents are not used well.
+
+== 2.2.4.1 无需介质 ==
+  练习题：
+    1. [2 marks] Define radiation as a method of heat transfer.
+        答：Radiation is transfer of thermal energy by infrared electromagnetic waves; it needs no material medium and can travel through a vacuum.
+    2. [2 marks] Explain how the Sun warms the Earth although space is a vacuum.
+        答：The Sun emits infrared radiation (electromagnetic waves) that travel through the vacuum of space and are absorbed by the Earth.
+    3. [1 mark] State whether radiation needs particles to travel.
+        答：No.
+    4. [2 marks] State one difference between radiation and conduction.
+        答：Radiation needs no medium and works in a vacuum; conduction needs particles in contact.
+    5. [2 marks] A dull black and a shiny sphere are the same distance from a heater. State which absorbs radiation faster and why.
+        答：The dull black sphere, because a matt black surface is a good absorber of infrared radiation.
+    6. [2 marks] Explain why you feel warmer in sunlight than in shade, in terms of radiation.
+        答：In sunlight your skin absorbs infrared radiation from the Sun; in shade this direct radiation is blocked, so you receive less.
+
+== 2.2.4.2 表面影响 ==
+  练习题：
+    1. [2 marks] State how a matt black surface and a shiny surface differ in absorbing and emitting radiation.
+        答：A matt black surface is a good absorber and a good emitter; a shiny surface is a poor absorber and a poor emitter (it reflects radiation).
+    2. [2 marks] Explain why a vacuum flask has a shiny inner surface.
+        答：The shiny surface reflects infrared radiation back, reducing heat loss by radiation and keeping the contents hot or cold.
+    3. [2 marks] Two hot-water beakers are wrapped in black paper and shiny foil. State which cools faster and why.
+        答：The black-paper one cools faster because a black surface is a good emitter of infrared radiation.
+    4. [1 mark] Write down whether a shiny surface is a good reflector of radiation.
+        答：Yes.
+    5. [2 marks] Explain why solar panels are often dull black.
+        答：A dull black surface absorbs infrared radiation strongly, collecting more solar energy to heat the water.
+    6. [2 marks] State and explain how the colour of a radiator affects how fast it loses heat.
+        答：A darker, dull radiator emits radiation faster, so it loses heat more quickly than a shiny one.
+
+== 2.2.5.1 定义与公式 ==
+  练习题：
+    1. [2 marks] Define specific heat capacity.
+        答：The specific heat capacity of a substance is the energy needed to raise the temperature of 1 kg of it by 1 °C (or 1 K).
+    2. [2 marks] Write down the equation linking thermal energy, mass, specific heat capacity and temperature change.
+        答：Q = m c ΔT.
+    3. [2 marks] The specific heat capacity of water is 4200 J/(kg·°C). Calculate the energy to heat 1.5 kg of water by 20 °C.
+        答：Q = m c ΔT = 1.5 × 4200 × 20 = 126 000 J.
+    4. [1 mark] State the unit of specific heat capacity.
+        答：J/(kg·°C) or J/(kg·K).
+    5. [2 marks] Substance A has a larger specific heat capacity than B. For the same mass and energy input, which has the smaller temperature rise?
+        答：Substance A, because a larger c means less temperature rise for the same energy.
+    6. [2 marks] Explain why coastal areas have a smaller daily temperature range than deserts.
+        答：Water has a large specific heat capacity, so it heats and cools slowly, keeping coastal temperatures steadier than land (desert) with smaller c.
+
+== 2.2.5.2 计算与应用 ==
+  练习题：
+    1. [2 marks] 2.0 kg of water (c = 4200 J/(kg·°C)) absorbs 42 000 J. Calculate the rise in temperature.
+        答：ΔT = Q/(mc) = 42 000 / (2.0 × 4200) = 5.0 °C.
+    2. [2 marks] An aluminium block of mass 0.50 kg (c = 900 J/(kg·°C)) loses 18 000 J. Calculate its fall in temperature.
+        答：ΔT = Q/(mc) = 18 000 / (0.50 × 900) = 40 °C.
+    3. [2 marks] A 3.0 kg mass of oil (c = 2000 J/(kg·°C)) is heated and its temperature rises by 10 °C. Calculate the energy supplied.
+        答：Q = m c ΔT = 3.0 × 2000 × 10 = 60 000 J.
+    4. [2 marks] Calculate the energy needed to raise 0.20 kg of copper (c = 385 J/(kg·°C)) from 20 °C to 70 °C.
+        答：ΔT = 70 − 20 = 50 °C; Q = 0.20 × 385 × 50 = 3850 J.
+    5. [2 marks] A 1.0 kg metal block receives 12 000 J and rises by 8.0 °C. Calculate its specific heat capacity.
+        答：c = Q/(mΔT) = 12 000 / (1.0 × 8.0) = 1500 J/(kg·°C).
+    6. [2 marks] Explain why ΔT in Q = mcΔT is a temperature difference, not a final temperature.
+        答：ΔT is the change in temperature (final minus initial); the equation gives the energy for that change, not the actual final temperature.

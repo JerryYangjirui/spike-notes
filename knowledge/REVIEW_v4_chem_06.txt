@@ -1,0 +1,539 @@
+== 7.2.1.1 盐的命名 ==
+  英文术语：salt naming, chloride/sulfate/nitrate, anion
+  国际定义：A salt is named from the anion of the parent acid followed by the cation of the parent base. Salts from hydrochloric acid contain the chloride ion (Cl⁻); from sulfuric acid the sulfate ion (SO₄²⁻); from nitric acid the nitrate ion (NO₃⁻); from carbonic acid the carbonate ion (CO₃²⁻). The cation is written first and the anion second, for example NaCl is sodium chloride.
+  例题：
+    例1：Name the salt formed from potassium ions (K⁺) and the nitrate ion (NO₃⁻).
+    解：The cation is potassium and the anion is nitrate, so the salt is potassium nitrate, KNO₃.
+    例2：Write the name and formula of the salt containing calcium ions (Ca²⁺) and chloride ions (Cl⁻).
+    解：Calcium ion with the chloride anion gives calcium chloride; charge balance gives CaCl₂.
+    例3：State the anion present in sodium sulfate, Na₂SO₄.
+    解：The anion is the sulfate ion, SO₄²⁻.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：由离子写盐名/式；阴阳离子组合
+  可视化：无
+  实验：无
+  易错点：命名先看阴离子；电荷要配平（如 CaCl₂）
+  Spike提示词：Ca²⁺ 和 NO₃⁻ 组成什么盐？怎么写式
+  趣味叙事：Spike 拼字：「阴离子定姓、阳离子定名，钙加硝酸根成硝酸钙，拼字游戏！」
+
+== 7.2.1.2 阴阳离子组合写式 ==
+  英文术语：formula from ions, charge balance, criss-cross
+  国际定义：The formula of an ionic compound is found by balancing total positive and negative charge so the compound is electrically neutral. Using the criss-cross method, the charge number on each ion becomes the subscript of the other; a polyatomic ion needed more than once is placed in brackets, for example Al³⁺ and SO₄²⁻ give Al₂(SO₄)₃.
+  例题：
+    例1：Write the formula of the salt formed from magnesium ions (Mg²⁺) and phosphate ions (PO₄³⁻).
+    解：Criss-cross the charges: Mg gets subscript 3, PO₄ gets subscript 2, so Mg₃(PO₄)₂; brackets group the phosphate ion.
+    例2：Write the formula of the compound from aluminium ions (Al³⁺) and oxide ions (O²⁻).
+    解：Criss-cross gives Al subscript 2 and O subscript 3, so Al₂O₃.
+    例3：Show that Ca(OH)₂ is electrically neutral.
+    解：Ca²⁺ gives +2; two OH⁻ give 2 × (−1) = −2; total charge = 0, so neutral.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：由离子写盐式；电荷配平
+  可视化：无
+  实验：无
+  易错点：电荷要配平；含多原子团加括号
+  Spike提示词：Mg²⁺ 与 PO₄³⁻ 组成的盐式怎么写？
+  趣味叙事：Spike 交叉法：「镁二磷三，交叉成 Mg₃(PO₄)₂，电荷账平！」
+
+== 7.2.2.1 常见盐与用途 ==
+  英文术语：NaCl, CaCO₃, Na₂CO₃, fertilisers, food
+  国际定义：Common salts and their uses include sodium chloride (NaCl), used as a food seasoning and preservative; calcium carbonate (CaCO₃), used in building materials and as a calcium supplement; sodium carbonate (Na₂CO₃), used in glass manufacture; and ammonium salts, widely used as fertilisers to supply nitrogen.
+  例题：
+    例1：State one use of calcium carbonate (CaCO₃).
+    解：CaCO₃ is used as a building material (limestone) and in some medicines as a calcium supplement.
+    例2：Name the salt used as a food preservative and write its formula.
+    解：Sodium chloride, NaCl.
+    例3：Which type of salt is added to soil to provide nitrogen for plant growth?
+    解：Ammonium salts, for example ammonium nitrate, NH₄NO₃.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：盐的用途；与生活联系
+  可视化：无
+  实验：无
+  易错点：盐不一定 Neutral（如 Na₂CO₃ 水溶液碱性）；「盐」是化合物类
+  Spike提示词：碳酸钙在生活和工业上有哪些用途
+  趣味叙事：Spike 点石灰石：「盖房补钙胃药里都有我，碳酸钙真是万能小石块！」
+
+== 7.2.2.2 盐溶液的酸碱性 ==
+  英文术语：salt solution pH, Na₂CO₃ alkaline, not neutral
+  国际定义：Not all salt solutions are neutral. Salts formed from a strong base and a weak acid, such as sodium carbonate (Na₂CO₃) or sodium ethanoate (CH₃COONa), hydrolyse in water to give an alkaline solution (pH > 7). Salts formed from a weak base and a strong acid give an acidic solution (pH < 7).
+  例题：
+    例1：Is an aqueous solution of sodium carbonate, Na₂CO₃, acidic, neutral or alkaline? Explain.
+    解：Alkaline. Na₂CO₃ is the salt of a strong base (NaOH) and a weak acid (H₂CO₃), so its solution has pH > 7.
+    例2：State the pH range of a salt solution made from a strong acid and a weak base.
+    解：pH < 7, that is acidic.
+    例3：Tom says "all salts are neutral". Give one salt that disproves this.
+    解：Sodium carbonate, Na₂CO₃, forms an alkaline solution, disproving the claim.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：判断盐溶液酸碱性；破除「盐必中性」误区
+  可视化：无
+  实验：无
+  易错点：盐溶液酸碱性看组成；Na₂CO₃ 溶液碱性
+  Spike提示词：碳酸钠溶液是中性吗？为什么
+  趣味叙事：Spike 测纯碱：「名字带盐，水一溶却泛碱，纯碱不纯中性，别被骗！」
+
+== 7.2.3.1 溶解性规律 ==
+  英文术语：solubility rules, soluble/insoluble, nitrate all soluble
+  国际定义：General solubility rules: all nitrates, all potassium salts, all sodium salts and all ammonium salts are soluble in water. Most chlorides are soluble except those of silver and lead; most sulfates are soluble except those of barium, lead and calcium (slightly soluble); most carbonates are insoluble except those of Group 1 and ammonium.
+  例题：
+    例1：State whether barium chloride, BaCl₂, is soluble in water.
+    解：Soluble. All chlorides are soluble except AgCl and PbCl₂, so BaCl₂ dissolves.
+    例2：State whether barium sulfate, BaSO₄, is soluble.
+    解：Insoluble. Sulfates of barium are insoluble, so BaSO₄ forms a precipitate.
+    例3：Which of sodium carbonate (Na₂CO₃) and calcium carbonate (CaCO₃) is insoluble?
+    解：CaCO₃ is insoluble; Na₂CO₃ is soluble because all sodium salts dissolve.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：判断盐溶解性；用于沉淀与离子检验
+  可视化：无
+  实验：PhET「Salts and Solubility」
+  易错点：所有钠盐/钾盐/铵盐/硝酸盐可溶；CaSO₄、AgCl、BaSO₄ 不溶
+  Spike提示词：判断 BaCl₂ 和 Ag₂SO₄ 是否可溶
+  趣味叙事：Spike 翻溶解度表：「钠钾铵硝全下水，银铅钡沉底，一张表定生死！」
+
+== 7.2.3.2 溶解性的应用 ==
+  英文术语：use solubility, predict precipitate, ion test
+  国际定义：Solubility rules are used to predict whether a precipitation reaction occurs when two aqueous solutions are mixed, to select a method for separating ions, and to choose a reagent for an ion test. A reaction proceeds to completion when an insoluble product (precipitate), gas, or water is formed.
+  例题：
+    例1：Predict what is seen when aqueous barium nitrate is added to aqueous sodium sulfate.
+    解：A white precipitate of barium sulfate forms: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).
+    例2：State one use of knowing solubility rules in qualitative analysis.
+    解：They let you choose a reagent that forms an insoluble precipitate to identify an ion.
+    例3：Explain why mixing two soluble salts may give no visible change.
+    解：If all products remain soluble, no precipitate, gas or water forms, so no reaction is observed.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：依溶解性判断反应能否发生沉淀；选检验试剂
+  可视化：无
+  实验：PhET「Salts and Solubility」
+  易错点：生成沉淀/气体/水才使复分解发生
+  Spike提示词：把 Ba(NO₃)₂ 加入 Na₂SO₄，会看到什么？为什么
+  趣味叙事：Spike 混液：「钡遇硫酸根，白的 BaSO₄ 沉底，溶解性表早剧透！」
+
+== 7.2.4.1 碳酸盐检验 ==
+  英文术语：carbonate test, acid → CO₂, limewater turns milky
+  国际定义：A carbonate is identified by adding a dilute acid; carbon dioxide gas is evolved, which turns limewater milky. The ionic equation is CO₃²⁻(aq) + 2H⁺(aq) → CO₂(g) + H₂O(l).
+  例题：
+    例1：Describe how to test whether a white solid is a carbonate.
+    解：Add dilute hydrochloric acid. If a gas is produced that turns limewater milky, the solid is a carbonate.
+    例2：Write the ionic equation for the reaction of a carbonate with an acid.
+    解：CO₃²⁻(aq) + 2H⁺(aq) → CO₂(g) + H₂O(l).
+    例3：A gas turns limewater milky. Name the gas.
+    解：Carbon dioxide, CO₂.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：碳酸盐检验步骤；石灰水现象
+  可视化：无
+  实验：PhET「Acid-Base Solutions」
+  易错点：CO₂ 使石灰水变浑（不是燃着木条）；酸须稀
+  Spike提示词：怎么检验某白色固体是碳酸盐
+  趣味叙事：Spike 倒醋进白粉：「冒泡就是碳酸盐，像汽水一样，Jerry 的藏宝是苏打！」
+
+== 7.2.4.2 石灰水现象与干扰 ==
+  英文术语：limewater, milky, CO₂ confirm
+  国际定义：When carbon dioxide is passed through limewater (calcium hydroxide solution) a white precipitate of calcium carbonate forms and the solution turns milky: CO₂(g) + Ca(OH)₂(aq) → CaCO₃(s) + H₂O(l). With excess CO₂ the precipitate dissolves to form soluble calcium hydrogencarbonate, Ca(HCO₃)₂, and the solution clears again.
+  例题：
+    例1：Write the equation for the cloudiness seen when CO₂ enters limewater.
+    解：CO₂(g) + Ca(OH)₂(aq) → CaCO₃(s) + H₂O(l); the CaCO₃ precipitate makes it milky.
+    例2：Explain why the limewater becomes clear again if CO₂ is passed for too long.
+    解：Excess CO₂ reacts with CaCO₃ to form soluble Ca(HCO₃)₂: CaCO₃(s) + CO₂(g) + H₂O(l) → Ca(HCO₃)₂(aq).
+    例3：State the observation that confirms a gas is CO₂ using limewater.
+    解：The limewater turns milky (cloudy) when the gas is bubbled through it.
+  国内对照：人教版 九 第十一单元「盐 化肥」
+  考点：观察浑浊现象；理解过量 CO₂ 复澄清
+  可视化：无
+  实验：PhET「Acid-Base Solutions」
+  易错点：初通变浑、过量复清；用此检验 CO₂
+  Spike提示词：为什么通一会儿 CO₂ 石灰水又变清了？
+  趣味叙事：Spike 续吹气：「先浑后清，碳酸氢钙可溶把沉淀溶走，别误判没了！」
+
+== 7.3.1.1 浓度定义 ==
+  英文术语：concentration, mol/dm³, c = n ÷ V
+  国际定义：The concentration of a solution is the amount of solute, in moles, dissolved in unit volume of solution. It is calculated by c = n ÷ V, where c is in mol/dm³, n is the amount of solute in mol, and V is the volume of solution in dm³.
+  例题：
+    例1：Calculate the concentration when 0.10 mol of NaOH is dissolved to make 0.50 dm³ of solution.
+    解：c = n ÷ V = 0.10 ÷ 0.50 = 0.20 mol/dm³.
+    例2：Find the amount, in mol, of solute in 250 cm³ of a 0.40 mol/dm³ solution.
+    解：V = 250 ÷ 1000 = 0.250 dm³; n = cV = 0.40 × 0.250 = 0.10 mol.
+    例3：What volume, in dm³, of 0.50 mol/dm³ acid contains 0.25 mol of acid?
+    解：V = n ÷ c = 0.25 ÷ 0.50 = 0.50 dm³.
+  国内对照：人教版 高中 必修一「物质的量浓度」
+  考点：算浓度；mol/dm³ 与 g/dm³ 换算（Extended）
+  可视化：GeoGebra「Concentration」嵌入
+  实验：PhET「Concentration」
+  易错点：体积单位 dm³ 不是 cm³；浓度是物质的量浓度
+  Spike提示词：把 4 g NaOH 溶于水成 0.5 dm³，浓度多少 mol/dm³
+  趣味叙事：Spike 调杯：「一升里装几摩尔，浓度尺一量，浓淡心中有数！」
+
+== 7.3.1.2 mol/dm³ 与 g/dm³ ==
+  英文术语：g/dm³, mol/dm³, ×Mᵣ
+  国际定义：Concentration may be expressed in g/dm³ or mol/dm³. The two are linked by the molar mass Mᵣ: concentration in g/dm³ = concentration in mol/dm³ × Mᵣ. To convert g/dm³ to mol/dm³, divide by Mᵣ.
+  例题：
+    例1：A 0.10 mol/dm³ solution of sodium chloride (Mᵣ = 58.5) has what concentration in g/dm³?
+    解：g/dm³ = 0.10 × 58.5 = 5.85 g/dm³.
+    例2：Convert 20.0 g/dm³ of NaOH (Mᵣ = 40.0) into mol/dm³.
+    解：mol/dm³ = 20.0 ÷ 40.0 = 0.50 mol/dm³.
+    例3：Find the g/dm³ of a 0.020 mol/dm³ CuSO₄ solution (Mᵣ = 159.5).
+    解：g/dm³ = 0.020 × 159.5 = 3.19 g/dm³.
+  国内对照：人教版 高中 必修一「物质的量浓度」
+  考点：在两种浓度单位间换算（Extended）
+  可视化：GeoGebra「Concentration」嵌入
+  实验：PhET「Concentration」
+  易错点：g/dm³ 与 mol/dm³ 差一个 Mᵣ 倍
+  Spike提示词：0.1 mol/dm³ 的 NaCl 等于多少 g/dm³？
+  趣味叙事：Spike 换算：「0.1 乘 58.5，得 5.85 g/dm³，两把尺一个量！」
+
+== 7.3.2.1 稀释原理 ==
+  英文术语：dilution, c₁V₁ = c₂V₂, moles constant
+  国际定义：Dilution is the addition of solvent to lower the concentration; the amount of solute, in mol, stays constant. Therefore c₁V₁ = c₂V₂, where the volumes must be in the same units (dm³).
+  例题：
+    例1：25.0 cm³ of 1.00 mol/dm³ acid is diluted to 0.100 mol/dm³. Find the final volume.
+    解：c₁V₁ = c₂V₂ → 1.00 × 25.0 = 0.100 × V₂ → V₂ = 250 cm³.
+    例2：What is the new concentration when 50.0 cm³ of 2.00 mol/dm³ solution is diluted to 200 cm³?
+    解：c₂ = (c₁V₁)/V₂ = (2.00 × 50.0)/200 = 0.500 mol/dm³.
+    例3：Calculate the volume of water added in question 1.
+    解：Final 250 cm³ − initial 25.0 cm³ = 225 cm³ of water added.
+  国内对照：人教版 高中 必修一「物质的量浓度」
+  考点：稀释计算；配制一定浓度溶液（Extended）
+  可视化：GeoGebra「Dilution」嵌入
+  实验：PhET「Concentration」
+  易错点：稀释时摩尔数不变；V 单位统一 dm³
+  Spike提示词：把 1 mol/dm³ 酸 25 cm³ 稀释到 0.1 mol/dm³，需加水到多少体积
+  趣味叙事：Spike 兑水：「加水分淡不改量，c₁V₁=c₂V₂ 一算，稀释稳准！」
+
+== 7.3.2.2 稀释操作 ==
+  英文术语：pipette, volumetric flask, dilute
+  国际定义：Accurate dilution uses a pipette to transfer a known volume of the concentrated solution into a volumetric flask, then solvent is added to the mark and the flask is inverted to mix. The solution is never made up to volume by adding the concentrated solution to water already in the flask and estimating.
+  例题：
+    例1：State the apparatus used to measure 25.0 cm³ of concentrated solution accurately.
+    解：A 25.0 cm³ volumetric pipette.
+    例2：Describe how to make 250 cm³ of a diluted solution from a concentrated one.
+    解：Pipette the concentrated solution into a 250 cm³ volumetric flask, add distilled water to near the mark, then dropwise to the mark, stopper and invert to mix.
+    例3：Why must the eye be level with the calibration mark when making up to volume?
+    解：To avoid parallax error so the bottom of the meniscus sits exactly on the mark.
+  国内对照：人教版 高中 必修一「物质的量浓度」
+  考点：稀释实验操作；定容到刻度（Extended）
+  可视化：GeoGebra「Dilution」嵌入
+  实验：PhET「Concentration」
+  易错点：定容用容量瓶；视线平刻度线
+  Spike提示词：配制 250 cm³ 0.1 mol/dm³ 溶液该用什么仪器？
+  趣味叙事：Spike 定容：「凹液面蹭刻度线，眼睛平视，差一滴都不准！」
+
+== 7.3.3.1 滴定计算 ==
+  英文术语：titration calc, n = cV, stoichiometry
+  国际定义：In a titration the amount of solute in the known solution is n = cV. Using the stoichiometric ratio from the balanced equation, the amount in the unknown solution is found, and its concentration is c_unknown = (c_known × V_known × ratio) ÷ V_unknown, with volumes in dm³.
+  例题：
+    例1：25.0 cm³ of 0.100 mol/dm³ HCl exactly neutralises 25.0 cm³ of NaOH (1:1). Find the NaOH concentration.
+    解：n(HCl) = 0.100 × 0.0250 = 0.00250 mol; ratio 1:1 → n(NaOH) = 0.00250 mol; c = 0.00250/0.0250 = 0.100 mol/dm³.
+    例2：19.6 cm³ of 0.200 mol/dm³ HCl neutralises 25.0 cm³ of Ba(OH)₂ (2HCl : 1 Ba(OH)₂). Find [Ba(OH)₂].
+    解：n(HCl) = 0.200 × 0.0196 = 0.00392 mol; n(Ba(OH)₂) = 0.00392/2 = 0.00196 mol; c = 0.00196/0.0250 = 0.0784 mol/dm³.
+    例3：Show that 0.0500 mol/dm³ acid needs 50.0 cm³ to neutralise 25.0 cm³ of 0.100 mol/dm³ base (1:1).
+    解：n(base) = 0.100 × 0.0250 = 0.00250 mol; V(acid) = 0.00250/0.0500 = 0.0500 dm³ = 50.0 cm³.
+  国内对照：人教版 高中 选择性必修1「滴定」
+  考点：滴定四步计算；用计量比；单位 dm³（Extended）
+  可视化：GeoGebra「Titration Calc」嵌入
+  实验：PhET「Titration」
+  易错点：体积转 dm³（÷1000）；按方程计量比非 1:1 时要乘比
+  Spike提示词：25 cm³ 0.1 M 酸恰好中和碱，碱浓度多少（1:1）
+  趣味叙事：Spike 滴到终点变色：「一滴定乾坤，浓度就算出，比称骨头脑精确多啦！」
+
+== 7.3.3.2 计量比与单位 ==
+  英文术语：stoichiometric ratio, V in dm³, accurate
+  国际定义：When titrating, substitute the stoichiometric ratio from the balanced equation (for example multiply by 2 for a 1:2 ratio). All volumes must first be converted from cm³ to dm³ by dividing by 1000 before use in c = n/V.
+  例题：
+    例1：In H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, 0.00200 mol NaOH reacted. Find mol H₂SO₄.
+    解：Ratio H₂SO₄:NaOH = 1:2, so n(H₂SO₄) = 0.00200/2 = 0.00100 mol.
+    例2：Convert 19.6 cm³ to dm³.
+    解：19.6 ÷ 1000 = 0.0196 dm³.
+    例3：A titration uses a 2:1 acid:base ratio. Write the formula for the base concentration.
+    解：c_base = (2 × c_acid × V_acid) ÷ V_base, after converting volumes to dm³.
+  国内对照：人教版 高中 选择性必修1「滴定」
+  考点：处理非 1:1 计量比；规范单位（Extended）
+  可视化：GeoGebra「Titration Calc」嵌入
+  实验：PhET「Titration」
+  易错点：计量比错则结果反几倍；cm³ 忘转 dm³ 错 1000 倍
+  Spike提示词：若反应计量比 1:2，滴定数据怎么代入？
+  趣味叙事：Spike 套比：「酸一份碱两份，浓度反着乘，比例一错全盘翻！」
+
+== 8.1.1.1 碱金属通性 ==
+  英文术语：group 1, alkali metals, Li Na K Rb Cs, soft
+  国际定义：Group 1 elements (lithium, sodium, potassium, rubidium, caesium) are soft, low-density, silvery metals, each with one electron in the outer shell. They readily lose this electron to form ions with a +1 charge and react vigorously with water to form an alkaline solution and hydrogen gas.
+  例题：
+    例1：Write the ionic equation for sodium reacting with water.
+    解：2Na(s) + 2H₂O(l) → 2Na⁺(aq) + 2OH⁻(aq) + H₂(g).
+    例2：State the charge on a lithium ion.
+    解：Li⁺, charge +1.
+    例3：Give two physical properties common to Group 1 metals.
+    解：They are soft and have low density (they can be cut with a knife and float on water).
+  国内对照：人教版 九 第三单元「元素周期表」、高中 选择性必修1「碱金属」
+  考点：碱金属通性；与水反应；+1 价（Extended）
+  可视化：3Dmol「碱金属原子」
+  实验：PhET「Periodic Table Game」
+  易错点：碱金属均 +1；密度小（除 Li 外可浮于水）；反应随族下移更剧烈
+  Spike提示词：锂钠钾与水反应的共同产物是什么？剧烈程度怎么变
+  趣味叙事：Spike 丢钾入水炸开花：「越往下电子越远核，越容易丢，反应越炸！」
+
+== 8.1.1.2 碱金属递变 ==
+  英文术语：G1 trend, more reactive down, lower melting
+  国际定义：Going down Group 1 the atomic radius increases and the outer electron is further from the nucleus, so it is lost more easily. Reactivity and metallic character increase down the group, while melting and boiling points decrease.
+  例题：
+    例1：Explain why potassium is more reactive than sodium.
+    解：K has a larger atomic radius; its outer electron is further from the nucleus and is lost more easily, so K is more reactive.
+    例2：State the trend in melting point down Group 1.
+    解：Melting point decreases down the group.
+    例3：Predict the reactivity order of Li, Na, K.
+    解：K > Na > Li (most reactive at the bottom).
+  国内对照：人教版 高中 选择性必修1「碱金属」
+  考点：解释族内递变；反应性随族下移增强（Extended）
+  可视化：3Dmol「碱金属递变」
+  实验：PhET「Periodic Table Game」
+  易错点：G1 下移更活泼（与 G7 相反）；密度大多递增
+  Spike提示词：为什么钾比钠更活泼？
+  趣味叙事：Spike 比楼梯：「下楼离核更远，电子一甩就走，钾比钠野！」
+
+== 8.1.2.1 卤素通性 ==
+  英文术语：group 7, halogens, F Cl Br I, diatomic
+  国际定义：Group 7 elements (fluorine, chlorine, bromine, iodine) exist as diatomic molecules (F₂, Cl₂, Br₂, I₂). Each has seven electrons in its outer shell and gains one electron to form a −1 ion. Reactivity decreases and colour deepens going down the group.
+  例题：
+    例1：Write the formula of a chlorine molecule.
+    解：Cl₂ (chlorine is diatomic).
+    例2：State the charge on a bromide ion.
+    解：Br⁻, charge −1.
+    例3：Which is more reactive, chlorine or iodine? Explain.
+    解：Chlorine is more reactive because down Group 7 atoms are larger and gain an electron less easily.
+  国内对照：人教版 九 第三单元「元素周期表」、高中 选择性必修1「卤族」
+  考点：卤素通性；置换顺序；−1 价（Extended）
+  可视化：3Dmol「卤素分子」
+  实验：PhET「Periodic Table Game」
+  易错点：卤素双原子（Cl₂ 不是 Cl）；上强下弱；Cl₂ 可置换 Br⁻/I⁻
+  Spike提示词：把氯水加入溴化钾溶液会发生什么？写出反应
+  趣味叙事：Spike 泼氯水：「氯强势抢位，把溴赶出来，上族欺下族，置换现形！」
+
+== 8.1.2.2 卤素置换顺序 ==
+  英文术语：displacement, Cl₂ > Br₂ > I₂, oxidising power
+  国际定义：The oxidising power of the halogens decreases down the group, so a halogen higher in the group displaces the ion of one lower down: Cl₂ displaces Br⁻ and I⁻, Br₂ displaces I⁻, but I₂ displaces neither. Order of oxidising power: Cl₂ > Br₂ > I₂.
+  例题：
+    例1：Chlorine water is added to potassium bromide solution. Write the equation.
+    解：Cl₂(aq) + 2KBr(aq) → 2KCl(aq) + Br₂(aq).
+    例2：State whether iodine can displace bromide ions from solution.
+    解：No. I₂ is below Br₂ in Group 7, so it cannot displace Br⁻.
+    例3：Bromine water is added to potassium iodide. What is observed?
+    解：The solution turns brown as iodine is displaced: Br₂ + 2I⁻ → 2Br⁻ + I₂.
+  国内对照：人教版 高中 选择性必修1「卤族」
+  考点：卤素间置换判断；氧化性顺序（Extended）
+  可视化：3Dmol「卤素置换」
+  实验：PhET「Periodic Table Game」
+  易错点：上面卤素单质置换下面卤素离子；顺序 Cl>Br>I
+  Spike提示词：把溴水加入碘化钾溶液会怎样？把碘加入溴化钾呢
+  趣味叙事：Spike 排座次：「氯溴碘依次让位，上欺下，碘谁也换不动！」
+
+== 8.1.3.1 稀有气体稳定性 ==
+  英文术语：group 0, noble gas, He Ne Ar, full outer shell
+  国际定义：Group 0 elements (helium, neon, argon, krypton, xenon) have a full outer shell of electrons (helium has 2, the others have 8), making them very unreactive. They exist as single atoms (monatomic) and are used as inert atmospheres and in lighting.
+  例题：
+    例1：State the number of electrons in the outer shell of argon.
+    解：8 electrons (a full outer shell).
+    例2：Why are noble gases unreactive?
+    解：Their outer electron shell is full, so they do not easily gain, lose or share electrons.
+    例3：Are noble gases monatomic or diatomic?
+    解：Monatomic (single atoms).
+  国内对照：人教版 九 第三单元「元素周期表」
+  考点：稀有气体稳定原因；用途；单原子（Extended）
+  可视化：3Dmol「稀有气体原子」
+  实验：无
+  易错点：稀有气体化学惰性因电子满壳；均为单原子分子
+  Spike提示词：为什么稀有气体很难参与化学反应
+  趣味叙事：Spike 拍氩气：「满壳懒得动，电焊时罩着防氧化，最称职保镖！」
+
+== 8.1.3.2 稀有气体用途 ==
+  英文术语：inert, lighting, cooling
+  国际定义：Because they are inert, noble gases are used to provide protective atmospheres (for example in welding and in light bulbs) and in advertising and lighting displays. Helium, being very light and non-flammable, is used in balloons and airships, and liquid helium is used as a coolant.
+  例题：
+    例1：Give one reason helium, not hydrogen, fills airships.
+    解：Helium is non-flammable and inert, unlike hydrogen which is flammable.
+    例2：Name a noble gas used in welding.
+    解：Argon (Ar).
+    例3：State one use of neon.
+    解：Neon is used in advertising signs and glow lamps.
+  国内对照：人教版 九 第三单元「元素周期表」
+  考点：举稀有气体用途；解释依据（Extended）
+  可视化：3Dmol「稀有气体发光」
+  实验：无
+  易错点：用途源于满壳惰性；He 不燃不爆
+  Spike提示词：飞艇为什么常用氦气填充而不是氢气？
+  趣味叙事：Spike 充氦：「氦满壳不炸，氢气虽轻却一点就着，安全选氦！」
+
+== 8.1.4.1 递变方向 ==
+  英文术语：trend down group, reactivity G1 ↑, G7 ↓
+  国际定义：Down a group the atomic radius increases and the outer electrons are further from the nucleus. For Group 1 metals this makes losing an electron easier, so reactivity increases; for Group 7 non-metals it makes gaining an electron harder, so reactivity decreases.
+  例题：
+    例1：State the trend in reactivity down Group 1 and down Group 7.
+    解：Group 1 reactivity increases downwards; Group 7 reactivity decreases downwards.
+    例2：Explain why the two groups show opposite trends.
+    解：Group 1 loses electrons (easier with larger radius), Group 7 gains electrons (harder with larger radius).
+    例3：Which is more reactive, K or Na? Which is more reactive, Cl or I?
+    解：K is more reactive than Na; Cl is more reactive than I.
+  国内对照：人教版 高中 选择性必修1「元素周期律」
+  考点：解释族内递变方向；对比 G1 与 G7（Extended）
+  可视化：3Dmol「族递变示意」
+  实验：PhET「Periodic Table Game」
+  易错点：同族递变方向因得失电子而异（G1 下增、G7 下减）
+  Spike提示词：为什么钾比钠更猛？卤素为什么上强下弱
+  趣味叙事：Spike 指楼梯：「同族下楼，碱金属越跑越欢，卤素越跑越蔫，方向相反！」
+
+== 8.1.4.2 半径与反应性关系 ==
+  英文术语：atomic radius, shielding, effective nuclear charge
+  国际定义：Moving down a group, extra electron shells increase the atomic radius and electron shielding. The outer electron is held less strongly, so metals lose electrons more readily (more reactive) and non-metals gain electrons less readily (less reactive). The increasing nuclear charge is largely cancelled by the shielding effect.
+  例题：
+    例1：Why does atomic radius increase down a group?
+    解：More electron shells are added, pushing the outer shell further from the nucleus.
+    例2：How does increased shielding affect Group 1 reactivity?
+    解：It reduces the attraction on the outer electron, making it easier to lose, so reactivity rises.
+    例3：Why does extra nuclear charge not simply make Group 7 more reactive down the group?
+    解：The added inner shells shield the outer electrons, so the effective pull on an incoming electron does not increase.
+  国内对照：人教版 高中 选择性必修1「元素周期律」
+  考点：用半径/屏蔽解释递变；联系电子排布（Extended）
+  可视化：3Dmol「半径递变」
+  实验：PhET「Periodic Table Game」
+  易错点：半径增大是主因；核电荷增被屏蔽抵消
+  Spike提示词：同族下移原子半径为何增大？对反应性意味着什么
+  趣味叙事：Spike 拉尺：「电子层叠高，最外层离核远，丢电子更容易，活性涨！」
+
+== 8.1.5.1 与水/氧反应 ==
+  英文术语：alkali + water → alkali + H₂, tarnish in air
+  国际定义：Alkali metals react with cold water to form the metal hydroxide (an alkali) and hydrogen gas: 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). In air they tarnish as they react with oxygen and moisture, so they are stored under oil.
+  例题：
+    例1：Write the equation for potassium reacting with water.
+    解：2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g).
+    例2：Name the gas produced when sodium reacts with water.
+    解：Hydrogen, H₂.
+    例3：Why do alkali metals lose their shine in air?
+    解：They react with oxygen (and moisture) in the air, forming an oxide layer that tarnishes the surface.
+  国内对照：人教版 高中 选择性必修1「碱金属」
+  考点：写碱金属与水方程；保存方法；危险性递增（Extended）
+  可视化：3Dmol「钠与水反应」
+  实验：无
+  易错点：产物是碱+氢气（不是氧化物）；K 反应可自燃爆炸
+  Spike提示词：钠为什么保存在煤油里？与水反应放出什么气体
+  趣味叙事：Spike 泡钠入水：「吱吱冒氢球，碱液生成，藏油里才不偷偷被空气啃！」
+
+== 8.1.5.2 保存与危险递增 ==
+  英文术语：store under oil, reactive increases down, K explodes
+  国际定义：Alkali metals are stored under oil (mineral oil or paraffin) because they react with oxygen and water vapour in the air. Reactivity, and therefore danger, increases down the group; potassium, rubidium and caesium can ignite or explode on contact with water.
+  例题：
+    例1：Why is sodium stored under oil?
+    解：To keep it away from air and water, which would react with it.
+    例2：Which is most dangerous with water: Li, Na or K? Explain.
+    解：K, because reactivity increases down Group 1; potassium can react explosively with water.
+    例3：State the hazard if caesium touches water.
+    解：A violent, explosive reaction releasing hydrogen gas and heat.
+  国内对照：人教版 高中 选择性必修1「碱金属」
+  考点：解释保存方法；危险性随族下移递增（Extended）
+  可视化：3Dmol「碱金属保存」
+  实验：无
+  易错点：Li 密度小于煤油可浮，常存石蜡油；K 极危险
+  Spike提示词：钾、钠、锂保存方式有何异同？为什么
+  趣味叙事：Spike 泡油：「锂轻浮油面，钠钾沉油底，反正都躲开水和氧！」
+
+== 8.2.1.1 过渡金属通性 ==
+  英文术语：transition element, high mp, dense, strong, hard
+  国际定义：Transition elements (for example iron, copper, zinc, titanium) are metals in the d-block. They have high melting points and densities, are hard and strong, conduct heat and electricity well, and can form ions with more than one oxidation state.
+  例题：
+    例1：Give two properties typical of transition metals.
+    解：High melting point and high density (also hard, strong, good conductors).
+    例2：Name a transition metal that is a liquid at room temperature.
+    解：Mercury (Hg) — an exception with a low melting point.
+    例3：State one property that distinguishes transition metals from Group 1 metals.
+    解：Transition metals are hard and have high melting points, whereas Group 1 metals are soft with low melting points.
+  国内对照：人教版 高中 选择性必修1「过渡元素」
+  考点：过渡金属通性；与主族对比
+  可视化：3Dmol「过渡金属晶格」
+  实验：无
+  易错点：过渡金属多为高熔点（除 Hg）；常具多种化合价
+  Spike提示词：过渡金属和主族金属在性质上有什么典型不同
+  趣味叙事：Spike 敲铁块：「又硬又重熔点高，过渡金属是工程界的肌肉男！」
+
+== 8.2.1.2 与主族金属对比 ==
+  英文术语：vs s-block, variable oxidation, high mp
+  国际定义：Compared with s-block (main group) metals such as sodium and aluminium, transition metals generally have higher melting points, are harder, form coloured ions and show variable oxidation states. Main group metals are often soft and form ions of a single oxidation state.
+  例题：
+    例1：Compare the hardness of iron and sodium.
+    解：Iron is hard and strong; sodium is soft and can be cut with a knife.
+    例2：Give one difference in oxidation states between Fe and Na.
+    解：Fe forms +2 and +3 ions; Na forms only +1.
+    例3：Name a transition metal exception to the "high melting point" rule.
+    解：Mercury (Hg), which is liquid at room temperature.
+  国内对照：人教版 高中 选择性必修1「过渡元素」
+  考点：对比两类金属性质；理解差异来源
+  可视化：3Dmol「过渡vs主族」
+  实验：无
+  易错点：Hg 是过渡金属却低熔点（例外）
+  Spike提示词：为什么铁比钠更适合做结构材料？
+  趣味叙事：Spike 比硬软：「铁硬挺耐高温，钠软得一捏留印，结构活儿铁上！」
+
+== 8.2.2.1 过渡金属催化剂 ==
+  英文术语：transition metal catalyst, Fe (Haber), MnO₂, Pt
+  国际定义：Many transition metals and their compounds act as catalysts: iron catalyses the Haber process, manganese(IV) oxide catalyses the decomposition of hydrogen peroxide, platinum catalyses reactions in the catalytic converter, and vanadium(V) oxide catalyses the Contact process. A catalyst speeds up a reaction without being used up.
+  例题：
+    例1：Name the catalyst in the Haber process.
+    解：Iron (Fe).
+    例2：Write the catalysed decomposition of hydrogen peroxide.
+    解：2H₂O₂(aq) → 2H₂O(l) + O₂(g), catalysed by MnO₂.
+    例3：State what a catalyst does to the rate and to the products.
+    解：It increases the rate but is not used up and does not change the products.
+  国内对照：人教版 高中 选择性必修1「催化剂与过渡元素」
+  考点：举例催化剂；催化不改产物只加快（Extended）
+  可视化：无
+  实验：无
+  易错点：催化剂反应前后质量化学性质不变；过渡金属催化常见
+  Spike提示词：举两个过渡金属做催化剂的例子及其反应
+  趣味叙事：Spike 叼铁催化剂：「不参加 finale 但加速全场，像导演不演戏却控场！」
+
+== 8.2.2.2 催化实例与意义 ==
+  英文术语：Haber process, catalytic converter, contact process
+  国际定义：Typical catalytic processes include N₂ + 3H₂ ⇌ 2NH₃ catalysed by Fe (Haber), 2SO₂ + O₂ ⇌ 2SO₃ catalysed by V₂O₅ (Contact), and harmful gases in car exhaust converted over Pt/Rh. A catalyst lowers the activation energy and saves energy but does not alter the position of equilibrium.
+  例题：
+    例1：Write the catalysed equation for ammonia production.
+    解：N₂(g) + 3H₂(g) ⇌ 2NH₃(g), with Fe catalyst.
+    例2：Does a catalyst change the equilibrium yield? Explain.
+    解：No; it speeds up reaching equilibrium but does not change the final yield.
+    例3：Name the catalyst in the Contact process.
+    解：Vanadium(V) oxide, V₂O₅.
+  国内对照：人教版 高中 选择性必修1「催化剂与过渡元素」
+  考点：联系工业催化实例；理解催化剂经济价值（Extended）
+  可视化：无
+  实验：无
+  易错点：催化剂不改平衡；大幅降能耗
+  Spike提示词：合成氨为什么用铁催化剂？它改变化学平衡吗
+  趣味叙事：Spike 指反应塔：「铁网一铺，氨哗哗出，平衡没动只快到，省下大把电！」
+
+== 8.2.3.1 有色离子 ==
+  英文术语：coloured ion, Cu²⁺ blue, Fe²⁺/Fe³⁺
+  国际定义：Many transition metal ions are coloured in aqueous solution because of d-electron transitions: Cu²⁺ is blue, Fe²⁺ is pale green, and Fe³⁺ is yellow-brown. These ions also commonly show more than one oxidation state.
+  例题：
+    例1：State the colour of aqueous copper(II) ions.
+    解：Blue.
+    例2：A solution is pale green. Name a likely transition metal ion.
+    解：Fe²⁺ (iron(II)).
+    例3：State the colour of Fe³⁺(aq).
+    解：Yellow-brown.
+  国内对照：人教版 高中 选择性必修1「过渡元素」
+  考点：识别离子颜色；多变价例子
+  可视化：3Dmol「有色离子」
+  实验：无
+  易错点：离子颜色是水合离子色；变价来自 d 电子
+  Spike提示词：Cu²⁺ 和 Fe³⁺ 水溶液分别是什么颜色
+  趣味叙事：Spike 调色盘：「铜蓝铁黄铁绿，过渡金属像化学调色师，一瓶一色！」
+
+== 8.2.3.2 多种氧化态 ==
+  英文术语：variable oxidation state, d-electron, Fe²⁺/Fe³⁺
+  国际定义：Transition metals show variable oxidation states because d-electrons can be lost or shared. For example, iron forms +2 and +3, and manganese forms +2, +4 and +7. This variety underlies many of their uses, including catalysis and coloured compounds.
+  例题：
+    例1：Give two oxidation states of iron.
+    解：+2 and +3 (Fe²⁺ and Fe³⁺).
+    例2：Why can transition metals have several oxidation states?
+    解：Their d-subshell is not full, so different numbers of d-electrons can be involved.
+    例3：Name a transition metal with oxidation states +2, +4 and +7.
+    解：Manganese (Mn).
+  国内对照：人教版 高中 选择性必修1「过渡元素」
+  考点：举多变价例子；联系性质
+  可视化：3Dmol「多变价」
+  实验：无
+  易错点：变价来自未充满 d 层；主族金属多固定价
+  Spike提示词：铁为什么既有 +2 又有 +3 价？
+  趣味叙事：Spike 翻价态：「铁丢俩电子成 Fe²⁺，再丢一个成 Fe³⁺，d 层灵活多变！」

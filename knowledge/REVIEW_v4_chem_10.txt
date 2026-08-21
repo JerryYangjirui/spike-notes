@@ -1,0 +1,305 @@
+== 12.2.1.1 气体收集方法 ==
+  英文术语：downward/upward delivery, over water
+  国际定义：A gas is collected by a method chosen from its solubility in water and its density relative to air (air ≈ Mᵣ 29). A gas of low solubility (e.g. O₂, H₂) is collected over water. A gas denser than air (Mᵣ > 29, e.g. CO₂) is collected by upward delivery, with a long delivery tube reaching the bottom of the gas jar. A gas less dense than air (Mᵣ < 29, e.g. H₂, NH₃) is collected by downward delivery, with a short tube at the top.
+  例题：
+    例1：A gas has Mᵣ = 44 and is very soluble in water. State how it should be collected.
+    解：Mᵣ = 44 > 29, so it is denser than air; it is also soluble, so use upward delivery (long tube to the bottom of the jar), not over water.
+    例2：Hydrogen has Mᵣ = 2 and is insoluble in water. State a suitable collection method.
+    解：H₂ is much less dense than air (Mᵣ 2 < 29) and insoluble, so it can be collected over water or by downward delivery (short tube at the top).
+    例3：Why is carbon dioxide not collected over water?
+    解：CO₂ is soluble in and reacts with water (CO₂ + H₂O → H₂CO₃), so collecting over water loses gas; upward delivery is used instead.
+  国内对照：人教版 九年级 上册「制取氧气」
+  考点：据溶解性与密度选方法；导管长短
+  可视化：无
+  实验：无
+  易错点：密度比空气大则沉底、长进短出；排水法收集较纯
+  Spike提示词：收集二氧化碳用什么方法为什么
+  趣味叙事：Spike 插管：「CO₂ 比空气重，长管插底把它压出来；轻的气体反着来！」
+
+== 12.2.1.2 气体发生装置 ==
+  英文术语：gas generator, Kipp's apparatus
+  国际定义：The apparatus is chosen by the reaction conditions. A solid–liquid reaction at room temperature (e.g. CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O; Zn + H₂SO₄ → ZnSO₄ + H₂) uses a conical flask with a dropping funnel. A solid–solid reaction needing heat (e.g. 2KClO₃ → 2KCl + 3O₂) uses a heat-resistant tube with a Bunsen burner; the tube is tilted mouth-down so condensation does not run back and crack it.
+  例题：
+    例1：State the apparatus used to prepare CO₂ from marble and dilute hydrochloric acid.
+    解：Use a conical flask with a dropping funnel; add dilute HCl(aq) to marble CaCO₃(s) at room temperature: CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O. No heat is needed.
+    例2：Name the apparatus and condition for preparing oxygen from potassium manganate(VII).
+    解：Heat KMnO₄(s) in a test tube with a Bunsen burner, mouth slightly down: 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂.
+    例3：Why is a dropping funnel used for H₂ preparation rather than a simple tube?
+    解：A dropping funnel adds acid dropwise, so the rate of H₂ evolution is controlled; closing it can also stop the reaction.
+  国内对照：人教版 九年级 上册「气体制取」
+  考点：选发生装置；控制反应速率
+  可视化：无
+  实验：无
+  易错点：制 O₂（KMnO₄）需加热且管口略下倾；制 H₂ 不能用强氧化酸
+  Spike提示词：实验室制二氧化碳用什么装置
+  趣味叙事：Spike 搭台：「石灰石加酸不点火，漏斗控速气泡冒，固液常温最轻松！」
+
+== 12.2.1.3 气体干燥 ==
+  英文术语：drying agent, anhydrous CaCl₂
+  国际定义：A drying agent removes water vapour from a gas. Common drying agents are anhydrous CaCl₂ and concentrated H₂SO₄ (acidic, oxidising) and quicklime CaO (alkaline). The drying agent must not react with the gas: the basic gas NH₃ cannot be dried with acidic H₂SO₄ and is dried with CaO or NaOH pellets.
+  例题：
+    例1：Ammonia is passed through concentrated sulfuric acid. What happens and what should be used instead?
+    解：NH₃ reacts with H₂SO₄ → (NH₄)₂SO₄, so the gas is consumed. Use alkaline quicklime CaO instead, which does not react with NH₃.
+    例2：State a suitable drying agent for collecting dry hydrogen.
+    解：H₂ is neutral, so anhydrous CaCl₂ or concentrated H₂SO₄ may be used; pass H₂ through a U-tube of anhydrous CaCl₂.
+    例3：Give a drying agent unsuitable for drying ammonia and explain.
+    解：Concentrated H₂SO₄ is unsuitable because it is acidic and reacts with the basic gas NH₃, removing the gas rather than only water.
+  国内对照：人教版 高中 必修一「气体净化」
+  考点：选干燥剂；注意酸碱性匹配
+  可视化：无
+  实验：无
+  易错点：NH₃ 用碱石灰干燥不能用浓硫酸；干燥剂不与被干燥气体反应
+  Spike提示词：氨气能用浓硫酸干燥吗
+  趣味叙事：Spike 防潮：「氨遇硫酸被吃掉，得用碱石灰护着；干燥剂也挑脾气！」
+
+== 12.2.2.1 氢气检验 ==
+  英文术语：test for hydrogen, pop sound
+  国际定义：Hold a lighted splint at the mouth of the test tube containing the gas. Hydrogen burns rapidly with a characteristic squeaky 'pop' sound; pure hydrogen burns quietly. The gas must be tested for purity first, because a sample mixed with air can explode when ignited.
+  例题：
+    例1：Describe the test for hydrogen.
+    解：Bring a lighted splint to the tube mouth. A squeaky 'pop' shows H₂ is present; a calm flame means the sample is pure.
+    例2：Why must hydrogen be tested for purity before lighting?
+    解：Impure H₂ mixed with air can explode when ignited; a small 'pop' test confirms it is safe to light larger amounts.
+    例3：A gas gives a 'pop' with a lighted splint. Name the gas.
+    解：The gas is hydrogen, H₂.
+  国内对照：人教版 九年级 上册「氢气」
+  考点：爆鸣声检验 H₂；验纯
+  可视化：无
+  实验：无
+  易错点：必须先验纯防爆炸；与 O₂ 助燃区分
+  Spike提示词：怎样检验氢气
+  趣味叙事：Spike 点火：「咻一声爆鸣，氢被抓包；不纯先响，纯了才稳！」
+
+== 12.2.2.2 氧气检验 ==
+  英文术语：test for oxygen, relights glowing splint
+  国际定义：Insert a glowing (not burning) splint into the gas. Oxygen relights the splint because it supports combustion; the splint glows and bursts back into flame. A burning splint is not used, as it is already alight and gives no clear test.
+  例题：
+    例1：Describe the test for oxygen.
+    解：Place a glowing splint into the gas. If it relights, O₂ is present.
+    例2：A splint continues to glow but does not relight. What does this suggest?
+    解：Little or no O₂ is present; oxygen is needed to relight the splint.
+    例3：Write the chemical reason oxygen relights a splint.
+    解：O₂ supports combustion; the glowing wood (carbon) reacts: C + O₂ → CO₂.
+  国内对照：人教版 九年级 上册「氧气」
+  考点：复燃检验 O₂；与燃着木条区别
+  可视化：无
+  实验：无
+  易错点：是复燃非点燃；高浓度 O₂ 更明显
+  Spike提示词：怎样检验氧气
+  趣味叙事：Spike 吹余烬：「火星木条一进氧，噗地重燃，氧气是助燃老大！」
+
+== 12.2.2.3 二氧化碳检验 ==
+  英文术语：test for carbon dioxide, limewater
+  国际定义：Bubble the gas through limewater (aqueous calcium hydroxide). Carbon dioxide turns limewater milky because insoluble calcium carbonate forms: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O. With excess CO₂ the solution clears again as soluble calcium hydrogencarbonate forms: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.
+  例题：
+    例1：Describe the test for carbon dioxide.
+    解：Pass the gas into limewater. It turns milky due to CaCO₃ precipitate: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O.
+    例2：The limewater first turns milky then clears. Explain.
+    解：Initial CO₂ gives CaCO₃ (cloudy). Excess CO₂ converts it to soluble Ca(HCO₃)₂, so the solution clears: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.
+    例3：State why sulfur dioxide can give a false positive and how to avoid it.
+    解：SO₂ also turns limewater milky. Pass the gas through acidified KMnO₄ first to remove SO₂ before the limewater test.
+  国内对照：人教版 九年级 上册「二氧化碳」
+  考点：石灰水变浑浊检 CO₂；过量 CO₂ 又变清
+  可视化：无
+  实验：无
+  易错点：SO₂ 也使石灰水变浑需先除；过量 CO₂ 生成可溶 Ca(HCO₃)₂ 复清
+  Spike提示词：为什么检验二氧化碳用澄清石灰水
+  趣味叙事：Spike 吹气：「呼出的 CO₂ 进石灰水，白浊现身，肺里废气被抓现行！」
+
+== 12.2.2.4 氨气检验 ==
+  英文术语：test for ammonia, damp red litmus
+  国际定义：Hold a piece of damp red litmus paper in the gas. Ammonia turns red litmus blue because NH₃ dissolves to give an alkaline solution: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. Ammonia also gives white fumes with concentrated HCl: NH₃ + HCl → NH₄Cl.
+  例题：
+    例1：Describe the test for ammonia gas.
+    解：Hold damp red litmus paper at the tube mouth. It turns blue, showing the gas is alkaline NH₃.
+    例2：Ammonia meets a rod dipped in concentrated HCl. What is seen?
+    解：White fumes of solid NH₄Cl form: NH₃ + HCl → NH₄Cl(s).
+    例3：Why must the litmus paper be damp?
+    解：NH₃ only shows its basic nature when dissolved in water to form OH⁻; dry paper cannot show the colour change.
+  国内对照：人教版 九年级 下册「化肥」
+  考点：用石蕊/盐酸检验 NH₃；碱性
+  可视化：无
+  实验：无
+  易错点：用湿润试纸；NH₃ 是唯一碱性气体
+  Spike提示词：怎样检验氨气
+  趣味叙事：Spike 展纸：「红石蕊遇氨变蓝，唯一碱性气体，试纸秒认亲！」
+
+== 12.3.1.1 焰色反应 ==
+  英文术语：flame test, metal ion colour
+  国际定义：A flame test identifies certain metal ions by the characteristic colour they give in a hot, non-luminous flame. A clean platinum or nichrome wire is dipped in the sample (or HCl) and placed in the flame; the colour seen is a physical change, because no new substance is formed.
+  例题：
+    例1：Describe how to carry out a flame test.
+    解：Clean the wire with HCl and rinse; dip into the sample; place in a blue flame. Note the flame colour. The change is physical.
+    例2：Why must the wire be cleaned with HCl before each test?
+    解：HCl dissolves metal residues (oxides) so they do not contaminate the next sample and give a false colour.
+    例3：Is a flame test a chemical or physical change? Give a reason.
+    解：Physical, because no new substances are formed; only electron excitation and light emission are observed.
+  国内对照：人教版 高中 必修一「金属离子检验」
+  考点：焰色是物理性质；操作要洁净
+  可视化：无
+  实验：无
+  易错点：焰色反应属物理变化；每次用盐酸洗丝
+  Spike提示词：焰色反应是物理变化还是化学变化
+  趣味叙事：Spike 烧丝：「金属离子进火里现本色，没新物质生成，纯属物理秀色！」
+
+== 12.3.1.2 常见离子焰色 ==
+  英文术语：Na yellow, K lilac, Cu green
+  国际定义：Characteristic flame colours: Na⁺ yellow; K⁺ lilac (viewed through blue cobalt glass to remove the yellow Na⁺ light); Ca²⁺ brick-red; Cu²⁺ green; Ba²⁺ apple-green; Li⁺ red. The colour is a physical property of the metal ion.
+  例题：
+    例1：A flame is yellow. Name the ion.
+    解：Na⁺ gives a yellow flame.
+    例2：A sample may contain Na⁺ and K⁺. Why use cobalt glass?
+    解：Yellow Na⁺ light masks the lilac K⁺. Cobalt glass absorbs yellow, letting the lilac K⁺ colour be seen.
+    例3：State the flame colour for Cu²⁺ and for Ca²⁺.
+    解：Cu²⁺ green; Ca²⁺ brick-red.
+  国内对照：人教版 高中 必修一「金属离子检验」
+  考点：记特征色；K 需钴玻璃滤黄光
+  可视化：无
+  实验：无
+  易错点：观察 K 焰色需隔钴玻璃排除 Na 黄光干扰；锂红
+  Spike提示词：钾的焰色为什么要透过蓝色钴玻璃看
+  趣味叙事：Spike 戴镜：「钠黄太抢镜，钴玻璃一挡，钾的紫才露脸，滤镜显真容！」
+
+== 12.3.2.1 阳离子检验（NaOH） ==
+  英文术语：test for cations, NaOH precipitate
+  国际定义：Add aqueous sodium hydroxide NaOH and warm. Metal ions form coloured precipitates: Cu²⁺ gives blue Cu(OH)₂; Fe²⁺ gives green Fe(OH)₂; Fe³⁺ gives brown Fe(OH)₃. NH₄⁺ releases NH₃ gas that turns damp red litmus blue: NH₄⁺ + OH⁻ → NH₃ + H₂O.
+  例题：
+    例1：NaOH is added to a solution; a blue precipitate forms. Name the ion.
+    解：Cu²⁺ forms blue Cu(OH)₂ precipitate with OH⁻: Cu²⁺ + 2OH⁻ → Cu(OH)₂.
+    例2：A solution with NH₄⁺ is warmed with NaOH. What is observed and why?
+    解：NH₃ gas is released, turning damp red litmus blue: NH₄⁺ + OH⁻ → NH₃ + H₂O (on warming).
+    例3：State the precipitate colour for Fe³⁺ and Fe²⁺ with NaOH.
+    解：Fe³⁺ gives brown Fe(OH)₃; Fe²⁺ gives green Fe(OH)₂.
+  国内对照：人教版 高中 必修一「离子检验」
+  考点：沉淀颜色；NH₄⁺ 放氨检验
+  可视化：无
+  实验：无
+  易错点：NH₄⁺ 与碱加热放 NH₃；沉淀色对应离子
+  Spike提示词：加氢氧化钠怎么检验铵根离子
+  趣味叙事：Spike 加热：「铵盐加碱一热，氨味窜出湿纸变蓝，铵根无处藏！」
+
+== 12.3.2.2 阴离子检验（碳酸根/硫酸根/卤素离子） ==
+  英文术语：test for anions, BaCl₂ / AgNO₃
+  国际定义：Sulfate SO₄²⁻: acidify with dilute HCl (to remove CO₃²⁻), then add BaCl₂; a white precipitate of BaSO₄ insoluble in acid forms. Carbonate CO₃²⁻: add dilute acid; CO₂ turns limewater milky. Halide X⁻: add AgNO₃; Cl⁻ gives white AgCl (insoluble in dilute HNO₃), Br⁻ cream AgBr, I⁻ yellow AgI.
+  例题：
+    例1：Test a solution for sulfate. State the reagents and observation.
+    解：Add dilute HCl (removes CO₃²⁻), then BaCl₂. A white precipitate (BaSO₄) insoluble in acid confirms SO₄²⁻.
+    例2：AgNO₃ is added to a solution giving a white precipitate insoluble in HNO₃. Name the ion.
+    解：Cl⁻ forms white AgCl, insoluble in dilute HNO₃: Ag⁺ + Cl⁻ → AgCl.
+    例3：Why add HCl before BaCl₂ when testing for sulfate?
+    解：HCl removes carbonate, which would otherwise give BaCO₃ white ppt and cause a false positive for sulfate.
+  国内对照：人教版 高中 必修一「离子检验」
+  考点：各阴离子检验试剂与现象；排除干扰
+  可视化：无
+  实验：无
+  易错点：检 SO₄²⁻ 先加 HCl 排除 CO₃²⁻；AgCl 不溶于硝酸、AgBr 淡黄
+  Spike提示词：怎样检验硫酸根离子
+  趣味叙事：Spike 滴钡：「先酸后钡，白沉淀不溶，硫酸根被钉死；顺序乱就误判！」
+
+== 12.3.2.3 检验步骤设计 ==
+  英文术语：identification scheme, systematic test
+  国际定义：To identify an unknown, test systematically: first note colour and odour, then test for cations (with NaOH) and anions (with BaCl₂ / AgNO₃ / limewater), removing interfering ions in a sensible order so that one test does not mask another.
+  例题：
+    例1：Plan tests to show a solid is (NH₄)₂SO₄.
+    解：Add NaOH and warm → NH₃ (litmus blue) shows NH₄⁺. Separately acidify with HCl then add BaCl₂ → white BaSO₄ shows SO₄²⁻. Together they identify (NH₄)₂SO₄.
+    例2：Why test carbonate before sulfate?
+    解：CO₃²⁻ would precipitate with Ba²⁺ as BaCO₃; removing it first with acid prevents a false sulfate result.
+    例3：State the order for testing a solution that may contain Cl⁻ and SO₄²⁻.
+    解：First confirm/remove SO₄²⁻ with acidified BaCl₂, then use AgNO₃ for Cl⁻; this avoids Cl⁻ being introduced by the BaCl₂ reagent.
+  国内对照：人教版 高中 必修一「离子检验」
+  考点：设计检验顺序；避免假阳性
+  可视化：无
+  实验：无
+  易错点：先检可能干扰的离子；沉淀/气体现象要对应明确
+  Spike提示词：检验多种离子时要注意什么
+  趣味叙事：Spike 排流程：「先排干扰再下试剂，一步一步锁目标，乱序必翻车！」
+
+== 12.4.1.1 纯度与熔点/沸点 ==
+  英文术语：pure substance, sharp m.p./b.p.
+  国际定义：A pure substance has a fixed melting point and a fixed boiling point. A mixture melts and boils over a range of temperatures. Thus a sharp melting point and a narrow boiling range indicate purity; impurities lower the melting point and broaden the melting range.
+  例题：
+    例1：Substance X melts between 80 °C and 85 °C. Is it pure?
+    解：No. A pure substance melts at a single temperature; a 5 °C range shows it is a mixture with impurities.
+    例2：Pure water boils at 100.0 °C. A sample boils at 99 °C–103 °C. Explain.
+    解：The broad boiling range means impurities are present; a pure liquid boils at one temperature.
+    例3：How does an impurity affect the melting point of a solid?
+    解：Impurities lower the melting point and widen the melting range compared with the pure solid.
+  国内对照：人教版 九年级 上册「物质分类」
+  考点：用熔沸点判断纯度；纯物特征
+  可视化：无
+  实验：无
+  易错点：纯物熔程窄；杂质使熔点降低、熔程变宽
+  Spike提示词：怎样用熔点判断物质是否纯净
+  趣味叙事：Spike 测温：「纯物一熔点利落，掺杂质就拖泥带水温宽，纯度写在温度计！」
+
+== 12.4.1.2 杂质与提纯 ==
+  英文术语：impurity, purification
+  国际定义：An impurity is an unwanted substance mixed with the desired product. It changes physical properties and can affect yield and percentage-purity calculations. Purification (e.g. recrystallisation, distillation) improves purity; in a yield calculation the theoretical mass assumes pure reactants, and percentage purity = (mass of pure substance ÷ mass of impure sample) × 100.
+  例题：
+    例1：10.0 g of impure CuCO₃ is 80.0% pure. Find the maximum mass of CuO formed. (Aᵣ: Cu 63.5, C 12.0, O 16.0)
+    解：Mass pure CuCO₃ = 10.0 × 0.800 = 8.00 g. Mᵣ CuCO₃ = 63.5 + 12.0 + 48.0 = 123.5; Mᵣ CuO = 63.5 + 16.0 = 79.5. Mass CuO = 8.00 × (79.5 / 123.5) = 5.15 g.
+    例2：Define percentage purity for a sample.
+    解：% purity = (mass of pure substance ÷ mass of impure sample) × 100.
+    例3：Why might an impure product give a falsely high measured mass?
+    解：The impurity adds mass, so the weighed product is heavier than the pure compound alone; percentage purity corrects for this.
+  国内对照：人教版 高中 必修一「物质的分离」
+  考点：杂质影响；选择合适提纯法
+  可视化：无
+  实验：无
+  易错点：产率计算用纯理论量；杂质不影响元素守恒
+  Spike提示词：杂质对实验有什么影响
+  趣味叙事：Spike 拣杂：「沙子混糖称着重，产率假高；提纯后才见真章！」
+
+== 12.4.2.1 纸色谱原理 ==
+  英文术语：paper chromatography, mobile/stationary phase
+  国际定义：Paper chromatography separates the components of a mixture based on their different solubilities in the mobile phase (the solvent) and different attractions to the stationary phase (the paper). A spot of mixture is placed on the paper above the solvent level; the solvent rises by capillary action and carries components at different rates.
+  例题：
+    例1：Explain how paper chromatography separates a mixture of two dyes.
+    解：The dyes have different solubilities in the solvent and different attractions to the paper, so as the solvent rises they travel different distances and separate into spots.
+    例2：Why must the spot not be in (below) the solvent level?
+    解：If the spot is in the solvent at the start, the sample dissolves into the bulk solvent instead of being carried up the paper, so separation fails.
+    例3：Name the mobile and stationary phases.
+    解：Mobile phase = the solvent (e.g. water/ethanol); stationary phase = the water held in the paper fibres.
+  国内对照：人教版 高中 必修一「色谱法」
+  考点：原理；适用对象（可溶有色物）
+  可视化：无
+  实验：无
+  易错点：流动相爬升带动分离；点样不可浸入溶剂
+  Spike提示词：纸色谱依据什么分离物质
+  趣味叙事：Spike 展纸：「溶剂爬、各色跑得快慢不同，一条纸分出彩虹，色窃得见！」
+
+== 12.4.2.2 Rf 值 (Extended) ==
+  英文术语：Rf value, distance ratio
+  国际定义：Rf = distance moved by substance ÷ distance moved by solvent front. It is a characteristic number for a substance under fixed conditions and always lies between 0 and 1. Rf is used to identify substances by comparison with standards run on the same paper.
+  例题：
+    例1：A spot moves 3.0 cm and the solvent front moves 6.0 cm. Calculate Rf.
+    解：Rf = 3.0 / 6.0 = 0.50.
+    例2：A substance has Rf = 0.85; the solvent front is 8.0 cm. Find the distance moved.
+    解：distance = Rf × solvent front = 0.85 × 8.0 = 6.8 cm.
+    例3：State why Rf is always less than 1.
+    解：The substance cannot move further than the solvent front that carries it, so its distance is always smaller; Rf < 1.
+  国内对照：人教版 高中 必修一「色谱法」
+  考点：计算 Rf；Rf<1
+  可视化：无
+  实验：无
+  易错点：Rf 在 0~1 之间；同一物质同条件下 Rf 相同
+  Spike提示词：Rf 值怎么计算
+  趣味叙事：Spike 量尺：「组分跑几格除溶剂跑几格，Rf 一算，谁是谁一目了然！」
+
+== 12.4.3.1 薄层色谱操作 ==
+  英文术语：thin-layer chromatography, TLC
+  国际定义：In TLC a thin layer of silica gel on a glass plate is used. A pencil baseline is drawn above the solvent level, small spots are placed, and the plate is stood in a closed tank with a shallow layer of solvent. The solvent rises by capillary action and separates the components; spots are located under UV light or by a locating reagent.
+  例题：
+    例1：Describe the key difference between TLC and paper chromatography.
+    解：TLC uses a silica-coated plate (solid stationary phase) instead of paper; it is faster and gives sharper spots, but the principle (different solubilities) is the same.
+    例2：Why is the baseline drawn in pencil above the solvent level?
+    解：Pencil does not dissolve in the solvent; the line must be above the liquid so spots are carried up, not washed off.
+    例3：How are colourless spots located on a TLC plate?
+    解：View under UV light (silica fluoresces) or spray with a locating reagent to reveal the spots.
+  国内对照：人教版 高中 必修一「色谱法」
+  考点：TLC 操作；与纸色谱区别
+  可视化：无
+  实验：无
+  易错点：点样线须低于展开剂液面；展开剂上行分离
+  Spike提示词：薄层色谱和纸色谱有何不同
+  趣味叙事：Spike 涂板：「硅胶板代替滤纸，展开剂爬得快又清，TLC 是色谱快手！」

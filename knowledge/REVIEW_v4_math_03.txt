@@ -1,0 +1,539 @@
+== 2.3.1.1 正系数展开 ==
+  英文术语：expand, distribute, single bracket, bracket
+  国际定义：To expand a single bracket, multiply every term inside the bracket by the term outside it. This is the distributive law of multiplication over addition: a(b + c) = ab + ac.
+  例题：
+    例1：Expand 3(x + 4).
+    解：3(x + 4) = 3 × x + 3 × 4 = 3x + 12.
+    例2：Expand x(x − 5).
+    解：x(x − 5) = x × x − x × 5 = x² − 5x.
+    例3：The area of a rectangle is x(x + 7). Write this as a sum of terms.
+    解：x(x + 7) = x × x + x × 7 = x² + 7x.
+  国内对照：人教版 七下 1.4「去括号」
+  考点：3(x + 4) = 3x + 12；x(x − 5) = x² − 5x
+  可视化：GeoGebra「Area」面积展开
+  实验：无
+  易错点：每一项都要乘；符号随项带
+  Spike提示词：3(x + 4) = ? x(x − 5) = ?
+  趣味叙事：Spike 把 (x+4) 这碗奶酪×3：三碗 x、三碗 4。
+
+== 2.3.1.2 负号分配 ==
+  英文术语：negative distribution, multiply by a negative, -2(x − 3)
+  国际定义：When the term outside the bracket is negative, multiply every term inside by that negative number, reversing the sign of each product: −2(x − 3) = −2x + 6.
+  例题：
+    例1：Expand −2(x − 3).
+    解：−2(x − 3) = −2 × x + (−2) × (−3) = −2x + 6.
+    例2：Expand −(x + 5).
+    解：−(x + 5) = −x − 5.
+    例3：Expand −4(2x − 1) and state the constant term.
+    解：−4(2x − 1) = −8x + 4; the constant term is +4.
+  国内对照：人教版 七下 1.4「去括号」
+  考点：处理括号前的负号
+  可视化：GeoGebra「Area」负号演示
+  实验：无
+  易错点：-2(x − 3) = -2x + 6 不是 -2x − 6
+  Spike提示词：-2(x − 3) = ? 仔细分配每个负号
+  趣味叙事：Spike 把 (x−3) 这碗×-2：「-3 也得乘，得 +6，别写成 -6！」
+
+== 2.3.2.1 FOIL 正项 ==
+  英文术语：expand double brackets, FOIL, binomial product
+  国际定义：To expand two brackets, multiply each term in the first bracket by each term in the second: (a + b)(c + d) = ac + ad + bc + bd. The mnemonic FOIL stands for First, Outer, Inner, Last.
+  例题：
+    例1：Expand (x + 2)(x + 3).
+    解：First x·x = x²; Outer x·3 = 3x; Inner 2·x = 2x; Last 2·3 = 6. So x² + 3x + 2x + 6 = x² + 5x + 6.
+    例2：Expand (x + 1)(x + 4).
+    解：x² + 4x + x + 4 = x² + 5x + 4.
+    例3：Expand (2x + 1)(x + 3).
+    解：2x·x + 2x·3 + 1·x + 1·3 = 2x² + 6x + x + 3 = 2x² + 7x + 3.
+  国内对照：人教版 八上「整式的乘法」
+  考点：(x+2)(x+3) = x² + 5x + 6
+  可视化：GeoGebra「Area」面积矩形
+  实验：无
+  易错点：四项都要；别漏交叉项
+  Spike提示词：(x+2)(x+3) = ? 用 FOIL 一项项算
+  趣味叙事：Spike 叼 (x+2) 和 (x+3) 拼长方形：「四个角落各算一次！」
+
+== 2.3.2.2 含负号与末项 ==
+  英文术语：FOIL with negatives, (x − 2)(x + 3)
+  国际定义：When brackets contain negative terms, apply FOIL carefully using the rules of signs: a negative times a positive is negative, and a negative times a negative is positive. For (x − 2)(x + 3) the constant term is −2 × 3 = −6.
+  例题：
+    例1：Expand (x − 2)(x + 3).
+    解：x² + 3x − 2x − 6 = x² + x − 6.
+    例2：Expand (x − 2)(x − 3).
+    解：x² − 3x − 2x + 6 = x² − 5x + 6 (the last term is +6).
+    例3：Expand (x + 4)(x − 5).
+    解：x² − 5x + 4x − 20 = x² − x − 20.
+  国内对照：人教版 八上「整式的乘法」
+  考点：(x−2)(x−3) 末项 +6（负负得正）
+  可视化：GeoGebra「Area」负号矩形
+  实验：无
+  易错点：(x−2)(x−3) 末项是 +6 不是 -6
+  Spike提示词：(x−2)(x+3) = ? (x−2)(x−3) = ?
+  趣味叙事：Spike 标符号：「-2×+3 是 -6，-2×-3 是 +6，末项看交叉！」
+
+== 2.4.1.1 提公因子 ==
+  英文术语：factorise, common factor, highest common factor (HCF)
+  国际定义：To factorise an expression, write it as a product of its factors by taking out the highest common factor (HCF) of all the terms: 6x + 9 = 3(2x + 3).
+  例题：
+    例1：Factorise 6x + 9.
+    解：HCF of 6x and 9 is 3, so 6x + 9 = 3(2x + 3).
+    例2：Factorise 12x² + 18x.
+    解：HCF is 6x, so 12x² + 18x = 6x(2x + 3).
+    例3：Factorise 4a + 10.
+    解：HCF is 2, so 4a + 10 = 2(2a + 5).
+  国内对照：人教版 八下「提公因式法」
+  考点：提取 HCF/GCF；写括号内剩余
+  可视化：无
+  实验：无
+  易错点：必须把所有项都提取；漏掉某项
+  Spike提示词：把 12x² + 18x 因式化（提最大公因子）
+  趣味叙事：Spike 把 12x² 和 18x 各自的「骨头」拿：「最大公因子 6x！」
+
+== 2.4.1.2 易错与检验 ==
+  英文术语：check by expanding, fully factorised
+  国际定义：An expression is fully factorised when no further common factor remains inside the bracket. To check, expand the answer; it must return to the original expression.
+  例题：
+    例1：Check that 2x(3x + 1) expands correctly.
+    解：2x(3x + 1) = 6x² + 2x, which matches the original, so the factorisation is correct.
+    例2：Is 4x + 8 fully factorised as 2(2x + 4)? Explain.
+    解：No. 2x + 4 still has a common factor 2. Fully factorised it is 4(x + 2).
+    例3：Factorise 15x + 25 and check your answer.
+    解：15x + 25 = 5(3x + 5). Check: 5(3x + 5) = 15x + 25. Correct.
+  国内对照：人教版 八下「提公因式法」
+  考点：验证因式分解正确；判断是否提尽
+  可视化：无
+  实验：无
+  易错点：括号内仍有公因子则未提尽
+  Spike提示词：2x(3x+1) 展开后是什么？提尽了吗？
+  趣味叙事：Spike 倒推：「展开对得上才算完，括号里别留公因子！」
+
+== 2.4.2.1 基本分解 ==
+  英文术语：factorise a quadratic, trinomial, factor pairs
+  国际定义：To factorise x² + bx + c, find two numbers p and q such that p + q = b and pq = c, then write x² + bx + c = (x + p)(x + q).
+  例题：
+    例1：Factorise x² + 5x + 6.
+    解：Need p + q = 5 and pq = 6. The numbers are 2 and 3, so x² + 5x + 6 = (x + 2)(x + 3).
+    例2：Factorise x² + 8x + 15.
+    解：p + q = 8, pq = 15 → 3 and 5. So (x + 3)(x + 5).
+    例3：Factorise x² + 6x + 8.
+    解：p + q = 6, pq = 8 → 2 and 4. So (x + 2)(x + 4).
+  国内对照：人教版 九上 21.2「因式分解」
+  考点：x² + 5x + 6 = (x+2)(x+3)
+  可视化：GeoGebra「Factorise」因式分解验证
+  实验：无
+  易错点：找两数乘 c 加 b；符号要一致
+  Spike提示词：把 x² + 5x + 6 因式化（找两数乘 6 加 5）
+  趣味叙事：Spike 叼 x²：「要找两兄弟乘 6 加 5」，2 和 3 上！
+
+== 2.4.2.2 含负号处理 ==
+  英文术语：negative middle or constant term, factor pairs with signs
+  国际定义：When c is positive and b is negative, both factors are negative (p + q < 0, pq > 0). When c is negative, the two factors have opposite signs (one positive, one negative).
+  例题：
+    例1：Factorise x² − 5x + 6.
+    解：p + q = −5, pq = 6 → −2 and −3. So (x − 2)(x − 3).
+    例2：Factorise x² + x − 6.
+    解：p + q = 1, pq = −6 → 3 and −2. So (x + 3)(x − 2).
+    例3：Factorise x² − 7x + 12.
+    解：p + q = −7, pq = 12 → −3 and −4. So (x − 3)(x − 4).
+  国内对照：人教版 九上 21.2「因式分解」
+  考点：c 正 b 负→两负；c 负→一正一负
+  可视化：GeoGebra「Factorise」负号演示
+  实验：无
+  易错点：符号组合易错（尤其 c 为负）
+  Spike提示词：把 x² − 7x + 12 与 x² + x − 6 因式化
+  趣味叙事：Spike 叼符号牌：「c 负就一正一负，b 负就两负，配对要稳！」
+
+== 2.4.2.3 首项系数不为 1 (Extended) ==
+  英文术语：factorise ax² + bx + c, cross method, grouping
+  国际定义：To factorise ax² + bx + c with a ≠ 1, find two numbers whose product is ac and whose sum is b; use them to split the middle term, then factorise by grouping (or use the cross method).
+  例题：
+    例1：Factorise 2x² + 7x + 3.
+    解：ac = 2 × 3 = 6; need two numbers with product 6 and sum 7 → 6 and 1. 2x² + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3).
+    例2：Factorise 3x² + 10x + 8.
+    解：ac = 24; numbers 6 and 4 (sum 10). 3x² + 6x + 4x + 8 = 3x(x + 2) + 4(x + 2) = (3x + 4)(x + 2).
+    例3：Factorise 2x² + 5x + 2.
+    解：ac = 4; numbers 4 and 1. 2x² + 4x + x + 2 = 2x(x + 1) + 1(x + 1) = (2x + 1)(x + 1).
+  国内对照：人教版 九上 21.2「十字相乘法」
+  考点：2x² + 7x + 3 = (2x+1)(x+3)
+  可视化：GeoGebra「Cross Method」十字相乘
+  实验：无
+  易错点：交叉相乘再相加要等于 b；别漏试组合
+  Spike提示词：把 2x² + 7x + 3 用十字相乘法分解
+  趣味叙事：Spike 画十字：「2×3 与 1×1 交叉相加得 7，凑中了！」
+
+== 2.4.3.1 公式与应用 ==
+  英文术语：difference of two squares, a² − b² = (a + b)(a − b)
+  国际定义：The difference of two squares factorises as a² − b² = (a + b)(a − b). It requires a subtraction between two perfect squares.
+  例题：
+    例1：Factorise x² − 9.
+    解：x² − 9 = x² − 3² = (x + 3)(x − 3).
+    例2：Factorise 16 − y².
+    解：16 − y² = 4² − y² = (4 + y)(4 − y).
+    例3：Factorise x² − 25.
+    解：x² − 25 = (x + 5)(x − 5).
+  国内对照：人教版 八下 提公因式进阶
+  考点：x² − 9 = (x+3)(x−3)
+  可视化：GeoGebra「Difference」平方差面积演示
+  实验：无
+  易错点：必须是减法（a²+b² 不能因式）
+  Spike提示词：4x² − 25 = ? 写成 (2x)² − 5² 再因式
+  趣味叙事：Spike 把 4x² 和 25 两正方形重叠：「差的部分是两个矩形！」
+
+== 2.4.3.2 字母系数 ==
+  英文术语：difference of two squares with coefficients, (ax)² − b²
+  国际定义：The difference of two squares applies to expressions with coefficients: a²x² − b² = (ax + b)(ax − b). First write each term as a square, then apply the rule.
+  例题：
+    例1：Factorise 4x² − 25.
+    解：4x² − 25 = (2x)² − 5² = (2x + 5)(2x − 5).
+    例2：Factorise 9a² − 16b².
+    解：(3a)² − (4b)² = (3a + 4b)(3a − 4b).
+    例3：Factorise 25x² − 4.
+    解：(5x)² − 2² = (5x + 2)(5x − 2).
+  国内对照：人教版 八下 提公因式进阶
+  考点：识别隐藏的平方差形式
+  可视化：GeoGebra「Difference」字母系数
+  实验：无
+  易错点：先写成 ( )² − ( )² 再套公式
+  Spike提示词：9a² − 16b² 如何分解？
+  趣味叙事：Spike 标平方：「(3a)² − (4b)²，直接 (3a+4b)(3a−4b)！」
+
+== 2.5.1.1 化简 ==
+  英文术语：simplify an algebraic fraction, cancel common factors
+  国际定义：To simplify an algebraic fraction, factorise the numerator and denominator and cancel any common factor (a factor, not a term): (x² − 9)/(x + 3) = (x + 3)(x − 3)/(x + 3) = x − 3, for x ≠ −3.
+  例题：
+    例1：Simplify (x² − 9)/(x + 3).
+    解：x² − 9 = (x + 3)(x − 3), so (x + 3)(x − 3)/(x + 3) = x − 3.
+    例2：Simplify (2x² + 4x)/(2x).
+    解：(2x)(x + 2)/(2x) = x + 2.
+    例3：Simplify (x² − 4)/(x − 2).
+    解：(x + 2)(x − 2)/(x − 2) = x + 2.
+  国内对照：人教版 八下「分式」
+  考点：化简 (x²−9)/(x+3) = x−3
+  可视化：无
+  实验：无
+  易错点：约分后约因子不是项
+  Spike提示词：化简 (x²−9)/(x+3) = ?
+  趣味叙事：Spike 叼 (x²−9)：「拆成 (x+3)(x−3)，约掉 (x+3)，剩 (x−3)！」
+
+== 2.5.1.2 乘除运算 ==
+  英文术语：multiply/divide algebraic fractions, reciprocal
+  国际定义：To multiply algebraic fractions, multiply numerators and denominators, then cancel common factors. To divide, multiply by the reciprocal of the second fraction: (a/c) ÷ (b/d) = (a/c) × (d/b) = ad/bc.
+  例题：
+    例1：Simplify (x² − 4)/x × x/(x − 2).
+    解：(x + 2)(x − 2)/x × x/(x − 2) = (x + 2) after cancelling x and (x − 2).
+    例2：Simplify (x² − 1)/(x + 2) ÷ (x − 1).
+    解：= (x + 1)(x − 1)/(x + 2) × 1/(x − 1) = (x + 1)/(x + 2).
+    例3：Simplify (3x/4) × (8/(x + 1)).
+    解：3x × 8 / (4(x + 1)) = 24x/(4(x + 1)) = 6x/(x + 1).
+  国内对照：人教版 八下「分式」
+  考点：分式乘除；因式分解后约分
+  可视化：无
+  实验：无
+  易错点：除法变乘倒数；先因式分解更易约
+  Spike提示词：(x²−4)/(x) × (x)/(x−2) = ?
+  趣味叙事：Spike 翻倒数：「(x+2)(x−2) 配 x，约掉 x 和 (x−2)，剩 x+2！」
+
+== 2.6.1.1 平衡法 ==
+  英文术语：solve a linear equation, balance method
+  国际定义：To solve a linear equation, perform the same operation on both sides to keep the equation balanced, until the variable is isolated: ax + b = c ⇒ x = (c − b)/a.
+  例题：
+    例1：Solve 3x + 5 = 20.
+    解：3x = 20 − 5 = 15; x = 15 ÷ 3 = 5.
+    例2：Solve 2x − 7 = 9.
+    解：2x = 9 + 7 = 16; x = 8.
+    例3：Solve 4x = 28.
+    解：x = 28 ÷ 4 = 7.
+  国内对照：人教版 七上 2.1「一元一次方程」
+  考点：解 ax + b = c 类型
+  可视化：GeoGebra「Balance」天平平衡演示
+  实验：无
+  易错点：移项要变号；除以系数时注意符号
+  Spike提示词：3x + 5 = 20 → x = ?
+  趣味叙事：天平两边：3x + 5 = 20 → 两减 5 → 3x = 15 → x = 5，Spike 叼尺：「两边同时操作！」
+
+== 2.6.1.2 移项技巧 ==
+  英文术语：transpose, change the sign when moving
+  国际定义：To transpose a term, move it to the other side of the equation and change its sign: a term added on one side becomes subtracted on the other, and a term multiplied becomes divided.
+  例题：
+    例1：Solve 2x − 7 = 9 by transposing.
+    解：2x = 9 + 7 = 16; x = 8.
+    例2：Solve 5x + 3 = 2x + 12.
+    解：5x − 2x = 12 − 3 ⇒ 3x = 9 ⇒ x = 3.
+    例3：Solve x/2 = 6.
+    解：x = 6 × 2 = 12.
+  国内对照：人教版 七上 2.1「一元一次方程」
+  考点：熟练移项；含小数/分数系数
+  可视化：GeoGebra「Balance」
+  实验：无
+  易错点：移项与两边同减等价，但易忘变号
+  Spike提示词：2x − 7 = 9，用移项求 x
+  趣味叙事：Spike 搬项：「-7 搬右边变 +7，2x=16，x=8！」
+
+== 2.6.2.1 去括号再解 ==
+  英文术语：equations with brackets, expand first
+  国际定义：To solve an equation with brackets, first expand the brackets using the distributive law, then collect like terms and solve.
+  例题：
+    例1：Solve 2(x + 3) = 14.
+    解：2x + 6 = 14; 2x = 8; x = 4.
+    例2：Solve 3(x − 2) = 9.
+    解：3x − 6 = 9; 3x = 15; x = 5.
+    例3：Solve 4(x + 1) = 20.
+    解：4x + 4 = 20; 4x = 16; x = 4.
+  国内对照：人教版 七下 一元一次方程进阶
+  考点：2(x + 3) = 14 → 2x + 6 = 14 → x = 4
+  可视化：无
+  实验：无
+  易错点：先去括号再移项；不要先除
+  Spike提示词：解 2(x + 3) = 14：先展开还是先除？
+  趣味叙事：Spike 叼 2(x+3)：先拆括号得 2x+6=14，再解 x=4。
+
+== 2.6.2.2 负号括号 ==
+  英文术语：equation with a negative bracket, expand carefully
+  国际定义：When a bracket has a minus sign in front, expand it by changing the sign of every term inside, then solve the equation.
+  例题：
+    例1：Solve 3 − (x − 2) = 7.
+    解：3 − x + 2 = 7 ⇒ 5 − x = 7 ⇒ −x = 2 ⇒ x = −2.
+    例2：Solve 10 − 2(x + 1) = 4.
+    解：10 − 2x − 2 = 4 ⇒ 8 − 2x = 4 ⇒ −2x = −4 ⇒ x = 2.
+    例3：Solve 5 − (3 − x) = 1.
+    解：5 − 3 + x = 1 ⇒ 2 + x = 1 ⇒ x = −1.
+  国内对照：人教版 七下 一元一次方程进阶
+  考点：3 − (x − 2) = 7 类方程
+  可视化：无
+  实验：无
+  易错点：去负号括号别漏变号
+  Spike提示词：3 − (x − 2) = 7，求 x
+  趣味叙事：Spike 去负号：「3 − x + 2 = 7 → 5 − x = 7 → x = −2，符号要翻！」
+
+== 2.6.3.1 消分母 ==
+  英文术语：solve fractional equations, multiply through by the LCM
+  国际定义：To solve an equation containing fractions, multiply every term by the lowest common multiple (LCM) of the denominators to clear the fractions, then solve.
+  例题：
+    例1：Solve x/2 + x/3 = 5.
+    解：LCM is 6. 6(x/2) + 6(x/3) = 6 × 5 ⇒ 3x + 2x = 30 ⇒ 5x = 30 ⇒ x = 6.
+    例2：Solve x/4 = 3.
+    解：x = 12.
+    例3：Solve (x + 1)/2 = 4.
+    解：x + 1 = 8 ⇒ x = 7.
+  国内对照：人教版 七下 分式方程
+  考点：(x/2) + (x/3) = 5 → 3x + 2x = 30 → x = 6
+  可视化：无
+  实验：无
+  易错点：公分母要找对；每一项都乘
+  Spike提示词：解 (x/2) + (x/3) = 5：公分母多少？
+  趣味叙事：Spike 叼公分母 6：两边都×6，Tom 和 Jerry 都看清了。
+
+== 2.6.3.2 检验 ==
+  英文术语：check the solution, extraneous solution
+  国际定义：To check a solution, substitute it back into the original equation. For rational (fractional) equations, reject any solution that makes a denominator equal to zero.
+  例题：
+    例1：Check that x = 6 is a solution of x/2 + x/3 = 5.
+    解：6/2 + 6/3 = 3 + 2 = 5. True, so x = 6 is correct.
+    例2：Solve 2/x = 3/(x + 1) and check.
+    解：2(x + 1) = 3x ⇒ 2x + 2 = 3x ⇒ x = 2. Check: x ≠ 0 and x + 1 ≠ 0, and 2/2 = 1 = 3/3. Valid.
+    例3：A student finds x = 2 for 1/(x − 2) = 3. Explain why it must be rejected.
+    解：x = 2 makes the denominator x − 2 = 0, so the expression is undefined; reject it.
+  国内对照：人教版 七下 分式方程
+  考点：验证解不使分母为 0
+  可视化：无
+  实验：无
+  易错点：分母为 0 的解要舍去
+  Spike提示词：解 (2/x) = (3/(x+1)) 后如何检验？
+  趣味叙事：Spike 代回：「x 别让分母变 0，否则奶酪消失！」
+
+== 2.7.1.1 不等式解法 ==
+  英文术语：solve a linear inequality, reverse the inequality sign
+  国际定义：Solve an inequality using the same steps as an equation, but when you multiply or divide both sides by a negative number, reverse the direction of the inequality sign.
+  例题：
+    例1：Solve 2x + 3 < 11.
+    解：2x < 8 ⇒ x < 4.
+    例2：Solve −x > 3.
+    解：Multiply by −1 and reverse the sign: x < −3.
+    例3：Solve 4 − 3x ≤ 10.
+    解：−3x ≤ 6 ⇒ x ≥ −2 (reverse because of division by −3).
+  国内对照：人教版 七下 一元一次不等式
+  考点：2x + 3 < 11 → x < 4；-x > 3 → x < -3
+  可视化：GeoGebra「Number Line」数轴不等式
+  实验：无
+  易错点：乘/除负数翻转方向
+  Spike提示词：-2x > 6 → ? 不等号要不要翻转？
+  趣味叙事：Spike 叼「-2x > 6」，Tom 说「-2 比 6 大？」，Spike 翻转：「除以负数要翻！」
+
+== 2.7.1.2 数轴与区间 ==
+  英文术语：represent an inequality on a number line, open and closed circles
+  国际定义：On a number line, use an open circle (○) for < or > and a closed (filled) circle (●) for ≤ or ≥; draw an arrow in the direction of the solution set.
+  例题：
+    例1：Show x ≤ 4 on a number line.
+    解：Closed circle at 4, arrow pointing left.
+    例2：Show x > −1 on a number line.
+    解：Open circle at −1, arrow pointing right.
+    例3：Write the inequality shown by a closed circle at 2 with arrow left.
+    解：x ≤ 2.
+  国内对照：人教版 七下 一元一次不等式
+  考点：在数轴上表示解集
+  可视化：GeoGebra「Number Line」不等式区间
+  实验：无
+  易错点：实心/空心圈别画反
+  Spike提示词：把 x ≤ 4 画在数轴上
+  趣味叙事：Spike 涂实心圈：「4 自己也算，画实心；往左全包！」
+
+== 2.8.1.1 代入求值 ==
+  英文术语：substitute into a formula, evaluate
+  国际定义：To evaluate a formula, replace each letter with its given numerical value (using brackets for negatives) and calculate the result following the order of operations.
+  例题：
+    例1：Given A = ½bh, find A when b = 4 and h = 5.
+    解：A = ½ × 4 × 5 = 10.
+    例2：Given v = u + at, find v when u = 5, a = −2, t = 3.
+    解：v = 5 + (−2) × 3 = 5 − 6 = −1.
+    例3：Given P = 2l + 2w, find P when l = 6, w = 3.
+    解：P = 2(6) + 2(3) = 12 + 6 = 18.
+  国内对照：人教版 七上 代数式求值
+  考点：A = ½bh，b=4, h=5 → A = 10
+  可视化：无
+  实验：无
+  易错点：负数代入用括号；平方和立方都要算全
+  Spike提示词：v = u + at，u=5, a=−2, t=3 → v = ?
+  趣味叙事：Spike 把 u=5、a=−2、t=3 喂给公式：5 + (−2)×3 = −1。
+
+== 2.8.1.2 代入注意 ==
+  英文术语：use brackets for negative values, order of operations
+  国际定义：When substituting a negative number into a formula, always enclose it in brackets so that the sign and the order of operations are kept correct. For example, x² with x = −3 is (−3)² = 9.
+  例题：
+    例1：Evaluate x² − 2x when x = −3.
+    解：(−3)² − 2(−3) = 9 + 6 = 15.
+    例2：Evaluate y² when y = −5.
+    解：(−5)² = 25 (not −25).
+    例3：Evaluate 3 − a when a = −4.
+    解：3 − (−4) = 3 + 4 = 7.
+  国内对照：人教版 七上 代数式求值
+  考点：避免符号错误
+  可视化：无
+  实验：无
+  易错点：x² 当 x=−3 是 9 不是 −9
+  Spike提示词：x=−3 时 x² − 2x 等于多少？注意括号
+  趣味叙事：Spike 叼括号：「(-3)²=9，可别写成 -9，差一条命！」
+
+== 2.8.2.1 基本变形 ==
+  英文术语：rearrange a formula, change the subject
+  国际定义：To change the subject of a formula, perform inverse operations on both sides until the required letter stands alone. For example, from v = u + at, make t the subject: t = (v − u)/a.
+  例题：
+    例1：Make h the subject of A = ½bh.
+    解：2A = bh ⇒ h = 2A/b.
+    例2：Make t the subject of v = u + at.
+    解：v − u = at ⇒ t = (v − u)/a.
+    例3：Make x the subject of y = 3x + 1.
+    解：y − 1 = 3x ⇒ x = (y − 1)/3.
+  国内对照：人教版 八上 公式变形
+  考点：v = u + at → t = (v−u)/a
+  可视化：无
+  实验：无
+  易错点：两边同加减乘除要均衡
+  Spike提示词：A = ½bh → 解出 h = ?
+  趣味叙事：Spike 叼公式：A = ½bh → 两边 ×2 → 2A = bh → 两边 /b → h = 2A/b。
+
+== 2.8.2.2 含分式变形 ==
+  英文术语：change the subject when it is in the denominator, cross multiply
+  国际定义：When the subject appears in a denominator, first clear the fraction by cross multiplying (or multiplying both sides by the denominator), then rearrange. From 1/f = 1/u + 1/v, f = uv/(u + v).
+  例题：
+    例1：Make f the subject of 1/f = 1/u + 1/v.
+    解：1/f = (v + u)/(uv) ⇒ f = uv/(u + v).
+    例2：Make r the subject of v = 1/r.
+    解：r = 1/v.
+    例3：Make x the subject of y = 2/(x + 1).
+    解：y(x + 1) = 2 ⇒ x + 1 = 2/y ⇒ x = 2/y − 1.
+  国内对照：人教版 八上 公式变形
+  考点：1/f = 1/u + 1/v 类公式变形
+  可视化：无
+  实验：无
+  易错点：交叉相乘后符号管理
+  Spike提示词：由 1/f = 1/u + 1/v 解出 f
+  趣味叙事：Spike 交叉乘：「先通分再取倒数，f = uv/(u+v)，镜像清晰！」
+
+== 2.9.1.1 公式推导 ==
+  英文术语：nth term of a linear sequence, Tₙ = an + b
+  国际定义：For a linear (arithmetic) sequence, the nth term is Tₙ = an + b, where a is the common difference (the amount added each step) and b is found by using the value of the first term.
+  例题：
+    例1：Find the nth term of 3, 7, 11, 15, …
+    解：Common difference a = 4. Tₙ = 4n + b. With n = 1, T₁ = 3 ⇒ 4 + b = 3 ⇒ b = −1. So Tₙ = 4n − 1.
+    例2：Find the nth term of 2, 5, 8, 11, …
+    解：a = 3; Tₙ = 3n + b; T₁ = 2 ⇒ 3 + b = 2 ⇒ b = −1. So Tₙ = 3n − 1.
+    例3：Find the 10th term of 2, 5, 8, 11, …
+    解：Tₙ = 3n − 1 ⇒ T₁₀ = 3(10) − 1 = 29.
+  国内对照：人教版 八下 找规律
+  考点：3, 7, 11, 15… → Tₙ = 4n − 1
+  可视化：GeoGebra「Sequence」等差数列点列
+  实验：无
+  易错点：检验 n=1 时 Tₙ 是否等于首项
+  Spike提示词：求 2, 5, 8, 11… 的第 n 项公式；T₁₀ = ?
+  趣味叙事：Spike 叼数列「+3」一直加，Jerry 数到第 10 项「29！」
+
+== 2.9.1.2 反向求项 ==
+  英文术语：find n for a given term, decide if a number is in the sequence
+  国际定义：To test whether a number k belongs to a sequence with nth term Tₙ, solve Tₙ = k for n. If n is a positive integer, k is in the sequence; otherwise it is not.
+  例题：
+    例1：Is 50 a term of the sequence Tₙ = 4n − 1?
+    解：4n − 1 = 50 ⇒ 4n = 51 ⇒ n = 12.75, not a positive integer, so 50 is not in the sequence.
+    例2：Is 35 a term of Tₙ = 3n − 1?
+    解：3n − 1 = 35 ⇒ 3n = 36 ⇒ n = 12, a positive integer, so 35 is the 12th term.
+    例3：Which term of 5, 8, 11, … equals 32?
+    解：Tₙ = 3n + 2; 3n + 2 = 32 ⇒ 3n = 30 ⇒ n = 10.
+  国内对照：人教版 八下 找规律
+  考点：判断 50 是否为序列项
+  可视化：GeoGebra「Sequence」
+  实验：无
+  易错点：n 必须是正整数，否则该数不在序列
+  Spike提示词：序列 Tₙ = 4n−1，50 在其中吗？
+  趣味叙事：Spike 解方程：「4n−1=50 → n=12.75，非整数，Tom 的 50 不在列！」
+
+== 2.9.2.1 等差数列 AP ==
+  英文术语：arithmetic sequence (AP), common difference d
+  国际定义：An arithmetic sequence (AP) is a sequence in which each term is obtained by adding a fixed constant d (the common difference) to the previous term: a, a + d, a + 2d, … The nth term is a + (n − 1)d.
+  例题：
+    例1：An AP has first term 3 and common difference 4. Find the 10th term.
+    解：T₁₀ = 3 + (10 − 1) × 4 = 3 + 36 = 39.
+    例2：Write the first four terms of an AP with a = 5, d = −2.
+    解：5, 3, 1, −1.
+    例3：Find the common difference of 11, 15, 19, 23, …
+    解：d = 15 − 11 = 4.
+  国内对照：人教版 高一 必修五 数列
+  考点：写 AP 通项；求指定项
+  可视化：GeoGebra「AP vs GP」增长曲线
+  实验：无
+  易错点：d 可正可负
+  Spike提示词：AP 首项 3 公差 4，第 10 项？
+  趣味叙事：Spike 叼 AP「匀速跑」，Tom 每步加 4，稳如老狗。
+
+== 2.9.2.2 等比数列 GP ==
+  英文术语：geometric sequence (GP), common ratio r
+  国际定义：A geometric sequence (GP) is a sequence in which each term is obtained by multiplying the previous term by a fixed non-zero constant r (the common ratio): a, ar, ar², … The nth term is arⁿ⁻¹.
+  例题：
+    例1：A GP begins 3, 6, 12, 24, … State its type, common ratio, and find the 10th term.
+    解：It is a GP with r = 2. T₁₀ = 3 × 2⁹ = 3 × 512 = 1536.
+    例2：Write the first four terms of a GP with a = 2, r = 3.
+    解：2, 6, 18, 54.
+    例3：Find the common ratio of 5, 10, 20, 40, …
+    解：r = 10/5 = 2.
+  国内对照：人教版 高一 必修五 数列
+  考点：写 GP 通项；求指定项
+  可视化：GeoGebra「AP vs GP」增长曲线
+  实验：无
+  易错点：r=1 时是常数列；r 可为分数
+  Spike提示词：3, 6, 12, 24… 是 AP 还是 GP？公比？T₁₀ = ?
+  趣味叙事：Spike 叼 GP「坐火箭」，Jerry 越涨越快，Tom 追不上。
+
+== 2.9.2.3 AP 与 GP 比较 ==
+  英文术语：compare AP and GP, linear vs exponential growth
+  国际定义：An AP grows by adding a constant (linear growth); a GP grows by multiplying by a constant (exponential growth). Starting from the same value, the GP eventually overtakes the AP for r > 1.
+  例题：
+    例1：An AP starts at 10 with d = 5; a GP starts at 2 with r = 3. Find the 5th term of each.
+    解：AP: T₅ = 10 + 4 × 5 = 30. GP: T₅ = 2 × 3⁴ = 2 × 81 = 162. Here the GP is already larger.
+    例2：At n = 1, which is larger, the AP term (10) or the GP term (2)?
+    解：AP term = 10, GP term = 2, so the AP is larger at the start.
+    例3：Explain in words why a GP with r = 2 eventually beats any AP.
+    解：Each GP step multiplies by 2, so the terms double repeatedly; an AP only adds a fixed amount, so it cannot keep up.
+  国内对照：人教版 高一 必修五 数列
+  考点：比较两类序列增长；识别题型
+  可视化：GeoGebra「AP vs GP」对比曲线
+  实验：无
+  易错点：短期 AP 可能更大，长期 GP 胜出
+  Spike提示词：AP 首项 10 公差 5 与 GP 首项 2 公比 3，何时 GP 超过 AP？
+  趣味叙事：Spike 比曲线：「开头 AP 领先，后来 GP 一飞冲天！」

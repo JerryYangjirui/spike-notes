@@ -1,0 +1,431 @@
+== 4.2.1.1 公式 ==
+  英文术语：electrical power, P = VI, watt
+  国际定义：Electrical power P is the rate at which electrical energy is transferred or converted: P = VI, where V is the potential difference in volts and I is the current in amperes. The unit is the watt (W). Substituting V = IR gives the alternative forms P = I²R = V²/R.
+  例题：
+    例1：A lamp is connected to a 12 V supply and carries a current of 2.5 A. Calculate the power of the lamp.
+    解：P = VI = 12 × 2.5 = 30 W.
+    例2：A heater is rated 1000 W and operates at 220 V. Determine the current through it.
+    解：I = P/V = 1000 / 220 = 4.55 A (to 3 s.f.).
+    例3：A 60 W bulb is connected across 240 V. Find the current.
+    解：I = P/V = 60 / 240 = 0.25 A.
+  国内对照：人教版 九「电功率」
+  考点：P=VI 计算；推导式选用
+  可视化：GeoGebra「Power Calc」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：P 大不一定 I 大(还看 V)；用对推导式
+  Spike提示词：1000W 电器 220V 电流多少？
+  趣味叙事：Spike 看铭牌：「1000 除 220 ≈ 4.5 安，功率大电流也得跟上！」
+
+== 4.2.1.2 推导式 ==
+  英文术语：P = I²R = V²/R
+  国际定义：By substituting V = IR into P = VI we obtain P = I²R, useful when current I and resistance R are known. Rearranging gives P = V²/R, useful when voltage V and resistance R are known. In series circuits the current is common, so P = I²R compares powers; in parallel circuits the voltage is common, so P = V²/R compares powers.
+  例题：
+    例1：A resistor of 8 Ω carries a current of 3 A. Calculate the power dissipated using P = I²R.
+    解：P = I²R = 3² × 8 = 9 × 8 = 72 W.
+    例2：Two lamps of resistance 10 Ω and 20 Ω are connected in parallel across 12 V. Which is brighter?
+    解：P = V²/R, so P₁ = 12²/10 = 14.4 W, P₂ = 12²/20 = 7.2 W. The 10 Ω lamp is brighter.
+    例3：A 5 Ω resistor has 4 A through it. Find P using P = I²R and check with P = V²/R.
+    解：V = IR = 4 × 5 = 20 V; P = I²R = 16 × 5 = 80 W; P = V²/R = 400/5 = 80 W (same).
+  国内对照：人教版 九「电功率」
+  考点：按已知量选 P=VI / I²R / V²R
+  可视化：GeoGebra「Power Derive」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：串选用 I²R（I 同）；并选用 V²/R（V 同）
+  Spike提示词：一样电压下两灯，电阻大的更亮还是暗？
+  趣味叙事：Spike 比灯：「并联同压，P=V²/R，电阻大的反而暗，R 越小越亮！」
+
+== 4.2.2.1 公式 ==
+  英文术语：electrical energy, E = VIt, joule
+  国际定义：The electrical energy transferred in time t is E = VIt = Pt, where V is in volts, I in amperes and t in seconds. The SI unit is the joule (J). For household billing the kilowatt-hour is used, with E(kWh) = P(kW) × t(h).
+  例题：
+    例1：A 220 V appliance carries 5 A for 10 s. Calculate the energy transferred in joules.
+    解：E = VIt = 220 × 5 × 10 = 11 000 J.
+    例2：A 2 kW heater runs for 3 hours. Calculate the energy used in kWh.
+    解：E = Pt = 2 × 3 = 6 kWh.
+    例3：A 60 W bulb is on for 5 minutes. Find the energy in joules.
+    解：t = 5 × 60 = 300 s; E = Pt = 60 × 300 = 18 000 J.
+  国内对照：人教版 九「电功」「电功率」
+  考点：E=VIt 计算；与功率关系
+  可视化：GeoGebra「Energy Calc」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：E=Pt 单位要统一；J 与 kWh 别混
+  Spike提示词：220V 5A 用 10s 耗多少焦？
+  趣味叙事：Spike 算电费：「220×5×10 = 11000 焦，积少成多，骨头电费也惊人！」
+
+== 4.2.2.2 焦与千瓦时 ==
+  英文术语：joule vs kWh, 1 kWh = 3.6×10⁶ J
+  国际定义：One watt is one joule per second, so 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. The joule is used for small transfers; the kilowatt-hour is the unit charged by electricity suppliers, where 1 kWh is the energy used by a 1 kW device in 1 hour.
+  例题：
+    例1：Convert 1.08 × 10⁷ J into kWh.
+    解：1.08 × 10⁷ / 3.6 × 10⁶ = 3.0 kWh.
+    例2：A device uses 2.5 kWh of energy. Express this in joules.
+    解：2.5 × 3.6 × 10⁶ = 9.0 × 10⁶ J.
+    例3：How many joules are in 0.5 kWh?
+    解：0.5 × 3.6 × 10⁶ = 1.8 × 10⁶ J.
+  国内对照：人教版 九「电功」
+  考点：J ↔ kWh 换算；算电费
+  可视化：GeoGebra「J-kWh」图
+  实验：无
+  易错点：1 kWh = 3.6e6 J；计费用 kWh
+  Spike提示词：1.08e7 J 等于多少度电？
+  趣味叙事：Spike 翻表：「除以 3.6e6 得 3 度，电表跳三格，Tom 肉疼！」
+
+== 4.2.3.1 电费计算 ==
+  英文术语：kilowatt-hour, cost = kW × h × price
+  国际定义：The cost of electrical energy is found from the energy used (in kWh) multiplied by the price per kWh: cost = power(kW) × time(h) × price per kWh. The power must be in kW and the time in hours before multiplying.
+  例题：
+    例1：A 1000 W heater is used for 2 hours. The price is $0.15 per kWh. Find the cost.
+    解：P = 1.0 kW, E = 1.0 × 2 = 2 kWh, cost = 2 × 0.15 = $0.30.
+    例2：A 60 W bulb is left on for 10 hours at $0.20 per kWh. Calculate the cost.
+    解：P = 0.060 kW, E = 0.060 × 10 = 0.60 kWh, cost = 0.60 × 0.20 = $0.12.
+    例3：A 2.5 kW oven runs for 1.5 h at $0.12 per kWh. Find the cost.
+    解：E = 2.5 × 1.5 = 3.75 kWh, cost = 3.75 × 0.12 = $0.45.
+  国内对照：人教版 九「电功率」(电能计量)
+  考点：kWh 换算；算电费；节能
+  可视化：GeoGebra「kWh Cost」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：时间用小时功率用 kW；别用 W 直接乘
+  Spike提示词：1000W 电器 2 小时耗几度电？
+  趣味叙事：Spike 掐表：「1 千瓦×2 小时 = 2 度，钱包瘦身两格，Tom 关灯！」
+
+== 4.2.3.2 节能 ==
+  英文术语：energy saving, lower power
+  国际定义：The energy used by an appliance is E = Pt. Energy is saved by reducing power P (e.g. using an LED lamp instead of a filament lamp for the same brightness) or by reducing the time t the appliance is on. A lower power rating for the same light output reduces the cost.
+  例题：
+    例1：A filament lamp (60 W) and an LED lamp (8 W) give the same brightness for 5 h. Find the energy saved by the LED in kWh.
+    解：E_fil = 0.060 × 5 = 0.30 kWh; E_led = 0.008 × 5 = 0.040 kWh; saved = 0.30 − 0.040 = 0.26 kWh.
+    例2：Explain one way to reduce the energy used by a television.
+    解：Turn it off (or reduce viewing time) so t decreases, lowering E = Pt.
+    例3：Two lamps, 40 W and 100 W, are each on 3 h. Which uses more energy and by how much?
+    解：E₁ = 0.040 × 3 = 0.12 kWh; E₂ = 0.100 × 3 = 0.30 kWh; the 100 W lamp uses 0.18 kWh more.
+  国内对照：人教版 九「电功率」
+  考点：提节能措施；比较耗电
+  可视化：GeoGebra「Save Energy」图
+  实验：无
+  易错点：省电看能量=Pt 不是只看功率
+  Spike提示词：怎么让电视少耗电？
+  趣味叙事：Spike 关电视：「功率不变就缩短时长，或换低功耗屏，度度皆辛苦！」
+
+== 4.2.4.1 保险丝原理 ==
+  英文术语：fuse, overcurrent, rating
+  国际定义：A fuse is a thin wire in a holder that melts and breaks the circuit when the current exceeds its rated value. It is placed in series with the live wire. The fuse rating should be just above the normal operating current so it protects the circuit from overcurrent and fire.
+  例题：
+    例1：A circuit normally carries 3 A. State a suitable fuse rating.
+    解：A 5 A fuse is suitable (just above 3 A, below a dangerous level).
+    例2：Explain why a fuse protects against overloading.
+    解：If current exceeds the rating, the fuse wire overheats and melts, breaking the circuit and stopping the current.
+    例3：A 13 A fuse is fitted but the normal current is 3 A. State a problem with this choice.
+    解：13 A is far above 3 A, so it may not melt during a fault, failing to protect the circuit.
+  国内对照：人教版 九「安全用电」
+  考点：选保险丝(额定电流)；过流保护原理
+  可视化：GeoGebra「Fuse」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：保险丝串联在火线；额定电流选恰当非越大越好
+  Spike提示词：电路正常 3A，选几安保险丝合适？
+  趣味叙事：Tom 开太多电器跳闸，Spike 叼保险丝：「超 5A 就断，保护你别被电成爆炸头！」
+
+== 4.2.4.2 选用原则 ==
+  英文术语：rating choice, just above normal
+  国际定义：The correct fuse rating is the smallest standard value that is greater than the normal operating current but much less than a dangerous fault current. If too high it will not blow in a fault; if too low it blows during normal use.
+  例题：
+    例1：An appliance normally draws 2.0 A. Which fuse, 3 A or 13 A, is better? Explain.
+    解：The 3 A fuse is better: it is just above 2 A and will blow in most faults, whereas 13 A is too high to protect.
+    例2：State the reason a 1 A fuse is unsuitable for a 2 A device.
+    解：The normal current (2 A) exceeds 1 A, so the fuse would melt during ordinary use.
+    例3：A circuit works at 4 A. Choose between 5 A and 10 A fuses. Give a reason.
+    解：Choose 5 A: just above 4 A, so it protects without nuisance blowing; 10 A is too high.
+  国内对照：人教版 九「安全用电」
+  考点：判断保险丝规格是否合适
+  可视化：GeoGebra「Fuse Pick」图
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：过大不起保护；过小常误断
+  Spike提示词：工作 2A，买 13A 保险丝行吗？
+  趣味叙事：Spike 摇头：「13A 太大，短路也不断，该用 3A 才灵敏，安全第一条！」
+
+== 4.2.5.1 地线作用 ==
+  英文术语：earthing, earth wire, safety
+  国际定义：The earth wire connects the metal case of an appliance to the ground. If a live wire touches the case, the current flows to earth through the low-resistance earth wire, blowing the fuse and disconnecting the supply, so the case does not become live and cause electric shock.
+  例题：
+    例1：Explain the purpose of the earth wire in a washing machine.
+    解：If the live wire touches the metal case, current goes to earth through the earth wire, blowing the fuse and making the case safe to touch.
+    例2：State what happens to the fuse when a fault sends current to earth.
+    解：The large fault current blows the fuse, breaking the circuit.
+    例3：Why must earthed appliances have a metal case?
+    解：A metal case can become live if a fault occurs; earthing safely drains this fault current away.
+  国内对照：人教版 九「安全用电」
+  考点：地线作用；触电防护
+  可视化：无
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：地线防外壳带电；接在地线端子
+  Spike提示词：洗衣机金属壳为什么要接地线？
+  趣味叙事：Spike 接底线：「漏电一键导入大地，摸壳不麻，Tom 洗澡也安全！」
+
+== 4.2.5.2 双重绝缘 ==
+  英文术语：double insulation, □ symbol
+  国际定义：Double-insulated appliances have two layers of insulating material (or a non-conducting case) and need no earth wire. They are marked with the double-square symbol. Because the user cannot touch any live part or conducting case, earthing is unnecessary.
+  例题：
+    例1：A hairdryer has a plastic case and the double-square symbol. State whether it needs an earth wire.
+    解：No earth wire is needed because double insulation prevents the user touching live parts.
+    例2：Identify the symbol that shows an appliance is double insulated.
+    解：The double-square (two nested squares) symbol.
+    例3：Explain why a plastic-cased drill is safe without an earth wire.
+    解：The plastic case is an insulator, so even if a fault occurs the user cannot touch a live conductor.
+  国内对照：人教版 九「安全用电」
+  考点：识别双重绝缘标识；免接地原因
+  可视化：无
+  实验：PhET「Circuit Construction Kit (DC)」
+  易错点：双重绝缘(回字标)可免接地；塑料外壳辅助
+  Spike提示词：塑料壳吹风机还要地线吗？
+  趣味叙事：Spike 举吹风机：「双层绝缘回字标，漏电也传不到手，免接地照样安全！」
+
+== 4.3.1.1 磁极作用 ==
+  英文术语：magnet, N/S poles, attract/repel
+  国际定义：A magnet has two poles, a north-seeking (N) pole and a south-seeking (S) pole. Like poles repel and unlike poles attract. The magnetic field is represented by field lines whose direction is the direction of the force on a free N pole, from N to S outside the magnet.
+  例题：
+    例1：Two bar magnets are placed with their N poles facing. State what happens.
+    解：They repel, because like poles (N–N) repel.
+    例2：A N pole is brought near an S pole. State the force.
+    解：They attract, because unlike poles (N–S) attract.
+    例3：A compass is placed near a magnet's N pole. Which pole of the compass points away?
+    解：The compass N pole is repelled and points away from the magnet's N pole.
+  国内对照：人教版 九「磁现象」
+  考点：磁极作用；画磁感线
+  可视化：GeoGebra「Field Lines」图
+  实验：PhET「Magnet and Compass」
+  易错点：磁场方向是小磁针 N 极受力向；磁感线闭合
+  Spike提示词：两根 N 极相对会怎样？
+  趣味叙事：Spike 举两磁：「N 对 N 互相推，谁也不让，斗牛梗最懂顶牛！」
+
+== 4.3.1.2 磁场方向 ==
+  英文术语：field lines, N to S outside
+  国际定义：Magnetic field lines show the direction and strength of a field. Outside a magnet they run from the N pole to the S pole; inside they run from S to N, forming closed loops. The closer the lines, the stronger the field. Field lines never cross.
+  例题：
+    例1：State the direction of the magnetic field just outside the N pole of a bar magnet.
+    解：From N to S (leaving the N pole and entering the S pole).
+    例2：Where is the magnetic field strongest around a bar magnet?
+    解：Where the field lines are closest together, near the poles.
+    例3：Explain why magnetic field lines cannot cross.
+    解：At any point the field has one direction; crossing lines would mean two directions, which is impossible.
+  国内对照：人教版 九「磁现象」
+  考点：判断磁场方向；读磁感线疏密
+  可视化：GeoGebra「Field Dir」图
+  实验：PhET「Magnet and Compass」
+  易错点：内部 S→N；方向是 N 极受力方向
+  Spike提示词：小磁针在条形磁体外面指向哪？
+  趣味叙事：Spike 放指南针：「针尖 N 顺着磁感线从 N 溜到 S，指路不迷向！」
+
+== 4.3.2.1 结构与强弱 ==
+  英文术语：electromagnet, solenoid, core
+  国际定义：An electromagnet is a coil of wire (solenoid) wrapped around a soft-iron core. When current flows, the coil produces a magnetic field; the iron core increases it. The field strength increases with current and with number of turns, and disappears when the current is switched off.
+  例题：
+    例1：State two ways to make an electromagnet stronger.
+    解：Increase the current, or increase the number of turns on the coil.
+    例2：What happens to the magnetism when the current is switched off?
+    解：The magnetic field disappears, because there is no current to produce it.
+    例3：Why is a soft-iron core used rather than steel?
+    解：Soft iron is easily magnetised and demagnetised, so the electromagnet switches on and off quickly.
+  国内对照：人教版 九「电生磁」
+  考点：电磁铁强弱因素；可开关
+  可视化：GeoGebra「Solenoid」图
+  实验：PhET「Faraday's Law」
+  易错点：断电磁性消失；铁芯增磁非永磁
+  Spike提示词：怎么让电磁铁吸力更强？
+  趣味叙事：Spike 绕线圈通电极化：「电流大、匝数多，磁力暴涨，松手就断电变回乖狗！」
+
+== 4.3.2.2 应用 ==
+  英文术语：relay, crane, switch
+  国际定义：Electromagnets are used in relays (to switch a circuit remotely), in electromagnetic cranes (to lift and release magnetic scrap), in electric bells and in loudspeakers. Their key advantage is that the magnetism can be switched on and off by controlling the current.
+  例题：
+    例1：Explain one advantage of using an electromagnet in a scrapyard crane.
+    解：Current on attracts the scrap; current off releases it, so loads are picked up and dropped without manual effort.
+    例2：State the use of a relay.
+    解：A relay uses a small current in one circuit to switch a larger current in another circuit.
+    例3：Give two everyday devices that contain electromagnets.
+    解：Electric bell and loudspeaker (also relay, crane).
+  国内对照：人教版 九「电磁铁」应用
+  考点：举电磁铁应用；说明可控优点
+  可视化：GeoGebra「Electro Use」图
+  实验：PhET「Faraday's Law」
+  易错点：优势在"通电才有磁性"可控；非永磁
+  Spike提示词：废品站用电磁铁吊废铁有什么好处？
+  趣味叙事：Spike 吊铁块：「通电吸起断电就掉，装卸不用手，懒人福音！」
+
+== 4.3.3.1 效应 ==
+  英文术语：motor effect, force on wire
+  国际定义：The motor effect is the force exerted on a current-carrying conductor placed in a magnetic field. The force is perpendicular to both the current direction and the magnetic field direction. This effect is the basis of electric motors (electrical energy to kinetic energy).
+  例题：
+    例1：State the name of the effect that produces a force on a wire carrying current in a magnetic field.
+    解：The motor effect.
+    例2：What energy transfer occurs in a device using the motor effect?
+    解：Electrical energy is converted into kinetic (mechanical) energy.
+    例3：Is the force on the wire parallel or perpendicular to the magnetic field?
+    解：Perpendicular to both the current and the magnetic field.
+  国内对照：人教版 九「电动机」(磁场对电流的作用)
+  考点：电动机效应；力方向判定
+  可视化：GeoGebra「Motor Effect」图
+  实验：PhET「Magnet and Compass」
+  易错点：力垂直电流与磁场；电→力(电动机)
+  Spike提示词：通电导线在磁场里为什么会被推走？
+  趣味叙事：Spike 通电动线：「电生磁和原磁场掐架，把线推出去，这就是电动机踢腿！」
+
+== 4.3.3.2 力的大小 ==
+  英文术语：F ∝ B I L, factors
+  国际定义：The force F on a current-carrying conductor in a magnetic field is proportional to the magnetic flux density B, the current I and the length L of wire in the field: F = BIL when the wire is perpendicular to the field. The force is greatest when the wire is at 90° to the field and zero when parallel to it.
+  例题：
+    例1：A wire of length 0.20 m carries 3.0 A perpendicular to a field of 0.50 T. Calculate F.
+    解：F = BIL = 0.50 × 3.0 × 0.20 = 0.30 N.
+    例2：State what happens to the force if the current is doubled.
+    解：F doubles, because F ∝ I.
+    例3：A wire is placed parallel to the magnetic field. State the force.
+    解：Zero, because the wire is parallel to the field (force is maximum only when perpendicular).
+  国内对照：人教版 九「电动机」
+  考点：判断磁力大小因素；垂直放置
+  可视化：GeoGebra「Force Size」图
+  实验：PhET「Magnet and Compass」
+  易错点：导线与磁场平行时力为 0；垂直最大
+  Spike提示词：导线平行磁场放，受磁力吗？
+  趣味叙事：Spike 平行摆线：「顺着磁场躺平，不被推，得立起来才受力！」
+
+== 4.3.4.1 三指对应 ==
+  英文术语：Fleming's left-hand, F/B/I
+  国际定义：Fleming's left-hand rule gives the direction of the force on a current-carrying conductor in a magnetic field: hold the thumb (Force, F), first finger (Field, B) and second finger (Current, I) of the left hand mutually at right angles. Thumb = motion/force, first finger = field (N to S), second finger = current.
+  例题：
+    例1：State which hand and which finger represents the force in Fleming's rule.
+    解：Left hand; the thumb represents the force (F).
+    例2：A wire has current going up and the field pointing left to right. Use the left-hand rule to state the force direction.
+    解：Second finger up (current), first finger right (field); thumb points out of the page (force).
+    例3：Why must the three fingers be at right angles?
+    解：Because force, field and current are mutually perpendicular, so the rule only works if they are 90° apart.
+  国内对照：人教版 九「磁场对电流的作用」
+  考点：用左手定则判力方向；三指对应
+  可视化：GeoGebra「Left Hand Rule」图
+  实验：无
+  易错点：左手(电动机)不是右手；三指互垂
+  Spike提示词：用左手定则判断线圈边受力朝哪？
+  趣味叙事：Spike 摆左手：「拇力食磁中电流，三指一掐方向现，别用错手闹笑话！」
+
+== 4.3.4.2 常见误区 ==
+  英文术语：left for motor, not right
+  国际定义：Fleming's left-hand rule is used for motors (current → force, the motor effect). Fleming's right-hand rule is used for generators and induction (motion → current, electromagnetic induction). A common error is to use the right hand for a motor.
+  例题：
+    例1：State which hand rule is used to find the force on a motor's coil.
+    解：The left-hand rule (motor effect: current to force).
+    例2：A coil is rotated in a magnetic field to generate current. Which hand rule gives the current direction?
+    解：The right-hand rule (generator effect: motion to current).
+    例3：Explain why using the right hand for a motor gives a wrong direction.
+    解：The right hand is for induction (force → current), the reverse process, so it gives the opposite force direction.
+  国内对照：人教版 九「磁场对电流的作用」
+  考点：区分左右手定则适用场景
+  可视化：GeoGebra「Hand Rule」对照
+  实验：无
+  易错点：电动机=左手；发电机=右手
+  Spike提示词：判断电动机受力该伸左手还是右手？
+  趣味叙事：Spike 伸左手：「电动机吃电出力，左手负责，右手留给发电机！」
+
+== 4.3.5.1 感应电流条件 ==
+  英文术语：electromagnetic induction, induced EMF
+  国际定义：Electromagnetic induction is the production of an electromotive force (and, in a closed circuit, a current) when a conductor cuts magnetic field lines or when the magnetic flux through a circuit changes. The induced current exists only while the conductor moves relative to the field.
+  例题：
+    例1：State the condition needed to induce a current in a coil.
+    解：The coil must cut magnetic field lines, or the magnetic flux through it must change.
+    例2：A magnet is held stationary inside a coil. State whether a current is induced.
+    解：No, because there is no change in flux (no cutting of field lines).
+    例3：What energy transfer occurs in electromagnetic induction?
+    解：Mechanical energy is converted into electrical energy.
+  国内对照：人教版 九「磁生电」
+  考点：感应电流条件；磁→电
+  可视化：GeoGebra「Induction」图
+  实验：PhET「Faraday's Law」「Generator」
+  易错点：要切割/磁通变；发电机磁生电(反于电动机)
+  Spike提示词：摇线圈为什么能发电？
+  趣味叙事：Spike 摇线圈：「磁感线被切，电就生出来，反过来把机械变电能，Tom 跑步机原理！」
+
+== 4.3.5.2 影响因素 ==
+  英文术语：faster/more turns = stronger
+  国际定义：The magnitude of the induced electromotive force increases with: faster movement of the conductor relative to the field, a stronger magnetic field, and a greater number of turns on the coil. The direction of the induced current is given by the right-hand rule (Lenz's law).
+  例题：
+    例1：A coil is spun faster in a magnetic field. State the effect on the induced current.
+    解：The induced current increases, because faster cutting gives a larger EMF.
+    例2：State two other ways to increase the induced EMF.
+    解：Use a stronger magnet, or increase the number of turns on the coil.
+    例3：Does spinning faster change the direction of the induced current? Explain.
+    解：No; speed affects magnitude only. Direction depends on the relative motion and field direction (right-hand rule).
+  国内对照：人教版 九「磁生电」
+  考点：判断感应电流大小因素
+  可视化：GeoGebra「Induction Size」图
+  实验：PhET「Faraday's Law」
+  易错点：快慢影响大小；方向由楞次定律/右手定则
+  Spike提示词：摇线圈更快，感应电流怎么变？
+  趣味叙事：Spike 加速摇：「切得勤电动势大，电流更猛，发电机飙功率！」
+
+== 4.3.6.1 原理 ==
+  英文术语：generator, dynamo, mechanical→electric
+  国际定义：A generator (dynamo) converts mechanical energy into electrical energy by electromagnetic induction. A coil rotated in a magnetic field has an EMF induced in it; as the coil keeps turning, the induced current repeatedly reverses, producing alternating current (AC).
+  例题：
+    例1：State the energy change in a generator.
+    解：Mechanical energy → electrical energy.
+    例2：How does a generator differ from a motor in energy change?
+    解：A motor changes electrical → kinetic; a generator does the reverse, kinetic → electrical.
+    例3：What type of current does a simple generator produce?
+    解：Alternating current (AC), because the induced current reverses each half-turn.
+  国内对照：人教版 九「磁生电」(发电机)
+  考点：发电机原理；与电动机反
+  可视化：GeoGebra「Generator」图
+  实验：PhET「Generator」「Faraday's Law」
+  易错点：发电机磁→电(电动机电→力)；输出交流
+  Spike提示词：电动机和发电机能量转化有什么相反？
+  趣味叙事：Spike 转手柄发电：「机械能进电能出，和电动机反着来，转得越快越来电！」
+
+== 4.3.6.2 交流电 ==
+  英文术语：alternating current AC, direction changes
+  国际定义：Alternating current (AC) is an electric current that reverses its direction periodically. A generator produces AC because the induced current changes direction each half rotation. Mains electricity is AC; a battery supplies direct current (DC), which flows in one direction only.
+  例题：
+    例1：State one difference between AC from a generator and DC from a battery.
+    解：AC reverses direction periodically; DC flows in one constant direction.
+    例2：Why does a simple generator produce AC rather than DC?
+    解：The coil's induced current reverses every half-turn as it rotates in the field.
+    例3：Give one everyday example of an AC supply.
+    解：The mains electricity supply in homes is AC.
+  国内对照：人教版 九「磁生电」(发电机)
+  考点：区分 AC 与 DC；理解方向交替
+  可视化：GeoGebra「AC Wave」图
+  实验：PhET「Generator」
+  易错点：发电机出 AC；电池出 DC(单向)
+  Spike提示词：电池和发电机输出的电有什么不同？
+  趣味叙事：Spike 比电流：「电池直流一根筋，发电机交流来回窜，方向蹦迪！」
+
+== 4.3.7.1 变压原理 ==
+  英文术语：transformer, Vp/Vs = Np/Ns
+  国际定义：A transformer changes an alternating voltage using two coils linked by an iron core. The ratio of the voltages equals the ratio of the numbers of turns: Vp/Vs = Np/Ns, where p is primary and s is secondary. Transformers work only with AC, because a changing flux is needed to induce the secondary voltage.
+  例题：
+    例1：A transformer has 100 primary turns and 200 secondary turns. Is it step-up or step-down?
+    解：Step-up, because Ns > Np, so Vs = (Ns/Np)Vp = 2Vp.
+    例2：The primary has 500 turns and the secondary 50 turns, with 240 V input. Find the output voltage.
+    解：Vs = Vp × Ns/Np = 240 × 50/500 = 24 V.
+    例3：Explain why a transformer does not work with DC.
+    解：DC gives no changing flux, so no EMF is induced in the secondary coil.
+  国内对照：人教版 九「电磁继电器 扬声器 变压器」
+  考点：电压比=匝数比；升压/降压
+  可视化：GeoGebra「Transformer」图
+  实验：PhET「Generator」(配合)
+  易错点：只用于交流；升压则电流降(功率守恒)
+  Spike提示词：原线圈 100 匝副 200 匝，是升压还是降压？
+  趣味叙事：Spike 数匝数：「副边匝多一倍，电压翻倍，变压器像电的变速器！」
+
+== 4.3.7.2 升压与降压 ==
+  英文术语：step-up, step-down, power conserved
+  国际定义：A step-up transformer has more secondary than primary turns (Ns > Np), raising the voltage and lowering the current. A step-down transformer has fewer secondary turns, lowering the voltage and raising the current. For an ideal transformer, input power equals output power (VpIp = VsIs), so voltage and current are inversely related.
+  例题：
+    例1：A step-up transformer has Vp = 12 V, Ip = 2.0 A, Vs = 24 V. Find Is, assuming no loss.
+    解：VpIp = VsIs → Is = 12 × 2.0 / 24 = 1.0 A.
+    例2：A transformer is step-down with Ns = Np/4. State what happens to the current.
+    解：Voltage is quartered, so current is increased fourfold (power conserved).
+    例3：Explain why stepping up voltage for transmission reduces energy loss.
+    解：Higher voltage means lower current for the same power, and heat loss (I²R) in cables is reduced.
+  国内对照：人教版 九「变压器」
+  考点：判断升/降压；理解电流反比
+  可视化：GeoGebra「Step Up/Down」图
+  实验：PhET「Generator」
+  易错点：升压放电压必降电流；仅交流有效
+  Spike提示词：变压器升压后电流怎么变？
+  趣味叙事：Spike 升压：「电压翻倍电流减半，功率守恒，输电省损耗！」

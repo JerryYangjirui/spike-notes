@@ -1,0 +1,35 @@
+# Root-level ignores for SpikeNotes.
+# Most build artefacts and secrets live under web/, where web/.gitignore handles them.
+# This file covers editor/OS noise, Python caches, and tooling artefacts at the repo root.
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Vercel
+.vercel/
+
+# Vite build artefacts (timestamped cache files)
+web/vite.config.ts.timestamp-*.mjs
+
+# Env (defence in depth: web/.gitignore already excludes web/.env.local,
+# but this catches any stray .env files placed at the repo root)
+.env
+.env.*
+!.env.example

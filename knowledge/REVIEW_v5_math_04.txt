@@ -1,0 +1,449 @@
+== 2.10.1.1 函数与求值 ==
+  练习题：
+    1. [1 mark] State the meaning of f(x) in the notation of a function f.
+        答：f(x) is the output (image) of the function f for the input x.
+    2. [2 marks] Given f(x) = 2x + 1, find f(3).
+        答：f(3) = 2(3) + 1 = 7.
+    3. [2 marks] For f(x) = 5 − x, find f(0) and f(−2).
+        答：f(0) = 5; f(−2) = 5 − (−2) = 7.
+    4. [2 marks] A function g is defined by g(x) = x/2. Find g(8).
+        答：g(8) = 8/2 = 4.
+    5. [2 marks] Explain why f(x) does not mean f multiplied by x.
+        答：f(x) is notation for the value of the function f at input x, not a product; f is the name of the rule, not a number.
+    6. [2 marks] The height h of a plant after t weeks is h(t) = 3t + 2 cm. Find its height after 4 weeks.
+        答：h(4) = 3(4) + 2 = 14 cm.
+
+== 2.10.1.2 常见误区 ==
+  练习题：
+    1. [2 marks] Let f(x) = x². Show that f(1 + 2) ≠ f(1) + f(2).
+        答：f(3) = 9; f(1) + f(2) = 1 + 4 = 5; 9 ≠ 5.
+    2. [2 marks] For f(x) = 4x, verify that f(2 + 3) = f(2) + f(3).
+        答：f(5) = 20; f(2) + f(3) = 8 + 12 = 20; equal because f is linear.
+    3. [2 marks] State, with a reason, whether f(a + b) = f(a) + f(b) is true for f(x) = x + 1.
+        答：No in general: f(a+b) = a+b+1 but f(a)+f(b) = a+1+b+1 = a+b+2; they differ by 1.
+    4. [1 mark] Write down the value of f(0) for f(x) = x² + 3.
+        答：f(0) = 3.
+    5. [2 marks] Explain why a function need not satisfy f(a + b) = f(a) + f(b).
+        答：Only linear functions through the origin keep this additive property; other functions (squares, constants, etc.) change the relationship.
+    6. [2 marks] f(x) = 2x + 5. Find f(4) and state whether f(1+3) = f(1) + f(3).
+        答：f(4) = 13; f(1)+f(3) = 7 + 11 = 18 ≠ 13, so not equal.
+
+== 2.10.2.1 复合顺序 ==
+  练习题：
+    1. [2 marks] f(x) = x², g(x) = x + 1. Find fg(3).
+        答：g(3) = 4, then f(4) = 16, so fg(3) = 16.
+    2. [2 marks] With the same functions, find gf(3).
+        答：f(3) = 9, then g(9) = 10, so gf(3) = 10.
+    3. [2 marks] Show that fg(x) ≠ gf(x) for f(x) = x + 2, g(x) = 3x.
+        答：fg(x) = 3x + 2; gf(x) = 3(x + 2) = 3x + 6; different, so order matters.
+    4. [1 mark] Write fg(x) in full for f(x) = 2x, g(x) = x − 1.
+        答：fg(x) = 2(x − 1) = 2x − 2.
+    5. [2 marks] Find gf(2) for f(x) = x + 3, g(x) = x².
+        答：f(2) = 5, then g(5) = 25, so gf(2) = 25.
+    6. [2 marks] Explain why fg(x) and gf(x) are usually different.
+        答：A composite applies one function after another; reversing the order generally changes the result unless the functions commute.
+
+== 2.10.2.2 复合求值 ==
+  练习题：
+    1. [2 marks] f(x) = 3x, g(x) = x − 2. Find fg(5).
+        答：g(5) = 3, then f(3) = 9, so fg(5) = 9.
+    2. [2 marks] For the same functions, find gf(5).
+        答：f(5) = 15, then g(15) = 13, so gf(5) = 13.
+    3. [2 marks] f(x) = 2x + 1, g(x) = x². Find fg(2).
+        答：g(2) = 4, then f(4) = 9, so fg(2) = 9.
+    4. [2 marks] f(x) = x − 4, g(x) = 5x. Find gf(1).
+        答：f(1) = −3, then g(−3) = −15, so gf(1) = −15.
+    5. [2 marks] Show the working order for fg(0) when f(x) = x + 1, g(x) = 2x.
+        答：g(0) = 0, then f(0) = 1, so fg(0) = 1.
+    6. [1 mark] State the first step in evaluating a composite function fg(x).
+        答：Evaluate the inner function g(x) first, then substitute into f.
+
+== 2.10.3.1 求反函数 ==
+  练习题：
+    1. [2 marks] f(x) = 3x. Find f⁻¹(x).
+        答：y = 3x → x = 3y → y = x/3, so f⁻¹(x) = x/3.
+    2. [2 marks] f(x) = (x + 2)/3. Find f⁻¹(x).
+        答：y = (x+2)/3 → x = (y+2)/3 → 3x = y + 2 → y = 3x − 2, so f⁻¹(x) = 3x − 2.
+    3. [2 marks] f(x) = 2x − 5. Find f⁻¹(x).
+        答：y = 2x − 5 → x = 2y − 5 → 2y = x + 5 → y = (x + 5)/2.
+    4. [1 mark] Write down f⁻¹(x) for f(x) = x + 1.
+        答：f⁻¹(x) = x − 1.
+    5. [2 marks] Check that f⁻¹(f(4)) = 4 when f(x) = (x+2)/3.
+        答：f(4) = 2; f⁻¹(2) = 3(2) − 2 = 4. Confirmed.
+    6. [2 marks] State the condition for a function to have an inverse.
+        答：It must be one-to-one (each output comes from exactly one input).
+
+== 2.10.3.2 对称性 ==
+  练习题：
+    1. [2 marks] f(x) = x + 1. State the relation between the graph of f⁻¹ and the graph of f.
+        答：They are reflections of each other in the line y = x.
+    2. [2 marks] The domain of f is x ≥ 0 and its range is y ≥ 1. State the domain of f⁻¹.
+        答：The domain of f⁻¹ equals the range of f, so x ≥ 1.
+    3. [2 marks] f(x) = 2x. Find f⁻¹(x) and give one point on each graph to show swapped coordinates.
+        答：f⁻¹(x) = x/2. Point (3, 6) on f, point (6, 3) on f⁻¹.
+    4. [1 mark] What line of symmetry relates a function to its inverse?
+        答：The line y = x.
+    5. [2 marks] State how the domain and range of f and f⁻¹ are connected.
+        答：The domain of f⁻¹ is the range of f, and the range of f⁻¹ is the domain of f.
+    6. [2 marks] f(x) = x − 3. Find f⁻¹(x) and state the y-intercept of f⁻¹.
+        答：f⁻¹(x) = x + 3; y-intercept is (0, 3).
+
+== 2.11.1.1 描点法 ==
+  练习题：
+    1. [2 marks] Draw y = 2x − 3 for −2 ≤ x ≤ 4 by finding y when x = −2, x = 1 and x = 4.
+        答：x = −2 → y = −7; x = 1 → y = −1; x = 4 → y = 5. Plot and join.
+    2. [2 marks] For y = x + 2, find y when x = 0 and x = 3.
+        答：x = 0 → y = 2; x = 3 → y = 5.
+    3. [1 mark] State the minimum number of points needed to draw a straight line graph.
+        答：At least two (three are recommended to check accuracy).
+    4. [2 marks] A table gives x = 0 → y = 1 and x = 2 → y = 5 for a line. Write the equation.
+        答：m = (5 − 1)/(2 − 0) = 2, c = 1, so y = 2x + 1.
+    5. [2 marks] Explain why three plotted points that do not lie on one line suggest a mistake.
+        答：A linear function gives a straight line, so all points must be collinear; a rogue point means a calculation error.
+    6. [2 marks] For y = −x + 4, find y when x = 1 and x = 5.
+        答：x = 1 → y = 3; x = 5 → y = −1.
+
+== 2.11.1.2 截距与画图 ==
+  练习题：
+    1. [2 marks] y = 2x − 4. Find the x-intercept and the y-intercept.
+        答：y = 0 → x = 2; x = 0 → y = −4. Intercepts (2, 0) and (0, −4).
+    2. [2 marks] A line crosses the axes at (5, 0) and (0, −3). State how to draw it.
+        答：Plot (5, 0) and (0, −3) and draw the straight line through them.
+    3. [1 mark] Write the y-intercept of y = −5x + 7.
+        答：7 (the point (0, 7)).
+    4. [2 marks] Find the x-intercept of y = 3x + 6.
+        答：Set y = 0: 3x + 6 = 0 → x = −2.
+    5. [2 marks] Explain why the x-intercept is found by setting y = 0.
+        答：On the x-axis the y-coordinate is always 0, so substitute y = 0 to locate where the line crosses.
+    6. [2 marks] A line has y-intercept −2 and x-intercept 4. Write its equation.
+        答：c = −2; m = (0 − (−2))/(4 − 0) = 2/4 = 1/2; y = (1/2)x − 2.
+
+== 2.11.2.1 斜率公式 ==
+  练习题：
+    1. [2 marks] Find the gradient of the line through (1, 2) and (4, 11).
+        答：m = (11 − 2)/(4 − 1) = 9/3 = 3.
+    2. [2 marks] Find the gradient of the line through (2, 5) and (6, 5).
+        答：m = (5 − 5)/(6 − 2) = 0/4 = 0 (horizontal line).
+    3. [2 marks] Points A(0, 1) and B(3, 7). Calculate the gradient.
+        答：m = (7 − 1)/(3 − 0) = 6/3 = 2.
+    4. [2 marks] Find the gradient through (−1, 3) and (2, −3).
+        答：m = (−3 − 3)/(2 − (−1)) = −6/3 = −2.
+    5. [1 mark] State the formula for the gradient between two points.
+        答：m = (y₂ − y₁)/(x₂ − x₁).
+    6. [2 marks] A line falls from left to right and passes through (0, 4) and (2, 0). Find its gradient.
+        答：m = (0 − 4)/(2 − 0) = −4/2 = −2.
+
+== 2.11.2.2 斜率意义 ==
+  练习题：
+    1. [2 marks] State what the sign of the gradient tells you about a line.
+        答：m > 0 rises, m < 0 falls, m = 0 is horizontal.
+    2. [2 marks] y = −3x + 2. Describe the slope of its line.
+        答：m = −3, so the line falls from left to right.
+    3. [2 marks] Explain why a vertical line has no gradient.
+        答：x₂ = x₁, so (x₂ − x₁) = 0 and division by zero is undefined.
+    4. [1 mark] What type of line has gradient 0?
+        答：A horizontal line.
+    5. [2 marks] A line has positive gradient. Does it go up or down from left to right?
+        答：It goes up (rises) from left to right.
+    6. [2 marks] Compare the steepness of y = 2x and y = (1/2)x using their gradients.
+        答：y = 2x is steeper because |2| > |1/2|.
+
+== 2.11.3.1 写方程 ==
+  练习题：
+    1. [2 marks] Write the equation of the line with gradient 2 through (0, 3).
+        答：m = 2, c = 3, so y = 2x + 3.
+    2. [2 marks] A line has gradient −1 and y-intercept −4. Write its equation.
+        答：y = −x − 4.
+    3. [2 marks] Find c for y = 5x + c passing through (0, 1).
+        答：At x = 0, y = 1, so c = 1; y = 5x + 1.
+    4. [2 marks] A line has gradient 3 and passes through (0, −2). Write the equation.
+        答：y = 3x − 2.
+    5. [1 mark] State the meaning of c in y = mx + c.
+        答：c is the y-intercept, the value of y when x = 0.
+    6. [2 marks] Write the equation of a horizontal line through (0, 5).
+        答：Gradient 0, so y = 5.
+
+== 2.11.3.2 读图取参 ==
+  练习题：
+    1. [2 marks] A line passes through (0, −1) and (2, 3). Find its equation.
+        答：c = −1; m = (3 − (−1))/(2 − 0) = 2; y = 2x − 1.
+    2. [2 marks] A line crosses the y-axis at 4 and passes through (1, 6). Write its equation.
+        答：c = 4; m = (6 − 4)/(1 − 0) = 2; y = 2x + 4.
+    3. [2 marks] The graph shows (0, 0) and (5, 10). State the equation.
+        答：c = 0; m = (10 − 0)/(5 − 0) = 2; y = 2x.
+    4. [2 marks] A line passes through (0, 2) and (4, 0). Find its equation.
+        答：c = 2; m = (0 − 2)/(4 − 0) = −1/2; y = −(1/2)x + 2.
+    5. [1 mark] What should you read first from a drawn line to write y = mx + c?
+        答：The y-intercept c.
+    6. [2 marks] A line has y-intercept −3 and gradient 4. Write the equation.
+        答：y = 4x − 3.
+
+== 2.11.4.1 平行判定 ==
+  练习题：
+    1. [2 marks] Are y = 2x + 3 and y = 2x − 5 parallel?
+        答：Both have m = 2, so yes, they are parallel.
+    2. [2 marks] Is y = 3x + 1 parallel to y = −3x + 1?
+        答：Gradients 3 and −3 differ, so not parallel.
+    3. [2 marks] y = x/2 + 4 and y = 0.5x − 1. State whether parallel.
+        答：Both gradient 0.5, so parallel.
+    4. [1 mark] State the condition for two lines to be parallel.
+        答：They must have equal gradients.
+    5. [2 marks] A line has equation y = 4x + 1. Write the gradient of any line parallel to it.
+        答：4.
+    6. [2 marks] Explain why two parallel lines can have different y-intercepts.
+        答：Parallel only requires equal gradient; the intercept c may differ, giving separate but never-crossing lines.
+
+== 2.11.4.2 过点的平行线 ==
+  练习题：
+    1. [2 marks] Find the line parallel to y = −3x + 2 through (1, 4).
+        答：m = −3; 4 = −3(1) + k → k = 7; y = −3x + 7.
+    2. [2 marks] Line parallel to y = x − 1 through (2, 0).
+        答：m = 1; 0 = 1(2) + k → k = −2; y = x − 2.
+    3. [2 marks] Parallel to y = 4x + 5 through (0, 3).
+        答：m = 4; 3 = 4(0) + k → k = 3; y = 4x + 3.
+    4. [2 marks] Find the line parallel to y = 2x through (−1, 3).
+        答：m = 2; 3 = 2(−1) + k → k = 5; y = 2x + 5.
+    5. [1 mark] When finding a parallel through a point, which parameter stays the same?
+        答：The gradient m stays the same.
+    6. [2 marks] Parallel to y = −x + 6 through (2, 2). Find the equation.
+        答：m = −1; 2 = −1(2) + k → k = 4; y = −x + 4.
+
+== 2.12.1.1 描点画抛物线 ==
+  练习题：
+    1. [2 marks] For y = x² − 4x + 3, find the line of symmetry.
+        答：x = −(−4)/(2·1) = 2.
+    2. [2 marks] State the line of symmetry of y = x².
+        答：x = 0 (the y-axis).
+    3. [2 marks] For y = 2x², state whether it opens up or down.
+        答：a = 2 > 0, so it opens upwards.
+    4. [2 marks] Find the axis of symmetry of y = x² + 6x + 5.
+        答：x = −6/(2·1) = −3.
+    5. [1 mark] How many turning points does a parabola have?
+        答：One (the vertex).
+    6. [2 marks] y = −x² + 2. State the direction of opening and the y-intercept.
+        答：Opens downwards (a < 0); y-intercept (0, 2).
+
+== 2.12.1.2 开口与形状 ==
+  练习题：
+    1. [2 marks] State the direction of opening of y = −2x².
+        答：a = −2 < 0, so it opens downwards.
+    2. [2 marks] Compare y = −2x² and y = −x²: which is narrower?
+        答：|−2| > |−1|, so y = −2x² is narrower.
+    3. [2 marks] For y = 0.5x² + 1, state the shape and the y-intercept.
+        答：Opens up; y-intercept (0, 1).
+    4. [2 marks] Two parabolas y = 3x² and y = x². Which is steeper?
+        答：y = 3x² is steeper because |3| > |1|.
+    5. [1 mark] What does the sign of a tell you about a quadratic graph?
+        答：Whether it opens upwards (a > 0) or downwards (a < 0).
+    6. [2 marks] y = −0.25x². State opening direction and relative width.
+        答：Opens downwards; wider than y = −x² because |−0.25| < 1.
+
+== 2.12.2.1 求根 ==
+  练习题：
+    1. [2 marks] Find the roots of y = x² − 4x + 3.
+        答：x² − 4x + 3 = 0 → (x − 1)(x − 3) = 0 → x = 1 or x = 3.
+    2. [2 marks] State the roots of y = x² − 4.
+        答：x² = 4 → x = 2 or x = −2.
+    3. [2 marks] How many real roots does y = x² + 1 have? Explain.
+        答：0; x² = −1 has no real solution, so the graph never touches the x-axis.
+    4. [2 marks] Find the roots of y = x² − 9.
+        答：x² = 9 → x = 3 or x = −3.
+    5. [1 mark] What are the roots of a quadratic also called?
+        答：The x-intercepts of the graph.
+    6. [2 marks] y = x² − 5x + 6. Find its roots.
+        答：x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 or x = 3.
+
+== 2.12.2.2 顶点与最值 ==
+  练习题：
+    1. [2 marks] Find the vertex of y = x² − 4x + 3 and state min or max.
+        答：x = 2; y = 4 − 8 + 3 = −1. Vertex (2, −1); minimum (a > 0).
+    2. [2 marks] State the vertex of y = −x² + 4 and its nature.
+        答：(0, 4); maximum (a < 0).
+    3. [2 marks] Find the minimum value of y = x² − 6x + 10.
+        答：x = 3; y = 9 − 18 + 10 = 1. Minimum value 1.
+    4. [2 marks] Find the vertex of y = 2x² − 8x + 3.
+        答：x = 8/4 = 2; y = 8 − 16 + 3 = −5. Vertex (2, −5).
+    5. [1 mark] How do you know whether the vertex is a minimum or a maximum?
+        答：a > 0 gives a minimum; a < 0 gives a maximum.
+    6. [2 marks] y = −x² + 2x + 1. Find the maximum value.
+        答：x = −2/(2·(−1)) = 1; y = −1 + 2 + 1 = 2. Maximum value 2.
+
+== 2.13.1.1 基本形态 ==
+  练习题：
+    1. [2 marks] Sketch the general shape of y = x³.
+        答：S-shape through (−2, −8), (0, 0), (2, 8), rising left to right.
+    2. [1 mark] How many real roots can a cubic have at most?
+        答：Three.
+    3. [2 marks] State the y-value of y = x³ when x = 0.
+        答：y = 0.
+    4. [2 marks] Does y = x³ pass through the origin? Explain.
+        答：Yes, because 0³ = 0, so (0, 0) is on the curve.
+    5. [2 marks] For y = −x³, describe the direction of the graph.
+        答：Falls from top-left to bottom-right (reversed S-shape).
+    6. [1 mark] State the general form of a cubic function.
+        答：y = ax³ + bx² + cx + d.
+
+== 2.13.1.2 根与极值 ==
+  练习题：
+    1. [2 marks] y = (x − 1)²(x + 2). How many distinct roots?
+        答：x = 1 (repeated) and x = −2, so 2 distinct roots.
+    2. [2 marks] At x = 1 the curve touches the axis. Does it cross there?
+        答：No; the squared factor makes it touch and turn without crossing.
+    3. [2 marks] State the nature of the point on y = x³ at the origin.
+        答：A point of inflection (not a turning point); gradient 0 but no turn.
+    4. [1 mark] What is a repeated root also called?
+        答：A root of multiplicity two (the curve is tangent to the axis).
+    5. [2 marks] y = (x + 3)(x − 1)(x − 4). State the three roots.
+        答：x = −3, x = 1, x = 4.
+    6. [2 marks] Explain how a cubic with three roots crosses the x-axis.
+        答：At each simple root the curve passes through the axis, changing sign.
+
+== 2.13.2.1 基本形态 ==
+  练习题：
+    1. [2 marks] Sketch y = 6/x for 0.5 ≤ x ≤ 6 and find y when x = 3.
+        答：x = 0.5 → y = 12; x = 3 → y = 2; x = 6 → y = 1.
+    2. [2 marks] State the value of y when x = 0 for y = k/x.
+        答：Undefined — x = 0 is excluded.
+    3. [2 marks] What happens to y as x becomes very large?
+        答：y = k/x → 0, so the curve approaches the x-axis.
+    4. [1 mark] How many branches does y = k/x have?
+        答：Two.
+    5. [2 marks] For y = 4/x, find y when x = 2 and when x = 8.
+        答：y = 2 and y = 0.5.
+    6. [2 marks] Explain why the point (0, 0) is never on y = k/x.
+        答：x = 0 is undefined and y = 0 would require k = 0, which is not allowed.
+
+== 2.13.2.2 渐近线 ==
+  练习题：
+    1. [2 marks] In which quadrants do the branches of y = 6/x lie?
+        答：First and third quadrants (k > 0).
+    2. [2 marks] In which quadrants does y = −4/x lie?
+        答：Second and fourth quadrants (k < 0).
+    3. [2 marks] State the equations of the asymptotes of y = k/x.
+        答：x = 0 (y-axis) and y = 0 (x-axis).
+    4. [1 mark] What is an asymptote?
+        答：A line that a curve approaches ever more closely but never touches.
+    5. [2 marks] Explain why y = 5/x never meets the x-axis.
+        答：y = 0 would need 5/x = 0, impossible for finite x, so it only approaches y = 0.
+    6. [2 marks] If k > 0, where are the two branches of y = k/x?
+        答：In the first quadrant (x > 0, y > 0) and third quadrant (x < 0, y < 0).
+
+== 2.13.3.1 增长与衰减 ==
+  练习题：
+    1. [2 marks] y = 2^x. Find x when 2^x = 32.
+        答：2^x = 2^5, so x = 5.
+    2. [2 marks] y = (1/2)^x. Is this growth or decay?
+        答：Decay (base 1/2 is between 0 and 1).
+    3. [2 marks] Find y when x = 3 for y = 3^x.
+        答：y = 3³ = 27.
+    4. [2 marks] y = 5^x. Find x when 5^x = 25.
+        答：5^x = 5², so x = 2.
+    5. [1 mark] For an exponential growth curve, is the base a greater or less than 1?
+        答：Greater than 1.
+    6. [2 marks] y = 4^x. Find x when 4^x = 16.
+        答：4^x = 4², so x = 2.
+
+== 2.13.3.2 图像特征 ==
+  练习题：
+    1. [2 marks] State the y-intercept of y = 2^x.
+        答：At x = 0, y = 1, so y-intercept is 1.
+    2. [2 marks] Can y = 2^x ever equal 0? Explain.
+        答：No; 2^x > 0 for all real x, so it approaches but never reaches y = 0.
+    3. [2 marks] y = (1/2)^x: growth or decay, and what is its y-intercept?
+        答：Decay; y-intercept (0, 1).
+    4. [1 mark] What horizontal line is an asymptote of y = a^x (a > 1)?
+        答：y = 0.
+    5. [2 marks] State two key features shared by all curves y = a^x.
+        答：They pass through (0, 1) and stay above the x-axis for all x.
+    6. [2 marks] y = 3^x. Find y when x = 2 and state x when y = 9.
+        答：y = 9; 3^x = 9 = 3² → x = 2.
+
+== 3.1.1.1 坐标与象限 ==
+  练习题：
+    1. [2 marks] In which quadrant is the point (−3, 2)?
+        答：Second quadrant (x < 0, y > 0).
+    2. [2 marks] Where is the point (0, 5)?
+        答：On the y-axis, not in any quadrant.
+    3. [2 marks] State the signs of x and y in the third quadrant.
+        答：Both negative (−, −).
+    4. [1 mark] In which quadrant are both coordinates positive?
+        答：The first quadrant.
+    5. [2 marks] State the quadrant of (4, −1).
+        答：Fourth quadrant (x > 0, y < 0).
+    6. [2 marks] Explain why the point (−2, −5) is in the third quadrant.
+        答：Both x and y are negative, which is the definition of the third quadrant.
+
+== 3.1.1.2 对称点 ==
+  练习题：
+    1. [2 marks] Write the reflection of (4, −3) in the x-axis.
+        答：(4, 3).
+    2. [2 marks] Reflect (4, −3) in the y-axis.
+        答：(−4, −3).
+    3. [2 marks] Reflect (−2, 5) in the origin.
+        答：(2, −5).
+    4. [1 mark] What happens to the coordinates when reflecting in the x-axis?
+        答：The x-coordinate stays the same and the y-coordinate changes sign.
+    5. [2 marks] Find the image of (3, 6) after reflection in the origin.
+        答：(−3, −6).
+    6. [2 marks] A point (a, b) is reflected in the y-axis. State its image.
+        答：(−a, b).
+
+== 3.2.1.1 3D 坐标 ==
+  练习题：
+    1. [2 marks] What does the z-coordinate measure in (x, y, z)?
+        答：Position along the axis perpendicular to the xy-plane (depth/height).
+    2. [2 marks] Write the coordinates of the origin in 3D.
+        答：(0, 0, 0).
+    3. [2 marks] State the coordinates of the point 2 along x, −1 along y, 3 along z.
+        答：(2, −1, 3).
+    4. [1 mark] How many coordinates are needed to locate a point in 3D space?
+        答：Three: (x, y, z).
+    5. [2 marks] A point has y = 0 and z = 0. On which axis does it lie?
+        答：The x-axis (it has the form (x, 0, 0)).
+    6. [2 marks] State the point 5 units up the z-axis from the origin.
+        答：(0, 0, 5).
+
+== 3.2.1.2 卦限 ==
+  练习题：
+    1. [2 marks] In which octant class does (−, +, −) lie?
+        答：x < 0, y > 0, z < 0 — one of the eight sign combinations.
+    2. [1 mark] How many octants are there in 3D space?
+        答：Eight.
+    3. [2 marks] State the sign pattern of the octant containing (2, 3, 4).
+        答：(+, +, +).
+    4. [2 marks] A point has coordinates (−1, −2, −3). State its sign pattern.
+        答：(−, −, −).
+    5. [1 mark] What divides 3D space into octants?
+        答：The three coordinate planes (xy, yz, xz planes).
+    6. [2 marks] Which octant contains (1, −1, 1)?
+        答：(+, −, +), one of the eight octants.
+
+== 3.3.1.1 中点公式 ==
+  练习题：
+    1. [2 marks] Find the midpoint of A(2, 4) and B(6, 10).
+        答：M = ((2 + 6)/2, (4 + 10)/2) = (4, 7).
+    2. [2 marks] Find the midpoint of (0, 0) and (8, 4).
+        答：(4, 2).
+    3. [2 marks] Find the midpoint of (−2, 3) and (4, −1).
+        答：((−2 + 4)/2, (3 − 1)/2) = (1, 1).
+    4. [2 marks] A(1, 2), B(5, 8). Find the midpoint.
+        答：((1 + 5)/2, (2 + 8)/2) = (3, 5).
+    5. [1 mark] What operation is applied to each coordinate to find a midpoint?
+        答：Average (add the two values and divide by 2).
+    6. [2 marks] Find the midpoint of (−4, −2) and (2, 6).
+        答：((−4 + 2)/2, (−2 + 6)/2) = (−1, 2).
+
+== 3.3.1.2 反向求端点 ==
+  练习题：
+    1. [2 marks] Midpoint (3, 5), one end (1, 2). Find the other end.
+        答：B = (2·3 − 1, 2·5 − 2) = (5, 8).
+    2. [2 marks] M = (0, 0), A = (−2, 4). Find B.
+        答：B = (2·0 − (−2), 2·0 − 4) = (2, −4).
+    3. [2 marks] M = (4, −1), A = (6, 1). Find B.
+        答：B = (2·4 − 6, 2·(−1) − 1) = (2, −3).
+    4. [2 marks] Midpoint (2, 2), one end (0, 3). Find the other end.
+        答：B = (2·2 − 0, 2·2 − 3) = (4, 1).
+    5. [1 mark] How is the missing endpoint found from the midpoint?
+        答：Subtract the known end from twice the midpoint: B = (2M_x − A_x, 2M_y − A_y).
+    6. [2 marks] M = (−1, 3), A = (1, 5). Find B.
+        答：B = (2·(−1) − 1, 2·3 − 5) = (−3, 1).

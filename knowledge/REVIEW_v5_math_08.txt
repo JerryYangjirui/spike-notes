@@ -1,0 +1,329 @@
+== 7.1.1.1 向量记法 ==
+  练习题：
+    1. [1] State whether a vector has magnitude only or magnitude and direction.
+        答：A vector has both magnitude and direction.
+    2. [2] Write the column vector for a movement of 5 units right and 3 units up.
+        答：(5 / 3).
+    3. [2] Describe the movement represented by the column vector (-2 / 4).
+        答：2 units left and 4 units up.
+    4. [2] A vector has horizontal component 0 and vertical component -6. Write it as a column vector and state its direction.
+        答：(0 / -6); it points vertically downwards.
+    5. [1] Write the vector (3 / 1) using a single bold letter.
+        答：a, where a = (3 / 1).
+    6. [2] Explain why speed is a scalar but velocity is a vector.
+        答：Speed has magnitude only; velocity has magnitude and direction, like a vector.
+
+== 7.1.1.2 向量加法 ==
+  练习题：
+    1. [2] Calculate (3 / 1) + (2 / -1).
+        答：(3+2 / 1+(-1)) = (5 / 0).
+    2. [2] Find the resultant of vectors (4 / -2) and (-1 / 3).
+        答：(4+(-1) / -2+3) = (3 / 1).
+    3. [2] Tom moves by (1 / 2) then by (3 / -1). Write the single vector for the whole journey.
+        答：(1+3 / 2+(-1)) = (4 / 1).
+    4. [1] State whether vector addition is commutative.
+        答：Yes, a + b = b + a.
+    5. [2] Show that (2 / 5) + (-2 / -5) = (0 / 0).
+        答：(2-2 / 5-5) = (0 / 0); the two vectors cancel.
+    6. [2] Two vectors p = (2 / 1) and q = (1 / 2) are added. Find p + q.
+        答：(2+1 / 1+2) = (3 / 3).
+
+== 7.1.1.3 数乘 ==
+  练习题：
+    1. [2] Calculate 3 × (2 / -1).
+        答：(6 / -3).
+    2. [2] Write -1 × (3 / 4) and describe the change in direction.
+        答：(-3 / -4); the vector is reversed (opposite direction).
+    3. [2] The vectors a = (1 / 2) and b = (2 / 4) are parallel. Show this using scalar multiplication.
+        答：b = 2 × (1 / 2) = 2a, so b is a scalar multiple of a; they are parallel.
+    4. [1] State what happens to the length of a vector when it is multiplied by a scalar k > 1.
+        答：Its length is multiplied by k.
+    5. [2] Calculate 1/2 × (6 / -4).
+        答：(3 / -2).
+    6. [2] Explain why multiplying a vector by k = 0 gives the zero vector.
+        答：0 × (a₁ / a₂) = (0 / 0), the zero vector with no length.
+
+== 7.1.1.4 向量模 ==
+  练习题：
+    1. [2] Find the magnitude of (3 / 4).
+        答：|a| = √(3²+4²) = √25 = 5.
+    2. [2] Calculate the magnitude of (-5 / 12).
+        答：|a| = √(25+144) = √169 = 13.
+    3. [1] State the magnitude of (1 / 0).
+        答：√(1+0) = 1.
+    4. [2] A vector a = (x / y) has |a| = 5 and x = 3. Find the possible values of y.
+        答：3² + y² = 25 → y² = 16 → y = 4 or y = -4.
+    5. [2] Find the magnitude of (8 / 6).
+        答：√(64+36) = √100 = 10.
+    6. [1] State whether the magnitude of a vector can be negative.
+        答：No, magnitude is a length and is always non-negative.
+
+== 7.2.1.1 位置向量 ==
+  练习题：
+    1. [2] Point A has coordinates (2, 3). Write its position vector OA.
+        答：OA = (2 / 3).
+    2. [2] The position vector of B is (-4 / 1). State the coordinates of B.
+        答：B is at (-4, 1).
+    3. [1] Write the position vector of the origin O.
+        答：(0 / 0).
+    4. [2] Point C is (5, -2). Find OC.
+        答：OC = (5 / -2).
+    5. [2] Two points have position vectors (1 / 1) and (4 / 5). State their coordinates.
+        答：(1, 1) and (4, 5).
+    6. [1] Explain why every position vector starts at the origin.
+        答：By definition the position vector of A is the vector from O to A.
+
+== 7.2.1.2 求 AB ==
+  练习题：
+    1. [2] A(2,3), B(5,7). Find the vectors AB and BA.
+        答：AB = (5-2 / 7-3) = (3 / 4); BA = (-3 / -4).
+    2. [2] OA = (1 / -2), OB = (4 / 0). Calculate AB.
+        答：AB = (4-1 / 0-(-2)) = (3 / 2).
+    3. [2] Show that AB = -BA.
+        答：AB = OB - OA; BA = OA - OB = -(OB - OA) = -AB.
+    4. [1] State the vector that results when A and B coincide.
+        答：AB = (0 / 0).
+    5. [2] P(-1, 2), Q(3, -3). Find PQ.
+        答：PQ = (3-(-1) / -3-2) = (4 / -5).
+    6. [2] Given AB = (2 / 5) and OB = (4 / 1), find OA.
+        答：OA = OB - AB = (4-2 / 1-5) = (2 / -4).
+
+== 7.3.1.1 定义与向量 ==
+  练习题：
+    1. [2] Describe the translation represented by the vector (3 / -2).
+        答：Every point moves 3 units right and 2 units down.
+    2. [2] A point (1, 1) is translated by (3 / -2). Find its image.
+        答：(1+3, 1-2) = (4, -1).
+    3. [1] State one property preserved by a translation.
+        答：Lengths, angles and shape are preserved (congruent image).
+    4. [2] Write the translation vector that maps (0, 0) to (5, 4).
+        答：(5 / 4).
+    5. [2] A triangle vertex at (-2, 3) is translated by (1 / -5). Find its image.
+        答：(-2+1, 3-5) = (-1, -2).
+    6. [1] Explain why a translation does not change the size of a shape.
+        答：Every point moves by the same vector, so all distances within the shape stay equal.
+
+== 7.3.1.2 坐标变换 ==
+  练习题：
+    1. [2] A point (1, 2) is translated by (3 / -2). Write the image coordinates.
+        答：(1+3, 2-2) = (4, 0).
+    2. [2] Point Q(-3, 5) is translated by (2 / 2). Find Q'.
+        答：(-3+2, 5+2) = (-1, 7).
+    3. [1] Write the general image of (x, y) under translation (a / b).
+        答：(x+a, y+b).
+    4. [2] Show that a translation preserves the length of a line segment.
+        答：If endpoints move to P+t and R+t then P'R' = (R+t)-(P+t) = R-P = PR.
+    5. [2] A point (4, -1) is translated by (-4 / 1). Find its image.
+        答：(4-4, -1+1) = (0, 0).
+    6. [1] State whether the orientation of a shape changes under translation.
+        答：No, orientation is unchanged.
+
+== 7.3.2.1 定义与轴 ==
+  练习题：
+    1. [2] A point (3, 5) is reflected in the x-axis. Write the image.
+        答：(3, -5).
+    2. [2] Reflect (3, 5) in the line y = x.
+        答：(5, 3).
+    3. [2] Reflect (-4, 2) in the y-axis.
+        答：(4, 2).
+    4. [1] State the image of a point that lies on its mirror line.
+        答：The point is unchanged (maps to itself).
+    5. [2] A point (0, 6) is reflected in the x-axis. Find the image.
+        答：(0, -6).
+    6. [2] Describe the mirror line for a reflection that maps (2, 2) to (-2, 2).
+        答：The y-axis (x = 0), which changes the sign of x.
+
+== 7.3.2.2 常见轴公式 ==
+  练习题：
+    1. [2] Reflect (4, 2) in the line y = -x.
+        答：In y = -x, (x,y) → (-y,-x), so (4, 2) → (-2, -4).
+    2. [2] A point (3, 5) is reflected in the line y = 1. Find its image.
+        答：(x, 2k-y) with k=1: (3, 2-5) = (3, -3).
+    3. [2] Reflect (6, 4) in the line x = 2.
+        答：(2k-x, y) with k=2: (4-6, 4) = (-2, 4).
+    4. [2] Reflect (-3, -1) in the line y = -x.
+        答：(x,y)→(-y,-x): (1, 3).
+    5. [2] A point (5, -3) is reflected in the line y = 4. Find the image.
+        答：(5, 2×4-(-3)) = (5, 11).
+    6. [1] State the image of (a, b) under reflection in the y-axis.
+        答：(-a, b).
+
+== 7.3.3.1 定义与方向 ==
+  练习题：
+    1. [2] Point (1, 0) is rotated 90° anticlockwise about the origin. Write the image.
+        答：(0, 1).
+    2. [2] Describe the rotation that maps (0, 2) to (-2, 0) about the origin.
+        答：90° clockwise (or 270° anticlockwise).
+    3. [1] State two properties preserved by a rotation.
+        答：Lengths and angles (shape remains congruent).
+    4. [2] Rotate (0, -3) 90° clockwise about the origin.
+        答：Clockwise 90°: (x,y)→(y,-x); (0,-3)→(-3, 0).
+    5. [1] Explain why a rotation of 360° returns every point to its start.
+        答：A full turn brings each point back to its original position.
+    6. [1] State the fixed point about which a shape is turned in a rotation.
+        答：The centre of rotation.
+
+== 7.3.3.2 坐标公式 ==
+  练习题：
+    1. [2] Rotate (2, 1) 90° clockwise about the origin.
+        答：(x,y)→(y,-x): (1, -2).
+    2. [2] A point (-3, 2) is rotated 180° about the origin. Find its image.
+        答：(x,y)→(-x,-y): (3, -2).
+    3. [2] Rotate (4, -1) 90° anticlockwise about the origin.
+        答：(x,y)→(-y,x): (1, 4).
+    4. [1] Write the image of (x, y) under a 90° anticlockwise rotation about O.
+        答：(-y, x).
+    5. [2] Point (5, 0) is rotated 90° clockwise about O. Find the image.
+        答：(0, -5).
+    6. [2] Show that two successive 90° anticlockwise rotations equal a 180° rotation.
+        答：First: (x,y)→(-y,x). Second: (-y,x)→(-x,-y), which is the 180° image.
+
+== 7.3.4.1 正放缩 ==
+  练习题：
+    1. [2] Enlarge (2, 4) with centre origin and scale factor 2. Find the image.
+        答：(4, 8).
+    2. [2] Enlarge (6, -3) by scale factor 1/2 about the origin.
+        答：(3, -1.5).
+    3. [2] State what happens to the area of a shape under scale factor 3.
+        答：Area multiplied by k² = 9.
+    4. [1] State whether scale factor 0.5 enlarges or reduces a shape.
+        答：Reduces (it is less than 1).
+    5. [2] Enlarge (1, -2) by scale factor 4 about the origin.
+        答：(4, -8).
+    6. [2] A shape of area 10 cm² is enlarged by scale factor 2. Find the new area.
+        答：10 × 2² = 40 cm².
+
+== 7.3.4.2 负放缩 ==
+  练习题：
+    1. [2] Enlarge (2, 4) with centre origin and scale factor -2.
+        答：(-4, -8).
+    2. [2] Enlarge (1, 3) by scale factor -1 about the origin. State the effect.
+        答：(-1, -3); this is a half-turn (point reflection) about the origin.
+    3. [2] Enlarge (5, 0) by scale factor -1/2 about the origin.
+        答：(-2.5, 0).
+    4. [1] Explain why a negative scale factor gives an inverted image.
+        答：The image lies on the opposite side of the centre from the object.
+    5. [2] Enlarge (-3, 2) by scale factor -3 about the origin.
+        答：(9, -6).
+    6. [2] Compare the image position under k = 2 and k = -2 from the same centre.
+        答：Both are twice as far from the centre, but on opposite sides.
+
+== 7.3.5.1 顺序重要性 ==
+  练习题：
+    1. [2] Point (1, 0) is first translated by (1 / 0), then rotated 90° anticlockwise about O. Find the image.
+        答：Translate → (2, 0); rotate → (0, 2).
+    2. [2] Reverse the order for (1, 0): rotate 90° anticlockwise, then translate by (1 / 0). Find the image.
+        答：Rotate → (0, 1); translate → (1, 1). Different from (0, 2), so order matters.
+    3. [1] State whether two translations commute.
+        答：Yes, two translations always commute.
+    4. [2] Point (1, 1) is first reflected in the y-axis, then rotated 90° anticlockwise about O. Find the image.
+        答：Reflect → (-1, 1); rotate → (-1, -1).
+    5. [2] Reverse the order for (1, 1): rotate 90° anticlockwise, then reflect in the y-axis. Find the image.
+        答：Rotate → (-1, 1); reflect → (1, 1). This differs from (-1, -1), so order matters.
+    6. [1] State why transformation order can change the final image.
+        答：Most transformations do not commute; the second acts on the already-moved image.
+
+== 7.3.5.2 合成示例 ==
+  练习题：
+    1. [2] Point (1, 1) is first enlarged by 2 about O, then rotated 90° anticlockwise about O. Find the image.
+        答：Enlarge → (2, 2). Rotate 90° anticlockwise → (-2, 2).
+    2. [2] A shape is reflected in the y-axis then in the x-axis. State the single equivalent transformation.
+        答：180° rotation about the origin.
+    3. [2] Show a translation by (a / b) followed by (c / d) equals (a+c / b+d).
+        答：(x+a, y+b) → (x+a+c, y+b+d) = translation by (a+c / b+d).
+    4. [2] Point (2, 0) is translated by (0 / 3) then reflected in the y-axis. Find the image.
+        答：Translate → (2, 3); reflect → (-2, 3).
+    5. [2] Reverse for (2, 0): reflect in y-axis, then translate by (0 / 3). Find the image.
+        答：Reflect → (-2, 0); translate → (-2, 3).
+    6. [1] State what a "single equivalent transformation" means.
+        答：One transformation that produces the same final image as the combined sequence.
+
+== 8.1.1.1 概率尺 ==
+  练习题：
+    1. [1] State the range of possible values of a probability.
+        答：0 ≤ P ≤ 1.
+    2. [2] A fair coin is tossed. Find the probability of heads as a fraction and a decimal.
+        答：P(heads) = 1/2 = 0.5.
+    3. [2] A bag contains only red balls. Find the probability of drawing a blue ball.
+        答：P(blue) = 0, impossible.
+    4. [1] What word describes an event with probability 1?
+        答：Certain.
+    5. [2] Mark the probability 0.75 on a scale from 0 to 1.
+        答：Three quarters of the way from 0 to 1.
+    6. [2] Explain why a probability cannot be 1.4.
+        答：Probabilities lie between 0 and 1 inclusive, so 1.4 is impossible.
+
+== 8.1.1.2 语言描述 ==
+  练习题：
+    1. [2] Describe the likelihood of an event with probability 0.9.
+        答：Likely (close to 1).
+    2. [2] A spinner is equally likely to land red or blue. State the probability and the word.
+        答：P = 0.5, even chance.
+    3. [2] A student calls 0.1 likely. Explain the mistake.
+        答：0.1 is close to 0, so it is unlikely, not likely.
+    4. [1] What word is used when P = 0.5?
+        答：Even chance (or equally likely).
+    5. [2] Place the words impossible, unlikely, likely, certain in order of increasing probability.
+        答：Impossible, unlikely, likely, certain.
+    6. [2] An event has probability 0.05. Say whether it is likely or unlikely and why.
+        答：Unlikely, because it is very close to 0.
+
+== 8.2.1.1 相对频率 ==
+  练习题：
+    1. [2] A coin is tossed 100 times, heads 47 times. Find the relative frequency of heads.
+        答：47/100 = 0.47.
+    2. [2] In 200 spins, red appears 60 times. Find the relative frequency of red.
+        答：60/200 = 0.3.
+    3. [2] A die is rolled 300 times; a 4 appears 52 times. Find the relative frequency of 4.
+        答：52/300 ≈ 0.173 (3 s.f.).
+    4. [1] State what happens to relative frequency as the number of trials increases.
+        答：It tends towards the theoretical probability.
+    5. [2] In 50 throws, a ball lands in region A 18 times. Find the relative frequency of A.
+        答：18/50 = 0.36.
+    6. [2] Explain why relative frequency is only an estimate of probability.
+        答：It depends on the actual outcomes of a limited number of trials; only with infinitely many trials does it equal the true probability.
+
+== 8.2.1.2 期望频数 ==
+  练习题：
+    1. [2] A fair die is rolled 60 times. Find the expected number of 6s.
+        答：(1/6) × 60 = 10.
+    2. [2] In 200 spins of a fair 4-section spinner, find the expected frequency of one section.
+        答：(1/4) × 200 = 50.
+    3. [2] A biased coin has P(heads) = 0.6. In 80 tosses, find the expected number of heads.
+        答：0.6 × 80 = 48.
+    4. [1] Write the formula for expected frequency.
+        答：expected frequency = P(event) × n.
+    5. [2] A bag has 3 red, 5 blue, 2 green (10 total). In 100 draws (with replacement), find the expected number of red.
+        答：P(red) = 3/10, expected = (3/10) × 100 = 30.
+    6. [2] Expected frequency of rain is 0.25 over 40 days. Find it.
+        答：0.25 × 40 = 10 days.
+
+== 8.3.1.1 古典概型 ==
+  练习题：
+    1. [2] A fair die is rolled. Find P(6).
+        答：1/6.
+    2. [2] A bag has 3 red, 5 blue, 2 green. Find P(red).
+        答：Total 10, favourable 3, P = 3/10.
+    3. [2] Two fair coins are tossed. Find P(two heads).
+        答：Outcomes HH, HT, TH, TT; P = 1/4.
+    4. [1] State the assumption needed for P = favourable / total.
+        答：All outcomes must be equally likely.
+    5. [2] A card is drawn from 5 red and 5 blue cards. Find P(blue).
+        答：5/10 = 1/2.
+    6. [2] A letter is chosen at random from "MATHS". Find P(vowel).
+        答：Vowels: A; total 5 letters, so P = 1/5.
+
+== 8.3.1.2 互补事件 ==
+  练习题：
+    1. [2] P(win) = 0.2. Find P(not win).
+        答：1 - 0.2 = 0.8.
+    2. [2] A bag has 4 red, 6 blue. Find P(not red).
+        答：P(red) = 4/10 = 0.4, so P(not red) = 0.6.
+    3. [2] If P(not E) = 0.35, find P(E).
+        答：1 - 0.35 = 0.65.
+    4. [1] Write the rule linking P(E) and P(not E).
+        答：P(E) + P(not E) = 1.
+    5. [2] A fair die is rolled. Find P(not a 6).
+        答：P(6) = 1/6, so P(not 6) = 1 - 1/6 = 5/6.
+    6. [2] P(left-handed) = 0.1. Find the probability of not left-handed.
+        答：1 - 0.1 = 0.9.

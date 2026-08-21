@@ -1,0 +1,269 @@
+== 8.4.1.1 构造样本空间 ==
+  练习题：
+    1. [1 mark] Two fair dice are rolled. Write down the total number of outcomes in the sample space.
+        答：6 × 6 = 36 outcomes.
+    2. [1 mark] List the sample space when a coin is tossed and a die is rolled, by writing the number of outcomes.
+        答：2 × 6 = 12 outcomes: (H,1)…(H,6), (T,1)…(T,6).
+    3. [2 marks] Two dice are rolled. Draw (or describe) the sample space grid and state the smallest and largest possible totals.
+        答：Smallest total = 1 + 1 = 2; largest total = 6 + 6 = 12.
+    4. [2 marks] A red die and a blue die are rolled. Find the number of outcomes where both show the same number.
+        答：(1,1),(2,2),(3,3),(4,4),(5,5),(6,6) → 6 outcomes.
+    5. [2 marks] Find the probability of a total of 7 when two dice are rolled.
+        答：6 favourable outcomes out of 36, so 6/36 = 1/6.
+    6. [3 marks] Explain why the sample space for two dice has 36 outcomes rather than 12.
+        答：Each of the 6 outcomes on the first die can be paired with each of the 6 on the second, giving 6 × 6 = 36 distinct ordered pairs; order matters so (2,5) differs from (5,2).
+
+== 8.4.1.2 读表求概率 ==
+  练习题：
+    1. [1 mark] Two dice are rolled. Write down the total number of equally likely outcomes.
+        答：36.
+    2. [2 marks] From the two-dice sample space, find the probability that the total is 12.
+        答：Only (6,6) works → 1/36.
+    3. [2 marks] Find the probability that the total is even.
+        答：18 favourable outcomes out of 36 → 18/36 = 1/2.
+    4. [2 marks] A spinner numbered 1 to 4 is spun and a die rolled. From the 4 × 6 table, find P(total is 5).
+        答：Totals of 5: (1,4),(2,3),(3,2),(4,1) = 4 outcomes → 4/24 = 1/6.
+    5. [3 marks] From the two-dice grid, find the probability that the total is a prime number.
+        答：Prime totals 2,3,5,7,11 have 1+2+4+6+2 = 15 outcomes → 15/36 = 5/12.
+    6. [2 marks] Explain why the denominator when reading the table is always 36 for two dice.
+        答：All 36 cells are equally likely, so the total number of outcomes is the denominator for any event.
+
+== 8.4.2.1 填表 ==
+  练习题：
+    1. [2 marks] A class has 30 students: 18 boys and 12 girls. 10 boys and 7 girls passed. Complete the two-way table (pass/fail by gender).
+        答：Boys fail = 8, girls fail = 5, pass total = 17, fail total = 13, grand total = 30.
+    2. [2 marks] Of 50 people, 30 like tea, 25 like coffee, 10 like both. Find how many like neither.
+        答：Tea only = 20, coffee only = 15, both = 10; neither = 50 − (20 + 15 + 10) = 5.
+    3. [3 marks] Complete the table with row totals 40 and 30, column totals 35 and 35, given top-left cell = 20.
+        答：Row1: 20 and 20; row2: 15 and 15. Check columns 35, 35; grand total 70.
+    4. [2 marks] A survey of 120 students records mode of travel. 70 walk, 50 take the bus, and 20 do both. Find how many do neither.
+        答：Walk only = 50, bus only = 30, both = 20; neither = 120 − 100 = 20.
+    5. [2 marks] State why the row totals must add to the grand total.
+        答：Each person is counted in exactly one row, so the sum of row totals equals the total number of people.
+    6. [3 marks] Explain how you would check a two-way table is filled in correctly.
+        答：Verify each row's cells sum to its row total, each column's cells sum to its column total, and row totals + column totals are consistent with the grand total.
+
+== 8.4.2.2 条件概率入门 ==
+  练习题：
+    1. [2 marks] From a gender/pass table, 52 students are boys and 30 boys passed. Given a student is a boy, find P(passed).
+        答：30 / 52 = 15/26.
+    2. [2 marks] In a class, 12 of 30 students wear glasses; 7 of the glasses-wearers are girls. Given a student wears glasses, find P(girl).
+        答：7 / 12.
+    3. [2 marks] A survey of 60 people: 40 like sport, 20 like both sport and music. Given a person likes sport, find P(likes music).
+        答：20 / 40 = 1/2.
+    4. [2 marks] A bag has 5 red and 3 blue balls. Given the first ball drawn is red (not replaced), find P(second is blue).
+        答：After red removed: 4 red, 3 blue left → 3/7.
+    5. [3 marks] Explain why, when finding a conditional probability from a table, the denominator is not the grand total.
+        答：The condition restricts attention to one row or column, so the total must be the count within that row or column, not all outcomes.
+    6. [2 marks] Given a student is in the top set (18 of 40 students), and 12 of them are girls, find P(girl | top set).
+        答：12 / 18 = 2/3.
+
+== 8.4.3.1 构造与乘 ==
+  练习题：
+    1. [2 marks] A bag has 3 red and 2 blue balls. Draw two without replacement. Find P(red then blue).
+        答：(3/5) × (2/4) = 6/20 = 3/10.
+    2. [2 marks] A coin is tossed twice. Find P(head then tail).
+        答：(1/2) × (1/2) = 1/4.
+    3. [3 marks] A bag has 4 red and 1 blue ball. Draw two without replacement. Find P(both red).
+        答：(4/5) × (3/4) = 12/20 = 3/5.
+    4. [2 marks] Show that the four end-probabilities in Q1 sum to 1.
+        答：RR = (3/5)(2/4) = 6/20, RB = 6/20, BR = (2/5)(3/4) = 6/20, BB = (2/5)(1/4) = 2/20; sum = 20/20 = 1.
+    5. [3 marks] Explain why on a tree diagram you multiply along the branches.
+        答：For combined events the probability of the path is the product of the successive probabilities, by the multiplication rule for (dependent or independent) stages.
+    6. [2 marks] A box has 2 white and 3 black balls. Draw two without replacement. Find P(black then white).
+        答：(3/5) × (2/4) = 6/20 = 3/10.
+
+== 8.4.3.2 有放回情形 ==
+  练习题：
+    1. [2 marks] A bag has 3 red and 2 blue balls. Draw twice with replacement. Find P(both red).
+        答：(3/5) × (3/5) = 9/25.
+    2. [2 marks] A fair die is rolled twice with replacement. Find P(two 6s).
+        答：(1/6) × (1/6) = 1/36.
+    3. [2 marks] A bag has 1 red and 4 blue balls. Draw twice with replacement. Find P(one red and one blue in any order).
+        答：RB = (1/5)(4/5) = 4/25; BR = 4/25; total = 8/25.
+    4. [2 marks] A coin is tossed three times with replacement. Find P(three heads).
+        答：(1/2)³ = 1/8.
+    5. [3 marks] Explain why, with replacement, the second set of branches on a tree diagram has the same probabilities as the first.
+        答：Replacing the item restores the original contents, so the probabilities do not change between stages and the stages are independent.
+    6. [2 marks] A bag has 5 green and 5 yellow balls. Draw twice with replacement. Find P(same colour both times).
+        答：GG = (1/2)² = 1/4; YY = 1/4; total = 1/2.
+
+== 8.4.4.1 判定与乘法 ==
+  练习题：
+    1. [2 marks] A coin is tossed and a die rolled. Find P(head and 6).
+        答：(1/2) × (1/6) = 1/12.
+    2. [2 marks] Show that, rolling two dice, P(both even) = 1/4.
+        答：P(even) = 3/6 = 1/2 each; (1/2) × (1/2) = 1/4.
+    3. [2 marks] Two events have P(A) = 0.5 and P(B) = 0.4 and are independent. Find P(A and B).
+        答：0.5 × 0.4 = 0.2.
+    4. [2 marks] State whether "rain today" and "a fair coin shows head" are independent, and find P(both) if P(rain) = 0.3.
+        答：Independent; P(both) = 0.3 × 0.5 = 0.15.
+    5. [3 marks] Explain how you decide whether two events are independent.
+        答：Check whether P(A and B) = P(A) × P(B). If equal, they are independent; if not, they are dependent.
+    6. [2 marks] P(A) = 1/3, P(B) = 1/4, independent. Find P(neither A nor B).
+        答：P(not A) = 2/3, P(not B) = 3/4; P(neither) = (2/3)(3/4) = 1/2.
+
+== 8.4.4.2 独立 vs 不独立 ==
+  练习题：
+    1. [2 marks] A bag has 3 red and 2 blue balls, drawn without replacement. Find P(both red).
+        答：(3/5) × (2/4) = 3/10.
+    2. [2 marks] With replacement from the same bag, find P(both red).
+        答：(3/5) × (3/5) = 9/25.
+    3. [3 marks] Explain why the answers to Q1 and Q2 are different.
+        答：Without replacement the second draw depends on the first, so the events are dependent and probabilities change; with replacement they are independent, so P stays 3/5.
+    4. [2 marks] A card is drawn from a 52-card pack without replacement, then a second card. Are the two draws independent? Give a reason.
+        答：No, because the first card is not replaced, changing the contents and thus the second probability.
+    5. [2 marks] State whether you can use P(red)² for the without-replacement bag in Q1. Give a reason.
+        答：No, because the draws are dependent, so the second probability differs from the first.
+    6. [3 marks] Show that for the without-replacement bag, P(both red) ≠ P(red) × P(red).
+        答：P(both red) = 3/10 = 0.3, but P(red) × P(red) = (3/5)² = 9/25 = 0.36; 0.3 ≠ 0.36, so not independent.
+
+== 8.4.5.1 公式与含义 ==
+  练习题：
+    1. [2 marks] P(A) = 0.4 and P(A ∩ B) = 0.1. Find P(B | A).
+        答：0.1 / 0.4 = 0.25.
+    2. [2 marks] P(A) = 0.6 and P(A ∩ B) = 0.3. Find P(B | A).
+        答：0.3 / 0.6 = 0.5.
+    3. [3 marks] Two dice: A = "first die even", B = "total is 8". Find P(B | A).
+        答：P(A) = 1/2; P(A ∩ B): (2,6),(4,4),(6,2) = 3/36 = 1/12; P(B | A) = (1/12)/(1/2) = 1/6.
+    4. [2 marks] A bag has 3 red and 2 blue balls drawn without replacement. Given the first is red, find P(second is blue).
+        答：After red removed: 2 red, 2 blue → 2/4 = 1/2.
+    5. [3 marks] State the formula for P(B | A) and explain what the denominator represents.
+        答：P(B | A) = P(A ∩ B) / P(A); the denominator P(A) is the probability that the given condition A has occurred, not the total of all outcomes.
+    6. [2 marks] P(A) = 0.5, P(B | A) = 0.4. Find P(A ∩ B).
+        答：P(A ∩ B) = P(A) × P(B | A) = 0.5 × 0.4 = 0.2.
+
+== 8.4.5.2 树图条件 ==
+  练习题：
+    1. [2 marks] On a tree, first draw red = 3/5 and, after red, blue = 2/4. State P(blue | red).
+        答：2/4 = 1/2.
+    2. [2 marks] A coin is tossed twice. After the first head, state P(second tail).
+        答：1/2.
+    3. [3 marks] Tree: P(rain day 1) = 0.3, P(rain day 2 | rain day 1) = 0.6. Find P(rain both days) and state P(rain day 2 | rain day 1).
+        答：P(both) = 0.3 × 0.6 = 0.18; conditional = 0.6 (read from the branch).
+    4. [2 marks] Tree: first ball red = 4/7, then blue after red = 3/6. State P(blue | red).
+        答：3/6 = 1/2.
+    5. [3 marks] Explain how to read a conditional probability from a tree diagram.
+        答：Locate the given event on the first branch, then read the probability written on the branch leading from it to the second event; that value is the conditional probability.
+    6. [2 marks] Tree: P(pass test 1) = 0.8, P(pass test 2 | passed test 1) = 0.9. Find P(pass both) and state the conditional.
+        答：P(both) = 0.8 × 0.9 = 0.72; conditional = 0.9.
+
+== 8.5.1.1 并交概率 ==
+  练习题：
+    1. [2 marks] P(A) = 0.4, P(B) = 0.5, P(A ∩ B) = 0.2. Find P(A ∪ B).
+        答：0.4 + 0.5 − 0.2 = 0.7.
+    2. [2 marks] P(A) = 0.6, P(B) = 0.5, P(A ∪ B) = 0.9. Find P(A ∩ B).
+        答：0.9 = 0.6 + 0.5 − P(A ∩ B) → P(A ∩ B) = 0.2.
+    3. [3 marks] A Venn diagram has 10 in A only, 6 in B only, 4 in the overlap, total 25. Find P(A ∪ B).
+        答：Count in A ∪ B = 10 + 6 + 4 = 20; P = 20/25 = 0.8.
+    4. [2 marks] P(A) = 0.3, P(B) = 0.4, P(A ∩ B) = 0.1. Find P(A ∪ B).
+        答：0.3 + 0.4 − 0.1 = 0.6.
+    5. [3 marks] Explain why the overlap is subtracted when finding P(A ∪ B).
+        答：The overlap is included in both P(A) and P(B), so adding them counts it twice; subtracting P(A ∩ B) once corrects the double count.
+    6. [2 marks] In a Venn with 8 in A only, 5 in B only, 3 overlap, 4 outside (total 20), find P(A ∪ B).
+        答：8 + 5 + 3 = 16 out of 20 → 16/20 = 0.8.
+
+== 8.5.1.2 条件与补 ==
+  练习题：
+    1. [2 marks] P(A ∩ B) = 0.2 and P(B) = 0.5. Find P(A | B).
+        答：0.2 / 0.5 = 0.4.
+    2. [1 mark] P(A) = 0.35. Write down P(A').
+        答：1 − 0.35 = 0.65.
+    3. [2 marks] A Venn: B has 12 elements, overlap A ∩ B has 5, total 30. Given a member is in B, find P(in A).
+        答：5 / 12.
+    4. [2 marks] P(A) = 0.7. Find P(A') and state what A' means.
+        答：P(A') = 0.3; A' is the complement, "A does not occur".
+    5. [3 marks] Explain how to find P(A | B) from a Venn diagram.
+        答：Identify the overlap A ∩ B and the whole of set B; P(A | B) = (count in A ∩ B) / (count in B), since B is the given condition.
+    6. [2 marks] P(B) = 0.4, P(A ∩ B) = 0.12. Find P(A | B).
+        答：0.12 / 0.4 = 0.3.
+
+== 8.6.1.1 互斥 ==
+  练习题：
+    1. [2 marks] A die is rolled. State P(odd and even) and say whether the events are mutually exclusive.
+        答：P(odd and even) = 0; yes, mutually exclusive.
+    2. [2 marks] P(red) = 0.3 and P(blue) = 0.4, mutually exclusive. Find P(red or blue).
+        答：0.3 + 0.4 = 0.7.
+    3. [2 marks] Two events cannot occur together and P(A) = 0.25, P(B) = 0.5. Find P(A ∪ B).
+        答：0.25 + 0.5 = 0.75.
+    4. [3 marks] Explain whether mutually exclusive events must be exhaustive. Give an example.
+        答：No. Example: a bag with red, blue and green balls — red and blue are mutually exclusive but not exhaustive because green is also possible.
+    5. [2 marks] State the formula for P(A ∪ B) when A and B are mutually exclusive.
+        答：P(A ∪ B) = P(A) + P(B) (since P(A ∩ B) = 0).
+    6. [2 marks] A card is drawn. Are "king" and "queen" mutually exclusive? Find P(king or queen) in a 52-card pack.
+        答：Yes, a card cannot be both; 4/52 + 4/52 = 8/52 = 2/13.
+
+== 8.6.1.2 穷举 ==
+  练习题：
+    1. [2 marks] A die is rolled. Are "odd" and "even" exhaustive? Give a reason.
+        答：Yes, every outcome is odd or even, so P(odd ∪ even) = 1.
+    2. [2 marks] Are "odd" and "even" also mutually exclusive? State the consequence.
+        答：Yes; together they are mutually exclusive AND exhaustive (they partition the sample space).
+    3. [2 marks] P(pass) = 0.7, P(fail) = 0.3. Show these events are exhaustive.
+        答：0.7 + 0.3 = 1, so they cover all outcomes.
+    4. [3 marks] Explain whether exhaustive events must be mutually exclusive. Give an example.
+        答：No. Example: "score at least 3" and "score at most 4" on a die are exhaustive (cover 1–6) but not mutually exclusive (3 and 4 are in both).
+    5. [2 marks] State the condition for two events to be exhaustive.
+        答：P(A ∪ B) = 1, meaning every outcome lies in A or B or both.
+    6. [2 marks] A day is either "sunny" (0.6) or "not sunny". Show "not sunny" makes the two events exhaustive.
+        答："sunny" and "not sunny" cover all possibilities, so P(sunny ∪ not sunny) = 1; exhaustive (and mutually exclusive).
+
+== 9.1.1.1 定性与定量 ==
+  练习题：
+    1. [1 mark] Classify "colour of car" as qualitative or quantitative.
+        答：Qualitative (categorical).
+    2. [1 mark] Classify "number of seats in a car" as qualitative or quantitative.
+        答：Quantitative (numerical).
+    3. [2 marks] State whether "type of pet" and "mass of a pet" are qualitative or quantitative, and give a reason for each.
+        答：Type of pet is qualitative (a category); mass is quantitative (a numerical measurement).
+    4. [2 marks] A survey records "satisfaction rating 1 to 5". Is this qualitative or quantitative? Explain.
+        答：Quantitative — the values are numerical and can be ordered or averaged, though discrete.
+    5. [2 marks] Explain the difference between qualitative and quantitative data.
+        答：Qualitative data describe a category or quality (e.g. colour); quantitative data are numerical values that can be counted or measured (e.g. height).
+    6. [2 marks] Is "postcode" qualitative or quantitative? Give a reason.
+        答：Qualitative — although it uses digits, a postcode labels a place and the numbers cannot be meaningfully added or averaged.
+
+== 9.1.1.2 离散与连续 ==
+  练习题：
+    1. [1 mark] Classify "number of children" as discrete or continuous.
+        答：Discrete.
+    2. [1 mark] Classify "mass of a baby" as discrete or continuous.
+        答：Continuous.
+    3. [2 marks] Is "height" discrete or continuous? Is "age in completed years" discrete or continuous?
+        答：Height is continuous; age in completed years is treated as discrete (though true age is continuous).
+    4. [2 marks] A stopwatch measures time to 0.1 s. Is time continuous? Give a measured value to support your answer.
+        答：Yes, time is continuous; the instrument may show 12.3 s but the true value could be 12.34 s.
+    5. [3 marks] Explain the difference between discrete and continuous data.
+        答：Discrete data take only separate values (usually counts, e.g. number of cars); continuous data can take any value in an interval, limited only by the measuring instrument (e.g. length).
+    6. [2 marks] State whether "temperature" and "shoe size" are discrete or continuous.
+        答：Temperature is continuous; shoe size is usually treated as discrete (whole or half sizes, a count of sizes).
+
+== 9.1.2.1 抽样方式 ==
+  练习题：
+    1. [2 marks] 1000 students, sample 100. Describe a random sampling method and give each student's chance of selection.
+        答：Number 1–1000, use a random number generator for 100 distinct numbers; each has probability 100/1000 = 0.1.
+    2. [2 marks] Use systematic sampling to select 100 from 1000 students. State the interval and how to start.
+        答：Interval k = 1000/100 = 10; pick a random start 1–10, then every 10th student.
+    3. [2 marks] A survey asks only students eating in the canteen. Is the sample biased? Explain.
+        答：Yes — canteen users are not representative of all students, so the sample is biased.
+    4. [3 marks] Explain the difference between random and systematic sampling.
+        答：Random sampling gives every member an equal chance via a random mechanism; systematic sampling picks every kth member from an ordered list after a random start.
+    5. [2 marks] Why is a biased sample a problem when drawing conclusions?
+        答：Some members are over- or under-represented, so the results may not reflect the whole population.
+    6. [2 marks] A website asks visitors to vote. Is this a biased sample? Give a reason.
+        答：Yes — only people who visit the site and choose to respond are included, so it is self-selected and not representative.
+
+== 9.1.2.2 分层抽样 ==
+  练习题：
+    1. [2 marks] 1000 students, 500 boys and 500 girls, sample 100. How many of each gender?
+        答：Boys = (500/1000) × 100 = 50; girls = 50.
+    2. [3 marks] A school has 200 Year 7, 300 Year 8, 500 Year 9. Sample 100. Find each year's sample.
+        答：Y7 = (200/1000) × 100 = 20; Y8 = (300/1000) × 100 = 30; Y9 = (500/1000) × 100 = 50.
+    3. [2 marks] A town is 40% under 18 and 60% adult. Sample 250. How many adults?
+        答：0.6 × 250 = 150 adults.
+    4. [2 marks] A factory has 80 managers and 320 workers. Sample 50 proportionally. How many workers?
+        答：Total 400; workers = (320/400) × 50 = 40.
+    5. [3 marks] Explain why stratified sampling uses proportional numbers from each group.
+        答：So that each stratum is represented in the sample in the same proportion as in the population, making the sample more representative.
+    6. [2 marks] Two strata have sizes 300 and 700, total 1000. Sample 200. Find the sample from the larger stratum.
+        答：(700/1000) × 200 = 140.

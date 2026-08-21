@@ -1,0 +1,374 @@
+== 1.3.1.1 定义与属性 ==
+  练习题：
+    1. [1 mark] Write down the SI unit of mass.
+        答：The kilogram (kg).
+    2. [1 mark] State whether the mass of an object changes when it is taken from Earth to the Moon.
+        答：No, mass does not change; it is the amount of matter and is the same everywhere.
+    3. [2 marks] Define mass.
+        答：Mass is the measure of the amount of matter in an object; its SI unit is the kilogram.
+    4. [2 marks] Explain why a 4 kg cat and a 4 kg dog have the same inertia.
+        答：Inertia depends only on mass, so equal masses give equal resistance to changes in motion.
+    5. [2 marks] A 10 kg rock is moved to Mars. State its mass there and give a reason.
+        答：10 kg, because mass is independent of location and does not depend on gravitational field strength.
+    6. [2 marks] State two properties of mass (for example scalar or vector, and whether it changes with position).
+        答：Mass is a scalar quantity and it does not change when the object changes position.
+
+== 1.3.1.2 测量与单位 ==
+  练习题：
+    1. [1 mark] Write down the instrument used to measure mass.
+        答：A balance (beam balance or electronic balance).
+    2. [1 mark] State the relationship between kilograms and grams.
+        答：1 kg = 1000 g.
+    3. [2 marks] Convert 3.2 kg into grams.
+        答：3.2 × 1000 = 3200 g.
+    4. [2 marks] Convert 450 g into kilograms.
+        答：450 ÷ 1000 = 0.450 kg.
+    5. [2 marks] Explain why a beam balance gives the same mass reading on the Moon as on Earth.
+        答：It compares masses on two pans; gravity affects both equally, so the balance point is unchanged.
+    6. [2 marks] Tom uses a spring balance to 'weigh' cheese. Explain whether this measures mass or weight.
+        答：It measures weight (a force in newtons), not mass, because it responds to the gravitational force.
+
+== 1.3.2.1 定义与公式 ==
+  练习题：
+    1. [1 mark] Write down the formula linking weight, mass and gravitational field strength.
+        答：W = mg.
+    2. [1 mark] State the unit of weight.
+        答：The newton (N).
+    3. [2 marks] Calculate the weight of a 2.0 kg cat on Earth (g = 9.8 N/kg).
+        答：W = mg = 2.0 × 9.8 = 19.6 N.
+    4. [2 marks] State the direction of the weight force on a falling apple.
+        答：Vertically downwards, towards the centre of the Earth.
+    5. [3 marks] Show that a 5.0 kg object has a weight of about 49 N on Earth.
+        答：W = mg = 5.0 × 9.8 = 49 N.
+    6. [2 marks] Explain why weight is a vector quantity but mass is a scalar.
+        答：Weight has both magnitude and direction (downwards); mass has only magnitude.
+
+== 1.3.2.2 重量 vs 质量 ==
+  练习题：
+    1. [2 marks] State the difference between mass and weight, including their units.
+        答：Mass is the amount of matter in kg (scalar, unchanged with location); weight is the gravitational force in N (vector, changes with g).
+    2. [2 marks] A dog has mass 8.0 kg. Calculate its weight on Earth (g = 9.8 N/kg).
+        答：W = mg = 8.0 × 9.8 = 78.4 N.
+    3. [2 marks] The same dog is on the Moon (g ≈ 1.6 N/kg). State what stays the same and what changes.
+        答：Mass stays 8.0 kg; weight changes to 8.0 × 1.6 = 12.8 N.
+    4. [2 marks] Explain why a 1 kg bag of sugar weighs less on the Moon although its mass is unchanged.
+        答：Weight = mg and the Moon's g is smaller, so W is smaller; mass (matter) is unchanged.
+    5. [1 mark] Write down the unit used to measure weight.
+        答：The newton (N).
+    6. [2 marks] A shop label reads 'weight 5 kg'. Explain the physics error in this everyday language.
+        答：'kg' is a unit of mass; weight should be in newtons. Everyday 'weight' really means mass.
+
+== 1.3.3.1 定义与取值 ==
+  练习题：
+    1. [1 mark] State the unit of gravitational field strength.
+        答：Newtons per kilogram (N/kg).
+    2. [1 mark] Write down the value of g at the Earth's surface.
+        答：Approximately 9.8 N/kg.
+    3. [2 marks] Calculate the weight of a 10 kg rock on the Moon where g = 1.6 N/kg.
+        答：W = mg = 10 × 1.6 = 16 N.
+    4. [2 marks] Write the equation linking g, weight W and mass m.
+        答：g = W/m.
+    5. [2 marks] Explain why an astronaut's weight is less on the Moon than on Earth.
+        答：The Moon's gravitational field strength is smaller, so W = mg is smaller for the same mass.
+    6. [3 marks] A 6.0 kg object weighs 58.8 N on Earth. Show that g ≈ 9.8 N/kg there.
+        答：g = W/m = 58.8 / 6.0 = 9.8 N/kg.
+
+== 1.3.3.2 计算与应用 ==
+  练习题：
+    1. [2 marks] An object of mass 5.0 kg weighs 30 N on another planet. Calculate g there.
+        答：g = W/m = 30 / 5.0 = 6.0 N/kg.
+    2. [2 marks] On Earth (g = 9.8 N/kg) an object weighs 49 N. Determine its mass.
+        答：m = W/g = 49 / 9.8 = 5.0 kg.
+    3. [3 marks] A planet has g = 6.0 N/kg. Show that a 12 kg rover weighs 72 N there.
+        答：W = mg = 12 × 6.0 = 72 N.
+    4. [2 marks] State how g changes as height above a planet's surface increases.
+        答：g decreases slightly as height increases (further from the centre).
+    5. [2 marks] Compare the weight of a 3 kg mass on Earth (g = 9.8) with on a planet where g = 4.0.
+        答：Earth: 3 × 9.8 = 29.4 N; planet: 3 × 4.0 = 12 N; Earth weight is larger.
+    6. [2 marks] Explain why g is not exactly the same everywhere on Earth.
+        答：It varies slightly with altitude, latitude and local geology.
+
+== 1.3.4.1 定义与公式 ==
+  练习题：
+    1. [1 mark] Write down the equation for density.
+        答：ρ = m/V.
+    2. [2 marks] A metal block has mass 100 g and volume 50 cm³. Calculate its density in g/cm³.
+        答：ρ = m/V = 100 / 50 = 2.0 g/cm³.
+    3. [2 marks] A liquid has density 0.8 g/cm³ and volume 200 cm³. Find its mass.
+        答：m = ρV = 0.8 × 200 = 160 g.
+    4. [2 marks] State the SI unit of density.
+        答：kg/m³ (kilograms per cubic metre).
+    5. [2 marks] Explain why density can help identify a substance.
+        答：Each pure substance has a characteristic density, so comparing measured density with known values identifies it.
+    6. [3 marks] A cube of side 2 cm has mass 32 g. Show that its density is 4.0 g/cm³.
+        答：V = 2³ = 8 cm³; ρ = m/V = 32 / 8 = 4.0 g/cm³.
+
+== 1.3.4.2 单位换算 ==
+  练习题：
+    1. [2 marks] Convert 7.9 g/cm³ (iron) into kg/m³.
+        答：7.9 × 1000 = 7900 kg/m³.
+    2. [1 mark] Write the density of water in g/cm³.
+        答：1.0 g/cm³ (since 1000 kg/m³ ÷ 1000 = 1.0 g/cm³).
+    3. [2 marks] Convert 2500 kg/m³ into g/cm³.
+        答：2500 ÷ 1000 = 2.5 g/cm³.
+    4. [2 marks] State the conversion factor between g/cm³ and kg/m³.
+        答：1 g/cm³ = 1000 kg/m³ (multiply by 1000 to go from g/cm³ to kg/m³).
+    5. [3 marks] A substance has density 2.5 g/cm³. Convert to kg/m³ and state whether it sinks in water.
+        答：2.5 × 1000 = 2500 kg/m³; since 2500 > 1000, it sinks in water.
+    6. [2 marks] Explain why 1 g/cm³ equals 1000 kg/m³.
+        答：1 g = 10⁻³ kg and 1 cm³ = 10⁻⁶ m³, so (10⁻³)/(10⁻⁶) = 1000 kg/m³.
+
+== 1.3.5.1 密度判据 ==
+  练习题：
+    1. [2 marks] A wooden block has density 0.6 g/cm³ in water of density 1.0 g/cm³. State whether it floats or sinks.
+        答：It floats, because 0.6 < 1.0.
+    2. [2 marks] A stone has density 2.5 g/cm³. Determine its behaviour in water (ρ = 1.0 g/cm³).
+        答：It sinks, because 2.5 > 1.0.
+    3. [2 marks] A ball is suspended in a liquid. What can you say about its density?
+        答：Its density equals the liquid's density.
+    4. [1 mark] State the condition for an object to float in a fluid.
+        答：Its density must be less than the fluid's density.
+    5. [3 marks] Olive oil has density 0.92 g/cm³. Show whether an ice cube (ρ = 0.92 g/cm³) floats, sinks or stays suspended.
+        答：Equal densities, so it remains suspended (neutrally buoyant).
+    6. [2 marks] Explain why a steel ship floats although steel is denser than water.
+        答：The ship is hollow; its average density (including air) is less than water's.
+
+== 1.3.5.2 浮力方向 ==
+  练习题：
+    1. [1 mark] State the direction of the upthrust on an object in water.
+        答：Upwards (vertically upward).
+    2. [2 marks] A stone displaces 0.002 m³ of water (ρ = 1000 kg/m³, g = 9.8 N/kg). Calculate the upthrust.
+        答：m = ρV = 1000 × 0.002 = 2.0 kg; W = mg = 2.0 × 9.8 = 19.6 N; upthrust = 19.6 N.
+    3. [2 marks] State Archimedes' principle in words.
+        答：The upthrust on an object equals the weight of the fluid it displaces.
+    4. [2 marks] Explain why an object feels lighter when held under water.
+        答：The upward upthrust reduces the net downward force, so it appears lighter.
+    5. [3 marks] A fully submerged block displaces 0.005 m³ of water (ρ = 1000 kg/m³, g = 9.8 N/kg). Show that upthrust = 49 N.
+        答：m = 1000 × 0.005 = 5.0 kg; W = 5.0 × 9.8 = 49 N; upthrust = 49 N.
+    6. [2 marks] State the force that balances weight when an object floats at rest.
+        答：The upthrust (equal in magnitude to the weight).
+
+== 1.4.1.1 能量形式 ==
+  练习题：
+    1. [2 marks] List three forms of energy.
+        答：Any three from: kinetic, gravitational potential, elastic potential, thermal, chemical, electrical, light, sound, nuclear.
+    2. [2 marks] A book on a high shelf has gravitational potential energy. State what form it becomes when the book falls.
+        答：Kinetic energy (as it falls).
+    3. [2 marks] State the energy transfer when a microphone is used.
+        答：Sound energy → electrical energy.
+    4. [1 mark] Write down the form of energy stored in a stretched spring.
+        答：Elastic potential energy.
+    5. [2 marks] Explain the energy change in a falling ball ignoring air resistance.
+        答：Gravitational potential energy is converted into kinetic energy.
+    6. [2 marks] Name the energy stored in the chemicals of a battery.
+        答：Chemical energy.
+
+== 1.4.1.2 能量守恒 ==
+  练习题：
+    1. [2 marks] State the principle of conservation of energy.
+        答：Energy cannot be created or destroyed, only transferred or converted; the total energy is constant.
+    2. [2 marks] A falling ball loses 20 J of GPE and gains 18 J of KE. Account for the missing 2 J.
+        答：It becomes thermal/sound energy due to air resistance; total energy is conserved.
+    3. [2 marks] A battery stores 50 J chemical energy and a bulb gives out 40 J light and heat. State what happens to the rest.
+        答：10 J is dissipated as heat in the wires/circuit; total remains 50 J.
+    4. [1 mark] Write whether energy can be destroyed.
+        答：No, energy cannot be created or destroyed.
+    5. [3 marks] A 100 J input to a heater gives 70 J useful heat and 30 J lost to surroundings. Show energy is conserved.
+        答：70 + 30 = 100 J, so total input = total output; energy conserved.
+    6. [2 marks] Explain why 'energy is used up' is misleading.
+        答：Energy is converted to less useful forms, not destroyed; the total stays the same.
+
+== 1.4.2.1 公式与因素 ==
+  练习题：
+    1. [1 mark] Write down the equation for kinetic energy.
+        答：E_k = ½mv².
+    2. [2 marks] A 2 kg ball moves at 3 m/s. Calculate its kinetic energy.
+        答：E_k = ½ × 2 × 3² = 9 J.
+    3. [2 marks] The speed of a car doubles. State the factor by which its kinetic energy increases.
+        答：Four times (since E_k ∝ v²).
+    4. [3 marks] A 4 kg object has 32 J of KE. Show that its speed is 4 m/s.
+        答：v² = 2E_k/m = 64/4 = 16; v = 4 m/s.
+    5. [2 marks] State two factors that kinetic energy depends on.
+        答：Mass and speed (squared).
+    6. [2 marks] Explain why a small speed increase greatly raises kinetic energy.
+        答：Because KE is proportional to the square of speed, so speed changes have a squared effect.
+
+== 1.4.2.2 计算与应用 ==
+  练习题：
+    1. [2 marks] A 0.5 kg toy car travels at 4 m/s. Calculate its kinetic energy.
+        答：E_k = ½ × 0.5 × 4² = 4.0 J.
+    2. [3 marks] A 60 kg runner moves at 5 m/s. Calculate KE, then state the KE at 10 m/s.
+        答：KE₁ = ½ × 60 × 25 = 750 J; KE₂ = ½ × 60 × 100 = 3000 J (four times larger).
+    3. [2 marks] Show that a 2 kg object at 3 m/s has 9 J of kinetic energy.
+        答：E_k = ½ × 2 × 3² = 1 × 9 = 9 J.
+    4. [1 mark] State the unit of kinetic energy.
+        答：The joule (J).
+    5. [2 marks] A lorry and a bicycle have the same speed. Which has more KE? Give a reason.
+        答：The lorry, because it has greater mass and KE ∝ m.
+    6. [2 marks] Explain why speed limits improve safety using kinetic energy.
+        答：KE ∝ v², so higher speed greatly increases KE and the damage in a crash.
+
+== 1.4.3.1 公式与因素 ==
+  练习题：
+    1. [1 mark] Write down the equation for gravitational potential energy near Earth.
+        答：E_p = mgh.
+    2. [2 marks] A 2 kg ball is raised 5 m (g = 9.8 N/kg). Calculate the increase in GPE.
+        答：ΔE_p = 2 × 9.8 × 5 = 98 J.
+    3. [2 marks] A 10 kg box is lifted 3 m. Determine the gain in GPE (g = 9.8 N/kg).
+        答：ΔE_p = 10 × 9.8 × 3 = 294 J.
+    4. [2 marks] Two equal-mass objects are at heights 2 m and 6 m. State the ratio of their GPE.
+        答：1 : 3 (since GPE ∝ h).
+    5. [3 marks] A 5 kg mass is lifted 4 m (g = 9.8). Show that GPE increases by 196 J.
+        答：ΔE_p = 5 × 9.8 × 4 = 196 J.
+    6. [2 marks] State the factor that GPE does NOT depend on among colour, mass, height.
+        答：Colour (GPE depends on mass and height, not colour).
+
+== 1.4.3.2 参考面与转化 ==
+  练习题：
+    1. [2 marks] A 1 kg ball is 4 m above ground. Taking ground as zero, calculate its GPE (g = 9.8).
+        答：E_p = 1 × 9.8 × 4 = 39.2 J.
+    2. [2 marks] The ball is dropped and all GPE becomes KE. Find KE at the ground.
+        答：39.2 J (by conservation of energy).
+    3. [2 marks] Explain why choosing a higher reference level changes GPE's value but not its change.
+        答：GPE value depends on the chosen zero, but the difference mgh between two heights is unchanged.
+    4. [1 mark] State where GPE is usually taken as zero on a slide.
+        答：At the bottom (lowest point).
+    5. [3 marks] A 2 kg object at 5 m above the bottom has GPE. Drop it; show KE at bottom = 98 J (g = 9.8).
+        答：E_p = 2 × 9.8 × 5 = 98 J = KE at bottom.
+    6. [2 marks] Describe the energy change as a skateboard rolls down a ramp (no friction).
+        答：Gravitational potential energy → kinetic energy; total mechanical energy constant.
+
+== 1.4.4.1 定义与公式 ==
+  练习题：
+    1. [1 mark] Write down the equation for work done by a constant force.
+        答：W = Fd.
+    2. [2 marks] A 20 N push moves a box 3 m in the force direction. Calculate work done.
+        答：W = 20 × 3 = 60 J.
+    3. [2 marks] A 50 N force pulls a sledge 10 m. Find the work done.
+        答：W = 50 × 10 = 500 J.
+    4. [2 marks] State the unit of work and its equivalence.
+        答：The joule (J); 1 J = 1 N·m.
+    5. [3 marks] A 12 N force acts but the object does not move. Show that work done is 0 J.
+        答：d = 0, so W = Fd = 12 × 0 = 0 J.
+    6. [2 marks] Explain the condition for work to be done.
+        答：There must be a force and movement in the direction of the force.
+
+== 1.4.4.2 不做功的情形 ==
+  练习题：
+    1. [2 marks] A person carries a 30 N bag horizontally 5 m at constant height. State the work done against gravity.
+        答：0 J (the upward force is perpendicular to horizontal motion).
+    2. [2 marks] Tom holds a 10 N bone still for 20 s. State the work done on the bone.
+        答：0 J (no movement in the force direction).
+    3. [2 marks] Explain why pushing a wall that does not move does no work.
+        答：Work needs movement in the force direction; d = 0 so W = Fd = 0.
+    4. [1 mark] State whether feeling tired means work is done on an object.
+        答：No; the person may tire but no work is done if the object does not move.
+    5. [3 marks] A crane lifts a 200 N load 4 m, then carries it 10 m horizontally. Calculate total work done against gravity.
+        答：Lifting: W = 200 × 4 = 800 J; horizontal: 0 J; total = 800 J.
+    6. [2 marks] Give one everyday example where a force is applied but no work is done.
+        答：Holding a heavy bag stationary, or carrying it level at constant height.
+
+== 1.4.5.1 定义与公式 ==
+  练习题：
+    1. [1 mark] Write down the equation for power.
+        答：P = E/t.
+    2. [2 marks] 100 J of energy is used in 5 s. Calculate the power.
+        答：P = 100 / 5 = 20 W.
+    3. [2 marks] A motor does 240 J of work in 8 s. Find its power.
+        答：P = 240 / 8 = 30 W.
+    4. [2 marks] Two lamps use 60 J each, one in 2 s, one in 6 s. State which is more powerful.
+        答：The 2 s lamp: P = 60/2 = 30 W > 10 W; it is more powerful.
+    5. [1 mark] State the unit of power.
+        答：The watt (W); 1 W = 1 J/s.
+    6. [2 marks] Explain the difference between power and energy.
+        答：Energy is the total amount transferred; power is the rate (how fast) it is transferred.
+
+== 1.4.5.2 推导式 P = Fv ==
+  练习题：
+    1. [2 marks] A 10 N force pushes a cart steadily at 2 m/s. Calculate the power.
+        答：P = Fv = 10 × 2 = 20 W.
+    2. [2 marks] A car engine gives 600 N at 15 m/s. Find the power output.
+        答：P = 600 × 15 = 9000 W = 9.0 kW.
+    3. [3 marks] Show that a 50 N force at 4 m/s gives 200 W.
+        答：P = Fv = 50 × 4 = 200 W.
+    4. [2 marks] State the derivation of P = Fv from P = W/t and W = Fd.
+        答：P = W/t = Fd/t = Fv since v = d/t.
+    5. [2 marks] A cyclist provides 40 N at 5 m/s. Calculate power.
+        答：P = 40 × 5 = 200 W.
+    6. [2 marks] Explain why P = Fv requires force and velocity to be in the same direction.
+        答：It uses the component of force along the motion; only that component does work.
+
+== 1.4.6.1 定义与计算 ==
+  练习题：
+    1. [2 marks] A device takes in 200 J and usefully outputs 120 J. Calculate its efficiency.
+        答：efficiency = 120/200 × 100% = 60%.
+    2. [3 marks] A motor receives 500 J and wastes 100 J as heat. Show useful output is 400 J and efficiency 80%.
+        答：useful = 500 − 100 = 400 J; eff = 400/500 × 100% = 80%.
+    3. [2 marks] An output of 90 J from an input of 300 J gives what efficiency?
+        答：90/300 × 100% = 30%.
+    4. [1 mark] State whether efficiency can exceed 100%.
+        答：No, efficiency is always less than 100%.
+    5. [2 marks] Write the efficiency formula using power instead of energy.
+        答：efficiency = (useful power output / total power input) × 100%.
+    6. [2 marks] Explain why a real machine can never be 100% efficient.
+        答：Some input energy is always wasted as heat/sound, so useful output < input.
+
+== 1.4.6.2 提高方法 ==
+  练习题：
+    1. [2 marks] A pulley wastes energy through friction. Suggest one way to raise its efficiency.
+        答：Lubricate moving parts to reduce friction and wasted heat.
+    2. [2 marks] State why any real machine's efficiency is below 100%.
+        答：Some energy is always dissipated as heat, sound or other unwanted forms.
+    3. [2 marks] A bearing is changed for a smoother one and efficiency rises 70% to 85%. Explain using wasted energy.
+        答：Less energy lost to friction, so a larger share becomes useful output.
+    4. [1 mark] Write one method to improve efficiency of a heat system.
+        答：Use better thermal insulation to reduce heat loss.
+    5. [2 marks] Give two ways to reduce wasted energy in a machine.
+        答：Lubricate moving parts and use smoother surfaces (or better insulation).
+    6. [2 marks] Explain why efficiency can approach but never reach 100%.
+        答：Some dissipation is unavoidable (friction, heat), so useful output is always slightly less than input.
+
+== 1.4.7.1 分类 ==
+  练习题：
+    1. [2 marks] State whether wind and coal are renewable or non-renewable.
+        答：Wind is renewable; coal is non-renewable.
+    2. [2 marks] Classify nuclear fuel and give a reason.
+        答：Non-renewable, because uranium is finite and not replenished on a human timescale.
+    3. [2 marks] Give two examples of renewable energy resources.
+        答：Any two from solar, wind, hydro, geothermal, biomass.
+    4. [1 mark] Write one non-renewable resource.
+        答：Coal, oil, natural gas or nuclear fuel.
+    5. [2 marks] Explain why a renewable resource can still run out locally if overused.
+        答：If used faster than nature replenishes it (e.g. deforestation), supply can be depleted.
+    6. [2 marks] State whether natural gas is renewable or non-renewable.
+        答：Non-renewable (it is a fossil fuel).
+
+== 1.4.7.2 优缺点与环境 ==
+  练习题：
+    1. [2 marks] State one environmental disadvantage of burning coal.
+        答：It releases CO₂ and pollutants (e.g. SO₂), causing global warming and acid rain.
+    2. [2 marks] Give one drawback of solar power.
+        答：It depends on sunlight, so output falls at night/cloudy and storage is needed.
+    3. [2 marks] Explain why wind power is 'low carbon'.
+        答：It generates electricity without burning fuel, so little or no CO₂ during operation.
+    4. [2 marks] State one advantage and one disadvantage of fossil fuels.
+        答：Advantage: reliable, energy-dense; disadvantage: pollution and CO₂ emissions.
+    5. [3 marks] A hydro dam is renewable but has an ecological impact. Give one such impact.
+        答：It can flood land and disrupt river ecosystems / fish migration.
+    6. [2 marks] Explain why renewable does not mean zero cost.
+        答：They need infrastructure, land and sometimes storage, with high initial cost.
+
+== 1.4.7.3 核能定位 ==
+  练习题：
+    1. [2 marks] State why nuclear fuel is classified as non-renewable.
+        答：Uranium is finite and consumed, not replenished on a human timescale.
+    2. [2 marks] Give one advantage and one disadvantage of nuclear power.
+        答：Advantage: low CO₂, high energy output; disadvantage: long-term radioactive waste storage.
+    3. [2 marks] Explain why a small mass of uranium can equal a large mass of coal in energy.
+        答：Nuclear fission releases far more energy per mass than chemical burning.
+    4. [1 mark] Write one product of nuclear fission that must be stored safely.
+        答：Radioactive waste.
+    5. [2 marks] State whether nuclear power emits much CO₂ during operation.
+        答：No, it has very low carbon emissions during operation.
+    6. [2 marks] Explain why nuclear waste is a long-term problem.
+        答：It remains radioactive for a very long time and needs secure storage.

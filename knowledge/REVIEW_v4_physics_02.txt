@@ -1,0 +1,539 @@
+== 1.5.1.1 定义与公式 ==
+  英文术语：moment, pivot, perpendicular distance
+  国际定义：The moment of a force is a measure of its turning effect about a pivot. It equals the product of the force and the perpendicular distance from the pivot to the line of action of the force: moment = force × perpendicular distance, M = F × d. The unit is the newton-metre (N m).
+  例题：
+    例1：A force of 20 N acts vertically downwards at a point 2.0 m from a pivot. Calculate the moment about the pivot.
+    解：M = F × d = 20 N × 2.0 m = 40 N m (clockwise).
+    例2：A force of 12 N is applied perpendicular to a spanner at a distance of 0.25 m from the nut. Find the moment.
+    解：M = F × d = 12 N × 0.25 m = 3.0 N m.
+    例3：The moment of a force about a pivot is 15 N m. If the perpendicular distance is 0.50 m, find the force.
+    解：F = M / d = 15 N m / 0.50 m = 30 N.
+  国内对照：人教版 九「杠杆」
+  考点：M=Fd；力臂是垂直距离
+  可视化：GeoGebra「Lever & Moment」杠杆
+  实验：PhET「Balancing Act」
+  易错点：d 是垂直距离不是杆长；单位 N·m 非 J
+  Spike提示词：20N 力垂直作用在距支点 2m，力矩多少？
+  趣味叙事：Spike 撬骨头：「20 乘 2 得 40 牛米，离支点越远越省力！」
+
+== 1.5.1.2 力臂与方向 ==
+  英文术语：perpendicular distance, clockwise
+  国际定义：The perpendicular distance from the pivot to the line of action of a force is the moment arm. A moment may act in a clockwise or an anticlockwise direction about the pivot; the direction must always be stated.
+  例题：
+    例1：A rod of length 3.0 m is hinged at one end. A force of 10 N is applied at the far end at 30° to the rod. Find the moment arm and the moment.
+    解：d = L sinθ = 3.0 × sin30° = 1.5 m. M = F × d = 10 N × 1.5 m = 15 N m (clockwise).
+    例2：A force of 8 N acts at the end of a 4.0 m rod at 90° to the rod. Find the moment arm and moment.
+    解：d = 4.0 m (perpendicular). M = 8 N × 4.0 m = 32 N m.
+    例3：State the direction of the moment when a downward force is applied on the right side of a pivot.
+    解：It acts clockwise.
+  国内对照：人教版 九「杠杆」
+  考点：画力臂；判断力矩转向
+  可视化：GeoGebra「Moment Arm」力臂
+  实验：PhET「Balancing Act」
+  易错点：力斜拉时 d = L·sinθ 不是杆长 L；方向别漏
+  Spike提示词：力斜着推杆，力臂怎么取？
+  趣味叙事：Spike 斜推杆：「得量垂直那段，斜着推白费劲，力臂短！」
+
+== 1.5.2.1 平衡条件 ==
+  英文术语：principle of moments, equilibrium
+  国际定义：For a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about that same point. This is the principle of moments.
+  例题：
+    例1：A uniform rule is pivoted at its centre. A 20 N weight is placed 2.0 m to the left of the pivot. Where must a 40 N weight be placed on the right to balance it?
+    解：anticlockwise moment = 20 × 2.0 = 40 N m. clockwise moment = 40 × d. Balance: 40d = 40, so d = 1.0 m.
+    例2：A beam is balanced on a pivot. On the left, 30 N at 1.5 m; on the right, 25 N at 1.8 m. Is it balanced?
+    解：left moment = 30 × 1.5 = 45 N m; right = 25 × 1.8 = 45 N m. Equal, so it is balanced.
+    例3：State the principle of moments in one sentence.
+    解：For equilibrium, total clockwise moments = total anticlockwise moments about the pivot.
+  国内对照：人教版 九「杠杆平衡条件」
+  考点：列力矩等式求未知力/距
+  可视化：GeoGebra「Moment Balance」平衡
+  实验：PhET「Balancing Act」
+  易错点：两边都要乘各自垂距；平衡≠两边力相等
+  Spike提示词：跷跷板一边 20N 距 2m，另一边 40N 距多少平衡？
+  趣味叙事：Spike 调力臂：「40×d = 20×2，d=1，轻轻挪近也能压住大猫！」
+
+== 1.5.2.2 应用解题 ==
+  英文术语：unknown force, unknown distance
+  国际定义：When a body is balanced, the total clockwise moment equals the total anticlockwise moment, so an unknown force or distance on one side can be found from the known force and distance on the other side.
+  例题：
+    例1：A seesaw has a clockwise moment of 30 N m on the left. On the right a 10 N child sits. Find the distance for balance.
+    解：10 N × d = 30 N m, so d = 3.0 m.
+    例2：A 50 N force acts 0.40 m from a pivot anticlockwise. A 20 N force acts clockwise. Find its required distance.
+    解：20 × d = 50 × 0.40 = 20, so d = 1.0 m.
+    例3：Tom (weight 300 N) sits 1.2 m left of a pivot; Jerry (weight 200 N) sits on the right. Find Jerry's distance for balance.
+    解：300 × 1.2 = 200 × d, so d = 360 / 200 = 1.8 m.
+  国内对照：人教版 九「杠杆平衡条件」
+  考点：代入求未知；单位统一
+  可视化：GeoGebra「Moment Solve」解题
+  实验：PhET「Balancing Act」
+  易错点：先判转向再列等式；统一单位 N、m
+  Spike提示词：左侧 30N·m 顺时针，右侧 10N 力，距支点多远平衡？
+  趣味叙事：Spike 配重：「30 = 10×d，d=3 米，Tom 站远点才压住！」
+
+== 1.5.3.1 质心定义 ==
+  英文术语：centre of mass, balance point
+  国际定义：The centre of mass of a body is the point at which its whole mass may be considered to act. For a uniform body with a regular shape, the centre of mass lies at its geometric centre.
+  例题：
+    例1：State where the centre of mass of a uniform metre rule lies.
+    解：At its geometric centre, 50 cm from either end.
+    例2：Where is the centre of mass of a uniform ring?
+    解：At the centre of the hole; it is not within the material of the ring.
+    例3：A lamina is hung from a point and comes to rest. How is its centre of mass found by the plumb-line method?
+    解：The centre of mass lies on the vertical line through the suspension point; repeating from another point gives two lines whose intersection is the centre of mass.
+  国内对照：人教版 八下「重力」(重心) 拓展
+  考点：确定质心位置；悬挂法找质心
+  可视化：GeoGebra「Centre of Mass」示意
+  实验：PhET「Balancing Act」
+  易错点：质心不一定在物体内部（如圆环）
+  Spike提示词：均匀球的质心在哪？甜甜圈呢？
+  趣味叙事：Spike 找圈心：「球心在正中，甜甜圈质心在洞中央，悬空也行！」
+
+== 1.5.3.2 稳定性 ==
+  英文术语：stability, wide base, low centre
+  国际定义：A body is stable if the vertical line through its centre of mass falls within its base of support. Stability is increased by lowering the centre of mass and by widening the base.
+  例题：
+    例1：A box of base 0.30 m and height 0.40 m is stable. Explain the effect of widening the base to 0.60 m.
+    解：Widening the base moves the edge further out, so the line of action of the weight stays inside the base when tilted; stability increases.
+    例2：Explain why a racing car is built low and wide.
+    解：A low centre of mass and a wide base keep the weight line inside the base during cornering, so it is more stable.
+    例3：A tall narrow bottle tips over when tilted slightly. Why?
+    解：Its centre of mass is high and its base is narrow, so when tilted the weight line falls outside the base; it is unstable.
+  国内对照：人教版 八下「重力」(重心) 拓展
+  考点：稳定性与支撑面/重心高矮
+  可视化：GeoGebra「Stability」示意
+  实验：PhET「Balancing Act」
+  易错点：倾倒看垂线出界；宽底低重心更稳
+  Spike提示词：为什么宽底盘的 Spike 不易被推倒？
+  趣味叙事：Spike 叉腿站：「重心低、底脚宽，垂线还在脚里，推不倒的斗牛梗！」
+
+== 1.5.4.1 定义与公式 ==
+  英文术语：pressure, P = F/A, pascal
+  国际定义：Pressure is the force acting normally (perpendicular) per unit area: P = F / A. The unit is the pascal (Pa), where 1 Pa = 1 N m⁻². For the same force, a smaller area gives a larger pressure.
+  例题：
+    例1：A 100 N block stands on a floor. The contact area of its base is 0.020 m². Calculate the pressure.
+    解：P = F / A = 100 N / 0.020 m² = 5000 Pa.
+    例2：A woman of weight 600 N stands on one heel of area 0.0015 m². Find the pressure.
+    解：P = 600 N / 0.0015 m² = 4.0 × 10⁵ Pa.
+    例3：A force of 80 N acts on an area of 0.40 m². Find the pressure.
+    解：P = 80 N / 0.40 m² = 200 Pa.
+  国内对照：人教版 八下「压强」
+  考点：P=F/A 计算；减小/增大压强方法
+  可视化：GeoGebra「Pressure Calc」算
+  实验：PhET「Under Pressure」
+  易错点：压强不是压力；A 是接触面积
+  Spike提示词：100N 站 0.02m²，鞋底压强多少？
+  趣味叙事：Spike 穿尖鞋：「100 除 0.02 = 5000 帕，尖跟能扎穿地板，Tom 快跑！」
+
+== 1.5.4.2 增减压强 ==
+  英文术语：increase/decrease pressure, contact area
+  国际定义：Pressure is increased by reducing the contact area (e.g. a sharp knife, a pointed heel) and decreased by increasing the contact area (e.g. skis, caterpillar tracks), provided the force stays the same.
+  例题：
+    例1：Explain why a sharp knife cuts better than a blunt one with the same force.
+    解：The sharp edge has a very small contact area, so for the same force the pressure is much larger, cutting more easily.
+    例2：Why are tractor tyres made wide?
+    解：Wide tyres increase the contact area, reducing the pressure on soft ground so the tractor does not sink.
+    例3：A drawing pin has a sharp point and a wide head. Explain the design.
+    解：The sharp point gives a small area and high pressure to pierce; the wide head gives a large area and low pressure on the thumb.
+  国内对照：人教版 八下「压强」
+  考点：生活实例判断增减压强
+  可视化：GeoGebra「Pressure Use」对照
+  实验：PhET「Under Pressure」
+  易错点：压力不变时改面积才改压强；先判 F 变不变
+  Spike提示词：坦克为什么用宽履带？
+  趣味叙事：Spike 踩泥：「履带摊开面积，压强小，不陷泥里，Tom 学学！」
+
+== 1.5.5.1 公式与因素 ==
+  英文术语：liquid pressure, P = ρgh, depth
+  国际定义：The pressure in a liquid increases with depth: p = ρgh, where ρ is the density of the liquid, g is the gravitational field strength and h is the depth below the surface. It depends only on depth and density, not on the shape of the container.
+  例题：
+    例1：Calculate the pressure due to water at a depth of 10 m. Take ρ = 1000 kg m⁻³ and g = 9.8 m s⁻². (Ignore atmospheric pressure.)
+    解：p = ρgh = 1000 × 9.8 × 10 = 9.8 × 10⁴ Pa.
+    例2：Find the pressure at 5.0 m depth in oil of density 800 kg m⁻³.
+    解：p = 800 × 9.8 × 5.0 = 3.92 × 10⁴ Pa.
+    例3：At what depth is the water pressure 1.96 × 10⁴ Pa?
+    解：h = p / (ρg) = 19600 / (1000 × 9.8) = 2.0 m.
+  国内对照：人教版 八下「液体压强」
+  考点：P=ρgh；同深各向相同
+  可视化：GeoGebra「Liquid Pressure」图像
+  实验：PhET「Under Pressure」
+  易错点：只与深度和密度有关；大气压另算
+  Spike提示词：水下 10m(水ρ=1000,g=9.8)压强多少(不计大气)？
+  趣味叙事：Spike 潜水：「1000×9.8×10 ≈ 9.8e4 帕，越深越挤，耳朵鼓成球！」
+
+== 1.5.5.2 连通器 ==
+  英文术语：communicating vessels, same level
+  国际定义：In a system of communicating vessels containing the same liquid at rest, the liquid stands at the same level in every part, whatever the shape of the vessels.
+  例题：
+    例1：Two communicating containers of different shapes are joined and filled with the same water. State what is observed when the water is at rest.
+    解：The water surface is at the same height in both containers.
+    例2：A U-tube is half-filled with water. More water is poured into the left arm only. What happens to the levels?
+    解：The level in both arms rises to the same height; they remain equal because it is the same liquid at rest.
+    例3：A beaker and a long thin tube are connected at the bottom and filled with the same liquid. Compare the liquid heights.
+    解：They are the same, showing that liquid pressure depends on depth, not on the shape of the container.
+  国内对照：人教版 八下「液体压强」
+  考点：连通器原理；液面等高判断
+  可视化：GeoGebra「Communicator」连通器
+  实验：PhET「Under Pressure」
+  易错点：仅同种液体静止时等高；气体压强另论
+  Spike提示词：U 形管两边液面为什么一样高？
+  趣味叙事：Spike 看 U 管：「同种水同深度压强等，液面自然拉平，茶壶同理！」
+
+== 1.5.6.1 帕斯卡原理 ==
+  英文术语：Pascal's principle, equal pressure
+  国际定义：Pascal's principle: a pressure applied to an enclosed fluid is transmitted equally in all directions throughout the fluid. So a small force on a small area produces a large force on a large area: F₁/A₁ = F₂/A₂.
+  例题：
+    例1：A hydraulic jack has a small piston of area 0.01 m² with a force of 10 N. The large piston has area 0.10 m². Find the force produced.
+    解：F₁/A₁ = F₂/A₂ → 10 / 0.01 = F₂ / 0.10 → F₂ = 100 N.
+    例2：A small piston of area 0.02 m² has a force of 50 N; the large piston has area 0.20 m². Find the output force.
+    解：F₂ = F₁ × A₂ / A₁ = 50 × 0.20 / 0.02 = 500 N.
+    例3：To lift a 2000 N car with a large piston of 0.50 m², what force is needed on a 0.02 m² small piston?
+    解：F₁ = F₂ × A₁ / A₂ = 2000 × 0.02 / 0.50 = 80 N.
+  国内对照：人教版 八下「压强」(液压机)
+  考点：p 相等列 F₁/A₁=F₂/A₂
+  可视化：GeoGebra「Hydraulics」示意
+  实验：PhET「Under Pressure」
+  易错点：放大的是力不是功；位移反比于面积
+  Spike提示词：小活塞 0.01m² 推 10N，大活塞 0.1m² 出多大推力？
+  趣味叙事：Spike 压千斤顶：「压强相等，面积大十倍推力大十倍，小老鼠顶起大猫车！」
+
+== 1.5.6.2 功守恒视角 ==
+  英文术语：work conserved, displacement ratio
+  国际定义：A hydraulic system increases force but reduces the distance moved. Because work input is approximately equal to work output, the larger force moves a smaller distance, so no machine creates energy.
+  例题：
+    例1：In the jack above, the small piston moves 0.20 m. Find the large piston movement (areas 0.01 and 0.10 m²).
+    解：Distance ratio is inverse to area: d₂ = d₁ × A₁ / A₂ = 0.20 × 0.01 / 0.10 = 0.020 m.
+    例2：Explain why a hydraulic press does not violate the conservation of energy.
+    解：Force is multiplied but the distance moved is reduced by the same factor, so work output equals work input; no extra energy is created.
+    例3：The small piston moves 5 cm and the area ratio large : small = 10 : 1. How far does the large piston move?
+    解：Large piston moves 1/10 of the small piston = 0.5 cm.
+  国内对照：人教版 八下「压强」(液压机)
+  考点：理解力放大的代价是距离缩小
+  可视化：GeoGebra「Hydraulic Work」功
+  实验：无
+  易错点：力大则位移小，功不凭空多
+  Spike提示词：液压机放大了力，为什么不算永动机？
+  趣味叙事：Spike 压杆：「推力大十倍，走得短十倍，功还是那么多，没白捡！」
+
+== 1.5.7.1 成因与体积 ==
+  英文术语：gas pressure, molecular collisions
+  国际定义：The pressure of a gas is caused by its molecules colliding with the walls of its container. If the volume is decreased, the molecules occupy a smaller space and collide with the walls more often per unit area, so the pressure increases.
+  例题：
+    例1：A gas is trapped in a cylinder with a movable piston. The volume is halved at constant temperature. What happens to the pressure?
+    解：The molecules occupy half the space, so they hit the walls twice as often per unit area; the pressure doubles.
+    例2：Explain in terms of molecular collisions why pumping air into a tyre increases the pressure.
+    解：More molecules are in the same volume, so there are more collisions with the inner wall per second, giving a greater pressure.
+    例3：Why is the pressure in a vacuum zero?
+    解：There are no molecules, so there are no collisions with the walls; the pressure is zero.
+  国内对照：人教版 八下「大气压强」
+  考点：气体压强成因；与体积关系
+  可视化：GeoGebra「Gas Pressure」示意
+  实验：PhET「Gas Properties」
+  易错点：压强来自碰撞不是"挤出来"；真空无压强
+  Spike提示词：为什么挤压气球压强变大？
+  趣味叙事：Spike 捏气球：「分子挤一起撞墙更勤，压强飙升，砰！」
+
+== 1.5.7.2 大气压 ==
+  英文术语：atmospheric pressure, altitude
+  国际定义：The Earth's atmosphere exerts pressure because air has weight. Atmospheric pressure decreases with increasing altitude because the air becomes less dense.
+  例题：
+    例1：State why the atmosphere exerts pressure.
+    解：Air has mass and is pulled down by gravity, so it presses on the surfaces below; this is atmospheric pressure.
+    例2：Explain why atmospheric pressure is lower at the top of a mountain than at sea level.
+    解：Higher up there is less air above, so there are fewer molecules and fewer collisions with surfaces; the pressure is lower.
+    例3：A barometer reads lower as it is carried uphill. Explain.
+    解：Atmospheric pressure decreases with altitude, so the height of the column falls.
+  国内对照：人教版 八下「大气压强」
+  考点：大气压存在证据；随高度变化
+  可视化：GeoGebra「Atmosphere」示意
+  实验：PhET「Gas Properties」
+  易错点：真空无气压；海拔高气压低
+  Spike提示词：为什么海拔越高大气压越低？
+  趣味叙事：Spike 上山顶：「空气薄了撞墙少，大气压掉，骨头轻飘飘！」
+
+== 1.6.1.1 公式与 k ==
+  英文术语：Hooke's law, spring constant k, F = kx
+  国际定义：Hooke's law: within the elastic limit, the extension of a spring is directly proportional to the load (force) applied: F = kx, where k is the spring constant (a measure of stiffness) and x is the extension from the unstretched length.
+  例题：
+    例1：A spring extends by 10 cm when a load of 2.0 N is hung. Find the spring constant k.
+    解：x = 0.10 m. k = F / x = 2.0 / 0.10 = 20 N m⁻¹.
+    例2：A spring of k = 50 N m⁻¹ is stretched by 4.0 cm. Find the force.
+    解：x = 0.040 m. F = kx = 50 × 0.040 = 2.0 N.
+    例3：A load of 5.0 N stretches a spring by 0.20 m. Find k.
+    解：k = 5.0 / 0.20 = 25 N m⁻¹.
+  国内对照：人教版 八下「弹力」、高中 胡克定律
+  考点：F=kx 计算；k 越大越硬
+  可视化：GeoGebra「Spring Plot」图像
+  实验：PhET「Hooke's Law」「Masses and Springs」
+  易错点：x 是伸长不是总长；超出限度不适用
+  Spike提示词：弹簧挂 2N 伸长 10cm，k 多少(N/m)？
+  趣味叙事：Spike 拉尾巴弹簧：「2 除 0.1 = 20 N/m，硬得很，别乱拽！」
+
+== 1.6.1.2 限度内适用 ==
+  英文术语：elastic limit, linear region
+  国际定义：Hooke's law applies only while the spring is within its elastic limit. Beyond this limit the force–extension graph is no longer a straight line, so F = kx can no longer be used.
+  例题：
+    例1：A spring obeys Hooke's law up to 8.0 N, with an extension limit of 0.16 m. Find k and state whether 10 N can be used with the formula.
+    解：k = 8.0 / 0.16 = 50 N m⁻¹. At 10 N the spring is past the elastic limit, so F = kx no longer applies.
+    例2：Explain why the force–extension graph becomes curved beyond a point.
+    解：Beyond the elastic limit the extension is no longer proportional to the force, so the graph bends away from the straight line.
+    例3：A spring stretches 0.05 m under 2.5 N (within the limit). Is Hooke's law valid? Find k.
+    解：Yes, it is within the limit; k = 2.5 / 0.05 = 50 N m⁻¹.
+  国内对照：人教版 八下「弹力」
+  考点：识别限度；限度内才用 F=kx
+  可视化：GeoGebra「Hooke Limit」范围
+  实验：PhET「Masses and Springs」
+  易错点：超限度后 F=kx 失效；x 是相对原长的伸长
+  Spike提示词：弹簧拉过头后 F=kx 还成立吗？
+  趣味叙事：Spike 拉爆皮筋：「过了线就歪了，公式罢工，别硬套！」
+
+== 1.6.2.1 定义 ==
+  英文术语：elastic limit, limit of proportionality
+  国际定义：The elastic limit is the maximum force that can be applied to a spring such that it returns to its original length when the force is removed. Beyond the elastic limit the deformation is permanent (plastic).
+  例题：
+    例1：A spring returns to its original length after a 3.0 N load is removed. Was it within the elastic limit?
+    解：Yes, because it recovered its shape, meaning the load did not exceed the elastic limit.
+    例2：After a large load a spring stays 2 cm longer than before. What happened?
+    解：The load exceeded the elastic limit; the deformation is now permanent (plastic).
+    例3：Define the elastic limit in one sentence.
+    解：The elastic limit is the greatest force that can be applied and still allow the spring to return to its original length when unloaded.
+  国内对照：人教版 八下「弹力」拓展
+  考点：识别限度；限度 vs 比例极限区别(考纲常统称)
+  可视化：GeoGebra「Elastic Limit」示意
+  实验：PhET「Masses and Springs」
+  易错点：限度内可恢复；超过则永久变形
+  Spike提示词：弹簧拉过头松手回不到原长，为什么？
+  趣味叙事：Spike 拉爆皮筋：「过了弹性限度，分子间结构歪了，回不去了，喵！」
+
+== 1.6.2.2 与比例极限 ==
+  英文术语：limit of proportionality, two limits
+  国际定义：The limit of proportionality is the point beyond which force is no longer proportional to extension. It is slightly below the elastic limit; the IGCSE syllabus commonly refers to both as the "elastic limit".
+  例题：
+    例1：On a graph, the straight line ends at 6 N and the spring stops recovering at 7 N. Identify the two limits.
+    解：Limit of proportionality = 6 N; elastic limit = 7 N. The IGCSE usually calls both the elastic limit.
+    例2：Explain the difference between the two limits briefly.
+    解：The limit of proportionality is where F ceases to be proportional to x; the elastic limit is where the spring ceases to recover fully. The first is at or below the second.
+    例3：For IGCSE questions, how should we treat them?
+    解：Treat them as the same "elastic limit" and use F = kx only up to that point.
+  国内对照：人教版 高中 胡克定律
+  考点：考纲按弹性限度处理即可
+  可视化：GeoGebra「Two Limits」对比
+  实验：PhET「Masses and Springs」
+  易错点：二者严格不同但 IGCSE 常混用
+  Spike提示词：比例极限和弹性限度一样吗？
+  趣味叙事：Spike 画两道线：「一条管正比，一条管恢复，IGCSE 懒得分，都叫限度！」
+
+== 1.6.3.1 斜率即 k ==
+  英文术语：gradient = k, straight line
+  国际定义：Within the elastic limit, the force–extension graph is a straight line through the origin. Its gradient equals the spring constant k; the point where the graph bends marks the elastic limit.
+  例题：
+    例1：A force–extension graph is a straight line through the origin with points (0, 0) and (0.10 m, 5.0 N). Find k.
+    解：gradient = 5.0 / 0.10 = 50 N m⁻¹ = k.
+    例2：The line bends at 8 N. What does this show?
+    解：The bending point is the elastic limit; beyond it Hooke's law no longer holds.
+    例3：A steeper line means what about the spring?
+    解：A steeper gradient means a larger k, so the spring is stiffer.
+  国内对照：人教版 高中 胡克定律图像
+  考点：读图求 k；判断限度
+  可视化：GeoGebra「F-x Graph」图像
+  实验：PhET「Hooke's Law」
+  易错点：斜率是 k 不是 1/k；弯了就超限度
+  Spike提示词：F-x 图直线斜率代表什么？
+  趣味叙事：Spike 描线：「斜率就是 k，越陡越硬，拐弯就超限，看图说话！」
+
+== 1.6.3.2 面积即弹性势能 ==
+  英文术语：area = elastic PE, ½kx²
+  国际定义：The area under a force–extension graph equals the elastic potential energy stored: E = ½kx², within the elastic limit.
+  例题：
+    例1：A spring (k = 40 N m⁻¹) is stretched 0.10 m. Find the elastic PE stored.
+    解：E = ½kx² = 0.5 × 40 × (0.10)² = 0.20 J.
+    例2：Use the area under the graph (0 to 0.10 m, force up to 4.0 N, straight line) to find the energy.
+    解：Area = ½ × base × height = 0.5 × 0.10 × 4.0 = 0.20 J.
+    例3：A spring of k = 100 N m⁻¹ is stretched 0.05 m. Find the energy.
+    解：E = 0.5 × 100 × (0.05)² = 0.125 J.
+  国内对照：人教版 高中 弹性势能
+  考点：用面积求弹性势能
+  可视化：GeoGebra「Spring Energy」面积
+  实验：PhET「Hooke's Law」
+  易错点：面积对应能量；三角形面积 ½×底×高
+  Spike提示词：弹簧拉长 x 存了多少弹性势能？
+  趣味叙事：Spike 数三角：「½ k x²，拉得越长存得越多，松手全还给你！」
+
+== 1.6.4.1 弹性形变 ==
+  英文术语：elastic deformation, recover
+  国际定义：Elastic deformation is a change of shape that disappears when the deforming force is removed, for example a spring stretched within its elastic limit.
+  例题：
+    例1：A rubber band is stretched a little and released. What type of deformation is this?
+    解：Elastic deformation — it returns to its original length.
+    例2：Give two examples of elastic deformation.
+    解：A spring stretched within its limit; a rubber band pulled slightly.
+    例3：Define elastic deformation.
+    解：A change of shape that is reversed when the force is removed.
+  国内对照：人教版 八下「弹力」
+  考点：识别弹性形变；举例
+  可视化：无
+  实验：PhET「Masses and Springs」
+  易错点：弹性≠一定回原长，须在限度内
+  Spike提示词：拉弹簧(限内)松手会怎样？
+  趣味叙事：Spike 松手弹回：「限度内像橡皮筋，撤力啪地复原，弹性！」
+
+== 1.6.4.2 塑性形变 ==
+  英文术语：plastic deformation, permanent
+  国际定义：Plastic deformation is a permanent change of shape that remains after the deforming force is removed, for example modelling clay or a bent metal wire.
+  例题：
+    例1：Modelling clay is squashed and keeps its new shape. What deformation is this?
+    解：Plastic (permanent) deformation.
+    例2：Compare plastic and elastic deformation using a spring and putty.
+    解：The spring (within its limit) recovers → elastic; the putty keeps its new shape → plastic.
+    例3：A metal wire is bent far past its limit. State the deformation.
+    解：Plastic deformation — the change is permanent.
+  国内对照：人教版 八下「弹力」
+  考点：区分两类形变；举例
+  可视化：无
+  实验：PhET「Masses and Springs」
+  易错点：橡皮泥是塑性；弹簧限内是弹性
+  Spike提示词：捏橡皮泥和拉弹簧(限内)哪个能复原？
+  趣味叙事：Spike 揉泥团：「橡皮泥捏扁留痕是塑性，弹簧松开弹回是弹性，别搞混！」
+
+== 1.7.1.1 定义与方向 ==
+  英文术语：momentum, p = mv, vector
+  国际定义：The momentum of a body is the product of its mass and its velocity: p = mv. Momentum is a vector quantity, with the same direction as the velocity, measured in kg m s⁻¹.
+  例题：
+    例1：Jerry (mass 2.0 kg) runs right at 3.0 m/s. Find the momentum. If he runs left, state the sign.
+    解：p = mv = 2.0 × 3.0 = 6.0 kg m s⁻¹ to the right. To the left, p = −6.0 kg m s⁻¹.
+    例2：A 0.50 kg ball moves at 4.0 m/s. Find its momentum.
+    解：p = 0.50 × 4.0 = 2.0 kg m s⁻¹.
+    例3：State the momentum of a stationary object of mass 5 kg.
+    解：p = 5 × 0 = 0 kg m s⁻¹.
+  国内对照：人教版 高中 选择性必修一 第一章「动量」
+  考点：计算动量（含方向）；比较不同物体动量大小
+  可视化：GeoGebra「Momentum Vector」矢量
+  实验：PhET「Collision Lab」
+  易错点：动量是矢量，反向运动动量取负；静止物体动量为 0
+  Spike提示词：质量 2kg 的 Jerry 以 3m/s 向右跑，动量多少？向左呢？
+  趣味叙事：Spike 拦下冲来的 Tom：「质量乘速度就是动量，你越重越快，撞上越疼，动量守恒可救不了你！」
+
+== 1.7.1.2 大小比较 ==
+  英文术语：compare momentum, magnitude
+  国际定义：To compare momenta, compare the magnitudes |mv|. A large mass at small speed can have momentum similar to a small mass at large speed.
+  例题：
+    例1：An elephant (mass 2000 kg) walks at 1.0 m/s; a mouse (mass 0.05 kg) runs at 10 m/s. Compare their momenta.
+    解：Elephant p = 2000 × 1.0 = 2000 kg m s⁻¹. Mouse p = 0.05 × 10 = 0.5 kg m s⁻¹. The elephant has far greater momentum.
+    例2：Cart A: mass 4 kg at 2 m/s. Cart B: mass 2 kg at 5 m/s. Which has greater momentum?
+    解：A: 4 × 2 = 8. B: 2 × 5 = 10. B has greater momentum.
+    例3：A 1000 kg car at 20 m/s vs a 2000 kg truck at 8 m/s. Which has greater momentum?
+    解：Car: 1000 × 20 = 20000. Truck: 2000 × 8 = 16000. The car has greater momentum.
+  国内对照：人教版 高中 选择性必修一「动量」
+  考点：判断谁动量更大；单位统一
+  可视化：GeoGebra「Momentum Compare」对比
+  实验：PhET「Collision Lab」
+  易错点：动量大小比绝对值；方向单独标
+  Spike提示词：大象慢走和老鼠飞奔，谁动量可能更大？
+  趣味叙事：Spike 比大象：「质量碾压，慢也动量惊人，老鼠再快也输！」
+
+== 1.7.2.1 守恒条件 ==
+  英文术语：conservation of momentum, isolated system
+  国际定义：In a closed system (no external force, or resultant force zero), the total momentum before an event equals the total momentum after: Σp_before = Σp_after. This is the conservation of momentum.
+  例题：
+    例1：A 2 kg cart moving at 3 m/s hits a stationary 4 kg cart; they stick together. Find the common speed.
+    解：Total p before = 2 × 3 = 6 kg m s⁻¹. After: (2 + 4)v = 6v. 6v = 6, so v = 1.0 m/s.
+    例2：Two skaters (50 kg and 70 kg) at rest push apart; the 50 kg skater moves right at 2 m/s. Find the other's velocity.
+    解：0 = 50 × 2 + 70 × v → v = −100 / 70 = −1.43 m/s (left).
+    例3：A 0.20 kg ball at 5 m/s collides with a 0.30 kg ball at rest; afterwards the first moves on at 2 m/s. Find the second's speed.
+    解：Before: 0.20 × 5 = 1.0. After: 0.20 × 2 + 0.30v = 0.4 + 0.30v. 1.0 = 0.4 + 0.30v → v = 2.0 m/s.
+  国内对照：人教版 高中 选择性必修一 第一章「动量守恒定律」
+  考点：用动量守恒算碰撞后共同速度
+  可视化：GeoGebra「Collision Momentum」图
+  实验：PhET「Collision Lab」
+  易错点：只在系统合外力为 0 时守恒；反冲是典型应用
+  Spike提示词：静止的 Tom 和 Jerry 互推，总动量怎么变？
+  趣味叙事：Spike 和 Jerry 在冰面互推：「你推我一下，我推你一下，总动量从 0 还是 0，谁也跑不掉！」
+
+== 1.7.2.2 反冲应用 ==
+  英文术语：recoil, rocket, explosion
+  国际定义：Recoil: if a system is initially at rest, one part moving in one direction forces another part to move in the opposite direction so that the total momentum remains zero, for example a rocket, a gun or an explosion.
+  例题：
+    例1：A 0.010 kg bullet is fired at 400 m/s from a 2.0 kg gun. Find the gun's recoil speed.
+    解：0 = 0.010 × 400 + 2.0 × v → v = −4.0 / 2.0 = −2.0 m/s (backwards).
+    例2：A rocket ejects gas downwards; part of mass 1 kg goes down at 10 m/s, the rest of mass 9 kg goes up. Find the rest's speed.
+    解：0 = 1 × 10 + 9 × v → v = −10 / 9 = −1.11 m/s (upwards).
+    例3：Explain why a balloon flies forward when air escapes backward.
+    解：The escaping air gains backward momentum, so the balloon gains equal forward momentum to keep the total at zero.
+  国内对照：人教版 高中 选择性必修一「反冲」
+  考点：解释火箭、喷气、爆炸反冲
+  可视化：GeoGebra「Recoil」示意
+  实验：PhET「Collision Lab」
+  易错点：反冲前后总动量仍 0；方向相反
+  Spike提示词：火箭向下喷气为什么向上飞？
+  趣味叙事：Spike 喷气：「气往下跑，箭往上窜，动量守恒的报复！」
+
+== 1.7.3.1 弹性碰撞 ==
+  英文术语：elastic collision, KE conserved
+  国际定义：In an elastic collision, both total momentum and total kinetic energy are conserved. The objects rebound without loss of total kinetic energy (ideal billiard balls).
+  例题：
+    例1：Two equal steel balls (each 1 kg) collide; one moves at 4 m/s, the other is at rest. In an elastic head-on collision, find the speeds after.
+    解：For equal masses, velocities swap: first stops (0 m/s), second moves at 4 m/s.
+    例2：Show that kinetic energy is conserved in the above collision.
+    解：Before KE = ½ × 1 × 4² = 8 J. After = ½ × 1 × 0² + ½ × 1 × 4² = 8 J. Conserved.
+    例3：Define an elastic collision.
+    解：A collision in which both total momentum and total kinetic energy are conserved.
+  国内对照：人教版 高中 选择性必修一「碰撞」
+  考点：判断弹性碰撞；动能守恒
+  可视化：GeoGebra「Collision Type」图
+  实验：PhET「Collision Lab」
+  易错点：弹性碰撞动量和动能都守恒；理想近似
+  Spike提示词：两个相同钢球正碰，像什么碰撞？
+  趣味叙事：Spike 碰钢球：「弹来弹去动能没丢，动量动能双守，弹性！」
+
+== 1.7.3.2 非弹性碰撞 ==
+  英文术语：inelastic collision, KE lost, stuck
+  国际定义：In an inelastic collision, momentum is conserved but kinetic energy is not (some becomes heat or deformation). In a completely inelastic collision the bodies stick together and move with a common final velocity.
+  例题：
+    例1：A 2 kg cart at 5 m/s hits a 3 kg cart at rest; they stick. Find the common speed and the kinetic energy lost.
+    解：p before = 2 × 5 = 10. After: (2 + 3)v = 10 → v = 2.0 m/s. KE before = ½ × 2 × 25 = 25 J. After = ½ × 5 × 4 = 10 J. Loss = 15 J.
+    例2：Define a completely inelastic collision.
+    解：A collision in which the bodies stick together and move with a common final velocity; kinetic energy is not conserved.
+    例3：Why is momentum still conserved in an inelastic collision?
+    解：No external force acts, so total momentum is always conserved; only kinetic energy is lost.
+  国内对照：人教版 高中 选择性必修一「碰撞」
+  考点：算碰后速度；非弹性动能损失
+  可视化：GeoGebra「Inelastic」图
+  实验：PhET「Collision Lab」
+  易错点：动量在任何碰撞都守恒；动能只在弹性碰撞守恒
+  Spike提示词：橡皮泥相撞和钢球相撞，哪个动能守恒？
+  趣味叙事：Spike 拿橡皮泥：「黏一起动能没了是非弹性，钢球弹开动能还在是弹性！」
+
+== 1.7.4.1 动量定理 ==
+  英文术语：impulse, FΔt = mΔv
+  国际定义：The impulse of a force equals the change in momentum: F × Δt = m × Δv, where Δt is the time the force acts. Impulse has the same direction as the force.
+  例题：
+    例1：A 2 kg ball changes speed from 0 to 10 m/s in 4 s. Find the average force.
+    解：Δp = mΔv = 2 × 10 = 20 kg m s⁻¹. F = Δp / Δt = 20 / 4 = 5.0 N.
+    例2：A 0.50 kg ball is stopped from 8 m/s in 0.20 s. Find the force.
+    解：Δp = 0.50 × 8 = 4.0. F = 4.0 / 0.20 = 20 N.
+    例3：A force of 12 N acts for 3 s on a 3 kg mass initially at rest. Find the final speed.
+    解：FΔt = mΔv → 12 × 3 = 3 × v → v = 12 m/s.
+  国内对照：人教版 高中 选择性必修一「动量定理」
+  考点：用 FΔt = mΔv 算受力/时间
+  可视化：GeoGebra「Impulse」图
+  实验：PhET「Collision Lab」（拓展）
+  易错点：冲量等于动量变化；方向同力
+  Spike提示词：给球 20 kg·m/s 动量变化用 4s，平均力多少？
+  趣味叙事：Spike 慢推球：「20 除 4 得 5 牛，悠着推就省力！」
+
+== 1.7.4.2 缓冲应用 ==
+  英文术语：cushion, increase time
+  国际定义：Increasing the time of impact reduces the average force for the same change in momentum, since F = mΔv / Δt. This is the principle behind airbags and bending the knees when landing.
+  例题：
+    例1：A 60 kg person lands with speed 4 m/s and stops in 0.10 s (stiff legs) and in 0.40 s (bent knees). Compare the forces.
+    解：Δp = 60 × 4 = 240 kg m s⁻¹. Stiff: F = 240 / 0.10 = 2400 N. Bent: F = 240 / 0.40 = 600 N. Bending reduces the force by a factor of 4.
+    例2：Explain how an airbag protects a passenger.
+    解：The airbag increases the stopping time, so by F = mΔv / Δt the average force is lower for the same momentum change.
+    例3：Why should you bend your knees when jumping to the ground?
+    解：Bending increases the time of impact, so the force is smaller; this prevents injury.
+  国内对照：人教版 高中 选择性必修一「动量定理」
+  考点：解释缓冲（安全气囊、跳落屈膝）
+  可视化：GeoGebra「Cushion」示意
+  实验：无
+  易错点：缓冲靠延长时间减小力；动量变化相同
+  Spike提示词：为什么跳落时屈膝比直腿安全？
+  趣味叙事：Spike 戴安全气囊：「落地膝盖一弯，时间变长力变小，骨头保住啦，Jerry 学学！」

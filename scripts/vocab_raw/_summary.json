@@ -1,0 +1,17 @@
+{
+  "math": {
+    "subject": "Mathematics",
+    "count": 546,
+    "file": "C:\\Users\\joelz\\WorkBuddy\\2026-08-17-22-52-26\\SpikeNotes\\scripts\\vocab_raw\\math_terms.txt"
+  },
+  "physics": {
+    "subject": "Physics",
+    "count": 495,
+    "file": "C:\\Users\\joelz\\WorkBuddy\\2026-08-17-22-52-26\\SpikeNotes\\scripts\\vocab_raw\\physics_terms.txt"
+  },
+  "chem": {
+    "subject": "Chemistry",
+    "count": 654,
+    "file": "C:\\Users\\joelz\\WorkBuddy\\2026-08-17-22-52-26\\SpikeNotes\\scripts\\vocab_raw\\chem_terms.txt"
+  }
+}

@@ -1,0 +1,449 @@
+== 9.2.1.1 画与读 ==
+  练习题：
+    1. [2 marks] The numbers of books read by four students are 6, 9, 7 and 10. Draw a bar chart to display this data.
+        答：Label the horizontal axis with the four students and the vertical axis "Number of books". Draw four equal-width bars with gaps, heights 6, 9, 7, 10, and add a title and axis labels.
+    2. [1 mark] State one feature that must be present on a correctly drawn bar chart.
+        答：Equal-width bars with gaps between them (or a title, or labelled axes).
+    3. [2 marks] The bar for Class A reaches 18 and the bar for Class B reaches 25. Write down the larger frequency.
+        答：Class B has the larger frequency, 25.
+    4. [2 marks] Explain why the bars in a bar chart must not touch each other.
+        答：The data are categorical (separate groups), so gaps show the categories are distinct, unlike a histogram for continuous data.
+    5. [1 mark] Write down the title you would give to a bar chart of favourite colours.
+        答：Favourite colours (or any sensible title).
+    6. [2 marks] A bar chart shows frequencies 12, 15, 12, 20. Find the total frequency represented.
+        答：Total = 12 + 15 + 12 + 20 = 59.
+
+== 9.2.1.2 注意点 ==
+  练习题：
+    1. [2 marks] State two differences between a bar chart and a histogram.
+        答：A bar chart has equal-width bars with gaps and is for categorical data; a histogram has touching bars and is for continuous (grouped) data.
+    2. [1 mark] Write down whether a bar chart is used for categorical or continuous data.
+        答：Categorical data.
+    3. [2 marks] Tom draws bars of widths 1 cm, 2 cm, 1 cm. Explain why this is wrong.
+        答：All bars in a bar chart must be the same width; here the widths differ, so the chart is incorrectly drawn.
+    4. [2 marks] Explain why a histogram has no gaps between its bars.
+        答：The data are continuous, so the classes flow into one another and the bars touch.
+    5. [1 mark] State what the height of a bar represents.
+        答：The frequency of that category.
+    6. [2 marks] Jerry says a bar chart and a histogram are the same. Explain his mistake.
+        答：They differ: bar charts use gapped equal-width bars for categories, histograms use touching bars for continuous grouped data.
+
+== 9.2.2.1 角度计算 ==
+  练习题：
+    1. [2 marks] In a pie chart, a category has frequency 9 out of a total of 36. Calculate its sector angle.
+        答：Angle = (9 / 36) × 360° = 0.25 × 360° = 90°.
+    2. [2 marks] A sector of a pie chart measures 72°. Write down the fraction of the whole circle it represents.
+        答：Fraction = 72 / 360 = 1/5.
+    3. [1 mark] State the total of all sector angles in a pie chart.
+        答：360°.
+    4. [3 marks] Three categories have frequencies 10, 15, 25 (total 50). Calculate the three sector angles.
+        答：10/50×360 = 72°; 15/50×360 = 108°; 25/50×360 = 180°.
+    5. [2 marks] A category is 40% of the data. Find its sector angle.
+        答：0.40 × 360° = 144°.
+    6. [2 marks] Show that a sector angle of 126° represents 35% of the data.
+        答：126 / 360 = 0.35 = 35%, so it represents 35% of the data.
+
+== 9.2.2.2 读图 ==
+  练习题：
+    1. [2 marks] A sector in a pie chart measures 90°. Write down the percentage it represents.
+        答：(90 / 360) × 100 = 25%.
+    2. [2 marks] A pie chart has a sector of 144°. Find the fraction of the data it shows.
+        答：144 / 360 = 2/5 (or 0.4).
+    3. [1 mark] State what the whole pie chart represents.
+        答：100% (or the total frequency) of the data.
+    4. [3 marks] In a pie chart of 200 people, a 72° sector represents one group. Find how many people are in that group.
+        答：Fraction = 72 / 360 = 0.2; number = 0.2 × 200 = 40 people.
+    5. [2 marks] A sector is 1/4 of the circle. Write down its angle and its percentage.
+        答：Angle = 360° / 4 = 90°; percentage = 25%.
+    6. [2 marks] Explain why all sector angles in a pie chart must add to 360°.
+        答：The whole circle is 360°, so the parts must sum to the whole.
+
+== 9.2.3.1 画法 ==
+  练习题：
+    1. [2 marks] In a pictogram, one icon represents 5 cars. Show the number 25 using icons.
+        答：25 ÷ 5 = 5, so draw 5 full car icons.
+    2. [1 mark] Write down the purpose of the key in a pictogram.
+        答：It states how many units one symbol represents.
+    3. [2 marks] One book icon = 10 books. Represent 40 books.
+        答：40 ÷ 10 = 4, so draw 4 full book icons.
+    4. [2 marks] Explain why every icon in a pictogram must stand for the same number of units.
+        答：Otherwise the picture would misrepresent the data and the reader could not compare categories correctly.
+    5. [1 mark] State the number of icons needed for 15 apples if one icon = 3 apples.
+        答：15 ÷ 3 = 5 icons.
+    6. [2 marks] A pictogram key says one star = 4 points. Show 12 points and state the icons used.
+        答：12 ÷ 4 = 3, so draw 3 full star icons.
+
+== 9.2.3.2 半图标 ==
+  练习题：
+    1. [2 marks] One symbol = 10. Represent the value 35.
+        答：35 ÷ 10 = 3.5, so draw 3 full symbols and 1 half symbol (the half represents 5).
+    2. [1 mark] State what a half icon represents if one full icon = 8.
+        答：A half icon represents 4 units.
+    3. [2 marks] A pictogram key says one tree = 4 trees. Show a value of 10.
+        答：10 ÷ 4 = 2.5, so draw 2 full tree symbols and 1 half tree symbol.
+    4. [2 marks] Explain why a half icon is needed when the frequency is not a whole multiple of the key value.
+        答：It shows the leftover part accurately instead of rounding, so the pictogram remains truthful.
+    5. [1 mark] One icon = 6. What does a quarter icon represent?
+        答：6 ÷ 4 = 1.5 units.
+    6. [2 marks] Show 22 bees if one bee icon = 5 bees.
+        答：22 ÷ 5 = 4.4, so draw 4 full icons and a fractional icon of 0.4 (representing 2 bees).
+
+== 9.2.4.1 构造 ==
+  练习题：
+    1. [2 marks] Draw a stem-and-leaf diagram for 23, 25, 31, 34, 38.
+        答：2 | 3 5 ; 3 | 1 4 8 ; Key: 2|3 means 23. (Leaves ordered smallest to largest.)
+    2. [1 mark] Write down the data shown by the stem 4 | 0 6 9.
+        答：40, 46, 49.
+    3. [2 marks] State why the leaves in a stem-and-leaf diagram must be written in order.
+        答：Ordering lets us read the shape of the data and find the median quickly, and keeps the diagram clear.
+    4. [2 marks] A diagram shows 1 | 2 5 and 2 | 0 4. Write the full data set.
+        答：12, 15, 20, 24.
+    5. [2 marks] Explain why a key is needed on a stem-and-leaf diagram.
+        答：Without a key the units are unclear (e.g. 2|3 could be 23 or 2.3).
+    6. [1 mark] What does the "stem" represent in a stem-and-leaf diagram?
+        答：All digits of each value except the last (usually the tens digit).
+
+== 9.2.4.2 读图与对比 ==
+  练习题：
+    1. [2 marks] From the diagram 2|3 5 7, 3|1 4, find the median of the data.
+        答：Ordered data: 23, 25, 27, 31, 34. Median = 3rd value = 27.
+    2. [2 marks] Explain why a key is essential on a stem-and-leaf diagram.
+        答：It shows the units so the reader knows whether 2|3 means 23, 2.3, 230, etc.
+    3. [2 marks] Describe one use of a back-to-back stem-and-leaf diagram.
+        答：It compares the distribution of two groups using a shared stem, making differences in spread and centre easy to see.
+    4. [1 mark] State one thing a stem-and-leaf diagram preserves that a bar chart does not.
+        答：The original data values (every value can be read from the diagram).
+    5. [2 marks] The stem 5 | 1 1 4 has three leaves. Write the values and state the mode.
+        答：Values 51, 51, 54; the mode is 51.
+    6. [2 marks] Explain how to read the shape of a distribution from a stem-and-leaf diagram.
+        答：Look at how the leaves are spread on each stem; a long tail on one side shows skew, a centre shows symmetry.
+
+== 9.2.5.1 画法 ==
+  练习题：
+    1. [2 marks] Groups are 0–10, 10–20, 20–30 with frequencies 5, 8, 12. State the points to plot for the frequency polygon.
+        答：Plot (5, 5), (15, 8), (25, 12), with anchor points (–5, 0) and (35, 0).
+    2. [1 mark] Write down what coordinate is plotted for each class.
+        答：(midpoint of class, frequency).
+    3. [2 marks] Explain why the frequency polygon is anchored to the horizontal axis at both ends.
+        答：Extra classes of frequency 0 are added at each end so the line begins and ends on the axis and closes correctly.
+    4. [2 marks] Find the midpoints of the classes 0–20, 20–40, 40–60.
+        答：10, 30, 50.
+    5. [1 mark] State whether a frequency polygon uses straight lines or a curve between points.
+        答：Straight lines.
+    6. [2 marks] A polygon has points (10, 3), (30, 7), (50, 5). Write the coordinates of the two anchor points.
+        答：(–10, 0) and (70, 0).
+
+== 9.2.5.2 与直方图关系 ==
+  练习题：
+    1. [2 marks] Explain how a frequency polygon relates to a histogram.
+        答：It joins the midpoints of the tops of the histogram bars with straight lines, showing the same information as a line graph.
+    2. [2 marks] A histogram has bars centred at midpoints 5, 15, 25. Where do the polygon points lie?
+        答：At (5, f₁), (15, f₂), (25, f₃), directly above the bar centres.
+    3. [1 mark] State why the polygon meets the horizontal axis at both ends.
+        答：Extra frequency-0 classes are added at each end so the line drops to the axis.
+    4. [2 marks] Show that a frequency polygon and its histogram display the same frequencies.
+        答：The polygon point above each bar centre has the same height (frequency) as that bar, so the information matches.
+    5. [2 marks] A histogram bar has height 12 at midpoint 20. Write the polygon point there.
+        答：(20, 12).
+    6. [1 mark] State one advantage of a frequency polygon over a histogram.
+        答：Several polygons can be drawn on the same axes to compare data sets easily.
+
+== 9.2.6.1 频密与面积 ==
+  练习题：
+    1. [2 marks] A class has frequency 20 and width 10. Find its frequency density.
+        答：Frequency density = 20 ÷ 10 = 2.
+    2. [2 marks] A histogram bar has frequency density 3 and width 5. Find its area and state what it represents.
+        答：Area = 3 × 5 = 15, which equals the frequency of that class.
+    3. [1 mark] State what is plotted on the vertical axis of a histogram with unequal class widths.
+        答：Frequency density.
+    4. [2 marks] Explain why the vertical axis of such a histogram is not simply frequency.
+        答：With unequal widths, using frequency would mislead; frequency density makes area represent frequency.
+    5. [3 marks] Classes have frequencies 12 (width 4) and 18 (width 6). Find both frequency densities.
+        答：12 ÷ 4 = 3; 18 ÷ 6 = 3.
+    6. [2 marks] Show that bar area equals frequency when frequency density = 4 and width = 5.
+        答：Area = 4 × 5 = 20, which equals the frequency.
+
+== 9.2.6.2 不等宽组距 ==
+  练习题：
+    1. [2 marks] A bar has frequency density 2 and class width 10. Find the frequency.
+        答：Frequency = 2 × 10 = 20.
+    2. [2 marks] A histogram bar has area 45 and width 9. Find its frequency density.
+        答：Frequency density = 45 ÷ 9 = 5.
+    3. [1 mark] State the formula connecting frequency, frequency density and class width.
+        答：Frequency = frequency density × class width.
+    4. [2 marks] Show that the total area equals the total frequency for bars with areas 12, 20, 8.
+        答：Total area = 12 + 20 + 8 = 40 = total frequency.
+    5. [3 marks] A histogram has bars: width 5 area 15; width 10 area 30. Find the two frequencies.
+        答：15 and 30 (area = frequency for each bar).
+    6. [2 marks] Explain why, with unequal widths, you cannot read frequency from bar height alone.
+        答：Height is frequency density; you must multiply by width (area) to recover the frequency.
+
+== 9.2.7.1 累积曲线 ==
+  练习题：
+    1. [2 marks] Frequencies are 4, 7, 9. Write the cumulative frequency table.
+        答：After 1st class 4; after 2nd 4 + 7 = 11; after 3rd 11 + 9 = 20.
+    2. [2 marks] Plot the ogive for upper boundaries 10, 20, 30 with cumulative frequencies 4, 11, 20.
+        答：Plot (10, 4), (20, 11), (30, 20) and join with a smooth increasing curve.
+    3. [1 mark] State what is plotted on the horizontal axis of a cumulative frequency curve.
+        答：The upper class boundary.
+    4. [2 marks] Explain what "cumulative frequency" means.
+        答：It is the running total of frequencies up to and including each class.
+    5. [2 marks] The cumulative frequencies are 5, 12, 20. Find the individual class frequencies.
+        答：5, then 12 − 5 = 7, then 20 − 12 = 8.
+    6. [1 mark] State whether the points on an ogive are joined by straight lines or a curve.
+        答：A smooth curve.
+
+== 9.2.7.2 读中位数与四分位 ==
+  练习题：
+    1. [2 marks] Total frequency n = 40. Find the cumulative frequencies for the median and the quartiles.
+        答：Median at 40/2 = 20; Q1 at 40/4 = 10; Q3 at 3×40/4 = 30.
+    2. [2 marks] On an ogive, cumulative frequency 20 occurs at x = 27. State the median.
+        答：The median is 27.
+    3. [2 marks] Find the interquartile range if Q1 = 18 and Q3 = 34.
+        答：IQR = Q3 − Q1 = 34 − 18 = 16.
+    4. [1 mark] State at which cumulative frequency the lower quartile Q1 is found.
+        答：At n/4 (a quarter of the total frequency).
+    5. [2 marks] Explain how to read the median from a cumulative frequency curve.
+        答：Go across from n/2 on the vertical axis to the curve, then down to read the x-value.
+    6. [2 marks] n = 60. Write the cumulative frequencies for Q1, the median and Q3.
+        答：Q1 at 15, median at 30, Q3 at 45.
+
+== 9.3.1.1 算术平均 ==
+  练习题：
+    1. [2 marks] Find the mean of 5, 7, 9, 11.
+        答：Sum = 32, n = 4, mean = 32 / 4 = 8.
+    2. [1 mark] Write down the formula for the mean.
+        答：mean = Σx / n.
+    3. [2 marks] The mean of four numbers is 6. Find their total sum.
+        答：Sum = mean × n = 6 × 4 = 24.
+    4. [2 marks] Tom's scores are 12, 15, 9. Calculate the mean.
+        答：Sum = 36, mean = 36 / 3 = 12.
+    5. [2 marks] Five numbers have mean 10. A sixth number 4 is added. Find the new mean.
+        答：Old sum = 5 × 10 = 50; new sum = 54; new mean = 54 / 6 = 9.
+    6. [2 marks] Explain why you divide by n (the count) when finding the mean.
+        答：The mean shares the total equally among all n values, so divide the sum by n.
+
+== 9.3.1.2 受极端值影响 ==
+  练习题：
+    1. [2 marks] Find the mean of 1, 2, 3, 4, 100.
+        答：Sum = 110, n = 5, mean = 110 / 5 = 22.
+    2. [2 marks] Explain why the mean of 1, 2, 3, 4, 100 is not typical of the data.
+        答：The outlier 100 pulls the mean up to 22, but most values are below 5, so the mean misrepresents the data.
+    3. [1 mark] State which average is more resistant to outliers.
+        答：The median.
+    4. [2 marks] A set is 10, 11, 12, 13, 90. Compare the mean and the median as representatives.
+        答：Mean = 136/5 = 27.2; median = 12. The median 12 is the better typical value.
+    5. [2 marks] Give a real-life situation where the mean is misleading because of an outlier.
+        答：Average salary in a small firm where the owner earns far more than the workers; the mean is above most people's pay.
+    6. [1 mark] Write down what name we give to an unusually large or small value.
+        答：An outlier.
+
+== 9.3.2.1 求法 ==
+  练习题：
+    1. [2 marks] Find the median of 3, 7, 9, 12, 15.
+        答：Ordered; n = 5, middle = 3rd value = 9.
+    2. [2 marks] Write the median of 4, 1, 9, 6, 2.
+        答：Order: 1, 2, 4, 6, 9. Median = 4.
+    3. [1 mark] State the first step in finding the median.
+        答：Arrange the data in order of size.
+    4. [2 marks] Find the median of 8, 3, 5, 3, 9, 1, 7.
+        答：Order: 1, 3, 3, 5, 7, 8, 9. Median = 5 (4th value).
+    5. [2 marks] Explain why the median is not affected by an outlier.
+        答：It depends only on the middle position, not on how large or small the extreme values are.
+    6. [1 mark] For an odd number of values, where is the median?
+        答：The single middle value after ordering.
+
+== 9.3.2.2 偶数个情形 ==
+  练习题：
+    1. [2 marks] Find the median of 2, 4, 6, 8.
+        答：Middle positions 2nd and 3rd: 4 and 6. Median = (4 + 6) / 2 = 5.
+    2. [2 marks] Find the median of 10, 20, 30, 40, 50, 60.
+        答：Middle positions 3rd and 4th: 30 and 40. Median = (30 + 40) / 2 = 35.
+    3. [1 mark] State what you do with the two middle values when n is even.
+        答：Find their mean.
+    4. [2 marks] Find the median of 1, 3, 5, 7, 9, 11.
+        答：Middle values 5 and 7; median = (5 + 7) / 2 = 6.
+    5. [2 marks] Explain a common mistake when finding the median of an even set.
+        答：Taking only one of the two middle values instead of their mean.
+    6. [2 marks] Data: 14, 16, 18, 20. Calculate the median.
+        答：Middle values 16 and 18; median = (16 + 18) / 2 = 17.
+
+== 9.3.3.1 求法 ==
+  练习题：
+    1. [2 marks] Find the mode of 2, 3, 3, 5, 7, 7, 7.
+        答：7 occurs three times (most often), so the mode is 7.
+    2. [2 marks] State the mode of 4, 4, 6, 6, 8.
+        答：Both 4 and 6 occur twice, so the data are bimodal: modes 4 and 6.
+    3. [1 mark] Write down the mode of 9, 9, 2, 5.
+        答：9.
+    4. [2 marks] A list is 1, 2, 3, 4, 5. State the mode.
+        答：No value repeats, so there is no mode.
+    5. [2 marks] Explain how you find the mode of a data set.
+        答：Count how often each value occurs; the mode is the value with the highest frequency.
+    6. [1 mark] State whether a data set can have more than one mode.
+        答：Yes (it can be bimodal or multimodal).
+
+== 9.3.3.2 多众数 ==
+  练习题：
+    1. [2 marks] Find the mode(s) of 1, 1, 2, 2, 3.
+        答：1 and 2 each occur twice, so the modes are 1 and 2 (bimodal).
+    2. [2 marks] State whether 5, 5, 5, 7, 7, 7 has one or more modes.
+        答：It is bimodal with modes 5 and 7.
+    3. [2 marks] Explain when a data set has no mode.
+        答：When every value appears the same number of times (usually once each), so none is most frequent.
+    4. [1 mark] Write down the modes of 2, 2, 4, 4, 6, 6.
+        答：2, 4 and 6 (multimodal).
+    5. [2 marks] Find the mode(s) of 3, 3, 3, 8, 8, 8, 8.
+        答：8 occurs four times, more than 3 (three times), so the mode is 8.
+    6. [2 marks] Jerry says every data set must have exactly one mode. Explain his error.
+        答：A set may have one mode, several modes, or no mode at all.
+
+== 9.3.4.1 组中值法 ==
+  练习题：
+    1. [3 marks] Estimate the mean for classes 0–10 (f=5), 10–20 (f=8), 20–30 (f=12).
+        答：Midpoints 5, 15, 25. Σ(mf) = 25 + 120 + 300 = 445. Σf = 25. Mean = 445 / 25 = 17.8.
+    2. [2 marks] A group 40–50 has frequency 6. Write its midpoint and contribution to Σ(mf).
+        答：Midpoint = 45. Contribution = 45 × 6 = 270.
+    3. [1 mark] State the formula for the estimated mean of grouped data.
+        答：Estimated mean = Σ(m × f) / Σf.
+    4. [2 marks] Find the midpoint of the class 20–30.
+        答：(20 + 30) / 2 = 25.
+    5. [2 marks] Explain why we use the midpoint and not the class boundaries.
+        答：The midpoint is the best single estimate of the values in the class; boundaries would over- or under-state them.
+    6. [3 marks] Classes 0–10 (f=4), 10–20 (f=6) have midpoints 5, 15. Estimate the mean.
+        答：Σ(mf) = 5×4 + 15×6 = 20 + 90 = 110. Σf = 10. Mean = 110 / 10 = 11.
+
+== 9.3.4.2 与精确值差异 ==
+  练习题：
+    1. [2 marks] Explain why the grouped-data mean is only an estimate.
+        答：Each value is replaced by its class midpoint, so the true total may differ from the estimate.
+    2. [2 marks] Two grouped sets have the same midpoints but widths 5 and 20. Which estimate is less accurate?
+        答：The width-20 set, because values can be further from their midpoint.
+    3. [2 marks] A grouped estimate is 17.8 but the exact mean is 18.1. Comment on the difference.
+        答：The estimate is close but not exact; the gap is the grouping error from using midpoints.
+    4. [1 mark] State what happens to the error as the class width increases.
+        答：The possible error increases.
+    5. [2 marks] Explain why you cannot find the exact mean from grouped data alone.
+        答：The original values are lost inside each class; only the midpoint is known.
+    6. [2 marks] Give one reason to use grouped data despite the estimate being approximate.
+        答：It summarises very large data sets neatly and shows the general centre.
+
+== 9.4.1.1 求法 ==
+  练习题：
+    1. [2 marks] Find the range of 3, 7, 9, 12, 15.
+        答：Largest = 15, smallest = 3, range = 15 − 3 = 12.
+    2. [2 marks] The range is 20 and the smallest value is 4. Find the largest value.
+        答：Largest = 4 + 20 = 24.
+    3. [1 mark] Write down the formula for the range.
+        答：range = largest value − smallest value.
+    4. [2 marks] Find the range of 1, 1, 1, 1.
+        答：Largest = 1, smallest = 1, range = 0.
+    5. [2 marks] Data: 5, 11, 8, 20, 6. Calculate the range.
+        答：Largest = 20, smallest = 5, range = 15.
+    6. [1 mark] State why the range is a measure of spread, not of centre.
+        答：It describes how far the values stretch, not their middle or average.
+
+== 9.4.1.2 局限性 ==
+  练习题：
+    1. [2 marks] Set A = {1, 2, 3, 4, 5} and set C = {1, 3, 3, 3, 5}. Find both ranges.
+        答：A: 5 − 1 = 4. C: 5 − 1 = 4. Same range, different shapes.
+    2. [2 marks] Explain a weakness of the range.
+        答：It uses only the extremes, so one outlier can change it a lot while the middle stays the same.
+    3. [2 marks] Two classes both have range 10. Can they be compared fully by range alone?
+        答：No; equal ranges do not show whether the data are spread evenly, clustered, or skewed.
+    4. [1 mark] State which two values the range depends on.
+        答：The largest and the smallest values.
+    5. [2 marks] Set X = {2, 50, 51, 52, 53} and set Y = {2, 3, 4, 5, 53}. Compare their ranges.
+        答：Both ranges = 51, yet the data are distributed very differently.
+    6. [2 marks] Explain why the range can be misleading for skewed data.
+        答：A single extreme value stretches the range even though most values are close together.
+
+== 9.4.2.1 求四分位 ==
+  练习题：
+    1. [3 marks] For 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, find Q1, Q3 and IQR.
+        答：Median = 5.5. Q1 = median of lower half = 3. Q3 = median of upper half = 8. IQR = 8 − 3 = 5.
+    2. [2 marks] State what fraction of the data lies between Q1 and Q3.
+        答：The middle 50% (half) of the data.
+    3. [2 marks] If Q1 = 12 and Q3 = 20, find the IQR.
+        答：IQR = 20 − 12 = 8.
+    4. [1 mark] Write the formula for the interquartile range.
+        答：IQR = Q3 − Q1.
+    5. [2 marks] Explain the difference between the range and the IQR.
+        答：Range uses the extremes; IQR uses the middle 50%, so it ignores outliers.
+    6. [2 marks] Q1 = 7 and IQR = 6. Find Q3.
+        答：Q3 = Q1 + IQR = 7 + 6 = 13.
+
+== 9.4.2.2 箱线图 ==
+  练习题：
+    1. [2 marks] Data: min 2, Q1 5, median 8, Q3 11, max 14. Sketch the box plot.
+        答：Box from 5 to 11 with a line at 8; whiskers from 2 to 5 and from 11 to 14.
+    2. [1 mark] State the five numbers needed for a box plot.
+        答：Minimum, Q1, median, Q3, maximum.
+    3. [2 marks] From a box plot with box from 4 to 10, what is the IQR?
+        答：IQR = Q3 − Q1 = 10 − 4 = 6.
+    4. [2 marks] Explain what the box in a box plot represents.
+        答：The box spans Q1 to Q3 and contains the middle 50% of the data; the line is the median.
+    5. [2 marks] Two box plots have boxes 2–8 and 5–9. Compare their IQRs.
+        答：First IQR = 6, second IQR = 4; the first set is more spread in the middle 50%.
+    6. [1 mark] What do the whiskers of a box plot show?
+        答：They extend from the box to the minimum and maximum values.
+
+== 9.4.3.1 公式与含义 ==
+  练习题：
+    1. [3 marks] Find the standard deviation of 1, 2, 3, 4, 5.
+        答：Mean = 3. Squares of deviations: 4, 1, 0, 1, 4; sum = 10. Variance = 10/5 = 2. σ = √2 ≈ 1.41.
+    2. [2 marks] State the formula for variance.
+        答：Variance σ² = Σ(x − mean)² / n.
+    3. [2 marks] If variance is 9, what is the standard deviation?
+        答：σ = √9 = 3.
+    4. [1 mark] Write the relationship between standard deviation and variance.
+        答：Standard deviation is the square root of the variance.
+    5. [2 marks] Explain what a standard deviation of 0 tells you.
+        答：All values are equal to the mean, so there is no spread at all.
+    6. [3 marks] Find the variance of 2, 4, 6 (mean 4).
+        答：Deviations −2, 0, 2; squares 4, 0, 4; sum 8; variance = 8 / 3 ≈ 2.67.
+
+== 9.4.3.2 与均值关系 ==
+  练习题：
+    1. [2 marks] Group X has mean 50, σ = 2. Group Y has mean 50, σ = 10. Compare their spread.
+        答：Same mean, but Y has the larger σ, so Y is more spread out than X.
+    2. [2 marks] If all values are equal, what is the standard deviation?
+        答：Every value equals the mean, so each deviation is 0; variance = 0 and σ = 0.
+    3. [1 mark] State the units of a standard deviation of heights in cm.
+        答：cm (same units as the original data).
+    4. [2 marks] Two sets have the same mean but sd 3 and sd 8. Which is more consistent?
+        答：The set with sd 3 is more consistent (less spread).
+    5. [2 marks] Explain what standard deviation measures.
+        答：The average distance of the values from the mean; larger σ means greater spread.
+    6. [2 marks] A set has σ = 0. Explain whether the data vary.
+        答：No; σ = 0 means every value equals the mean, so there is no variation.
+
+== 9.5.1.1 画图与类型 ==
+  练习题：
+    1. [2 marks] Plot (1,2), (2,4), (3,6), (4,8) and describe the correlation.
+        答：Points rise left to right in a line, so there is strong positive correlation.
+    2. [2 marks] Points (1,9), (2,7), (3,5), (4,3) are plotted. State the type of correlation.
+        答：As x increases, y decreases, so there is negative correlation.
+    3. [1 mark] Points are scattered with no pattern. What correlation is shown?
+        答：No correlation.
+    4. [2 marks] Explain how to draw a scatter diagram.
+        答：Draw axes for the two variables and plot each pair (x, y) as a point.
+    5. [2 marks] Give an example of two variables likely to show positive correlation.
+        答：Height and weight; taller people tend to weigh more.
+    6. [1 mark] State what each point on a scatter diagram represents.
+        答：One pair of values (x, y) for the two variables.
+
+== 9.5.1.2 相关非因果 ==
+  练习题：
+    1. [2 marks] Ice-cream sales and drowning incidents are positively correlated. Does ice cream cause drowning?
+        答：No. Both rise in hot weather, so temperature is a lurking variable; correlation does not imply causation.
+    2. [2 marks] State why a strong correlation is not enough to claim cause and effect.
+        答：A third factor may affect both variables, or the link may be coincidental; correlation alone is not proof.
+    3. [2 marks] Give an example of two variables that are correlated but not causally linked.
+        答：Shoe size and reading ability in children are correlated (older children have both), but one does not cause the other.
+    4. [1 mark] Write the phrase that warns against assuming cause from correlation.
+        答：Correlation does not imply causation.
+    5. [2 marks] Number of umbrellas sold and rain are correlated. Is selling umbrellas a cause of rain?
+        答：No; rain causes umbrella sales, not the other way round (or both relate to wet weather).
+    6. [2 marks] Explain why a lurking variable can create a false correlation.
+        答：It affects both variables, making them appear linked when neither causes the other.

@@ -1,0 +1,404 @@
+== 1.7.1.1 加减法 ==
+  练习题：
+    1. [2 marks] Calculate 1/2 + 1/3.
+        答：Common denominator 6: 3/6 + 2/6 = 5/6.
+    2. [2 marks] Find 7/8 − 1/4.
+        答：1/4 = 2/8, so 7/8 − 2/8 = 5/8.
+    3. [2 marks] Work out 2/5 + 3/10.
+        答：2/5 = 4/10, so 4/10 + 3/10 = 7/10.
+    4. [1 mark] State the first step when adding fractions with different denominators.
+        答：Find a common denominator.
+    5. [2 marks] Calculate 3/4 − 1/2.
+        答：1/2 = 2/4, so 3/4 − 2/4 = 1/4.
+    6. [2 marks] Show that 1/6 + 1/6 + 1/6 = 1/2.
+        答：3/6 = 1/2. ✓
+
+== 1.7.1.2 乘除法 ==
+  练习题：
+    1. [2 marks] Calculate 5/6 ÷ 2/3.
+        答：5/6 × 3/2 = 15/12 = 5/4.
+    2. [2 marks] Find 3/4 × 2/5.
+        答：6/20 = 3/10.
+    3. [2 marks] Simplify 4/9 ÷ 2/3.
+        答：4/9 × 3/2 = 12/18 = 2/3.
+    4. [1 mark] State what you do to the second fraction when dividing.
+        答：Multiply by its reciprocal (invert it).
+    5. [2 marks] Calculate 7/8 × 4/7.
+        答：28/56 = 1/2.
+    6. [2 marks] Determine 1/2 ÷ 1/4.
+        答：1/2 × 4/1 = 4/2 = 2.
+
+== 1.7.1.3 化简 ==
+  练习题：
+    1. [2 marks] Simplify 18/24.
+        答：18/24 = 3/4 (divide by 6).
+    2. [2 marks] Write 12/20 in its simplest form.
+        答：12/20 = 3/5 (divide by 4).
+    3. [2 marks] Show that 45/60 = 3/4.
+        答：Divide numerator and denominator by 15: 45/60 = 3/4.
+    4. [1 mark] State the condition for a fraction to be in simplest form.
+        答：Numerator and denominator are coprime (HCF = 1).
+    5. [2 marks] Simplify 36/48.
+        答：36/48 = 3/4 (divide by 12).
+    6. [2 marks] A fraction is 14/21. Write it in simplest form.
+        答：14/21 = 2/3 (divide by 7).
+
+== 1.7.2.1 有限小数运算 ==
+  练习题：
+    1. [2 marks] Calculate 0.3 × 0.2.
+        答：3 × 2 = 6; total 2 decimal places, so 0.06.
+    2. [2 marks] Find 1.4 + 0.35.
+        答：1.40 + 0.35 = 1.75.
+    3. [2 marks] Calculate 4.8 ÷ 1.2.
+        答：48 ÷ 12 = 4.
+    4. [1 mark] State the rule for placing the decimal point when multiplying two decimals.
+        答：The answer has as many decimal places as the total in the two factors.
+    5. [2 marks] Work out 2.5 × 0.4.
+        答：25 × 4 = 100; 2 decimal places, so 1.00 = 1.
+    6. [2 marks] Find 6.3 − 2.75.
+        答：6.30 − 2.75 = 3.55.
+
+== 1.7.2.2 循环小数 ==
+  练习题：
+    1. [1 mark] Write 1/3 as a recurring decimal using dot notation.
+        答：0.3̇.
+    2. [2 marks] Convert 0.2̇ (0.222…) to a fraction.
+        答：Let x = 0.222…; 10x = 2.222…; 10x − x = 2 ⇒ 9x = 2 ⇒ x = 2/9.
+    3. [2 marks] State whether 0.142857142857… is rational and give a reason.
+        答：Yes; it is a recurring decimal, so it equals a fraction (1/7).
+    4. [1 mark] Where are the dots placed in dot notation?
+        答：Over the first and last digit of the repeating block.
+    5. [2 marks] Write 5/6 as a decimal.
+        答：0.8333… = 0.8̇3̇.
+    6. [2 marks] Show that 0.9̇ = 1.
+        答：Let x = 0.999…; 10x = 9.999…; 9x = 9 ⇒ x = 1.
+
+== 1.7.3.1 分数与小数互化 ==
+  练习题：
+    1. [2 marks] Convert 3/8 to a decimal.
+        答：3 ÷ 8 = 0.375.
+    2. [2 marks] Write 0.4 as a fraction in simplest form.
+        答：0.4 = 4/10 = 2/5.
+    3. [2 marks] Convert 5/6 to a decimal.
+        答：0.8333… = 0.8̇3̇.
+    4. [1 mark] State whether a fraction with denominator 8 gives a terminating decimal.
+        答：Yes (8 = 2³, only prime factor 2).
+    5. [2 marks] Write 0.125 as a fraction.
+        答：125/1000 = 1/8.
+    6. [2 marks] Convert 2/3 to a decimal and state its type.
+        答：0.6̇, a recurring decimal.
+
+== 1.7.3.2 小数与百分数互化 ==
+  练习题：
+    1. [2 marks] Write 0.35 as a percentage.
+        答：0.35 × 100 = 35%.
+    2. [2 marks] Convert 87.5% to a decimal.
+        答：87.5 ÷ 100 = 0.875.
+    3. [2 marks] Write 7/8 as a percentage, correct to 1 decimal place.
+        答：0.875 × 100 = 87.5%.
+    4. [1 mark] State the rule for changing a percentage to a decimal.
+        答：Divide by 100 (move the point two places left).
+    5. [2 marks] Express 0.06 as a percentage.
+        答：6%.
+    6. [2 marks] Convert 240% to a decimal.
+        答：2.4.
+
+== 1.7.4.1 增减计算 ==
+  练习题：
+    1. [2 marks] A price of $80 is increased by 20%. Find the new price.
+        答：80 × 1.2 = $96.
+    2. [2 marks] The price is then reduced by 20%. Find the final price.
+        答：96 × 0.8 = $76.80.
+    3. [2 marks] Calculate the percentage increase from 50 to 65.
+        答：(65 − 50)/50 × 100% = 30%.
+    4. [2 marks] A value of 200 is decreased by 15%. Find the new value.
+        答：200 × 0.85 = 170.
+    5. [2 marks] Find the percentage decrease from 80 to 60.
+        答：(60 − 80)/80 × 100% = −25%, a 25% decrease.
+    6. [2 marks] A price of $120 is increased by 25%. Find the new price.
+        答：120 × 1.25 = $150.
+
+== 1.7.4.2 连涨连跌误区 ==
+  练习题：
+    1. [2 marks] An item costs $100, increased by 50% then decreased by 50%. Find the final price.
+        答：100 × 1.5 × 0.5 = $75.
+    2. [2 marks] Explain why the final price is not back to $100.
+        答：The 50% decrease is taken from $150, so 150 × 0.5 = 75, not 100.
+    3. [2 marks] A value is increased by 10% then by another 10%. Find the total percentage increase.
+        答：1.1 × 1.1 = 1.21, so a 21% increase.
+    4. [2 marks] Show that a 20% rise followed by a 20% fall gives a multiplier of 0.96.
+        答：1.2 × 0.8 = 0.96.
+    5. [2 marks] A price falls by 30% then rises by 30%. Find the net multiplier.
+        答：0.7 × 1.3 = 0.91 (net 9% decrease).
+    6. [2 marks] Explain why equal up and down percentage changes do not return to the start.
+        答：The decrease acts on the larger increased amount, so the multipliers multiply to less than 1.
+
+== 1.7.5.1 找原价 ==
+  练习题：
+    1. [2 marks] After a 20% discount a shirt costs $80. Find the original price.
+        答：80 ÷ 0.8 = $100.
+    2. [2 marks] A price after 15% tax is $115. Find the pre-tax price.
+        答：115 ÷ 1.15 = $100.
+    3. [2 marks] A value increased by 25% is now 250. Find the original.
+        答：250 ÷ 1.25 = 200.
+    4. [1 mark] State the multiplier used for a 30% decrease.
+        答：0.7 (or 1 − 30/100).
+    5. [2 marks] A TV costs $240 after a 20% discount. Find its original price.
+        答：240 ÷ 0.8 = $300.
+    6. [2 marks] A number after a 10% increase is 330. Find the original.
+        答：330 ÷ 1.1 = 300.
+
+== 1.7.5.2 易错点 ==
+  练习题：
+    1. [2 marks] A price after adding 20% tax is $120. Find the price before tax.
+        答：120 ÷ 1.2 = $100.
+    2. [2 marks] Explain why dividing $120 by 0.2 is wrong.
+        答：0.2 is the tax rate, not the whole; the whole is 1.2 × original = 120.
+    3. [2 marks] 30% of a number is 45. Find the number.
+        答：45 ÷ 0.3 = 150.
+    4. [2 marks] A value is 60% of another. The value is 90. Find the whole.
+        答：90 ÷ 0.6 = 150.
+    5. [2 marks] State the original amount if $130 includes 30% tax.
+        答：130 ÷ 1.3 = $100.
+    6. [2 marks] Explain why the whole must be found before reversing a percentage.
+        答：The percentage is taken of the whole; dividing by the rate instead gives the wrong base.
+
+== 1.8.1.1 记法与化简 ==
+  练习题：
+    1. [2 marks] Simplify the ratio 12 : 18.
+        答：12 : 18 = 2 : 3 (divide by 6).
+    2. [2 marks] Write 250 g : 1 kg in simplest form.
+        答：1 kg = 1000 g, so 250 : 1000 = 1 : 4.
+    3. [2 marks] Simplify 15 : 25.
+        答：15 : 25 = 3 : 5 (divide by 5).
+    4. [1 mark] State whether a ratio has units.
+        答：No; ratios compare like quantities and are unitless.
+    5. [2 marks] Write 3 hours : 45 minutes as a ratio in simplest form.
+        答：180 : 45 = 4 : 1.
+    6. [2 marks] Show that 8 : 12 = 2 : 3.
+        答：8 : 12 = 2 : 3 (divide by 4). ✓
+
+== 1.8.1.2 按比分配 ==
+  练习题：
+    1. [2 marks] Divide 50 in the ratio 2 : 3.
+        答：5 shares; 2/5 × 50 = 20, 3/5 × 50 = 30.
+    2. [2 marks] Share $120 in the ratio 1 : 2 : 3.
+        答：6 shares; $20, $40, $60.
+    3. [2 marks] 80 kg is shared in the ratio 3 : 5. Find the larger share.
+        答：5/8 × 80 = 50 kg.
+    4. [2 marks] Divide 36 in the ratio 1 : 2.
+        答：3 shares; 12 and 24.
+    5. [2 marks] A 100 m rope is cut in the ratio 3 : 7. Find the shorter piece.
+        答：3/10 × 100 = 30 m.
+    6. [1 mark] State one check on your answer.
+        答：The parts should add to the original total.
+
+== 1.8.2.1 判定 ==
+  练习题：
+    1. [2 marks] y ∝ x. When x = 3, y = 12. Find the constant k.
+        答：k = 12/3 = 4.
+    2. [2 marks] State whether y = 2x + 1 is direct proportion.
+        答：No; the ratio y/x is not constant and the line does not pass through the origin.
+    3. [2 marks] The points (0,0), (2,6), (3,9) lie on a graph. Are they in direct proportion?
+        答：Yes; y/x = 3 constant and the line passes through the origin.
+    4. [1 mark] State the graph shape of direct proportion.
+        答：A straight line through the origin.
+    5. [2 marks] Explain why y/x = 5 means direct proportion.
+        答：The ratio is constant (k = 5), so y = 5x, a line through the origin.
+    6. [2 marks] Given y ∝ x and y = 20 when x = 4, write the equation linking y and x.
+        答：k = 5, so y = 5x.
+
+== 1.8.2.2 计算 ==
+  练习题：
+    1. [2 marks] y ∝ x and y = 12 when x = 3. Find y when x = 10.
+        答：k = 4, so y = 4 × 10 = 40.
+    2. [2 marks] C ∝ n with C = 15 when n = 5. Find n when C = 45.
+        答：k = 3, so n = 45/3 = 15.
+    3. [2 marks] State the equation if y ∝ x and k = 2.5.
+        答：y = 2.5x.
+    4. [2 marks] y ∝ x with k = 3. Find x when y = 21.
+        答：x = 21/3 = 7.
+    5. [2 marks] If y = 7x, find y when x = 5.
+        答：y = 7 × 5 = 35.
+    6. [2 marks] The cost C is directly proportional to the number n of books, with C = 24 for n = 6. Find C for n = 10.
+        答：k = 4, C = 4 × 10 = 40.
+
+== 1.8.3.1 判定 ==
+  练习题：
+    1. [2 marks] y ∝ 1/x and y = 4 when x = 3. Find the constant k.
+        答：k = xy = 3 × 4 = 12.
+    2. [2 marks] State whether y = 12/x shows inverse proportion.
+        答：Yes; xy = 12, a constant, so y ∝ 1/x.
+    3. [2 marks] Explain why x = 0 is impossible in inverse proportion.
+        答：xy = k ≠ 0, but 0 × y = 0, which contradicts xy = k.
+    4. [1 mark] State the shape of the graph of inverse proportion.
+        答：A hyperbola (it does not pass through the origin).
+    5. [2 marks] If x doubles, what happens to y in inverse proportion?
+        答：y halves, because the product xy stays constant.
+    6. [2 marks] The speed and time for a fixed journey are inversely proportional. State the equation form.
+        答：speed × time = k (constant).
+
+== 1.8.3.2 计算 ==
+  练习题：
+    1. [2 marks] y ∝ 1/x and y = 4 when x = 3. Find y when x = 12.
+        答：k = 12, so y = 12/12 = 1.
+    2. [2 marks] 6 workers take 4 days for a job. How long for 8 workers?
+        答：k = 24 worker-days, so time = 24/8 = 3 days.
+    3. [2 marks] xy = 20. Find y when x = 2.
+        答：y = 20/2 = 10.
+    4. [2 marks] A car's speed and time for a fixed journey are inversely proportional. At 60 km/h it takes 2 h. Find the time at 40 km/h.
+        答：k = 120, so time = 120/40 = 3 h.
+    5. [1 mark] State the formula for inverse proportion.
+        答：xy = k.
+    6. [2 marks] A tank is filled by pipes. With 5 pipes it takes 12 minutes. How long with 6 pipes?
+        答：k = 60, so time = 60/6 = 10 minutes.
+
+== 1.8.4.1 地图比例尺 ==
+  练习题：
+    1. [2 marks] Scale 1 : 50 000. What actual distance does 4 cm on the map represent?
+        答：4 × 50 000 = 200 000 cm = 2 km.
+    2. [2 marks] Two towns 6 km apart: map distance on a 1 : 25 000 scale (in cm)?
+        答：6 km = 600 000 cm; 600 000 / 25 000 = 24 cm.
+    3. [2 marks] Scale 1 : 20 000, 3.5 cm on the map. Actual distance in metres?
+        答：3.5 × 20 000 = 70 000 cm = 700 m.
+    4. [1 mark] State what a scale of 1 : n means.
+        答：1 unit on the map represents n of the same units on the ground.
+    5. [2 marks] A 2 km road is 8 cm on a map. Find the scale 1 : n.
+        答：2 km = 200 000 cm; n = 200 000/8 = 25 000, so 1 : 25 000.
+    6. [2 marks] On a 1 : 10 000 map, how many cm represent 1.5 km?
+        答：1.5 km = 150 000 cm; 150 000/10 000 = 15 cm.
+
+== 1.8.4.2 相似图形 ==
+  练习题：
+    1. [2 marks] Scale factor 2 : 5, small side 3 cm. Find the larger side.
+        答：3 × 5/2 = 7.5 cm.
+    2. [2 marks] Find the ratio of their areas.
+        答：Area ratio = (5/2)² = 25/4.
+    3. [2 marks] The scale factor from shape A to shape B is 3. State the area ratio.
+        答：Area ratio = 3² = 9.
+    4. [2 marks] Two similar shapes have side ratio 1 : 4. State the area ratio.
+        答：Area ratio = 1² : 4² = 1 : 16.
+    5. [2 marks] A small triangle has area 10 cm² and the scale factor to a larger one is 3. Find the larger area.
+        答：10 × 9 = 90 cm².
+    6. [2 marks] Explain why the area ratio is the square of the side ratio.
+        答：Each dimension is multiplied by the scale factor, so area is multiplied by the scale factor twice.
+
+== 1.9.1.1 运算顺序 BODMAS ==
+  练习题：
+    1. [2 marks] Calculate 3 + 2 × 4.
+        答：2 × 4 = 8, then 3 + 8 = 11.
+    2. [2 marks] Evaluate (3 + 2) × 4.
+        答：3 + 2 = 5, then 5 × 4 = 20.
+    3. [2 marks] Find 12 ÷ 3 × 2.
+        答：12 ÷ 3 = 4, then 4 × 2 = 8 (left to right).
+    4. [2 marks] Calculate 2 + 3².
+        答：3² = 9, then 2 + 9 = 11.
+    5. [2 marks] Evaluate 20 − 4 × 3 + 1.
+        答：4 × 3 = 12, then 20 − 12 + 1 = 9.
+    6. [1 mark] State the order remembered by BODMAS.
+        答：Brackets, Orders, Division/Multiplication, Addition/Subtraction.
+
+== 1.9.1.2 有向数与负号 ==
+  练习题：
+    1. [2 marks] Evaluate −2².
+        答：−(2²) = −4.
+    2. [2 marks] Evaluate (−2)².
+        答：(−2) × (−2) = 4.
+    3. [2 marks] Find −3³ and (−3)³.
+        答：−3³ = −27 and (−3)³ = −27.
+    4. [2 marks] Calculate (−4)².
+        答：(−4) × (−4) = 16.
+    5. [2 marks] Explain why −2² ≠ (−2)².
+        答：−2² = −(2²) = −4; (−2)² = (−2) × (−2) = 4. The brackets change the base that is squared.
+    6. [2 marks] Evaluate −5² + (−5)².
+        答：−25 + 25 = 0.
+
+== 1.10.1.1 时间制换算 ==
+  练习题：
+    1. [1 mark] Write 3:00 p.m. in 24-hour time.
+        答：15:00.
+    2. [2 marks] London is at 15:00 and Beijing is 8 hours ahead. Find Beijing time.
+        答：15:00 + 8 = 23:00.
+    3. [2 marks] Convert 09:30 to 12-hour time.
+        答：9:30 a.m.
+    4. [2 marks] A flight leaves at 23:30 and takes 9 hours. Find the arrival time in 24-hour clock.
+        答：23:30 + 9:00 = 32:30 → 08:30 next day.
+    5. [1 mark] State the 24-hour time for noon.
+        答：12:00.
+    6. [2 marks] Convert 8:45 p.m. to 24-hour time.
+        答：20:45.
+
+== 1.10.1.2 货币换算 ==
+  练习题：
+    1. [2 marks] 1 GBP = 1.25 USD. Convert 50 GBP to USD.
+        答：50 × 1.25 = 62.5 USD.
+    2. [2 marks] Convert 62.5 USD back to GBP.
+        答：62.5 ÷ 1.25 = 50 GBP.
+    3. [2 marks] 1 EUR = 0.86 GBP. Find the GBP value of 200 EUR.
+        答：200 × 0.86 = 172 GBP.
+    4. [2 marks] Convert $100 USD to GBP if 1 GBP = 1.25 USD.
+        答：100 ÷ 1.25 = 80 GBP.
+    5. [1 mark] State whether to multiply or divide when converting back to the original currency.
+        答：Divide by the exchange rate.
+    6. [2 marks] 1 GBP = 1.15 EUR. Find how many EUR from 40 GBP, then convert back.
+        答：40 × 1.15 = 46 EUR; back: 46 ÷ 1.15 = 40 GBP.
+
+== 2.1.1.1 字母与记法 ==
+  练习题：
+    1. [2 marks] Write "three times a plus 5" as an algebraic expression.
+        答：3a + 5.
+    2. [2 marks] What does 2a mean?
+        答：2a = 2 × a, not 2 + a.
+    3. [2 marks] Write an expression for "a multiplied by b".
+        答：ab.
+    4. [2 marks] Write an expression for "5 less than x".
+        答：x − 5.
+    5. [1 mark] State the coefficient in 4y.
+        答：4.
+    6. [2 marks] Write "the product of 3 and m, then add 2".
+        答：3m + 2.
+
+== 2.1.1.2 项与系数 ==
+  练习题：
+    1. [2 marks] How many terms are in 3x² + 2x − 5?
+        答：Three terms: 3x², 2x and −5.
+    2. [2 marks] State the coefficient of x in 3x² + 2x − 5.
+        答：The coefficient of x is 2.
+    3. [2 marks] Identify the constant term in 4a − 7.
+        答：The constant term is −7.
+    4. [2 marks] In 5ab − 3b + 2, what is the coefficient of b in the second term?
+        答：−3.
+    5. [1 mark] State the coefficient of x² in 6x².
+        答：6.
+    6. [2 marks] Write an expression with two terms, where one term has coefficient 4 and variable x.
+        答：For example 4x + 1.
+
+== 2.2.1.1 识别同类项 ==
+  练习题：
+    1. [2 marks] In 3a + 5b + 2a − b, which terms are like terms?
+        答：3a and 2a; 5b and −b.
+    2. [2 marks] State whether 4x² and 4x are like terms.
+        答：No; the powers of x differ (2 vs 1).
+    3. [2 marks] Are 7 and −2 like terms?
+        答：Yes; both are constants.
+    4. [2 marks] Is 2xy like 3yx?
+        答：Yes; they have the same variables and powers (order does not matter).
+    5. [1 mark] State a requirement for two terms to be like terms.
+        答：Same variables with the same powers.
+    6. [2 marks] Explain whether 5a²b and 5ab² are like terms.
+        答：No; the powers of a and b differ between the two terms.
+
+== 2.2.1.2 合并计算 ==
+  练习题：
+    1. [2 marks] Simplify 3a + 5b + 2a − b.
+        答：(3a + 2a) + (5b − b) = 5a + 4b.
+    2. [2 marks] Simplify 4x − 2x + x.
+        答：(4 − 2 + 1)x = 3x.
+    3. [2 marks] Simplify 7y + 3 − 2y + 1.
+        答：(7y − 2y) + (3 + 1) = 5y + 4.
+    4. [2 marks] Simplify 5p + 2q − p + 3q.
+        答：4p + 5q.
+    5. [2 marks] Collect like terms: 2a² + 3a − a² + 4.
+        答：a² + 3a + 4.
+    6. [2 marks] Simplify 6m − 2n + 3m − 5n.
+        答：9m − 7n.

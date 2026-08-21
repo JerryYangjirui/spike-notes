@@ -1,0 +1,26 @@
+# SpikeNotes — Spike AI 助教 环境变量配置（Vercel）
+
+在 Vercel 项目的 Settings → Environment Variables 中配置以下变量，
+重新部署（Redeploy）后生效。`/api/spike` 会据此在「演示模式」与「真·AI」间自动切换。
+
+## 必填
+SPIKE_LLM_API_KEY
+  任意 OpenAI 兼容服务的 API Key。
+  - OpenAI：sk-...
+  - DeepSeek：sk-...（https://platform.deepseek.com）
+  - 智谱 GLM：由平台获取的 Key
+
+## 可选（不填则走默认值）
+SPIKE_LLM_BASE_URL
+  默认：https://api.openai.com/v1
+  - DeepSeek：https://api.deepseek.com/v1
+  - 智谱 GLM：https://open.bigmodel.cn/api/paas/v4
+
+SPIKE_LLM_MODEL
+  默认：gpt-4o-mini
+  - DeepSeek：deepseek-chat
+  - 智谱 GLM：glm-4-flash（或 glm-4-plus 等）
+
+## 行为说明
+- 未配置 SPIKE_LLM_API_KEY：全站自动进入「演示模式」（离线知识点检索，mode=mock）。
+- 已配置 SPIKE_LLM_API_KEY：自动切换为真·AI（mode=llm）。前端无需改动，始终读取 { reply, mode }。

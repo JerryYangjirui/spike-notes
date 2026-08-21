@@ -1,0 +1,339 @@
+== 2.1.1.1 原子核与亚原子粒子 ==
+  练习题：
+    1. [2 marks] State the relative charge of a proton, a neutron and an electron.
+        答：proton: +1; neutron: 0; electron: −1.
+    2. [1 mark] Write down the relative mass of an electron compared with a proton.
+        答：about 1/1840 (negligible).
+    3. [2 marks] An atom has 6 protons, 6 neutrons and 6 electrons. Calculate its mass number.
+        答：mass number = 6 + 6 = 12.
+    4. [2 marks] Explain why the mass of an atom is concentrated in the nucleus.
+        答：Protons and neutrons (each ~1 amu) are in the nucleus, while electrons have negligible mass, so almost all mass is in the nucleus.
+    5. [2 marks] A particle has 1 proton and 0 neutrons. State its name and its overall charge.
+        答：It is a hydrogen ion H⁺ (a proton); overall charge = +1.
+    6. [1 mark] State the location of the electrons in an atom.
+        答：outside the nucleus, in shells (energy levels).
+
+== 2.1.1.2 质子数与中子数决定身份 ==
+  练习题：
+    1. [2 marks] An atom has 8 protons and 9 neutrons. Name the element and state its mass number.
+        答：oxygen; mass number = 8 + 9 = 17 (oxygen-17).
+    2. [2 marks] Two atoms have 8 protons but 8 and 10 neutrons respectively. State whether they are the same element and what they are called.
+        答：Both are oxygen (same proton number); they are isotopes of oxygen.
+    3. [1 mark] State what changes when an atom becomes a different isotope of the same element.
+        答：the number of neutrons changes.
+    4. [2 marks] Fluorine has proton number 9 and mass number 19. Determine the number of neutrons.
+        答：neutrons = 19 − 9 = 10.
+    5. [2 marks] Explain why changing the number of protons changes the element.
+        答：The proton number defines the element; a different proton number means a different element with different properties.
+
+== 2.1.2.1 原子核的位置与性质 ==
+  练习题：
+    1. [2 marks] State two properties of the nucleus of an atom.
+        答：It is at the centre of the atom; it is very dense and positively charged (contains protons).
+    2. [2 marks] Explain why most of an atom is empty space.
+        答：The nucleus is tiny and electrons occupy a large volume around it, so most of the atom is empty space.
+    3. [1 mark] State the charge of the nucleus of a carbon atom.
+        答：+6 (6 protons, charge +1 each).
+    4. [2 marks] A helium atom has 2 protons and 2 neutrons in its nucleus. State where most of its mass is and why.
+        答：Most mass is in the nucleus, because protons and neutrons (~1 amu each) are there while electrons have negligible mass.
+    5. [2 marks] State the relative mass of a neutron and of a proton.
+        答：Each is about 1 atomic mass unit (1 amu).
+
+== 2.1.2.2 原子电中性 ==
+  练习题：
+    1. [2 marks] A sodium atom has 11 protons. State the number of electrons in a neutral atom and explain why it is uncharged.
+        答：11 electrons; 11 positive charges balance 11 negative charges, so overall charge = 0.
+    2. [2 marks] An atom has 13 protons and 10 electrons. Determine its overall charge.
+        答：charge = +13 + (−10) = +3, so it is Al³⁺.
+    3. [1 mark] State the number of electrons in a neutral chlorine atom (proton number 17).
+        答：17 electrons.
+    4. [2 marks] Explain why a neutral atom has no overall charge.
+        答：Number of protons equals number of electrons, so total positive charge equals total negative charge.
+    5. [2 marks] An ion has 9 protons and 10 electrons. State its charge and formula.
+        答：charge = +9 − 10 = −1; it is F⁻.
+
+== 2.1.3.1 原子序数的意义 ==
+  练习题：
+    1. [1 mark] State what the atomic number of an element equals.
+        答：the number of protons in the nucleus.
+    2. [2 marks] Element Y has atomic number 11. Name the element and state the number of electrons in a neutral atom.
+        答：sodium (Na); 11 electrons.
+    3. [2 marks] Explain why the atomic number defines the element.
+        答：Each element has a unique proton number; changing it gives a different element.
+    4. [1 mark] A neutral atom has 8 electrons. State its atomic number.
+        答：8.
+    5. [2 marks] Carbon and nitrogen have similar masses. State what distinguishes carbon from nitrogen.
+        答：Carbon has 6 protons (Z = 6), nitrogen has 7 protons (Z = 7); the proton number distinguishes them.
+
+== 2.1.3.2 原子序数与周期表定位 ==
+  练习题：
+    1. [1 mark] State the order in which elements are arranged in the periodic table.
+        答：in order of increasing atomic number.
+    2. [2 marks] Element Z has atomic number 17. State its name, period and group.
+        答：chlorine (Cl); Period 3, Group 17.
+    3. [2 marks] Explain why argon (Z = 18) comes after chlorine (Z = 17) in the periodic table.
+        答：The table is ordered by increasing atomic number, and 18 > 17.
+    4. [2 marks] Sodium (Z = 11) and magnesium (Z = 12) are in Period 3. State which is further right and why.
+        答：Magnesium, because it has the higher atomic number (12 > 11).
+    5. [1 mark] State whether the periodic table is ordered by atomic number or by relative atomic mass.
+        答：by atomic number.
+
+== 2.1.4.1 质量数定义与计算 ==
+  练习题：
+    1. [2 marks] Oxygen-16 has 8 protons. Calculate the number of neutrons.
+        答：neutrons = 16 − 8 = 8.
+    2. [2 marks] An atom has 11 protons and 12 neutrons. State its mass number and write its nuclide notation.
+        答：mass number = 11 + 12 = 23; ²³₁₁Na.
+    3. [2 marks] A chlorine atom has mass number 35 and atomic number 17. Determine the number of neutrons and the number of electrons in a neutral atom.
+        答：neutrons = 35 − 17 = 18; electrons = 17.
+    4. [1 mark] State whether the mass number is always a whole number.
+        答：Yes, because it is the sum of proton and neutron counts (whole numbers).
+    5. [2 marks] Explain why the mass number of an atom is not the same as its relative atomic mass.
+        答：Mass number is a whole number (protons + neutrons) for one isotope; relative atomic mass is the weighted average of isotopes, often not a whole number.
+
+== 2.1.4.2 核素符号写法 ==
+  练习题：
+    1. [2 marks] Write the nuclide notation for carbon-14 (6 protons, mass number 14).
+        答：¹⁴₆C.
+    2. [2 marks] For ⁴⁰₁₉K, state the number of protons, neutrons and electrons in a neutral atom.
+        答：protons = 19; neutrons = 40 − 19 = 21; electrons = 19.
+    3. [2 marks] An atom is shown as ²³⁸₉₂U. State what the superscript and subscript represent and calculate the neutrons.
+        答：Superscript 238 = mass number; subscript 92 = atomic (proton) number; neutrons = 238 − 92 = 146.
+    4. [1 mark] State what the subscript in nuclide notation gives.
+        答：the atomic (proton) number.
+    5. [2 marks] Write the nuclide notation for an atom with 1 proton and 2 neutrons.
+        答：³₁H (hydrogen-3, tritium).
+
+== 2.1.5.1 电子分层排布规则 ==
+  练习题：
+    1. [2 marks] Sodium has 11 electrons. Write its electron arrangement.
+        答：2,8,1.
+    2. [1 mark] State the maximum number of electrons in the first shell.
+        答：2.
+    3. [2 marks] Write the electron arrangement of argon (18 electrons).
+        答：2,8,8.
+    4. [2 marks] An atom has arrangement 2,8,7. State the total number of electrons and the group it is in.
+        答：17 electrons; Group 17 (7 valence electrons).
+    5. [2 marks] Explain why electrons fill the inner shells before the outer shells.
+        答：Inner shells are at lower energy; atoms are most stable when lower-energy shells fill first.
+
+== 2.1.5.2 电子排布与化学性质 ==
+  练习题：
+    1. [2 marks] An atom has arrangement 2,8,7. State whether it is a metal or non-metal and what it tends to do.
+        答：non-metal (Group 17); tends to gain 1 electron to form a negative ion with a full shell.
+    2. [2 marks] Sodium (2,8,1) is very reactive. Explain why in terms of its valence electrons.
+        答：It has 1 valence electron, which it easily loses to form Na⁺ and a stable outer shell.
+    3. [1 mark] State what determines the chemical properties of an element.
+        答：the number of electrons in its outer shell (valence electrons).
+    4. [2 marks] An element has 4 valence electrons. State whether it is more likely to be a metal or non-metal and why.
+        答：It is typically a non-metal (e.g. carbon); it tends to share electrons to complete its outer shell rather than lose four.
+    5. [2 marks] Explain why noble gases are unreactive.
+        答：They have full outer shells (stable octet), so they neither gain nor lose electrons easily.
+
+== 2.1.6.1 同位素定义与区别 ==
+  练习题：
+    1. [2 marks] State what is the same and what is different about isotopes of the same element.
+        答：Same proton number and electron arrangement (same chemical properties); different neutron number and mass number.
+    2. [2 marks] Carbon-12, carbon-13 and carbon-14 all have 6 protons. State their neutron numbers.
+        答：6, 7 and 8 neutrons respectively.
+    3. [1 mark] State whether isotopes of an element have the same chemical properties.
+        答：Yes, because they have the same electron arrangement.
+    4. [2 marks] Two atoms are isotopes with proton number 6 and neutron numbers 6 and 8. Write their nuclide notations.
+        答：¹²₆C and ¹⁴₆C.
+    5. [2 marks] Explain why isotopes have different physical properties but the same chemical properties.
+        答：Different mass (different neutrons) changes physical properties; same electron arrangement gives same chemical behaviour.
+
+== 2.1.6.2 同位素应用与相对原子质量 ==
+  练习题：
+    1. [2 marks] Chlorine has 75% ³⁵Cl and 25% ³⁷Cl. Calculate its relative atomic mass to 1 decimal place.
+        答：Aᵣ = 0.75 × 35 + 0.25 × 37 = 26.25 + 9.25 = 35.5.
+    2. [2 marks] Copper has 69% ⁶³Cu and 31% ⁶⁵Cu. Calculate its relative atomic mass to 1 decimal place.
+        答：Aᵣ = 0.69 × 63 + 0.31 × 65 = 43.47 + 20.15 = 63.62 ≈ 63.6.
+    3. [1 mark] State one use of a radioactive isotope in medicine.
+        答：Cobalt-60 in radiotherapy (treating cancer) / iodine-131 for diagnosis.
+    4. [2 marks] Explain why the relative atomic mass of chlorine is not a whole number.
+        答：It is a weighted average of isotopes ³⁵Cl and ³⁷Cl, so it falls between 35 and 37 (35.5).
+    5. [2 marks] Carbon-14 is used in radiocarbon dating. State what property makes this possible.
+        答：Carbon-14 is radioactive and decays at a known rate, so the age of once-living material can be found.
+
+== 2.2.1.1 元素定义 ==
+  练习题：
+    1. [2 marks] State what is meant by an element.
+        答：A substance containing only one type of atom, e.g. oxygen (O) or iron (Fe).
+    2. [2 marks] Which of O₂, CO₂, Fe and H₂O are elements? Give a reason.
+        答：O₂ and Fe are elements (one type of atom); CO₂ and H₂O are compounds.
+    3. [1 mark] State whether an element can be broken down by a chemical reaction.
+        答：No.
+    4. [2 marks] Explain why all atoms of an element have the same proton number.
+        答：The proton number defines the element, so every atom of that element has the same number of protons.
+    5. [2 marks] Give two examples of elements and write their symbols.
+        答：carbon C, iron Fe (any valid pair).
+
+== 2.2.1.2 元素符号与同素异形体 ==
+  练习题：
+    1. [2 marks] Write the symbols for carbon, iron, chlorine and sodium.
+        答：C, Fe, Cl, Na.
+    2. [2 marks] Diamond and graphite are both forms of carbon. What term describes them and why do their properties differ?
+        答：They are allotropes of carbon; atoms are arranged differently, giving different properties.
+    3. [1 mark] State the allotropes of oxygen.
+        答：O₂ (oxygen) and O₃ (ozone).
+    4. [2 marks] State the rule for writing an element symbol with two letters.
+        答：The first letter is a capital, the second is lower case (e.g. Cl, not CL).
+    5. [2 marks] Explain why ozone and oxygen are different substances although both contain only oxygen atoms.
+        答：They are allotropes with different molecular structures (O₂ vs O₃), so different properties.
+
+== 2.2.2.1 化合物定义与性质 ==
+  练习题：
+    1. [2 marks] State two ways in which water differs from the elements hydrogen and oxygen.
+        答：Hydrogen is flammable, oxygen supports combustion, but water is a liquid that extinguishes fire.
+    2. [2 marks] Sodium and chlorine form sodium chloride. Name the type of substance formed and state one property different from its elements.
+        答：A compound (NaCl); sodium is reactive metal, chlorine is poisonous gas, but NaCl is edible salt.
+    3. [1 mark] State whether a compound has a fixed composition.
+        答：Yes, elements combine in fixed proportions.
+    4. [2 marks] Explain why a compound has properties different from its elements.
+        答：The elements are chemically joined by bonds, forming a new substance with new properties.
+    5. [2 marks] State how a compound can be separated into its elements.
+        答：Only by chemical means (e.g. electrolysis), not by physical methods.
+
+== 2.2.2.2 化合物与混合物对比 ==
+  练习题：
+    1. [2 marks] State one difference between a compound and a mixture.
+        答：A compound has a fixed composition and needs chemical methods to separate; a mixture can be separated physically.
+    2. [2 marks] Is salt water a compound or a mixture? Give a reason.
+        答：Mixture; salt and water are not chemically combined and can be separated by evaporation.
+    3. [2 marks] Explain why a mixture does not have a fixed relative molecular mass.
+        答：Its composition varies, so there is no single fixed formula or molar mass.
+    4. [1 mark] State whether the components of a mixture keep their own properties.
+        答：Yes.
+    5. [2 marks] A sample is pure H₂O. State whether it is a compound and explain.
+        答：Yes; it is hydrogen and oxygen chemically combined in a fixed 2:1 ratio.
+
+== 2.2.3.1 混合物定义与性质 ==
+  练习题：
+    1. [2 marks] State whether air is a mixture and name two of its components.
+        答：Yes; nitrogen (~78%) and oxygen (~21%).
+    2. [2 marks] Give two properties of a mixture that differ from a compound.
+        答：Components keep their own properties; they can be separated by physical methods.
+    3. [2 marks] Sand and water are mixed. State how to separate them and why it works.
+        答：Filtration; sand is insoluble and is trapped, while water passes through the filter paper.
+    4. [1 mark] State whether a mixture has a fixed formula.
+        答：No.
+    5. [2 marks] Explain why the parts of a mixture can be separated physically.
+        答：The substances are not chemically combined, so their individual properties (e.g. solubility, boiling point) can be used to separate them.
+
+== 2.2.3.2 混合物的分离思路 ==
+  练习题：
+    1. [2 marks] Sand is mixed with water. State the best separation method.
+        答：Filtration (insoluble solid from liquid).
+    2. [2 marks] Salt is dissolved in water. Name a method to obtain solid salt.
+        答：Evaporation (or crystallisation) of the water.
+    3. [2 marks] Ethanol (bp 78 °C) and water (bp 100 °C) are mixed. State the method to separate them.
+        答：Distillation, because they have different boiling points.
+    4. [1 mark] State the method used to separate coloured substances in a mixture.
+        答：chromatography.
+    5. [2 marks] Explain why fractional distillation is used for liquids with close boiling points.
+        答：The fractions condense at different heights in the column, allowing separation of liquids whose boiling points are close.
+
+== 2.2.4.1 离子定义与形成 ==
+  练习题：
+    1. [2 marks] Sodium (11p, 11e) loses 1 electron. State the charge and formula of the ion.
+        答：11p, 10e → charge +1; Na⁺.
+    2. [2 marks] Chlorine (17p, 17e) gains 1 electron. State the ion formed and its charge.
+        答：17p, 18e → charge −1; Cl⁻.
+    3. [1 mark] State whether metals form positive or negative ions.
+        答：positive ions (cations).
+    4. [2 marks] Explain why an ion carries a charge.
+        答：The number of electrons differs from the number of protons (loss gives +, gain gives −).
+    5. [2 marks] Magnesium (12p, 12e) loses 2 electrons. Write the ion formed.
+        答：12p, 10e → Mg²⁺.
+
+== 2.2.4.2 离子符号写法 ==
+  练习题：
+    1. [2 marks] Aluminium loses 3 electrons. Write the ion and its charge.
+        答：Al³⁺.
+    2. [2 marks] Write the formula and charge of the oxide ion and the sulfate ion.
+        答：O²⁻ and SO₄²⁻.
+    3. [1 mark] State the rule for placing the charge in an ion symbol.
+        答：number before the sign, e.g. 2+ (the 1 is omitted: Na⁺ not Na¹⁺).
+    4. [2 marks] An ion has 12 protons and 10 electrons. Write its symbol and charge.
+        答：Mg²⁺ (charge +2).
+    5. [2 marks] State the charge on the ammonium ion and the nitrate ion.
+        答：NH₄⁺ and NO₃⁻.
+
+== 2.2.5.1 离子键形成 ==
+  练习题：
+    1. [2 marks] State what happens to electrons when sodium and chlorine form NaCl.
+        答：Na loses 1 e⁻ to Cl; Na⁺ and Cl⁻ form and attract electrostatically.
+    2. [2 marks] Name the bond in MgO and state how it forms.
+        答：Ionic bond; Mg loses 2 e⁻ to O, forming Mg²⁺ and O²⁻ held by electrostatic attraction.
+    3. [1 mark] State between which types of elements ionic bonding occurs.
+        答：between a metal and a non-metal.
+    4. [2 marks] Explain why ionic compounds are held together strongly.
+        答：Oppositely charged ions attract by strong electrostatic forces in a lattice.
+    5. [2 marks] Write the electron transfer equation for the formation of Na⁺ from Na.
+        答：Na → Na⁺ + e⁻.
+
+== 2.2.5.2 NaCl 晶格结构 ==
+  练习题：
+    1. [2 marks] State what is meant by a giant ionic lattice.
+        答：A large regular 3-D arrangement of oppositely charged ions held by ionic bonds, e.g. NaCl.
+    2. [2 marks] Does solid NaCl contain NaCl molecules? Explain.
+        答：No; NaCl is a formula unit showing the 1:1 ion ratio in a giant lattice; there are no separate molecules.
+    3. [1 mark] State how many Cl⁻ ions surround each Na⁺ ion in the NaCl lattice.
+        答：6.
+    4. [2 marks] Explain why NaCl has a high melting point.
+        答：Strong ionic bonds in the giant lattice need a lot of energy to break.
+    5. [2 marks] What does the formula NaCl represent?
+        答：The 1:1 ratio of sodium ions to chloride ions in the lattice.
+
+== 2.2.6.1 共价键形成 ==
+  练习题：
+    1. [2 marks] Show in words how two H atoms form H₂.
+        答：Each H has 1 electron; they share a pair, giving each a full first shell (2 e⁻), forming one covalent bond.
+    2. [2 marks] In H₂O, how many covalent bonds are there and between which atoms?
+        答：Two O–H covalent bonds (O shares with each of two H atoms).
+    3. [1 mark] State between which types of elements covalent bonds form.
+        答：between non-metal atoms (can be the same or different).
+    4. [2 marks] Explain why covalent bonding gives molecules rather than a giant lattice.
+        答：Atoms share pairs of electrons to form discrete molecules held by weak intermolecular forces.
+    5. [2 marks] State the electron arrangement achieved by O in H₂O.
+        答：Oxygen shares in 8 outer electrons (full shell / octet).
+
+== 2.2.6.2 共价分子与性质 ==
+  练习题：
+    1. [2 marks] Explain why iodine (I₂) has a low melting point although it has strong covalent bonds.
+        答：Strong covalent bonds are within molecules; weak intermolecular forces between molecules need little energy to break.
+    2. [2 marks] State what is broken when water boils.
+        答：The weak intermolecular forces between H₂O molecules, not the O–H covalent bonds.
+    3. [1 mark] State the typical state of simple molecular substances at room temperature.
+        答：gas or liquid (some low-melting solids).
+    4. [2 marks] Why is methane a gas at room temperature?
+        答：It is a simple molecule with weak intermolecular forces, so little energy separates the molecules.
+    5. [2 marks] Explain why diamond (a giant covalent structure) has a very high melting point while iodine does not.
+        答：Diamond has a giant network of strong covalent bonds throughout; iodine has only weak intermolecular forces between molecules.
+
+== 2.2.7.1 共价点叉图 ==
+  练习题：
+    1. [2 marks] Describe the dot-and-cross diagram for HCl.
+        答：H contributes 1 electron (dot), Cl contributes 7 outer electrons (crosses); one dot and one cross form a shared pair, giving full shells.
+    2. [2 marks] For H₂, state how many shared pairs are shown and how.
+        答：One shared pair; the two electrons (one dot, one cross) are shared between the two H atoms.
+    3. [1 mark] State which electrons are drawn in a covalent dot-and-cross diagram.
+        答：only the outer-shell (valence) electrons.
+    4. [2 marks] For H₂O, state the number of shared pairs and how oxygen achieves a full shell.
+        答：Two O–H shared pairs; O shares with two H atoms, reaching 8 outer electrons.
+    5. [2 marks] Explain why dots and crosses are used in the diagram.
+        答：To show which atom each electron came from before sharing.
+
+== 2.2.7.2 离子点叉图 ==
+  练习题：
+    1. [2 marks] Describe the dot-and-cross diagram for NaCl formation.
+        答：Na (2,8,1) transfers its outer electron (dot) to Cl (2,8,7); Na⁺ becomes 2,8 and Cl⁻ becomes 2,8,8 (both full shells).
+    2. [2 marks] For MgO, state the electron transfer shown.
+        答：Mg (2,8,2) loses 2 e⁻ to O (2,6); Mg²⁺ → 2,8, O²⁻ → 2,8.
+    3. [1 mark] State whether the electrons in an ionic diagram are shared or transferred.
+        答：transferred.
+    4. [2 marks] Explain why both ions in an ionic dot-and-cross diagram have full outer shells.
+        答：The metal empties its outer shell and the non-metal fills its outer shell, both reaching stable noble-gas arrangements.
+    5. [2 marks] State the electron arrangement of Na⁺ and Cl⁻ after electron transfer.
+        答：Na⁺: 2,8; Cl⁻: 2,8,8.

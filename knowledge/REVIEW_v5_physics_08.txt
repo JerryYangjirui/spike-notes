@@ -1,0 +1,404 @@
+== 5.1.1.1 原子结构 ==
+  练习题：
+    1. [2 marks] An atom of fluorine has Z = 9 and A = 19. State the number of protons, neutrons and electrons in a neutral atom.
+        答：protons = 9, neutrons = 19 − 9 = 10, electrons = 9.
+    2. [2 marks] An ion contains 12 protons and 10 electrons. State its charge and identify the element.
+        答：charge = 12 − 10 = +2, so it is Mg²⁺ (magnesium ion).
+    3. [1 mark] Write down the relationship between atomic number Z and the number of protons.
+        答：Z equals the number of protons.
+    4. [2 marks] Explain why the mass number A is not the same as the relative atomic mass.
+        答：A is the total count of protons + neutrons (a whole number); relative atomic mass is an average mass compared with carbon-12.
+    5. [2 marks] An atom has 8 protons and 8 neutrons. State its mass number and the number of electrons in the neutral atom.
+        答：A = 8 + 8 = 16; neutral atom has 8 electrons.
+    6. [2 marks] State the number of protons, neutrons and electrons in a Cl⁻ ion with Z = 17 and A = 35.
+        答：protons = 17, neutrons = 35 − 17 = 18, electrons = 17 + 1 = 18.
+
+== 5.1.1.2 同位素 ==
+  练习题：
+    1. [2 marks] State what is the same and what is different for two isotopes of the same element.
+        答：Same Z (proton number) and electron arrangement; different N (neutron number) and A (mass number).
+    2. [2 marks] Carbon-12 and carbon-14 both have Z = 6. State the number of neutrons in each isotope.
+        答：C-12: 6 neutrons; C-14: 8 neutrons.
+    3. [2 marks] Explain why isotopes of chlorine have the same chemical properties.
+        答：They have the same number of protons and the same electron arrangement, so their chemical behaviour is identical.
+    4. [1 mark] Write down one use of a radioactive isotope in medicine.
+        答：Technetium-99m as a tracer, or cobalt-60 in radiotherapy.
+    5. [2 marks] A sample contains two isotopes with A = 35 and A = 37, both Z = 17. State the difference between them.
+        答：They differ by 2 neutrons (18 vs 20), while proton number stays 17.
+    6. [2 marks] Explain why the presence of isotopes does not change the chemical symbol of an element.
+        答：The chemical symbol is set by Z (proton number), which is the same for all isotopes of that element.
+
+== 5.1.2.1 α 射线 ==
+  练习题：
+    1. [2 marks] State the composition of an alpha particle and its relative charge.
+        答：It is a helium nucleus, ⁴₂He (2 protons + 2 neutrons); relative charge +2.
+    2. [1 mark] Write down the material that stops alpha particles.
+        答：A sheet of paper.
+    3. [2 marks] State which of alpha, beta, gamma is the most strongly ionising and explain the hazard if ingested.
+        答：Alpha is most strongly ionising; if swallowed it damages nearby cells at close range.
+    4. [2 marks] An alpha source is held outside the body. Explain why it is not very dangerous externally.
+        答：Alpha cannot penetrate the skin, so it deposits no energy inside the body from outside.
+    5. [2 marks] State the mass number and proton number of an alpha particle.
+        答：A = 4, Z = 2.
+    6. [2 marks] Explain why alpha radiation is deflected in an electric field.
+        答：It is positively charged (+2), so it is attracted towards the negative plate.
+
+== 5.1.2.2 β 射线 ==
+  练习题：
+    1. [2 marks] State what happens in the nucleus during beta-minus emission.
+        答：A neutron changes into a proton and an electron (β⁻) is emitted, with an antineutrino.
+    2. [2 marks] Write the beta-minus decay equation for carbon-14 and name the product.
+        答：¹⁴₆C → ¹⁴₇N + ⁻¹₀e (+ antineutrino); product is nitrogen-14.
+    3. [1 mark] Write down the material that stops beta particles.
+        答：A few millimetres of aluminium.
+    4. [2 marks] State the relative charge and mass of a beta particle compared with an alpha particle.
+        答：Beta has charge −1 and very small mass (an electron); alpha has +2 and much larger mass.
+    5. [2 marks] Explain why a beta particle is not an electron from the atom's electron shells.
+        答：It is created in the nucleus when a neutron becomes a proton, not taken from the orbiting electrons.
+    6. [2 marks] In beta-minus decay the mass number stays the same but Z increases by 1. Explain why.
+        答：A neutron (no change to A) becomes a proton, so proton number rises by 1 while total nucleon count is unchanged.
+
+== 5.1.2.3 γ 射线 ==
+  练习题：
+    1. [2 marks] State two properties of gamma radiation: its charge and what it does to Z and A of a nucleus.
+        答：Gamma has no charge and no mass; it does not change Z or A.
+    2. [1 mark] Write down the best material to shield against gamma radiation.
+        答：Thick lead (or thick concrete).
+    3. [2 marks] A nucleus emits gamma radiation after alpha decay. State whether a different element is formed.
+        答：No, because gamma carries no charge or nucleons, so Z and A are unchanged.
+    4. [2 marks] Explain why gamma is the most penetrating but the least ionising of the three radiations.
+        答：It is uncharged electromagnetic radiation with no mass, so it interacts weakly and passes far through matter.
+    5. [2 marks] State the origin of gamma radiation from a nucleus.
+        答：It is emitted when an excited nucleus drops to a lower energy state.
+    6. [2 marks] Explain why gamma is not deflected by a magnetic field.
+        答：It is neutral (no charge), so magnetic forces do not act on it.
+
+== 5.1.2.4 三种射线对比 ==
+  练习题：
+    1. [2 marks] Put alpha, beta and gamma in order of increasing ionising power.
+        答：gamma < beta < alpha.
+    2. [2 marks] State which radiation is stopped by paper and which needs lead. Give a reason.
+        答：Alpha stopped by paper (weakly penetrating); gamma needs lead (most penetrating).
+    3. [2 marks] Explain why ionising power and penetrating power are opposite for the three radiations.
+        答：Strongly ionising radiation loses its energy quickly in matter, so it penetrates little; weakly ionising radiation travels far.
+    4. [2 marks] A radiation is deflected towards the negative plate. State which radiation it could be and why.
+        答：Alpha or beta (charged); alpha goes to negative plate? No—positive alpha goes to negative plate, negative beta to positive plate.
+    5. [1 mark] State which radiation is most dangerous inside the human body.
+        答：Alpha.
+    6. [2 marks] Compare the deflection of alpha and beta in an electric field.
+        答：Both are deflected (opposite directions by charge); beta is deflected more because it has far smaller mass.
+
+== 5.1.3.1 α 衰变方程 ==
+  练习题：
+    1. [2 marks] Write the alpha decay equation for polonium-214 (Z = 84).
+        答：²¹⁴₈₄Po → ²¹⁰₈₂Pb + ⁴₂He.
+    2. [2 marks] Uranium-238 decays by alpha emission. State the Z and A of the daughter nucleus.
+        答：A = 238 − 4 = 234; Z = 92 − 2 = 90 (thorium-234).
+    3. [2 marks] Show that the mass numbers balance in ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He.
+        答：Left A = 226; right = 222 + 4 = 226. Balanced.
+    4. [2 marks] A nucleus with Z = 90 emits alpha. State the new element's proton number.
+        答：90 − 2 = 88 (radium).
+    5. [2 marks] Explain why the atomic number decreases by 2 in alpha decay.
+        答：The alpha particle removes 2 protons from the nucleus, so Z falls by 2.
+    6. [2 marks] Write the full alpha decay equation for thorium-230.
+        答：²³⁰₉₀Th → ²²⁶₈₈Ra + ⁴₂He.
+
+== 5.1.3.2 β 衰变方程 ==
+  练习题：
+    1. [2 marks] Write the beta-minus decay equation for strontium-90 (Z = 38).
+        答：⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁻¹₀e (+ antineutrino).
+    2. [2 marks] In ¹⁴₆C → ᴬ_ZN + ⁻¹₀e, state the values of A and Z for the nitrogen product.
+        答：A = 14 (unchanged), Z = 6 + 1 = 7.
+    3. [2 marks] Explain why the mass number does not change in beta-minus decay.
+        答：A neutron becomes a proton (both are nucleons), so the total count of nucleons is unchanged.
+    4. [2 marks] Show that charge is conserved in ⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁻¹₀e.
+        答：Left charge = 38; right = 39 + (−1) = 38. Conserved.
+    5. [2 marks] A nucleus with Z = 11 emits beta-minus. State the new element.
+        答：Z = 11 + 1 = 12 (magnesium).
+    6. [2 marks] State the particle that is NOT usually written in school equations but is also emitted in beta decay.
+        答：The antineutrino.
+
+== 5.1.4.1 半衰期定义 ==
+  练习题：
+    1. [2 marks] Define the half-life of a radioactive isotope.
+        答：The time taken for the number of unstable nuclei (or the activity) to fall to half its initial value.
+    2. [2 marks] A source's activity falls from 600 Bq to 300 Bq in 4 minutes. State its half-life.
+        答：It halved in 4 min, so T½ = 4 minutes.
+    3. [1 mark] State whether the half-life of a given isotope changes with temperature.
+        答：No.
+    4. [2 marks] Explain why the half-life is a property of the nucleus, not the whole sample size.
+        答：It is a fixed probability of decay for that isotope and does not depend on how many atoms are present.
+    5. [2 marks] After 2 half-lives, what fraction of a sample remains? Show your working.
+        答：(1/2)² = 1/4 remains.
+    6. [2 marks] State one reason why the half-life cannot be applied to a single atom.
+        答：Decay is random for an individual nucleus; half-life describes the average behaviour of a large sample.
+
+== 5.1.4.2 半衰期计算 ==
+  练习题：
+    1. [2 marks] A sample has T½ = 10 min. What fraction remains after 30 min?
+        答：n = 30/10 = 3; fraction = (1/2)³ = 1/8.
+    2. [3 marks] A source has 320 Bq and T½ = 8 h. Calculate the activity after 24 h.
+        答：n = 24/8 = 3; A = 320 × (1/2)³ = 320/8 = 40 Bq.
+    3. [3 marks] A sample starts with 2000 undecayed nuclei and T½ = 5 days. Find the number left after 15 days.
+        答：n = 15/5 = 3; N = 2000 × (1/2)³ = 2000/8 = 250 nuclei.
+    4. [2 marks] T½ = 6 s. How many half-lives pass in 21 s?
+        答：n = 21/6 = 3.5.
+    5. [3 marks] After 1 hour a 128 mg sample has 16 mg left. Determine the half-life.
+        答：16/128 = 1/8 = (1/2)³, so 3 half-lives in 60 min; T½ = 20 min.
+    6. [2 marks] Explain why using a fraction is safer than using absolute mass when n is not a whole number.
+        答：The formula N = N₀(1/2)ⁿ works for any n, including non-integer values, without needing whole-step counting.
+
+== 5.1.4.3 半衰期图像与读数 ==
+  练习题：
+    1. [2 marks] On a decay curve the count falls from 800 to 400 between t = 0 and t = 6 min. State T½.
+        答：T½ = 6 min (it halved in 6 min).
+    2. [3 marks] A curve passes through (0, 1000) and (5, 500). Predict the value at t = 15 min.
+        答：T½ = 5 min; at t = 15 (3 half-lives) value = 1000 × (1/2)³ = 125.
+    3. [2 marks] Explain why the gradient of a decay curve decreases with time.
+        答：The decay rate is proportional to the number remaining, which falls, so the gradient falls.
+    4. [2 marks] State how you would read T½ from any point on a decay curve, not just the start.
+        答：Pick any value, find the time for it to halve, and that time interval is T½.
+    5. [2 marks] A graph shows activity 200 Bq at 2 min and 100 Bq at 10 min. State T½.
+        答：Halved over 10 − 2 = 8 min, so T½ = 8 min.
+    6. [2 marks] Explain why a decay curve is not a straight line.
+        答：The decrease is exponential, not constant, because the rate depends on the shrinking remaining amount.
+
+== 5.1.5.1 探测器 ==
+  练习题：
+    1. [2 marks] State the principle by which a Geiger-Müller tube detects radiation.
+        答：Radiation ionises gas in the tube, producing a pulse that is counted as a count rate.
+    2. [3 marks] Total count rate = 200 s⁻¹, background = 40 s⁻¹. Find the count rate due to the source.
+        答：200 − 40 = 160 s⁻¹.
+    3. [2 marks] Explain why the GM tube reading is called a count rate rather than an activity.
+        答：It counts pulses per second and includes background, so it is not the true activity of the source.
+    4. [2 marks] Name a detector that shows the paths of particles and state what forms the tracks.
+        答：A cloud chamber; tracks form by condensation of vapour along the ionised path.
+    5. [2 marks] State the unit of count rate.
+        答：counts per second (s⁻¹ or cps).
+    6. [2 marks] Explain why different radiations give different count rates in a GM tube.
+        答：The tube has different detection efficiency for alpha, beta and gamma because of their different penetrating power.
+
+== 5.1.5.2 本底辐射 ==
+  练习题：
+    1. [2 marks] Name two natural sources of background radiation.
+        答：Cosmic rays from space and radon gas from rocks/soil.
+    2. [3 marks] Total count rate = 90 s⁻¹ and background = 15 s⁻¹. Calculate the source count rate.
+        答：90 − 15 = 75 s⁻¹.
+    3. [2 marks] Explain why background radiation must be subtracted before measuring a source.
+        答：The GM tube counts all radiation; subtracting background gives the true count from the source.
+    4. [2 marks] State whether background radiation is the same everywhere on Earth.
+        答：No, it varies with altitude, rock type and building materials.
+    5. [2 marks] Write down the equation linking total, background and source count rates.
+        答：source rate = total rate − background rate.
+    6. [2 marks] Give one human-made source of background radiation.
+        答：Fallout from nuclear weapons testing or medical/industrial sources.
+
+== 5.1.6.1 辐射危害 ==
+  练习题：
+    1. [2 marks] Explain why ionising radiation can damage living cells.
+        答：It breaks chemical bonds and damages DNA, causing cell death or mutations.
+    2. [2 marks] Why is an alpha source more dangerous inside the body than a gamma source?
+        答：Alpha is strongly ionising at very short range, so ingested alpha dumps all its energy into nearby tissue.
+    3. [2 marks] State two possible effects of radiation on cells.
+        答：Cell death and genetic mutations (which may cause cancer).
+    4. [2 marks] Explain why an external alpha source is relatively safe.
+        答：Alpha cannot penetrate the dead skin layer, so it does not reach living cells.
+    5. [2 marks] State which type of radiation is most ionising.
+        答：Alpha.
+    6. [2 marks] Explain why gamma can be hazardous outside the body.
+        答：Gamma penetrates deep into the body and can ionise cells internally.
+
+== 5.1.6.2 防护措施 ==
+  练习题：
+    1. [2 marks] State the three principles of radiation protection.
+        答：Time, distance, shielding.
+    2. [3 marks] A worker moves from 2 m to 4 m from a source. By what factor does the intensity fall?
+        答：Intensity ∝ 1/r²; doubling distance gives 1/2² = 1/4 of the original.
+    3. [2 marks] State the best shielding for a beta source.
+        答：A few millimetres of aluminium.
+    4. [2 marks] Explain why increasing distance reduces exposure.
+        答：Radiation spreads out; intensity follows the inverse-square law, 1/r².
+    5. [2 marks] State the shielding used for an alpha source.
+        答：Paper (or just not touching/ingesting it).
+    6. [2 marks] Explain why limiting time near a source reduces dose.
+        答：Total dose equals rate × time, so less time means less total radiation received.
+
+== 5.1.7.1 医疗与工业应用 ==
+  练习题：
+    1. [2 marks] State one medical use of gamma radiation and why it is suitable.
+        答：Radiotherapy to kill tumours; gamma penetrates deep into tissue.
+    2. [2 marks] Explain why a beta source, not gamma, is used to measure foil thickness.
+        答：Beta is partly absorbed by the foil so the transmitted count changes with thickness; gamma is too penetrating.
+    3. [2 marks] Name an isotope used as a medical tracer and one use.
+        答：Technetium-99m; imaging organs / locating blockages.
+    4. [2 marks] State the radiation type used in a thickness gauge and the principle.
+        答：Beta; absorption of beta by the material depends on its thickness.
+    5. [2 marks] Explain why tracers must be radioactive but short-lived.
+        答：They must be detectable, but short-lived so they leave the body quickly and give low total dose.
+    6. [2 marks] State one industrial use of gamma radiation other than thickness gauging.
+        答：Sterilising medical equipment, or checking welds / detecting flaws in metal.
+
+== 5.1.7.2 考古与烟雾报警 ==
+  练习题：
+    1. [2 marks] Explain the principle of carbon dating.
+        答：Living things take in carbon-14; after death it decays with a known half-life, so the remaining fraction gives time since death.
+    2. [2 marks] State the approximate maximum age that carbon-14 dating can measure and why.
+        答：About 50 000 years; beyond that too little carbon-14 remains to measure reliably.
+    3. [2 marks] State the isotope in a smoke detector and the radiation it emits.
+        答：Americium-241; it emits alpha particles.
+    4. [2 marks] Explain how a smoke detector uses radiation to detect smoke.
+        答：The alpha source ionises air, allowing a current; smoke particles reduce ionisation, dropping the current and triggering the alarm.
+    5. [2 marks] Can a 2-million-year-old bone be carbon-dated? Explain.
+        答：No; it is far beyond the ~50 000 year limit, so essentially no carbon-14 remains.
+    6. [2 marks] State one assumption needed for carbon dating to be valid.
+        答：The carbon-14 level in the atmosphere has been roughly constant over the period.
+
+== 5.2.1.1 裂变定义 ==
+  练习题：
+    1. [2 marks] Define nuclear fission.
+        答：The splitting of a large unstable nucleus (e.g. U-235) into smaller nuclei after absorbing a neutron, releasing energy and neutrons.
+    2. [2 marks] State how many neutrons are typically released when U-235 undergoes fission.
+        答：Two or three further neutrons.
+    3. [2 marks] Explain why energy is released in fission.
+        答：The products have slightly less total mass than the reactants; the lost mass becomes energy (E = mc²).
+    4. [2 marks] State the role of the neutron that starts fission of U-235.
+        答：It is absorbed by the nucleus, making it unstable and causing it to split.
+    5. [2 marks] Explain why fission fragments are usually radioactive.
+        答：They are neutron-rich compared with stable nuclei, so they are unstable and decay.
+    6. [2 marks] State the typical products of one U-235 fission event.
+        答：Two smaller nuclei (fission fragments) plus 2–3 neutrons and energy.
+
+== 5.2.1.2 链式反应 ==
+  练习题：
+    1. [2 marks] Explain what is meant by a chain reaction in fission.
+        答：Neutrons from one fission cause further fissions, which release more neutrons, sustaining the process.
+    2. [2 marks] Define critical mass.
+        答：The minimum fuel mass so that, on average, one neutron per fission causes one further fission (steady rate).
+    3. [2 marks] State what happens if the fuel mass is below critical mass.
+        答：Too many neutrons escape or are absorbed, so the chain reaction dies out.
+    4. [2 marks] Explain why control rods are used in a reactor.
+        答：They absorb excess neutrons to keep the fission rate steady and prevent runaway.
+    5. [2 marks] State what happens to the neutron population in an uncontrolled chain reaction.
+        答：It grows rapidly, with each fission causing more than one further fission.
+    6. [2 marks] Explain why a sustained chain reaction needs the neutron number per fission to average at least one.
+        答：If fewer than one neutron causes a new fission on average, the reaction fades; at least one keeps it going.
+
+== 5.2.1.3 裂变产物与废料 ==
+  练习题：
+    1. [2 marks] State the source of the radioactivity in nuclear waste.
+        答：The radioactive fission fragments (neutron-rich nuclei), not the original uranium alone.
+    2. [2 marks] Explain why nuclear waste must be stored safely for many years.
+        答：The fragments have long half-lives, so their activity falls slowly and they stay hazardous.
+    3. [2 marks] State one problem with disposing of nuclear waste.
+        答：It remains radioactive for thousands of years and must be isolated from people and the environment.
+    4. [2 marks] Explain why fission fragments are neutron-rich.
+        答：Heavy nuclei have more neutrons per proton; splitting keeps that imbalance, so fragments have too many neutrons.
+    5. [2 marks] State why the original uranium fuel is less hazardous than the waste.
+        答：U-235 is weakly radioactive; the fission fragments are far more radioactive.
+    6. [2 marks] Name the process that produces the radioactive waste in a reactor.
+        答：Nuclear fission of uranium.
+
+== 5.2.2.1 反应堆结构 ==
+  练习题：
+    1. [2 marks] State the function of the moderator in a thermal reactor.
+        答：It slows fast neutrons to thermal speeds so they are more likely to cause fission.
+    2. [2 marks] State the function of the control rods.
+        答：They absorb neutrons to control (steady or stop) the fission rate.
+    3. [2 marks] What happens if the control rods are fully inserted?
+        答：They absorb many neutrons, so the fission rate falls and the reactor shuts down.
+    4. [2 marks] Name the fuel commonly used in a thermal reactor.
+        答：Uranium-235 (as uranium dioxide, UO₂).
+    5. [2 marks] Explain the difference between the roles of the moderator and the control rods.
+        答：The moderator slows neutrons; the control rods absorb neutrons.
+    6. [2 marks] State what the heat from fission is ultimately used to produce.
+        答：Steam to drive a turbine and generate electricity.
+
+== 5.2.2.2 控制与安全 ==
+  练习题：
+    1. [2 marks] State the function of the coolant in a reactor.
+        答：It carries heat from the core to the heat exchanger / steam generator.
+    2. [2 marks] Explain why cooling must continue after shut-down.
+        答：Fission fragments remain radioactive and produce decay heat, which must still be removed.
+    3. [2 marks] State one containment safety feature of a reactor.
+        答：The steel pressure vessel and concrete containment building prevent escape of radiation.
+    4. [2 marks] Explain how control rods shut the reactor down.
+        答：Inserting them fully absorbs neutrons, stopping the chain reaction.
+    5. [2 marks] State why a reactor has several barriers against release.
+        答：To prevent radioactive material reaching the environment even if one barrier fails.
+    6. [2 marks] Explain the difference between fission heat and decay heat.
+        答：Fission heat is produced during active fission; decay heat comes from the radioactive decay of fragments after shut-down.
+
+== 5.2.2.3 冷却剂与慢化剂辨析 ==
+  练习题：
+    1. [2 marks] State the difference between a coolant and a moderator.
+        答：The coolant removes heat; the moderator slows neutrons.
+    2. [2 marks] In a pressurised water reactor, what substance acts as both?
+        答：Water.
+    3. [2 marks] Explain why the moderator should not absorb many neutrons.
+        答：Too much absorption would leave too few neutrons to sustain the chain reaction.
+    4. [2 marks] Name a material used as a moderator.
+        答：Graphite or water.
+    5. [2 marks] State a gas that can be used as a coolant.
+        答：Carbon dioxide (CO₂) or helium.
+    6. [2 marks] Explain why heavy water is a good moderator.
+        答：It slows neutrons well but absorbs very few, helping sustain the chain reaction.
+
+== 5.2.3.1 聚变定义 ==
+  练习题：
+    1. [2 marks] Write the fusion equation for deuterium and tritium.
+        答：²₁H + ³₁H → ⁴₂He + ¹₀n (+ energy).
+    2. [2 marks] State the condition needed for fusion to occur.
+        答：Very high temperature and pressure so nuclei overcome repulsion and collide.
+    3. [2 marks] State the source of the Sun's energy.
+        答：Nuclear fusion of hydrogen into helium in its core.
+    4. [2 marks] Explain why fusion releases energy.
+        答：The helium product is more tightly bound; the mass difference is released as energy.
+    5. [2 marks] State one way fusion differs from fission in its products.
+        答：Fusion joins light nuclei; fission splits heavy nuclei. Fusion gives helium, not radioactive fragments.
+    6. [2 marks] State the approximate temperature needed for fusion on Earth.
+        答：Millions of degrees (about 10⁸ °C, often called "hundreds of millions").
+
+== 5.2.3.2 聚变电站前景 ==
+  练习题：
+    1. [2 marks] State two advantages of fusion over fission.
+        答：Abundant fuel (from water) and little long-lived radioactive waste; no meltdown risk.
+    2. [2 marks] Name one method used to confine fusion plasma.
+        答：Magnetic confinement in a tokamak (or inertial confinement).
+    3. [2 marks] State the main difficulty preventing commercial fusion power.
+        答：Reaching and maintaining the extremely high ignition temperature.
+    4. [2 marks] Explain why fusion fuel is considered abundant.
+        答：Deuterium can be extracted from seawater, which is effectively unlimited.
+    5. [2 marks] State why fusion is thought safer than fission.
+        答：No chain reaction can run away, and it produces no long-lived waste.
+    6. [2 marks] Explain what a plasma is in a fusion reactor.
+        答：A very hot ionised gas of nuclei and electrons confined at fusion temperature.
+
+== 5.2.4.1 E = mc² ==
+  练习题：
+    1. [2 marks] Define mass defect.
+        答：The difference between the total mass of separate nucleons and the mass of the bound nucleus.
+    2. [3 marks] A mass defect is 0.1 u. Using 1 u·c² ≈ 931 MeV, calculate the energy released.
+        答：E = 0.1 × 931 = 93.1 MeV.
+    3. [3 marks] Calculate the energy from 0.001 kg converted completely to energy (c = 3.0 × 10⁸ m/s).
+        答：E = 0.001 × (3.0 × 10⁸)² = 0.001 × 9.0 × 10¹⁶ = 9.0 × 10¹³ J.
+    4. [2 marks] Explain why a tiny mass loss gives a huge energy release.
+        答：E = mc² and c² ≈ 9 × 10¹⁶ m²/s² is enormous.
+    5. [2 marks] State the value of c in E = mc².
+        答：c = 3.0 × 10⁸ m/s.
+    6. [2 marks] Explain why the units of mass defect must be converted carefully when using E = mc².
+        答：Mass must be in kg (with c in m/s) to get joules; atomic mass units need the 931 MeV/u conversion.
+
+== 5.2.4.2 结合能概念 ==
+  练习题：
+    1. [2 marks] Define binding energy of a nucleus.
+        答：The energy needed to separate the nucleus into its individual protons and neutrons.
+    2. [2 marks] State which element has the highest binding energy per nucleon and why it matters.
+        答：Iron (around A = 56); it is the most stable nucleus.
+    3. [2 marks] Explain why both fission and fusion release energy using the binding-energy curve.
+        答：Both move products towards higher binding energy per nucleon (towards iron), releasing the difference.
+    4. [2 marks] State what the shape of the binding-energy-per-nucleon graph looks like.
+        答：It rises steeply, peaks near iron, then falls slowly for heavier nuclei.
+    5. [2 marks] Explain why fusing hydrogen releases energy but fusing iron would not.
+        答：Hydrogen is far left of the peak, so fusion moves towards higher BE/nucleon; iron is at the peak already.
+    6. [2 marks] State the link between binding energy per nucleon and stability.
+        答：Higher binding energy per nucleon means the nucleus is more stable.

@@ -1,0 +1,449 @@
+== 1.3.1.1 平方与平方根 ==
+  英文术语：square, square root, perfect square, √
+  国际定义：The square of a number a is a × a = a². The (principal) square root of a non-negative number a is the non-negative number whose square is a, written √a. A perfect square is an integer that is the square of an integer.
+  例题：
+    例1：Write down the square root of 144.
+    解：√144 = 12, because 12 × 12 = 144.
+    例2：State whether 50 is a perfect square.
+    解：No. Since 7² = 49 and 8² = 64, 50 lies between two consecutive perfect squares, so it is not a perfect square.
+    例3：Find √0.25.
+    解：√0.25 = 0.5, because 0.5 × 0.5 = 0.25.
+  国内对照：人教版 七下「实数」第 2 节「平方根」
+  考点：求 √144；判断完全平方数；估算 √50
+  可视化：GeoGebra「Area」面积平方演示
+  实验：无
+  易错点：√a ≥ 0（主根非负）；负数无实数平方根
+  Spike提示词：为什么 √9 = 3 而不能 = -3？求 √(0.25)
+  趣味叙事：Jerry 排 9 粒奶酪成 3×3 正方形，Spike 叼笔：「边长 3，面积 9；√9 = 3（主根）！」
+
+== 1.3.1.2 估算与性质 ==
+  英文术语：estimate √, nearest integer
+  国际定义：To estimate √a, find the two consecutive integers n and n+1 such that n² ≤ a < (n+1)²; then √a lies between n and n+1, because the square root function increases as a increases.
+  例题：
+    例1：Between which two integers does √50 lie?
+    解：7² = 49 and 8² = 64, so 49 < 50 < 64; therefore 7 < √50 < 8.
+    例2：Show that √50 is closer to 7 than to 8.
+    解：50 − 49 = 1 and 64 − 50 = 14. Since 1 < 14, √50 is closer to 7.
+    例3：Estimate √20 to the nearest integer.
+    解：4² = 16 and 5² = 25, so √20 is between 4 and 5; 20 is nearer 16, hence √20 ≈ 4.
+  国内对照：人教版 七下「实数」第 2 节「平方根」
+  考点：估算平方根到整数或 1 d.p.；利用平方表
+  可视化：GeoGebra「Square Root」估算滑块
+  实验：无
+  易错点：√a 单调递增；别忘了主根非负
+  Spike提示词：估算 √50 在哪两个整数之间？更靠近哪个？
+  趣味叙事：Spike 量 √50：「7²=49，8²=64，它卡在 7 和 8 之间，贴近 7！」
+
+== 1.3.2.1 立方与立方根 ==
+  英文术语：cube, cube root, ∛
+  国际定义：The cube of a number a is a × a × a = a³. The cube root of a number a is the number whose cube is a, written ∛a. Every real number has exactly one real cube root.
+  例题：
+    例1：Find ∛27.
+    解：∛27 = 3, because 3 × 3 × 3 = 27.
+    例2：Show that 8 is a perfect cube.
+    解：8 = 2³, so 8 is the cube of the integer 2; it is a perfect cube.
+    例3：Find the cube root of −27.
+    解：∛(−27) = −3, because (−3) × (−3) × (−3) = −27.
+  国内对照：人教版 七下「实数」第 3 节「立方根」
+  考点：求 ∛27；理解每个实数都有唯一实立方根
+  可视化：GeoGebra 3D「Cube」立方体演示
+  实验：无
+  易错点：任何实数都有实立方根（区别于平方根）
+  Spike提示词：∛8 = ? ∛(-8) = ?
+  趣味叙事：Spike 把 8 块骨头堆成 2×2×2 立方体，Jerry 拆了重建——「还是 2！」
+
+== 1.3.2.2 负底立方根 ==
+  英文术语：negative cube root, real cube root
+  国际定义：For any real number a, ∛(−a) = −∛a. Unlike square roots, the cube root of a negative number is a negative real number, so every real number has one real cube root of the same sign.
+  例题：
+    例1：Find ∛(−8).
+    解：∛(−8) = −2, because (−2)³ = −8.
+    例2：Show that ∛(−64) = −∛64.
+    解：∛(−64) = −4 and ∛64 = 4, so ∛(−64) = −4 = −∛64.
+    例3：Find ∛(1/64).
+    解：∛(1/64) = 1/4, because (1/4)³ = 1/64.
+  国内对照：人教版 七下「实数」第 3 节「立方根」
+  考点：求 ∛(-8) = -2；区分立方根与平方根对负号的处理
+  可视化：GeoGebra 3D「Signed Cube」负号演示
+  实验：无
+  易错点：∛(-8) = -2（负数立方根是负数，区别于平方根不能负）
+  Spike提示词：∛(1/64) 等于多少？为什么和平方根不同？
+  趣味叙事：Spike 叼 -2 块骨头：「立方根敢为负，平方根可不敢！」
+
+== 1.3.3.1 正整数指数幂 ==
+  英文术语：index, exponent, power, base, aⁿ
+  国际定义：For a positive integer n, aⁿ = a × a × … × a (n factors of a). The number a is the base and n is the exponent (or index). For example, 2³ = 2 × 2 × 2 = 8.
+  例题：
+    例1：Calculate 2³.
+    解：2³ = 2 × 2 × 2 = 8.
+    例2：Find the value of (−3)².
+    解：(−3)² = (−3) × (−3) = 9.
+    例3：Calculate −3² and explain the difference from (−3)².
+    解：−3² = −(3²) = −9, because only the 3 is squared, not the minus sign; this differs from (−3)² = 9.
+  国内对照：人教版 七上 1.5「有理数的乘方」
+  考点：计算正整数指数幂；识别底数与指数
+  可视化：GeoGebra「Powers」指数增长曲线
+  实验：无
+  易错点：(-2)² 与 -2² 不同；底数带括号才整体乘方
+  Spike提示词：计算 2³、(-3)²、-3²，注意括号
+  趣味叙事：Spike 叼算式：「(-2)²=4，但 -2²=-4，括号救你一命！」
+
+== 1.3.3.2 零与负指数 ==
+  英文术语：zero index, negative index, a⁰, a⁻ⁿ
+  国际定义：For a ≠ 0, any non-zero number raised to the power 0 is 1: a⁰ = 1. A negative exponent means the reciprocal: a⁻ⁿ = 1/aⁿ. The expression 0⁰ is undefined.
+  例题：
+    例1：Simplify 2⁰.
+    解：2⁰ = 1 (any non-zero number to the power 0 is 1).
+    例2：Write 2⁻² as an ordinary fraction.
+    解：2⁻² = 1/2² = 1/4.
+    例3：Calculate 2⁰ + 2⁻².
+    解：2⁰ + 2⁻² = 1 + 1/4 = 5/4 = 1.25.
+  国内对照：人教版 七下 同底数幂
+  考点：化简零指数与负指数；计算混合式
+  可视化：GeoGebra「Negative Powers」滑块
+  实验：无
+  易错点：a⁰ = 1 (a≠0)；0⁰ 无定义
+  Spike提示词：把 √a、∛a 写成 a 的指数形式；2⁰ + 2⁻² 等于多少？
+  趣味叙事：Spike 啃第 0 根骨头：「没啃的也占个位，叫 2⁰ = 1；负数幂，骨头就变迷你。」
+
+== 1.3.3.3 根式与指数互化 ==
+  英文术语：fractional index, √a = a^(1/2)
+  国际定义：A root can be written as a fractional power: √a = a^(1/2) and ∛a = a^(1/3). In general a^(m/n) = (the n-th root of a)^m. The laws of indices still apply to fractional powers.
+  例题：
+    例1：Write √x using a fractional index.
+    解：√x = x^(1/2).
+    例2：Write 1/∛x using a fractional index.
+    解：1/∛x = x^(−1/3).
+    例3：Write √x × ∛x as a single power of x.
+    解：√x × ∛x = x^(1/2) × x^(1/3) = x^(1/2 + 1/3) = x^(5/6).
+  国内对照：人教版 八下「二次根式」+ 七下 同底数幂
+  考点：根式与分数指数互化；用指数法则化简
+  可视化：GeoGebra「Fractional Powers」根式指数
+  实验：无
+  易错点：a^(1/2) 只取主根（非负）；指数相乘法则仍适用
+  Spike提示词：把 √x、1/∛x 写成指数形式
+  趣味叙事：Spike 把根号翻成上标 1/2：「根变分数幂，乘起来更顺！」
+
+== 1.4.1.1 分解方法 ==
+  英文术语：prime factorisation, factor tree
+  国际定义：Prime factorisation expresses a composite number as a product of prime factors, written in ascending order, for example 60 = 2² × 3 × 5. This is found using a factor tree or repeated division by primes.
+  例题：
+    例1：Write 60 as a product of prime factors.
+    解：60 = 2 × 30 = 2 × 2 × 15 = 2 × 2 × 3 × 5 = 2² × 3 × 5.
+    例2：Write 360 in index form.
+    解：360 = 2 × 2 × 2 × 3 × 3 × 5 = 2³ × 3² × 5.
+    例3：State the prime factorisation of 24.
+    解：24 = 2 × 2 × 2 × 3 = 2³ × 3.
+  国内对照：人教版 五下「质数与合数」+ 短除法
+  考点：求任意合数的质因数分解；用因子树或短除法
+  可视化：H5「Factor Tree」因子树动画
+  实验：无
+  易错点：必须分解到质数；不要漏掉 2 等小质数
+  Spike提示词：把 360 写成质因数分解（指数形式）
+  趣味叙事：Tom 把 360 块鱼干分类，Spike 叼标签：「2² × 3² × 5，分类完毕！」
+
+== 1.4.1.2 指数形式 ==
+  英文术语：index form, prime factors
+  国际定义：In index form, repeated prime factors are written with an exponent. For example 2 × 2 × 3 is written 2² × 3. Prime factors are usually listed in ascending order.
+  例题：
+    例1：Write 2 × 2 × 2 × 3 in index form.
+    解：2 × 2 × 2 × 3 = 2³ × 3.
+    例2：Write 24 as a product of prime factors in index form.
+    解：24 = 2 × 2 × 2 × 3 = 2³ × 3.
+    例3：Express 18 in index form.
+    解：18 = 2 × 3 × 3 = 2 × 3².
+  国内对照：人教版 五下「质数与合数」
+  考点：用指数形式表示分解；为求 HCF/LCM 做准备
+  可视化：无
+  实验：无
+  易错点：指数写对（个数）；质因子按升序排列更规范
+  Spike提示词：把 24 写成指数形式的质因数分解
+  趣味叙事：Spike 数相同质因子：「两个 2 抱团写成 2²，整齐！」
+
+== 1.4.2.1 定义与求法 ==
+  英文术语：HCF, GCD, greatest common divisor
+  国际定义：The highest common factor (HCF) of two or more numbers is the largest number that divides each of them. Using prime factorisation, the HCF is found by multiplying the common prime factors raised to the lowest power that appears in each number.
+  例题：
+    例1：Find the HCF of 24 and 36.
+    解：24 = 2³ × 3, 36 = 2² × 3². Common primes: 2 (lowest power 2²) and 3 (lowest power 3). HCF = 2² × 3 = 4 × 3 = 12.
+    例2：Write the HCF of 12 and 18.
+    解：12 = 2² × 3, 18 = 2 × 3². Common: 2 (power 1) and 3 (power 1). HCF = 2 × 3 = 6.
+    例3：Find the HCF of 15 and 40.
+    解：15 = 3 × 5, 40 = 2³ × 5. Only common prime is 5, so HCF = 5.
+  国内对照：人教版 五下「公因数」
+  考点：用质因数分解求 HCF
+  可视化：无
+  实验：无
+  易错点：HCF 取每个质因子的最小指数（不是最大）
+  Spike提示词：用质因数分解求 24 和 36 的 HCF
+  趣味叙事：Tom 把 24 颗糖和 36 颗糖分给同样多的小猫，每只最多——「HCF = 12 只小猫，每只 2+3 颗」。
+
+== 1.4.2.2 实际应用 ==
+  英文术语：largest equal groups, sharing
+  国际定义：The HCF gives the greatest number of equal groups into which items can be divided, or the greatest length of equal pieces that can be cut from two ropes, leaving nothing over.
+  例题：
+    例1：18 pencils and 30 pencils are packed into identical packets with no remainder. Find the greatest number in each packet.
+    解：HCF of 18 and 30: 18 = 2 × 3², 30 = 2 × 3 × 5. Common: 2 × 3 = 6. Each packet holds 6 pencils.
+    例2：Two ropes are 24 m and 36 m long. Find the greatest equal length each can be cut into with no waste.
+    解：HCF(24, 36) = 12, so each piece is 12 m.
+    例3：Explain why the HCF answers a "largest equal groups" question.
+    解：The HCF is the largest divisor of both totals, so it gives the greatest number of identical groups with nothing left over.
+  国内对照：人教版 五下「公因数」应用题
+  考点：把物品按最大相同数量分组；绳子最大等长段
+  可视化：无
+  实验：无
+  易错点：题目问「最多」对应 HCF，不是 LCM
+  Spike提示词：把 18 和 30 根铅笔分成最多相同支数的包，每包几支？
+  趣味叙事：Spike 包铅笔：「每包 6 支，正好分完不剩！」
+
+== 1.4.3.1 定义与求法 ==
+  英文术语：LCM, least common multiple
+  国际定义：The lowest common multiple (LCM) of two or more numbers is the smallest number that is a multiple of each. Using prime factorisation, take each prime factor to the highest power that appears in any of the numbers.
+  例题：
+    例1：Find the LCM of 12 and 18.
+    解：12 = 2² × 3, 18 = 2 × 3². Take 2² and 3². LCM = 2² × 3² = 4 × 9 = 36.
+    例2：Find the LCM of 4 and 6.
+    解：4 = 2², 6 = 2 × 3. Take 2² and 3. LCM = 2² × 3 = 4 × 3 = 12.
+    例3：Write the LCM of 15 and 20.
+    解：15 = 3 × 5, 20 = 2² × 5. Take 2², 3, 5. LCM = 2² × 3 × 5 = 60.
+  国内对照：人教版 五下「公倍数」
+  考点：用质因数分解求 LCM
+  可视化：无
+  实验：无
+  易错点：LCM 取每个质因子的最大指数（区别于 HCF）
+  Spike提示词：用质因数分解求 12 和 18 的 LCM
+  趣味叙事：Spike 排倍数：「12、24、36… 和 18、36… 第一次撞上 36！」
+
+== 1.4.3.2 实际应用 ==
+  英文术语：simultaneous events, common cycle
+  国际定义：The LCM gives the time after which two repeating events next occur together. If event A repeats every m units and event B every n units, they coincide again after LCM(m, n) units.
+  例题：
+    例1：Tom washes every 6 days and Jerry steals cheese every 4 days. After how many days do both happen on the same day again?
+    解：LCM(6, 4): 6 = 2 × 3, 4 = 2². LCM = 2² × 3 = 12 days.
+    例2：Two buses leave together; one returns every 15 min, the other every 20 min. When do they next leave together?
+    解：LCM(15, 20) = 2² × 3 × 5 = 60 min.
+    例3：Explain why LCM, not HCF, is used for "events happen together again".
+    解：We need the smallest common multiple of the two periods, which is the LCM; the HCF would give a shared divisor, not a shared time.
+  国内对照：人教版 五下「公倍数」应用题
+  考点：同时发生、周期重合问题
+  可视化：无
+  实验：无
+  易错点：题目问「同时/再次」对应 LCM
+  Spike提示词：Tom 每 6 天洗一次澡，Jerry 每 4 天偷一次奶酪，几天后同时发生？
+  趣味叙事：Spike 叼日历：「LCM(6,4) = 12，第 12 天 Tom 干净、Jerry 饱！」
+
+== 1.5.1.1 大数化标准式 ==
+  英文术语：standard form, scientific notation, A × 10ⁿ
+  国际定义：A number is in standard form when written as A × 10ⁿ, where 1 ≤ A < 10 and n is an integer. For a number ≥ 10, n is positive and equals the number of places the decimal point moves left.
+  例题：
+    例1：Write 4720 in standard form.
+    解：4720 = 4.720 × 10³ (move the decimal point 3 places left, so n = 3).
+    例2：Write 47 200 in standard form.
+    解：47 200 = 4.72 × 10⁴.
+    例3：Write 6 000 000 in standard form.
+    解：6 000 000 = 6 × 10⁶.
+  国内对照：人教版 七下 科学记数法
+  考点：4720 = 4.72 × 10³；数清 n = 小数点左移位数
+  可视化：无
+  实验：无
+  易错点：A 必须 ≥ 1 且 < 10；n = 左移位数
+  Spike提示词：把 47,200 写成标准式
+  趣味叙事：Jerry 偷了 3,000,000 粒米，Spike 记账：「写成 3×10⁶ 粒，账本才写得下！」
+
+== 1.5.1.2 小数化标准式 ==
+  英文术语：standard form, small number, negative n
+  国际定义：For a positive number less than 1, the standard form A × 10ⁿ has a negative integer n, where n is the number of places the decimal point moves right to reach the first non-zero digit.
+  例题：
+    例1：Write 0.00472 in standard form.
+    解：0.00472 = 4.72 × 10⁻³ (the decimal point moves 3 places right to the 4).
+    例2：Write 0.000047 in standard form.
+    解：0.000047 = 4.7 × 10⁻⁵.
+    例3：Write 0.06 in standard form.
+    解：0.06 = 6 × 10⁻².
+  国内对照：人教版 七下 科学记数法
+  考点：0.00472 = 4.72 × 10⁻³；n 为负
+  可视化：无
+  实验：无
+  易错点：n 是负数当原数 < 1；数清前导零
+  Spike提示词：把 0.000047 写成标准式
+  趣味叙事：Spike 看尘土：「0.000047 g，前导零三个半，10 的 -5 次方！」
+
+== 1.5.2.1 还原为普通数 ==
+  英文术语：standard form → ordinary number
+  国际定义：To convert A × 10ⁿ to an ordinary number, move the decimal point n places: right when n is positive, left when n is negative, inserting zeros as needed.
+  例题：
+    例1：Write 4.2 × 10⁵ as an ordinary number.
+    解：Move the point 5 places right: 4.2 × 10⁵ = 420 000.
+    例2：Write 7 × 10⁻⁴ as an ordinary number.
+    解：Move the point 4 places left: 7 × 10⁻⁴ = 0.0007.
+    例3：Write 3.6 × 10⁻⁵ as an ordinary number.
+    解：3.6 × 10⁻⁵ = 0.000036 (point moves 5 places left).
+  国内对照：人教版 七下 科学记数法
+  考点：4.2 × 10⁵ = 420,000；7 × 10⁻⁴ = 0.0007
+  可视化：无
+  实验：无
+  易错点：n 正→小数点右移，n 负→小数点左移
+  Spike提示词：6.02 × 10²³ 等于多少？3.6 × 10⁻⁵ 等于多少？
+  趣味叙事：Spike 把 3×10⁶ 粒米还原：先数 1 粒、2 粒… 算了，还是按重量称吧。
+
+== 1.5.2.2 注意事项 ==
+  英文术语：place value, decimal shift
+  国际定义：When converting to an ordinary number, the number of zeros added must make the place value correct: a positive n shifts the decimal point n places right, a negative n shifts it n places left.
+  例题：
+    例1：Explain why 7 × 10⁻⁴ = 0.0007 and not 0.00007.
+    解：n = −4 means move the point 4 places left: 7 → 0.7, 0.07, 0.007, 0.0007. Three zeros precede the 7.
+    例2：Write 5 × 10³ as an ordinary number.
+    解：Move 3 places right: 5 × 10³ = 5000.
+    例3：Write 9.1 × 10⁻² as an ordinary number.
+    解：Move 2 places left: 9.1 × 10⁻² = 0.091.
+  国内对照：人教版 七下 科学记数法
+  考点：避免漏零；核对位数
+  可视化：无
+  实验：无
+  易错点：右移/左移后位数不够要补 0
+  Spike提示词：7 × 10⁻⁴ 还原，为什么是 0.0007 不是 0.00007？
+  趣味叙事：Spike 数零：「负 4 就左移 4 格，7 前面塞三个 0，再点小数点。」
+
+== 1.5.3.1 乘除运算 ==
+  英文术语：standard form ×/÷, add/subtract indices
+  国际定义：To multiply numbers in standard form, multiply the coefficients and add the indices of 10: (A × 10ⁿ)(B × 10ᵐ) = AB × 10ⁿ⁺ᵐ. To divide, divide the coefficients and subtract the indices.
+  例题：
+    例1：Calculate (3 × 10⁴) × (2 × 10⁵).
+    解：Coefficients: 3 × 2 = 6. Indices: 10⁴ × 10⁵ = 10⁹. So result = 6 × 10⁹.
+    例2：Calculate (4.5 × 10⁶) ÷ (3 × 10²).
+    解：4.5 ÷ 3 = 1.5. Indices: 10⁶ ÷ 10² = 10⁴. So result = 1.5 × 10⁴.
+    例3：Calculate (2 × 10³) × (5 × 10²).
+    解：2 × 5 = 10, 10³ × 10² = 10⁵, so 10 × 10⁵ = 1.0 × 10⁶.
+  国内对照：人教版 七下 科学记数法运算
+  考点：(3×10⁴) × (2×10⁵) = 6×10⁹；除法指数相减
+  可视化：无
+  实验：无
+  易错点：先算系数再处理指数
+  Spike提示词：(4.5×10⁶) ÷ (3×10²) = ?
+  趣味叙事：Spike 给 Tom 和 Jerry 算乘法：「底数乘、指数加；别忘了最后调格式！」
+
+== 1.5.3.2 结果回标准式 ==
+  英文术语：adjust to standard form, 1 ≤ A < 10
+  国际定义：After multiplying or dividing, the coefficient A must satisfy 1 ≤ A < 10. If it does not, shift the decimal point and change the index by 1 for each place moved (a right shift decreases n, a left shift increases n).
+  例题：
+    例1：Write 12 × 10⁵ in standard form.
+    解：12 = 1.2 × 10¹, so 12 × 10⁵ = 1.2 × 10¹ × 10⁵ = 1.2 × 10⁶.
+    例2：Adjust (3 × 10⁸)(4 × 10³) to standard form.
+    解：(3 × 10⁸)(4 × 10³) = 12 × 10¹¹ = 1.2 × 10¹².
+    例3：Write 0.6 × 10⁴ in standard form.
+    解：0.6 = 6 × 10⁻¹, so 0.6 × 10⁴ = 6 × 10⁻¹ × 10⁴ = 6 × 10³.
+  国内对照：人教版 七下 科学记数法运算
+  考点：(6×10⁹) 已标准；(12×10⁵) 应改为 1.2×10⁶
+  可视化：无
+  实验：无
+  易错点：结果 A 不在 [1,10) 时要调整指数
+  Spike提示词：(3×10⁸) × (4×10³) 结果如何调回标准式？
+  趣味叙事：Spike 叼结果 12×10¹¹：「超标！改成 1.2×10¹²，规范！」
+
+== 1.6.1.1 按小数位舍入 ==
+  英文术语：rounding, decimal places (d.p.), nearest
+  国际定义：To round a number to n decimal places, look at the digit in the (n+1)th decimal place. If it is 5 or more, increase the nth digit by 1; otherwise leave it. Then drop all digits after the nth place.
+  例题：
+    例1：Round 3.746 to 2 decimal places.
+    解：The 3rd decimal digit is 6 ≥ 5, so round up: 3.746 ≈ 3.75 (2 d.p.).
+    例2：Round 3.746 to 1 decimal place.
+    解：The 2nd decimal digit is 4 < 5, so keep: 3.746 ≈ 3.7 (1 d.p.).
+    例3：Round 3.7465 to 3 decimal places.
+    解：The 4th decimal digit is 5, so round up the 3rd digit: 3.7465 ≈ 3.747 (3 d.p.).
+  国内对照：人教版 五上「小数除法」+ 七上 近似数
+  考点：3.746 取 2 d.p. = 3.75；取 1 d.p. = 3.7
+  可视化：无
+  实验：无
+  易错点：只看后一位，不要连续进位
+  Spike提示词：3.7465 取 3 d.p.，注意中间 5 怎么算
+  趣味叙事：Spike 切 Jerry 的奶酪：「3.7 块，剩下的我先存着。」
+
+== 1.6.1.2 按整数舍入 ==
+  英文术语：round to nearest integer, whole number
+  国际定义：To round a number to the nearest integer, look at the first decimal digit (the tenths). If it is 5 or more, round up to the next whole number; otherwise round down.
+  例题：
+    例1：Round 4.6 to the nearest integer.
+    解：The tenths digit is 6 ≥ 5, so 4.6 ≈ 5.
+    例2：Round 4.4 to the nearest integer.
+    解：The tenths digit is 4 < 5, so 4.4 ≈ 4.
+    例3：Round 2.5 to the nearest integer.
+    解：The tenths digit is 5, so round up: 2.5 ≈ 3.
+  国内对照：人教版 七上 近似数
+  考点：4.6 → 5；4.4 → 4；2.5 → 3
+  可视化：无
+  实验：无
+  易错点：0.5 一律进 1（CAIE 标准四舍五入）
+  Spike提示词：把 7.5、8.49、2.51 各舍入到最近整数
+  趣味叙事：Spike 数 Tom 的跳：「跳 2.5 下也算 3 下，凑整！」
+
+== 1.6.2.1 定义与记法 ==
+  英文术语：significant figures (s.f.), leading zeros, trailing zeros
+  国际定义：The significant figures of a number are the digits counted from the first non-zero digit, including zeros between non-zero digits and zeros at the end of a decimal number. Leading zeros (before the first non-zero digit) are not significant.
+  例题：
+    例1：Write 0.00472 to 3 significant figures.
+    解：First non-zero digit is 4; count 4, 7, 2 → 0.00472 (3 s.f.).
+    例2：Write 4720 to 3 significant figures.
+    解：Using standard form to keep precision: 4720 = 4.72 × 10³ (3 s.f.).
+    例3：State how many significant figures are in 0.00345.
+    解：Leading zeros are not counted; the significant digits are 3, 4, 5 → 3 s.f.
+  国内对照：人教版 七下 有效数字
+  考点：0.00472 → 3 s.f. = 0.00472；4720 → 3 s.f. = 4.72×10³
+  可视化：无
+  实验：无
+  易错点：前导零不算（0.00472 从 4 开始数）
+  Spike提示词：0.00345 取 2 s.f.，从哪一位开始数？
+  趣味叙事：Jerry 把奶酪重 0.00345 kg 简化成 3.5 g——「丢掉前导零，但 4 不能丢！」
+
+== 1.6.2.2 易错与写法 ==
+  英文术语：trailing zeros, standard form for s.f.
+  国际定义：A trailing zero in a whole number without a decimal point may or may not be significant, so it is ambiguous. To avoid ambiguity, write large numbers in standard form. For example 4070 to 2 s.f. is written 4.1 × 10³.
+  例题：
+    例1：Write 4070 to 2 significant figures without ambiguity.
+    解：4070 = 4.07 × 10³; to 2 s.f. this is 4.1 × 10³.
+    例2：State why 4070 and 4070. are different for significant figures.
+    解：4070. has a decimal point, so the final zero is significant (4 s.f.); 4070 without the point is ambiguous.
+    例3：Write 8200 to 1 significant figure.
+    解：8200 = 8.2 × 10³; to 1 s.f. this is 8 × 10³.
+  国内对照：人教版 七下 有效数字
+  考点：4070 取 2 s.f. 写 4.1×10³；区分 4070 与 4070.
+  可视化：无
+  实验：无
+  易错点：尾随零在无小数点时可能不算有效数字
+  Spike提示词：4070 取 2 s.f. 怎么写才不歧义？
+  趣味叙事：Spike 叼「4070」：「末尾 0 不算数？加个点或换标准式就清楚！」
+
+== 1.6.3.1 1 s.f. 估算 ==
+  英文术语：estimation, 1 significant figure
+  国际定义：To estimate, round each number to 1 significant figure first, then perform the calculation. The result is an approximate value that shows the order of magnitude.
+  例题：
+    例1：Estimate 3.9 × 5.1 by rounding each number to 1 s.f.
+    解：3.9 ≈ 4, 5.1 ≈ 5; estimate = 4 × 5 = 20.
+    例2：Estimate 9.8 × 21.3 to 1 s.f.
+    解：9.8 ≈ 10, 21.3 ≈ 20; estimate = 10 × 20 = 200.
+    例3：Estimate 48.6 ÷ 2.1 to 1 s.f.
+    解：48.6 ≈ 50, 2.1 ≈ 2; estimate = 50 ÷ 2 = 25.
+  国内对照：人教版 七上 估算
+  考点：估算 3.9 × 5.1 ≈ 4 × 5 = 20
+  可视化：无
+  实验：无
+  易错点：估算用 1 s.f. 即可，不能太粗
+  Spike提示词：估算 9.8 × 21.3 应该是多少量级？
+  趣味叙事：Spike 叼秒表估 Tom 跑 100m：「应该 ~10s，跑了 9.85s，差不多！」
+
+== 1.6.3.2 检查量级 ==
+  英文术语：check by estimation, reasonableness
+  国际定义：After an exact calculation, use estimation (rounding to 1 s.f.) to check that the answer is reasonable. If the exact answer differs from the estimate by a factor of 10, a place-value or order-of-magnitude error has likely occurred.
+  例题：
+    例1：Check whether 9.8 × 21.3 = 208.74 is reasonable.
+    解：Estimate: 10 × 20 = 200. The exact 208.74 is close to 200, so it is reasonable.
+    例2：A student finds 3.4 × 5.2 = 17.68. Use estimation to check.
+    解：Estimate: 3 × 5 = 15. Exact 17.68 is close, so reasonable.
+    例3：A student writes 12.5 × 8 = 1000. Check by estimation.
+    解：Estimate: 10 × 8 = 80. Exact 1000 is about 10 times too large, so a place-value error likely occurred (correct answer 100).
+  国内对照：人教版 七上 估算
+  考点：精确算 208.74 后，用估算确认对不对
+  可视化：无
+  实验：无
+  易错点：量级差 10 倍通常算错（如小数点错位）
+  Spike提示词：精确算 9.8×21.3=208.74 对吗？用估算检查
+  趣味叙事：Spike 对比：「估算 ~200，结果 208.74，量级稳，过关！」

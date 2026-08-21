@@ -1,0 +1,331 @@
+== 5.1.1.1 放热反应定义 ==
+  练习题：
+    1. [1 mark] State the sign of ΔH for an exothermic reaction.
+        答：ΔH is negative (ΔH < 0).
+    2. [1 mark] Write down one example of an exothermic reaction.
+        答：Combustion of a fuel, or neutralisation of an acid by an alkali.
+    3. [2 marks] 2.40 g of Mg(s) is burned and 60.0 kJ of heat is released. State what happens to the temperature of the surroundings and the sign of ΔH.
+        答：The temperature of the surroundings rises; ΔH < 0 because heat is released.
+    4. [2 marks] Explain why the reaction CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) is exothermic.
+        答：It is combustion, which transfers heat to the surroundings, so ΔH < 0.
+    5. [2 marks] The enthalpy of reactants is 500 kJ mol⁻¹ and of products 320 kJ mol⁻¹. State whether the reaction is exothermic and calculate ΔH.
+        答：ΔH = 320 − 500 = −180 kJ mol⁻¹; negative, so the reaction is exothermic.
+    6. [1 mark] State whether the neutralisation H⁺ + OH⁻ → H₂O is exothermic or endothermic.
+        答：Exothermic.
+
+== 5.1.1.2 放热能量图 ==
+  练习题：
+    1. [1 mark] On an exothermic energy level diagram, are the products drawn above or below the reactants?
+        答：Below the reactants.
+    2. [2 marks] H(reactants) = 480 kJ mol⁻¹ and H(products) = 300 kJ mol⁻¹. Calculate ΔH and state its sign.
+        答：ΔH = 300 − 480 = −180 kJ mol⁻¹; negative.
+    3. [2 marks] Sketch and label an energy level diagram for an exothermic reaction, marking ΔH.
+        答：Vertical axis = enthalpy, horizontal = reaction progress; reactants higher than products; downward arrow labelled ΔH < 0.
+    4. [2 marks] Explain why the arrow for ΔH points downwards on an exothermic diagram.
+        答：Products have less enthalpy than reactants, so the energy change is negative; the arrow goes from the higher reactants to the lower products.
+    5. [1 mark] State the units of ΔH.
+        答：kJ mol⁻¹.
+
+== 5.1.2.1 吸热反应定义 ==
+  练习题：
+    1. [1 mark] State the sign of ΔH for an endothermic reaction.
+        答：ΔH is positive (ΔH > 0).
+    2. [2 marks] The thermal decomposition CaCO₃(s) → CaO(s) + CO₂(g) cools the surroundings. State the type of reaction and why.
+        答：Endothermic, because it takes in heat from the surroundings, so ΔH > 0.
+    3. [2 marks] A salt dissolves and the temperature of the solution falls by 4.0 °C. State whether the process is exothermic or endothermic.
+        答：Endothermic, because heat is absorbed from the surroundings, lowering the temperature.
+    4. [2 marks] H(reactants) = 200 kJ mol⁻¹, H(products) = 360 kJ mol⁻¹. Calculate ΔH and state the reaction type.
+        答：ΔH = 360 − 200 = +160 kJ mol⁻¹; positive, so endothermic.
+    5. [1 mark] Write down one example of an endothermic process in plants.
+        答：Photosynthesis.
+
+== 5.1.2.2 吸热能量图 ==
+  练习题：
+    1. [1 mark] On an endothermic energy level diagram, are the products above or below the reactants?
+        答：Above the reactants.
+    2. [2 marks] H(reactants) = 250 kJ mol⁻¹ and H(products) = 410 kJ mol⁻¹. Calculate ΔH and state its sign.
+        答：ΔH = 410 − 250 = +160 kJ mol⁻¹; positive.
+    3. [2 marks] Sketch an energy level diagram for CaCO₃(s) → CaO(s) + CO₂(g) and label ΔH.
+        答：Enthalpy axis vertical; reactants (CaCO₃) lower, products (CaO + CO₂) higher; upward arrow labelled ΔH > 0.
+    4. [2 marks] Explain why ΔH is positive on an endothermic energy level diagram.
+        答：Products store more enthalpy than reactants because energy is absorbed, so ΔH = H(products) − H(reactants) > 0.
+    5. [1 mark] State the meaning of the vertical axis on an energy level diagram.
+        答：Enthalpy.
+
+== 5.1.3.1 断键与成键能量 ==
+  练习题：
+    1. [1 mark] State whether breaking a chemical bond is exothermic or endothermic.
+        答：Endothermic (energy is required).
+    2. [1 mark] State whether forming a bond is exothermic or endothermic.
+        答：Exothermic (energy is released).
+    3. [2 marks] Write the expression linking bond energies to ΔH.
+        答：ΔH ≈ Σ(bonds broken) − Σ(bonds formed).
+    4. [2 marks] For H₂ + Cl₂ → 2HCl, state which bonds are broken and which are formed.
+        答：Broken: H–H and Cl–Cl. Formed: two H–Cl bonds.
+    5. [2 marks] Explain, in terms of bond energies, why a reaction can be exothermic overall.
+        答：More energy is released forming bonds than is used breaking bonds, so the net ΔH is negative.
+
+== 5.1.3.2 用键能估算 ΔH ==
+  练习题：
+    1. [3 marks] Use H–H = 436, Cl–Cl = 243, H–Cl = 431 kJ mol⁻¹ to calculate ΔH for H₂(g) + Cl₂(g) → 2HCl(g).
+        答：Bonds broken = 436 + 243 = 679. Bonds formed = 2 × 431 = 862. ΔH = 679 − 862 = −183 kJ mol⁻¹.
+    2. [3 marks] For 2H₂(g) + O₂(g) → 2H₂O(g), use H–H = 436, O=O = 498, O–H = 464 kJ mol⁻¹ to estimate ΔH.
+        答：Broken = 2×436 + 498 = 1370. Formed = 4×464 = 1856. ΔH = 1370 − 1856 = −486 kJ mol⁻¹.
+    3. [2 marks] State the units of ΔH from bond energies and why the value is only an estimate.
+        答：kJ mol⁻¹; mean bond energies are average values that vary slightly with the molecule.
+    4. [2 marks] A reaction has Σ(bonds broken) = 900 kJ mol⁻¹ and Σ(bonds formed) = 1050 kJ mol⁻¹. State whether it is exothermic and give ΔH.
+        答：ΔH = 900 − 1050 = −150 kJ mol⁻¹; exothermic.
+    5. [1 mark] Write the formula used to estimate ΔH from bond energies.
+        答：ΔH ≈ Σ(bonds broken) − Σ(bonds formed).
+
+== 5.1.4.1 能量图读法 ==
+  练习题：
+    1. [1 mark] What does the vertical axis of an energy level diagram represent?
+        答：Enthalpy.
+    2. [2 marks] H(reactants) = 280 kJ mol⁻¹, H(products) = 210 kJ mol⁻¹. Calculate ΔH and state the reaction type.
+        答：ΔH = 210 − 280 = −70 kJ mol⁻¹; exothermic.
+    3. [2 marks] The peak on a diagram is 500 kJ mol⁻¹ but reactants and products are 300 and 200. State why the peak does not affect ΔH.
+        答：ΔH depends only on reactants and products (300 − 200 = −100); the peak is the activation energy.
+    4. [2 marks] Sketch a labelled energy level diagram for an exothermic reaction, showing reactants, products and ΔH.
+        答：Enthalpy axis vertical, progress horizontal; reactants above products; downward arrow labelled ΔH < 0.
+    5. [1 mark] State the horizontal axis label on an energy level diagram.
+        答：Reaction progress.
+
+== 5.1.4.2 ΔH 与活化能标注 ==
+  练习题：
+    1. [2 marks] On a diagram, H(reactants) = 400, peak = 550, H(products) = 300 kJ mol⁻¹. Calculate Ea and ΔH.
+        答：Ea = 550 − 400 = 150 kJ mol⁻¹; ΔH = 300 − 400 = −100 kJ mol⁻¹.
+    2. [2 marks] Explain the difference between the arrows for ΔH and for Ea.
+        答：ΔH links reactants and products (overall change); Ea links reactants to the peak (energy barrier).
+    3. [2 marks] A catalyst lowers the peak from 550 to 420 kJ mol⁻¹, with reactants at 400 and products at 300. State the new Ea and the ΔH.
+        答：New Ea = 420 − 400 = 20 kJ mol⁻¹; ΔH = 300 − 400 = −100 kJ mol⁻¹ (unchanged).
+    4. [1 mark] State what Ea stands for.
+        答：Activation energy.
+
+== 5.1.5.1 活化能定义 ==
+  练习题：
+    1. [2 marks] Define activation energy, Ea.
+        答：The minimum energy that colliding particles must have for a reaction to occur; the height of the peak above the reactants.
+    2. [2 marks] H(reactants) = 200, peak = 360 kJ mol⁻¹. Calculate Ea.
+        答：Ea = 360 − 200 = 160 kJ mol⁻¹.
+    3. [2 marks] State how a catalyst affects Ea and how it affects ΔH.
+        答：A catalyst lowers Ea (alternative pathway) but does not change ΔH.
+    4. [1 mark] State what the peak of an energy level diagram represents.
+        答：The transition state / activation energy barrier.
+    5. [2 marks] Explain why not all collisions lead to reaction even at high temperature.
+        答：Some collisions lack the correct orientation, so they are unsuccessful despite having enough energy.
+
+== 5.1.5.2 催化剂不改 ΔH ==
+  练习题：
+    1. [2 marks] A catalyst lowers the peak from 500 to 380 kJ mol⁻¹; reactants 300, products 200 kJ mol⁻¹. State Ea with and without catalyst, and ΔH.
+        答：Ea without = 200, with = 80 kJ mol⁻¹; ΔH = 200 − 300 = −100 kJ mol⁻¹ in both.
+    2. [2 marks] Explain why adding a catalyst does not change the total heat released.
+        答：The catalyst only changes the pathway; reactants and products are the same, so ΔH is unchanged.
+    3. [2 marks] State whether a catalyst changes the yield at equilibrium. Give a reason.
+        答：No; it speeds up reaching equilibrium but does not change the equilibrium position or yield.
+    4. [1 mark] State whether a catalyst is used up in the reaction.
+        答：No, a catalyst is not used up.
+    5. [1 mark] State one example of a catalyst.
+        答：MnO₂ in decomposition of H₂O₂, or an enzyme.
+
+== 5.2.1.1 碰撞理论 ==
+  练习题：
+    1. [2 marks] State the two conditions for a collision to be successful.
+        答：The particles must have energy ≥ Ea and must collide with the correct orientation.
+    2. [2 marks] Explain, using collision theory, why raising temperature increases the rate.
+        答：Higher temperature gives more kinetic energy, so more collisions exceed Ea and collide more often; successful collisions increase, so rate rises.
+    3. [2 marks] Not every H₂ + I₂ collision forms HI. Give one reason.
+        答：Some collisions have too little energy (below Ea) or the wrong orientation.
+    4. [1 mark] What is the collision theory used to explain?
+        答：The rate of a chemical reaction in terms of particle collisions.
+    5. [2 marks] State how the rate depends on the frequency of successful collisions.
+        答：The rate is proportional to the frequency of successful collisions.
+
+== 5.2.1.2 有效碰撞条件 ==
+  练习题：
+    1. [2 marks] A collision has enough energy but wrong orientation. Is it successful? Explain.
+        答：No; it is unsuccessful because the correct orientation is missing.
+    2. [2 marks] Explain how increasing concentration raises the rate in terms of the two conditions.
+        答：More particles per volume give more collisions per second, raising the frequency of successful collisions; energy/orientation per collision are unchanged.
+    3. [1 mark] State what Ea means in the context of a successful collision.
+        答：The minimum kinetic energy colliding particles must have to react.
+    4. [2 marks] Two gases react. The temperature is raised. State and explain the effect on successful collisions.
+        答：More successful collisions per second because a larger fraction of collisions exceed Ea.
+    5. [1 mark] State the acronym used to remember oxidation and reduction.
+        答：OIL RIG (not required here, but oxidation/reduction concepts relate to electron transfer).
+
+== 5.2.2.1 升温加快速率 ==
+  练习题：
+    1. [2 marks] Explain, using collision theory, why heating Mg with HCl(aq) speeds H₂ production.
+        答：Heating raises kinetic energy, so more collisions exceed Ea and collisions are more frequent; the rate increases.
+    2. [2 marks] A reaction at 20 °C has rate 0.10 mol dm⁻³ s⁻¹. Predict the rate at 50 °C and explain.
+        答：Higher (several times greater) because more particles have energy ≥ Ea and collision frequency increases.
+    3. [2 marks] State one effect of lowering the temperature on the rate.
+        答：The rate decreases because fewer collisions exceed Ea and frequency falls.
+    4. [1 mark] State whether increasing temperature changes the activation energy.
+        答：No, Ea is a property of the reaction, unchanged by temperature.
+
+== 5.2.2.2 速率-时间图 ==
+  练习题：
+    1. [2 marks] A reaction runs at constant rate; at t = 30 s the temperature is raised. Sketch the rate–time graph.
+        答：Horizontal line, then at t = 30 s a vertical step up to a higher horizontal line.
+    2. [2 marks] Explain why the step on a rate–time graph is vertical when temperature changes suddenly.
+        答：The temperature change is instant, so collision energy and frequency change at once, making the rate jump immediately.
+    3. [2 marks] What happens to the rate–time graph as a reactant is used up?
+        答：The rate falls towards zero as the limiting reactant is consumed.
+    4. [1 mark] State what a decrease in temperature does to the rate on the graph.
+        答：Causes a step down to a lower rate.
+
+== 5.2.3.1 浓度影响 ==
+  练习题：
+    1. [2 marks] Explain, using collision theory, why increasing HCl(aq) concentration speeds Mg + 2HCl → MgCl₂ + H₂.
+        答：More HCl particles per volume give more frequent collisions with Mg, raising successful collisions and the rate.
+    2. [2 marks] Adding more zinc lumps to excess acid does not change the rate. Explain.
+        答：Rate depends on acid concentration, not total solid mass; adding solid does not change concentration.
+    3. [2 marks] State what happens to the rate when the solution is diluted.
+        答：Dilution lowers concentration, so collisions are less frequent and the rate decreases.
+    4. [1 mark] State whether the amount (mass) of a solid reactant affects the rate.
+        答：No, only its surface area and the concentration of the solution affect the rate.
+
+== 5.2.3.2 压强影响 ==
+  练习题：
+    1. [2 marks] Explain, using collision theory, why compressing a gas mixture increases the rate.
+        答：Compression raises gas concentration (more particles per volume), so collisions are more frequent and the rate increases.
+    2. [2 marks] State whether increasing pressure affects CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l).
+        答：Little effect; the rate depends mainly on the solid–aqueous collisions, not on the CO₂ pressure.
+    3. [2 marks] A gas at 2 atm is compressed to 4 atm at constant T. What happens to collision frequency?
+        答：Concentration doubles, so collision frequency doubles and the rate increases.
+    4. [1 mark] State which states of matter are affected by pressure changes in rate.
+        答：Gases (mainly); solids and liquids are little affected.
+
+== 5.2.4.1 表面积影响 ==
+  练习题：
+    1. [2 marks] Explain why powdered CaCO₃ reacts faster with acid than marble chips of equal mass.
+        答：Powder has larger surface area, so more particles are exposed, giving more frequent successful collisions and a higher rate.
+    2. [1 mark] State what happens to the rate if a lump is cut into smaller pieces.
+        答：The rate increases (surface area increases).
+    3. [2 marks] Does powdering change the acid concentration? Explain.
+        答：No; powdering only increases exposed surface area, the acid concentration is unchanged.
+    4. [1 mark] Which reacts faster, a lump or the same mass powdered?
+        答：The powdered solid.
+
+== 5.2.4.2 表面积与浓度区分 ==
+  练习题：
+    1. [2 marks] A solid is powdered and the other solution is doubled in concentration. State the effect of each on the rate.
+        答：Powdering increases surface area → faster; doubling concentration → more particles per volume → faster. Both increase rate by different mechanisms.
+    2. [2 marks] Explain why changing Zn lump to Zn powder does not change acid concentration.
+        答：Amount of Zn and volume of acid are unchanged, so acid concentration is unchanged; only exposed surface area increases.
+    3. [1 mark] Which factor explains a crushed tablet dissolving faster?
+        答：Larger surface area.
+    4. [2 marks] State one similarity and one difference between surface area and concentration effects on rate.
+        答：Both raise collision frequency; surface area changes exposed solid area, concentration changes particles per unit volume.
+
+== 5.2.5.1 催化剂特征 ==
+  练习题：
+    1. [2 marks] State two features of a catalyst.
+        答：Not used up; changes the rate (usually increases it) by lowering Ea.
+    2. [2 marks] MnO₂ catalyses 2H₂O₂(aq) → 2H₂O(l) + O₂(g). State whether its mass changes.
+        答：No; a catalyst is not consumed, so its mass is unchanged.
+    3. [2 marks] Name one biological catalyst and the reaction it speeds up.
+        答：Catalase speeds up decomposition of hydrogen peroxide.
+    4. [1 mark] State how a catalyst changes the activation energy.
+        答：It lowers Ea by providing an alternative pathway.
+
+== 5.2.5.2 催化剂不改产率 ==
+  练习题：
+    1. [2 marks] A catalyst is added to a reversible reaction at equilibrium. State what changes and what does not.
+        答：Equilibrium is reached sooner; the equilibrium position and final yield are unchanged.
+    2. [2 marks] For N₂ + 3H₂ ⇌ 2NH₃, adding Fe doubles the rate. Does the NH₃ yield change?
+        答：No; the catalyst only shortens time to equilibrium, the yield is unchanged.
+    3. [2 marks] Explain in one sentence why a catalyst does not increase yield.
+        答：It lowers Ea for both directions equally, changing only the rate, not the equilibrium constant or yield.
+    4. [1 mark] State whether a catalyst is used up.
+        答：No.
+
+== 6.1.1.1 电子得失视角 ==
+  练习题：
+    1. [2 marks] For Mg + 1/2 O₂ → MgO, state whether Mg is oxidised or reduced and why.
+        答：Oxidised; Mg loses 2e⁻ to form Mg²⁺ (OIL: Oxidation Is Loss).
+    2. [2 marks] Write the oxidation change for O₂ → 2O²⁻.
+        答：Each O gains 2e⁻ to form O²⁻, so oxygen is reduced (RIG: Reduction Is Gain).
+    3. [2 marks] State why oxidation and reduction must occur together.
+        答：Electrons lost by one species are gained by another, so loss and gain are simultaneous.
+    4. [1 mark] State the meaning of OIL in OIL RIG.
+        答：Oxidation Is Loss (of electrons).
+
+== 6.1.1.2 得氧失氧视角 ==
+  练习题：
+    1. [2 marks] In C + O₂ → CO₂, state which substance is oxidised in the oxygen view.
+        答：Carbon is oxidised because it gains oxygen to form CO₂.
+    2. [2 marks] In CuO + H₂ → Cu + H₂O, state which substance is reduced.
+        答：CuO is reduced because it loses oxygen to form Cu.
+    3. [2 marks] Explain why gaining oxygen is the same as losing electrons.
+        答：Oxygen is electronegative and takes electron density from the other element, so that element effectively loses electrons (is oxidised).
+    4. [1 mark] State the old (oxygen) definition of reduction.
+        答：Loss of oxygen.
+
+== 6.1.2.1 redox 识别 ==
+  练习题：
+    1. [2 marks] State whether Zn + CuSO₄ → ZnSO₄ + Cu is redox and why.
+        答：Yes; Zn loses 2e⁻ (oxidised) and Cu²⁺ gains 2e⁻ (reduced); electrons are transferred.
+    2. [2 marks] Is NaOH + HCl → NaCl + H₂O a redox reaction? Explain.
+        答：No; it is neutralisation with no electron transfer, so no species is oxidised or reduced.
+    3. [2 marks] State the relationship between electrons lost and electrons gained in any redox reaction.
+        答：Electrons lost = electrons gained (charge conserved).
+    4. [1 mark] State the meaning of redox.
+        答：Reduction and oxidation occurring together (electron transfer).
+
+== 6.1.2.2 氧化剂与还原剂 ==
+  练习题：
+    1. [2 marks] In Zn + Cu²⁺ → Zn²⁺ + Cu, identify the oxidising agent.
+        答：Cu²⁺; it gains electrons and is itself reduced.
+    2. [2 marks] In the same reaction, identify the reducing agent and explain.
+        答：Zn; it loses electrons to form Zn²⁺, so it is oxidised (the reducing agent).
+    3. [2 marks] Complete: An oxidising agent is ________ (reduced / oxidised) in the reaction.
+        答：reduced.
+    4. [1 mark] State what a reducing agent does to another substance.
+        答：It causes the other substance to be reduced (by being oxidised itself).
+
+== 6.1.3.1 半反应写法 ==
+  练习题：
+    1. [2 marks] Write the oxidation half-equation for zinc in Zn + Cu²⁺ → Zn²⁺ + Cu.
+        答：Zn → Zn²⁺ + 2e⁻.
+    2. [2 marks] Write the reduction half-equation for copper(II) ions in the same reaction.
+        答：Cu²⁺ + 2e⁻ → Cu.
+    3. [2 marks] State why electrons must appear in a half-equation.
+        答：A half-equation shows the electron transfer for one process, so electrons are written explicitly to balance charge.
+    4. [1 mark] State what a half-equation shows.
+        答：Either the oxidation or the reduction process, with electrons.
+
+== 6.1.3.2 半反应合并 ==
+  练习题：
+    1. [3 marks] Combine Fe → Fe²⁺ + 2e⁻ and Cl₂ + 2e⁻ → 2Cl⁻ into the overall equation.
+        答：Electrons balance (2 each): Fe + Cl₂ → Fe²⁺ + 2Cl⁻, i.e. Fe + Cl₂ → FeCl₂.
+    2. [3 marks] Combine Mg → Mg²⁺ + 2e⁻ and Ag⁺ + e⁻ → Ag into the overall equation.
+        答：Double silver half-equation: 2Ag⁺ + 2e⁻ → 2Ag. Overall: Mg + 2Ag⁺ → Mg²⁺ + 2Ag.
+    3. [2 marks] Check the charge balance of Mg + 2Ag⁺ → Mg²⁺ + 2Ag.
+        答：Left charge = +2, right charge = +2; charges balance.
+    4. [2 marks] State why the two half-equations must have equal numbers of electrons before adding.
+        答：So the electrons cancel completely and the overall equation is balanced for charge.
+
+== 6.1.4.1 活动性顺序 ==
+  练习题：
+    1. [2 marks] State Fe, Cu and Zn in order of reactivity, most to least reactive.
+        答：Zn > Fe > Cu.
+    2. [2 marks] Can iron displace copper from copper(II) sulfate? Use the series.
+        答：Yes; Fe is above Cu, so Fe + CuSO₄ → FeSO₄ + Cu.
+    3. [2 marks] Which metal in the series is most reactive and which is least reactive?
+        答：Most reactive = K (potassium); least reactive = Au (gold).
+    4. [1 mark] State the position of hydrogen in the reactivity series.
+        答：Between Pb and Cu: K Na Ca Mg Al Zn Fe Sn Pb (H) Cu Ag Au.
+
+== 6.1.4.2 活动性的应用 ==
+  练习题：
+    1. [2 marks] Write the equation for zinc reacting with dilute sulfuric acid.
+        答：Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g).
+    2. [2 marks] Can copper displace zinc from zinc sulfate? Explain using the series.
+        答：No; Cu is below Zn, so it cannot displace a more reactive metal; no reaction.
+    3. [3 marks] State whether Mg or Ag reacts with dilute HCl and write the products for the reactive one.
+        答：Mg reacts (above H): Mg + 2HCl → MgCl₂ + H₂. Ag does not react (below H).
+    4. [2 marks] Explain why a metal below hydrogen does not react with dilute acid to give H₂.
+        答：It is less reactive than hydrogen, so it cannot displace H⁺ from the acid.

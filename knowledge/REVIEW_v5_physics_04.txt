@@ -1,0 +1,329 @@
+== 2.3.1.1 定义与公式 ==
+  练习题：
+    1. [2 marks] Calculate the energy needed to melt 2.0 kg of ice at 0 °C. The specific latent heat of fusion of ice is 3.34 × 10^5 J/kg.
+        答：E = mL = 2.0 × 3.34 × 10^5 = 6.68 × 10^5 J.
+    2. [2 marks] 0.50 kg of water at 100 °C is changed to steam. The specific latent heat of vaporisation is 2.26 × 10^6 J/kg. Calculate the energy absorbed.
+        答：E = 0.50 × 2.26 × 10^6 = 1.13 × 10^6 J.
+    3. [2 marks] A 4.0 kg block of a solid absorbs 8.0 × 10^5 J to melt completely. Determine its specific latent heat of fusion.
+        答：L = E/m = 8.0 × 10^5 / 4.0 = 2.0 × 10^5 J/kg.
+    4. [1 mark] State what happens to the temperature of a substance during a change of state at constant pressure.
+        答：The temperature stays constant.
+    5. [2 marks] Explain why energy is supplied but the temperature does not rise during melting.
+        答：The energy is used to break the forces holding the solid together (changing the arrangement), not to increase kinetic energy, so the temperature is unchanged.
+    6. [3 marks] Show that melting 1.0 kg of ice at 0 °C needs 3.34 × 10^5 J. Use L_f = 3.34 × 10^5 J/kg.
+        答：E = mL = 1.0 × 3.34 × 10^5 = 3.34 × 10^5 J.
+
+== 2.3.1.2 熔化 vs 汽化潜热 ==
+  练习题：
+    1. [2 marks] State the meaning of the specific latent heat of fusion.
+        答：The energy per unit mass needed to change a solid to a liquid at its melting point.
+    2. [2 marks] For water, L_f = 3.34 × 10^5 J/kg and L_v = 2.26 × 10^6 J/kg. Calculate the ratio L_v / L_f.
+        答：ratio = 2.26 × 10^6 / 3.34 × 10^5 ≈ 6.8.
+    3. [2 marks] Which process needs more energy for the same mass: melting ice or boiling water? Give a reason.
+        答：Boiling needs more because L_v (2.26 × 10^6 J/kg) is much greater than L_f (3.34 × 10^5 J/kg).
+    4. [3 marks] Calculate the energy to melt 0.20 kg of ice, then the energy to boil 0.20 kg of water at 100 °C.
+        答：Melting: 0.20 × 3.34 × 10^5 = 6.68 × 10^4 J. Boiling: 0.20 × 2.26 × 10^6 = 4.52 × 10^5 J.
+    5. [1 mark] State one difference between the two latent heats.
+        答：Vaporisation needs far more energy per kilogram than fusion.
+    6. [2 marks] Explain why steam at 100 °C can cause a worse scald than water at 100 °C.
+        答：Steam releases its large latent heat of vaporisation when it condenses, adding much more energy than the water alone.
+
+== 2.3.2.1 汽化潜热 ==
+  练习题：
+    1. [2 marks] Calculate the energy to turn 1.0 kg of water at 100 °C into steam at 100 °C. L_v = 2.26 × 10^6 J/kg.
+        答：E = 1.0 × 2.26 × 10^6 = 2.26 × 10^6 J.
+    2. [2 marks] A kettle supplies 4.52 × 10^5 J to boiling water. Calculate the mass vaporised. L_v = 2.26 × 10^6 J/kg.
+        答：m = E/L_v = 4.52 × 10^5 / 2.26 × 10^6 = 0.20 kg.
+    3. [3 marks] 0.30 kg of water absorbs 6.78 × 10^5 J to become steam. Show that L_v = 2.26 × 10^6 J/kg.
+        答：L_v = E/m = 6.78 × 10^5 / 0.30 = 2.26 × 10^6 J/kg.
+    4. [1 mark] State whether the temperature changes during boiling.
+        答：No, the temperature stays at the boiling point.
+    5. [2 marks] Explain why boiling water needs continued heating even though its temperature is constant.
+        答：Energy is supplied as latent heat to separate molecules into vapour, not to raise the temperature.
+    6. [2 marks] Compare the latent heat of vaporisation of water with its latent heat of fusion.
+        答：L_v (2.26 × 10^6 J/kg) is about 6.8 times larger than L_f (3.34 × 10^5 J/kg).
+
+== 2.3.2.2 蒸发致冷 ==
+  练习题：
+    1. [2 marks] Explain, in terms of molecules, why evaporation causes cooling.
+        答：The fastest molecules escape, leaving the remaining liquid with lower average kinetic energy, so its temperature falls.
+    2. [1 mark] State whether evaporation occurs only at the boiling point.
+        答：No, evaporation occurs at any temperature below the boiling point.
+    3. [2 marks] State two factors that increase the rate of evaporation.
+        答：Higher temperature and greater surface area (also increased air flow).
+    4. [2 marks] A drop of alcohol feels cold as it evaporates. Explain the cooling effect.
+        答：The most energetic alcohol molecules leave, reducing the average kinetic energy and the temperature of the drop.
+    5. [2 marks] Describe how sweating helps cool the human body.
+        答：Sweat evaporates from the skin; the escaping molecules take energy away, lowering the skin temperature.
+    6. [3 marks] Explain why a wet cloth dries faster on a windy day than on a still day.
+        答：Wind removes the vapour above the surface, so more energetic surface molecules can escape, increasing the evaporation rate.
+
+== 2.3.3.1 定律内容 ==
+  练习题：
+    1. [2 marks] State Boyle's law in words and as an equation.
+        答：For a fixed mass of gas at constant temperature, pressure is inversely proportional to volume: P₁V₁ = P₂V₂.
+    2. [2 marks] A gas at 1.0 × 10^5 Pa and 4.0 cm³ is compressed to 2.0 cm³ at constant temperature. Calculate the new pressure.
+        答：P₂ = P₁V₁/V₂ = (1.0 × 10^5 × 4.0)/2.0 = 2.0 × 10^5 Pa.
+    3. [1 mark] State what must be kept constant for Boyle's law to apply.
+        答：The mass of gas and the temperature must be constant.
+    4. [2 marks] A gas at 200 kPa and 3.0 L expands to 6.0 L at constant temperature. Find the new pressure.
+        答：P₂ = (200 × 3.0)/6.0 = 100 kPa.
+    5. [2 marks] Explain why halving the volume doubles the pressure (constant T).
+        答：P ∝ 1/V, so if V becomes V/2 then P becomes 2P.
+    6. [3 marks] Show that if the volume becomes one quarter, the pressure becomes four times. Use P₁V₁ = P₂V₂.
+        答：V₂ = V₁/4 ⇒ P₂ = P₁V₁/(V₁/4) = 4P₁.
+
+== 2.3.3.2 应用解题 ==
+  练习题：
+    1. [2 marks] P₁ = 100 kPa, V₁ = 2.0 L. The gas is compressed to V₂ = 0.50 L at constant temperature. Find P₂.
+        答：P₂ = (100 × 2.0)/0.50 = 400 kPa.
+    2. [2 marks] A gas at 250 kPa has volume 1.2 L. Find its volume when the pressure is 600 kPa (constant T).
+        答：V₂ = P₁V₁/P₂ = (250 × 1.2)/600 = 0.50 L.
+    3. [1 mark] State the condition on mass for this calculation to be valid.
+        答：The mass of the gas must stay the same.
+    4. [3 marks] A gas of 120 kPa and 5.0 L is compressed until its pressure is 300 kPa. Show the new volume is 2.0 L.
+        答：V₂ = P₁V₁/P₂ = (120 × 5.0)/300 = 2.0 L.
+    5. [2 marks] Convert 250 cm³ to m³, then state why unit consistency matters in Boyle's law.
+        答：250 cm³ = 2.50 × 10^-4 m³. Units must match on both sides of P₁V₁ = P₂V₂ so the ratio is correct.
+    6. [2 marks] A syringe of gas at 1.0 × 10^5 Pa has volume 10 cm³. The plunger is pushed in to 4.0 cm³. Calculate the new pressure.
+        答：P₂ = (1.0 × 10^5 × 10)/4.0 = 2.5 × 10^5 Pa.
+
+== 2.3.4.1 定律与开尔文 ==
+  练习题：
+    1. [2 marks] State the pressure law and write the equation.
+        答：For a fixed mass of gas at constant volume, pressure is proportional to absolute temperature: P₁/T₁ = P₂/T₂.
+    2. [2 marks] Convert 27 °C and 327 °C to kelvin.
+        答：27 °C = 300 K; 327 °C = 600 K.
+    3. [3 marks] A gas at 27 °C and 1.0 × 10^5 Pa is heated to 327 °C at constant volume. Show the pressure becomes 2.0 × 10^5 Pa.
+        答：T₁ = 300 K, T₂ = 600 K. P₂ = P₁T₂/T₁ = (1.0 × 10^5 × 600)/300 = 2.0 × 10^5 Pa.
+    4. [1 mark] State why Celsius temperatures must not be used directly in the pressure law.
+        答：The law uses absolute temperature in kelvin, where 0 K is the true zero of temperature.
+    5. [2 marks] State the two quantities that must remain constant for the pressure law.
+        答：The mass of the gas and its volume must stay constant.
+    6. [2 marks] A gas at 300 K has pressure 90 kPa. Find its pressure at 450 K (constant volume).
+        答：P₂ = P₁T₂/T₁ = (90 × 450)/300 = 135 kPa.
+
+== 2.3.4.2 应用解题 ==
+  练习题：
+    1. [2 marks] A fixed-mass gas at 200 K and 50 kPa is heated to 400 K at constant volume. Calculate the new pressure.
+        答：P₂ = (50 × 400)/200 = 100 kPa.
+    2. [3 marks] Gas at 300 K has pressure 75 kPa. At what temperature in °C is the pressure 100 kPa?
+        答：T₂ = T₁P₂/P₁ = (300 × 100)/75 = 400 K; t = 400 − 273 = 127 °C.
+    3. [1 mark] State the first step when using the pressure law with °C values.
+        答：Convert each temperature to kelvin by adding 273.
+    4. [2 marks] Show that doubling the absolute temperature doubles the pressure.
+        答：P₂/P₁ = T₂/T₁; if T₂ = 2T₁ then P₂ = 2P₁.
+    5. [2 marks] A gas at 273 K and 100 kPa is cooled to 136.5 K at constant volume. Find the new pressure.
+        答：P₂ = (100 × 136.5)/273 = 50 kPa.
+    6. [3 marks] A gas at 250 K and 80 kPa is heated until its pressure is 120 kPa. Show the new temperature is 375 K.
+        答：T₂ = T₁P₂/P₁ = (250 × 120)/80 = 375 K.
+
+== 2.3.5.1 因素 ==
+  练习题：
+    1. [2 marks] State three factors that increase the rate of evaporation.
+        答：Higher temperature, larger surface area, greater air flow over the surface.
+    2. [2 marks] Explain why a puddle dries faster on a hot day than on a cold day.
+        答：Higher temperature gives molecules more kinetic energy, so more escape the surface per second.
+    3. [1 mark] State whether evaporation requires the liquid to reach its boiling point.
+        答：No, evaporation occurs at any temperature.
+    4. [2 marks] Why does spreading wet clothes on a line help them dry?
+        答：It increases the exposed surface area, so more molecules can escape.
+    5. [2 marks] Explain why a breeze speeds up drying.
+        答：Moving air removes the vapour above the surface, allowing more evaporation to occur.
+    6. [3 marks] A wet cloth dries in 2 h on a hot windy day but 6 h on a cool still day. Give two reasons.
+        答：Higher temperature and greater air flow both raise the rate of evaporation.
+
+== 2.3.5.2 与沸腾区分 ==
+  练习题：
+    1. [2 marks] State two differences between evaporation and boiling.
+        答：Evaporation is at the surface and at any temperature; boiling is throughout the liquid and only at the boiling point.
+    2. [1 mark] Does boiling occur at the surface only?
+        答：No, boiling occurs throughout the liquid and at the surface.
+    3. [2 marks] A puddle disappears on a cool morning. Name the process and explain.
+        答：Evaporation, because it happens below the boiling point and only at the surface.
+    4. [2 marks] Water in a pan bubbles at 100 °C. Name the process and where it happens.
+        答：Boiling; it occurs throughout the liquid and at the surface.
+    5. [2 marks] Explain why you can see steam above a boiling pan but not above a slowly evaporating puddle.
+        答：Boiling is rapid and produces many bubbles that rise and condense into visible vapour; evaporation is slow.
+    6. [3 marks] A liquid at 20 °C loses mass slowly; at 100 °C it bubbles violently. Identify each process.
+        答：At 20 °C it is evaporation (surface, below boiling); at 100 °C it is boiling (throughout, at the boiling point).
+
+== 3.1.1.1 四量定义 ==
+  练习题：
+    1. [1 mark] Define the amplitude of a wave.
+        答：The maximum displacement of a particle from its rest position.
+    2. [2 marks] A wave has frequency 2.0 Hz. Calculate its period.
+        答：T = 1/f = 1/2.0 = 0.50 s.
+    3. [1 mark] State the unit of wavelength.
+        答：metre (m).
+    4. [2 marks] The distance from one crest to the next is 3.0 m. State the wavelength.
+        答：λ = 3.0 m.
+    5. [2 marks] A particle moves 6 cm from rest to its highest point. State the amplitude.
+        答：amplitude = 6 cm.
+    6. [2 marks] State what is meant by the frequency of a wave and give its unit.
+        答：Frequency is the number of waves passing a fixed point per second; unit hertz (Hz).
+
+== 3.1.1.2 频率与周期互倒 ==
+  练习题：
+    1. [2 marks] A wave has frequency 4.0 Hz. Calculate its period.
+        答：T = 1/f = 1/4.0 = 0.25 s.
+    2. [2 marks] The period of a wave is 0.10 s. Find its frequency.
+        答：f = 1/T = 1/0.10 = 10 Hz.
+    3. [2 marks] If the frequency doubles, what happens to the period? Explain.
+        答：T = 1/f, so doubling f halves T.
+    4. [1 mark] Write the equation linking period and frequency.
+        答：T = 1/f (and f = 1/T).
+    5. [2 marks] A wave has period 5.0 ms. Calculate its frequency in Hz.
+        答：T = 5.0 × 10^-3 s; f = 1/T = 200 Hz.
+    6. [2 marks] Show that a wave of frequency 5 Hz has period 0.20 s.
+        答：T = 1/5 = 0.20 s.
+
+== 3.1.2.1 公式 ==
+  练习题：
+    1. [2 marks] A wave has frequency 2.0 Hz and wavelength 3.0 m. Calculate its speed.
+        答：v = fλ = 2.0 × 3.0 = 6.0 m/s.
+    2. [2 marks] A sound wave of speed 340 m/s has frequency 170 Hz. Find its wavelength.
+        答：λ = v/f = 340/170 = 2.0 m.
+    3. [3 marks] Radio waves travel at 3.0 × 10^8 m/s with frequency 100 MHz. Show the wavelength is 3.0 m.
+        答：f = 100 × 10^6 = 1.0 × 10^8 Hz; λ = v/f = 3.0 × 10^8 / 1.0 × 10^8 = 3.0 m.
+    4. [1 mark] State what determines the speed of a wave.
+        答：The medium through which it travels.
+    5. [2 marks] A wave of wavelength 0.50 m travels at 20 m/s. Calculate its frequency.
+        答：f = v/λ = 20/0.50 = 40 Hz.
+    6. [2 marks] Explain why the frequency of a wave is set by its source.
+        答：The source fixes how many waves are produced per second, so f is independent of the medium.
+
+== 3.1.2.2 介质影响 ==
+  练习题：
+    1. [2 marks] A wave of frequency 500 Hz travels at 340 m/s in air. Find its wavelength.
+        答：λ = v/f = 340/500 = 0.68 m.
+    2. [3 marks] The same 500 Hz wave enters water where v = 1500 m/s. Show its wavelength becomes 3.0 m and state what stays the same.
+        答：λ_water = 1500/500 = 3.0 m; the frequency stays 500 Hz.
+    3. [1 mark] State which quantity is unchanged when a wave changes medium.
+        答：The frequency is unchanged.
+    4. [2 marks] Light of frequency 5.0 × 10^14 Hz in air (v ≈ 3.0 × 10^8 m/s) enters glass (v ≈ 2.0 × 10^8 m/s). Find the new wavelength.
+        答：λ = v/f = 2.0 × 10^8 / 5.0 × 10^14 = 4.0 × 10^-7 m.
+    5. [2 marks] Explain why the wavelength changes but the frequency does not when a wave enters a new medium.
+        答：The source fixes f; the speed changes with the medium, so by v = fλ the wavelength must change.
+    6. [2 marks] A wave slows down on entering a medium. Does its wavelength increase or decrease?
+        答：It decreases, since λ = v/f and f is fixed while v falls.
+
+== 3.1.3.1 特征 ==
+  练习题：
+    1. [2 marks] State how to recognise a transverse wave from the motion of the medium.
+        答：The particles vibrate at right angles to the direction the wave travels.
+    2. [1 mark] Name the highest and lowest points of a transverse wave.
+        答：Crest (highest) and trough (lowest).
+    3. [2 marks] Give two examples of transverse waves.
+        答：Light waves and waves on a string (also earthquake S-waves).
+    4. [2 marks] Describe the displacement at a crest.
+        答：Maximum positive displacement from the rest position.
+    5. [2 marks] Explain why transverse waves cannot travel far through a gas.
+        答：Gases cannot support shear stress, and transverse motion needs a restoring sideways force.
+    6. [1 mark] State the direction of particle motion relative to energy transfer in a transverse wave.
+        答：Perpendicular.
+
+== 3.1.3.2 实例辨析 ==
+  练习题：
+    1. [2 marks] A red mark is tied on a rope. Does it travel to the other end when a wave passes? Explain.
+        答：No; the mark only oscillates up and down. The wave carries energy, not the matter.
+    2. [1 mark] State whether light is a transverse or longitudinal wave.
+        答：Transverse.
+    3. [2 marks] Explain why a particle in a transverse wave returns to its rest position after the wave passes.
+        答：The wave transfers energy only; the particle oscillates about its fixed rest position.
+    4. [2 marks] Give two examples of transverse waves besides light.
+        答：Waves on a string and earthquake S-waves.
+    5. [3 marks] A rope wave moves right while the rope particles move up and down. State the wave type and the angle between motion and travel.
+        答：Transverse wave; the angle is 90° (perpendicular).
+    6. [2 marks] Explain how polarisation shows that light is transverse.
+        答：Only transverse waves can be polarised; light can be polarised, so it must be transverse.
+
+== 3.1.4.1 特征 ==
+  练习题：
+    1. [2 marks] State how a longitudinal wave differs from a transverse wave.
+        答：Particles vibrate parallel to the direction of travel, not perpendicular.
+    2. [1 mark] Give an example of a longitudinal wave.
+        答：Sound in air.
+    3. [2 marks] Describe the spacing of particles in a compression.
+        答：Particles are closest together, so density and pressure are highest.
+    4. [2 marks] Name the two regions that make up a longitudinal wave.
+        答：Compressions and rarefactions.
+    5. [2 marks] Explain why sound can travel through a gas but a transverse shear wave cannot.
+        答：Sound is a compression wave needing only pressure changes; gases cannot sustain shear for transverse waves.
+    6. [1 mark] State the direction of particle vibration in a longitudinal wave relative to energy transfer.
+        答：Parallel.
+
+== 3.1.4.2 疏密辨析 ==
+  练习题：
+    1. [2 marks] Define a compression in a longitudinal wave.
+        答：A region where particles are closest together: high density and high pressure.
+    2. [2 marks] Compare the particle spacing in a rarefaction with that in a compression.
+        答：Rarefaction: particles spread apart (low density); compression: particles close (high density).
+    3. [1 mark] Does a longitudinal wave have crests and troughs?
+        答：No; it has compressions and rarefactions.
+    4. [2 marks] On a sound wave diagram, where is the pressure highest?
+        答：At a compression.
+    5. [2 marks] Explain why a loudspeaker produces regions of high and low pressure in the air.
+        答：The cone pushes air together (compression) then pulls back (rarefaction), repeating as the wave travels.
+    6. [3 marks] A longitudinal wave has particles 2 cm apart at a compression and 6 cm apart at a rarefaction. State which has the higher pressure.
+        答：The compression has higher pressure because the particles are closer together.
+
+== 3.1.5.1 定律 ==
+  练习题：
+    1. [2 marks] State the law of reflection.
+        答：The angle of incidence equals the angle of reflection, both measured from the normal.
+    2. [2 marks] A ray strikes a mirror at 30° to the normal. State the angle of reflection.
+        答：30° (equal to the angle of incidence).
+    3. [1 mark] State what stays the same after a wave is reflected.
+        答：Speed, frequency and wavelength stay the same.
+    4. [2 marks] A wave hits a barrier at 45° to the surface. Find its angle of incidence from the normal.
+        答：90° − 45° = 45° to the normal; reflection is also 45°.
+    5. [2 marks] Explain why the reflected wave has the same speed as the incident wave.
+        答：It stays in the same medium, so its speed (set by the medium) is unchanged.
+    6. [3 marks] A water wave reflects off a wall. Show that if incidence is 20° to the normal, reflection is 20°.
+        答：By the law of reflection, angle of reflection = angle of incidence = 20°.
+
+== 3.1.5.2 实例 ==
+  练习题：
+    1. [2 marks] Explain how an echo is produced.
+        答：Sound reflects from a hard surface and returns to the listener after a delay.
+    2. [3 marks] A cliff is 170 m away and the speed of sound is 340 m/s. Show the echo returns in 1.0 s.
+        答：Total distance = 2 × 170 = 340 m; t = d/v = 340/340 = 1.0 s.
+    3. [1 mark] State one property unchanged when light reflects from a mirror.
+        答：Frequency (and speed, wavelength) is unchanged.
+    4. [2 marks] Why do water waves bounce off a wall?
+        答：They are reflected at the boundary, obeying the law of reflection.
+    5. [2 marks] Explain why you hear a sound around a corner better than you see light around it.
+        答：Sound reflects and spreads more; light reflects sharply to form an image and barely bends.
+    6. [2 marks] A person shouts and hears the echo 2.0 s later. Sound speed 340 m/s. Calculate the distance to the cliff.
+        答：2d = v t = 340 × 2.0 = 680 m; d = 340 m.
+
+== 3.1.6.1 成因 ==
+  练习题：
+    1. [2 marks] Explain, in terms of speed, why a wave refracts at a boundary.
+        答：Its speed changes in the new medium, so its direction changes unless it travels along the normal.
+    2. [2 marks] Light enters water from air. State what changes: speed or frequency?
+        答：Speed changes (decreases in water); frequency stays the same, so wavelength decreases.
+    3. [1 mark] State which wave quantity stays the same during refraction.
+        答：Frequency stays the same.
+    4. [2 marks] Explain why a straw looks bent in water.
+        答：Light slows and bends at the surface; the eye traces it straight on, so the straw seems bent.
+    5. [2 marks] A wave speeds up crossing a boundary. Does it bend towards or away from the normal?
+        答：Away from the normal (it is entering a faster medium).
+    6. [3 marks] Light of speed 3.0 × 10^8 m/s in air enters glass of speed 2.0 × 10^8 m/s. Show the wavelength changes and the frequency does not.
+        答：f is fixed by the source; v drops, so λ = v/f also drops. Frequency is unchanged.
+
+== 3.1.6.2 偏折方向 ==
+  练习题：
+    1. [2 marks] Light goes from air into glass. State whether it bends towards or away from the normal.
+        答：Towards the normal (glass is slower/denser).
+    2. [2 marks] Light goes from glass into air. State the bending direction.
+        答：Away from the normal (air is faster/less dense).
+    3. [1 mark] What happens to the direction if a wave crosses a boundary along the normal?
+        答：No bending; it continues straight on.
+    4. [2 marks] Explain why light bends towards the normal when entering a slower medium.
+        答：The part of the wavefront entering first slows first, so the wave pivots towards the normal.
+    5. [2 marks] State whether the frequency changes when light refracts from air to water.
+        答：No, the frequency is unchanged.
+    6. [3 marks] A wave travels from a fast medium to a slow medium. State and explain its bending.
+        答：It bends towards the normal because its speed decreases at the boundary.

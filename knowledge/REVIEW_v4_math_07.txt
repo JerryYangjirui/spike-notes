@@ -1,0 +1,503 @@
+== 5.8.1.1 公式与单位 ==
+  英文术语：cuboid, volume formula V = lwh
+  国际定义：The volume of a cuboid is found by multiplying its length, width and height: V = l × w × h. Volume is measured in cubic units such as cm³ or m³.
+  例题：
+    例1：State the formula for the volume of a cuboid.
+    解：V = lwh, where l = length, w = width, h = height.
+    例2：Calculate the volume of a cuboid with l = 5 cm, w = 4 cm, h = 3 cm.
+    解：V = 5 × 4 × 3 = 60 cm³.
+    例3：A box has volume 120 cm³, length 6 cm and width 5 cm. Find its height.
+    解：h = V / (lw) = 120 / (6 × 5) = 120 / 30 = 4 cm.
+  国内对照：人教版 八下
+  考点：求长方体体积；单位转换
+  可视化：GeoGebra「Volume」体积
+  实验：无
+  易错点：cm³ 与 m³ 换算按 100³ = 1,000,000，不是 1000
+  Spike提示词：5cm × 4cm × 3cm 的体积？
+  趣味叙事：Spike 叼积木：长×宽×高，5×4×3 = 60 cm³，正好装下 Jerry 的奶酪！
+
+== 5.8.1.2 单位换算 ==
+  英文术语：volume conversion, 1 m³ = 1,000,000 cm³, 1 cm³ = 1 mL
+  国际定义：Cubic units are converted using powers of 1000 per dimension: 1 m³ = 100 cm × 100 cm × 100 cm = 1,000,000 cm³.
+  例题：
+    例1：Convert 0.002 m³ into cm³.
+    解：0.002 × 1,000,000 = 2000 cm³.
+    例2：Convert 5000 cm³ into m³.
+    解：5000 / 1,000,000 = 0.005 m³.
+    例3：State how many cm³ are in 1 m³.
+    解：1 m³ = 100³ cm³ = 1,000,000 cm³.
+  国内对照：人教版 八下
+  考点：体积单位换算
+  可视化：GeoGebra「Volume」
+  实验：无
+  易错点：1 m³ = 10⁶ cm³（长、宽、高各 ×100，相乘为 ×10⁶）
+  Spike提示词：0.002 m³ 等于多少 cm³？
+  趣味叙事：Spike 换单位：「长、宽、高各 ×100，乘起来是 ×10⁶，0.002 变 2000！」
+
+== 5.8.2.1 一般棱柱 ==
+  英文术语：prism, uniform cross-section, V = cross-sectional area × length
+  国际定义：The volume of a prism is the area of its uniform cross-section multiplied by its length (or height): V = A_cross × l.
+  例题：
+    例1：State the formula for the volume of a prism.
+    解：V = (area of cross-section) × length.
+    例2：A triangular prism has a triangular cross-section of area 6 cm² and length 10 cm. Find its volume.
+    解：V = 6 × 10 = 60 cm³.
+    例3：A prism has cross-sectional area 15 cm² and volume 225 cm³. Find its length.
+    解：l = V / A = 225 / 15 = 15 cm.
+  国内对照：人教版 九上 棱柱
+  考点：求棱柱体积（含三棱柱/六棱柱）
+  可视化：GeoGebra「Prism」棱柱
+  实验：无
+  易错点：横截面面积要识别正确再乘长度
+  Spike提示词：三棱柱底三角 6cm²，长 10cm，体积？
+  趣味叙事：Spike 叼三棱柱：截面面积 × 长度，6×10 = 60 cm³，Jerry 钻不进去！
+
+== 5.8.2.2 识别横截面 ==
+  英文术语：cross-section, uniform, parallel congruent ends
+  国际定义：A prism is a solid with a uniform cross-section: every cross-section parallel to the ends is the same shape and size. The two end faces are congruent and parallel.
+  例题：
+    例1：State what makes a cross-section "uniform" in a prism.
+    解：Every slice parallel to the ends has the same shape and area.
+    例2：A solid has a semicircular cross-section that is the same along its whole length. Can you use V = A_cross × l?
+    解：Yes — the cross-section is uniform, so V = (area of semicircle) × length.
+    例3：Explain why a cone does not have a uniform cross-section.
+    解：Slices parallel to the base change in size, so it is not a prism; the prism formula does not apply.
+  国内对照：人教版 九上 棱柱
+  考点：判断是否为棱柱；找横截面
+  可视化：GeoGebra「Prism」
+  实验：无
+  易错点：非棱柱（如棱锥、圆锥）不能用 V = 截面×长
+  Spike提示词：一个柱体横截面是半圆，能套用吗？
+  趣味叙事：Spike 指截面：「只要截面处处一样，照乘不误；圆锥越往上越尖，套不了！」
+
+== 5.8.3.1 公式 ==
+  英文术语：cylinder, V = πr²h
+  国际定义：The volume of a cylinder is the area of its circular base multiplied by its height: V = πr²h.
+  例题：
+    例1：State the volume formula for a cylinder.
+    解：V = πr²h, where r is the radius and h is the height.
+    例2：Find the volume of a cylinder with r = 3 cm, h = 10 cm (π = 3.142).
+    解：V = π × 3² × 10 = π × 9 × 10 = 90π ≈ 282.7 cm³.
+    例3：A cylinder has V = 200π cm³ and r = 5 cm. Find h.
+    解：h = V / (πr²) = 200π / (25π) = 8 cm.
+  国内对照：人教版 九上
+  考点：求圆柱体积
+  可视化：GeoGebra「Cylinder」圆柱
+  实验：无
+  易错点：公式里是 r² 不是 2r；π 留到最后算更准
+  Spike提示词：r=3, h=10 的圆柱体积？
+  趣味叙事：Spike 叼罐头：底面积 πr²，再乘高，π×9×10 = 90π ≈ 282.7 cm³！
+
+== 5.8.3.2 应用 ==
+  英文术语：capacity, litre (L), 1 L = 1000 cm³
+  国际定义：1 litre = 1000 cm³. The capacity of a container is its internal volume; to convert cm³ to litres, divide by 1000.
+  例题：
+    例1：Convert 282.7 cm³ into litres.
+    解：282.7 / 1000 = 0.2827 L ≈ 0.283 L.
+    例2：A cylinder holds 2 L of water. State its volume in cm³.
+    解：2 L = 2 × 1000 = 2000 cm³.
+    例3：A rectangular tank measures 20 cm × 15 cm × 10 cm. Find its capacity in litres.
+    解：V = 20 × 15 × 10 = 3000 cm³; capacity = 3000 / 1000 = 3 L.
+  国内对照：人教版 九上
+  考点：体积与容量换算
+  可视化：GeoGebra「Cylinder」
+  实验：无
+  易错点：cm³ 与 L 的换算是 1000；容积看内部体积
+  Spike提示词：圆柱容 282.7 cm³ 水是多少 L？
+  趣味叙事：Spike 倒水：「÷1000 = 0.283 L，一杯刚够，Jerry 喝不完！」
+
+== 5.8.4.1 圆锥 ==
+  英文术语：cone, V = ⅓πr²h
+  国际定义：The volume of a cone is one-third the volume of a cylinder with the same base and height: V = ⅓πr²h.
+  例题：
+    例1：State the volume formula for a cone.
+    解：V = ⅓πr²h.
+    例2：Find the volume of a cone with r = 3 cm, h = 4 cm (π = 3.142).
+    解：V = ⅓ × π × 3² × 4 = ⅓ × π × 9 × 4 = 12π ≈ 37.7 cm³.
+    例3：A cone and a cylinder share r = 5 cm, h = 9 cm. What is the ratio of their volumes?
+    解：Cone = ⅓πr²h, cylinder = πr²h, so ratio = 1 : 3.
+  国内对照：人教版 九上 圆锥/球
+  考点：求圆锥体积（Extended）
+  可视化：GeoGebra「Cone」圆锥
+  实验：无
+  易错点：圆锥是 ⅓ 不是 ½
+  Spike提示词：r=3, h=4 的圆锥体积？
+  趣味叙事：Spike 叼蛋筒：⅓×π×9×4 = 12π ≈ 37.7，冰淇淋尖尖的！
+
+== 5.8.4.2 球 ==
+  英文术语：sphere, V = ⁴⁄₃πr³
+  国际定义：The volume of a sphere is V = ⁴⁄₃πr³, where r is the radius.
+  例题：
+    例1：State the volume formula for a sphere.
+    解：V = ⁴⁄₃πr³.
+    例2：Find the volume of a sphere with r = 3 cm (π = 3.142).
+    解：V = ⁴⁄₃ × π × 3³ = ⁴⁄₃ × π × 27 = 36π ≈ 113.1 cm³.
+    例3：A sphere has volume 288π cm³. Find r.
+    解：⁴⁄₃πr³ = 288π → r³ = 288 × ¾ = 216 → r = 6 cm.
+  国内对照：人教版 九上 圆锥/球
+  考点：求球体积（Extended）
+  可视化：GeoGebra「Sphere」球
+  实验：无
+  易错点：球是 r³；不是 r²
+  Spike提示词：r=3 的球体积？
+  趣味叙事：Spike 叼皮球：⁴⁄₃π×27 = 36π ≈ 113.1，弹起来撞 Jerry！
+
+== 5.9.1.1 基本单位 ==
+  英文术语：metre (m), kilogram (kg), second (s), litre (L)
+  国际定义：The SI units used in IGCSE are: length in metres (m), mass in kilograms (kg), time in seconds (s), and capacity in litres (L). Use prefixes: km = 1000 m, cm = 0.01 m.
+  例题：
+    例1：Convert 3.5 km into metres.
+    解：3.5 × 1000 = 3500 m.
+    例2：Convert 250 cm into metres.
+    解：250 / 100 = 2.5 m.
+    例3：State the SI unit of mass.
+    解：kilogram (kg).
+  国内对照：人教版 三上 长度单位
+  考点：单位转换（cm↔m↔km）
+  可视化：无
+  实验：无
+  易错点：1 km = 1000 m；1 m = 100 cm
+  Spike提示词：3.5 km = ? m；250 cm = ? m
+  趣味叙事：Spike 叼尺子：3.5 km = 3500 m；250 cm = 2.5 m，量 Jerry 尾巴刚好！
+
+== 5.9.1.2 质量与时间 ==
+  英文术语：gram (g), kilogram (kg), tonne (t), minute, hour
+  国际定义：1 kg = 1000 g and 1 tonne (t) = 1000 kg. For time, 1 hour = 60 minutes and 1 minute = 60 seconds.
+  例题：
+    例1：Convert 2.5 t into kg.
+    解：2.5 × 1000 = 2500 kg.
+    例2：Convert 1.5 hours into minutes.
+    解：1.5 × 60 = 90 minutes.
+    例3：Convert 3 hours 20 minutes into minutes.
+    解：3 × 60 + 20 = 180 + 20 = 200 minutes.
+  国内对照：人教版 三上 质量/时间单位
+  考点：质量、时间换算
+  可视化：无
+  实验：无
+  易错点：吨与千克是 1000；分钟与小时是 60
+  Spike提示词：2.5 t = ? kg；1.5 h = ? min
+  趣味叙事：Spike 称骨：「2.5 t = 2500 kg；1.5 h = 90 min，遛弯够久！」
+
+== 5.9.2.1 面积单位 ==
+  英文术语：square metre (m²), square centimetre (cm²)
+  国际定义：Area units convert using the square of the length factor: 1 m² = 100 cm × 100 cm = 10,000 cm².
+  例题：
+    例1：Convert 5 m² into cm².
+    解：5 × 10,000 = 50,000 cm².
+    例2：Convert 80,000 cm² into m².
+    解：80,000 / 10,000 = 8 m².
+    例3：State how many cm² are in 1 m².
+    解：1 m² = 100² cm² = 10,000 cm².
+  国内对照：人教版 五下 面积单位
+  考点：面积单位换算
+  可视化：无
+  实验：无
+  易错点：面积换算是 100 的平方 = 10,000（不是 100）
+  Spike提示词：5 m² = ? cm²
+  趣味叙事：Spike 叼方块：5 m² = 5×10,000 = 50,000 cm²，铺满 Jerry 的床！
+
+== 5.9.2.2 体积单位 ==
+  英文术语：cubic metre (m³), cubic centimetre (cm³)
+  国际定义：Volume units convert using the cube of the length factor: 1 m³ = 100³ cm³ = 1,000,000 cm³. Note that cm² measures area (2D) while cm³ measures volume (3D).
+  例题：
+    例1：Convert 2 m³ into cm³.
+    解：2 × 1,000,000 = 2,000,000 cm³.
+    例2：Convert 500,000 cm³ into m³.
+    解：500,000 / 1,000,000 = 0.5 m³.
+    例3：State the unit used for volume of a swimming pool.
+    解：cubic metres (m³) or litres.
+  国内对照：人教版 五下 面积单位
+  考点：体积单位换算
+  可视化：无
+  实验：无
+  易错点：cm² 与 cm³ 是不同维度，不可混用
+  Spike提示词：2 m³ = ? cm³
+  趣味叙事：Spike 叼立方块：2×10⁶ = 2,000,000 cm³，堆成山啦！
+
+== 6.1.1.1 定理与斜边 ==
+  英文术语：Pythagoras' theorem, hypotenuse
+  国际定义：In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a² + b² = c², where c is the hypotenuse.
+  例题：
+    例1：State Pythagoras' theorem in symbols.
+    解：a² + b² = c², with c the hypotenuse.
+    例2：Find the hypotenuse of a right triangle with legs 3 and 4.
+    解：c² = 3² + 4² = 9 + 16 = 25 → c = 5.
+    例3：A right triangle has hypotenuse 13 and one leg 5. Find the other leg.
+    解：b² = 13² − 5² = 169 − 25 = 144 → b = 12.
+  国内对照：人教版 八下 勾股定理
+  考点：求直角边或斜边
+  可视化：GeoGebra「Pythagoras」勾股动画
+  实验：无
+  易错点：只用于直角三角形；c 是斜边（最长边）
+  Spike提示词：直角边 3 和 4，斜边？
+  趣味叙事：Spike 叼勾股图：3²+4² = 5²，Jerry 笑着比划！
+
+== 6.1.1.2 应用与逆用 ==
+  英文术语：converse of Pythagoras, right-angled test
+  国际定义：If the three sides of a triangle satisfy a² + b² = c² (with c the longest side), then the triangle is right-angled. This is the converse of Pythagoras' theorem.
+  例题：
+    例1：Show that a triangle with sides 5, 12, 13 is right-angled.
+    解：5² + 12² = 25 + 144 = 169 = 13², so it is right-angled.
+    例2：A triangle has sides 6, 8, 11. Is it right-angled?
+    解：6² + 8² = 36 + 64 = 100 ≠ 121 = 11², so no.
+    例3：Find the height of an isosceles triangle with equal sides 13 and base 10.
+    解：Split: half-base = 5, height h: h² = 13² − 5² = 144 → h = 12.
+  国内对照：人教版 八下 勾股定理逆定理
+  考点：判断直角三角形；求高
+  可视化：GeoGebra「Pythagoras」
+  实验：无
+  易错点：先确定最长边为 c 再检验
+  Spike提示词：三边 5,12,13 是直角三角形吗？
+  趣味叙事：Spike 验算：「25+144=169，直角无疑，Jerry 靠墙站稳！」
+
+== 6.2.1.1 定义与比值 ==
+  英文术语：sine, cosine, tangent, SOH-CAH-TOA
+  国际定义：For an acute angle θ in a right-angled triangle: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent. This is remembered as SOH-CAH-TOA.
+  例题：
+    例1：Write sin θ, cos θ, tan θ in terms of the sides.
+    解：sin θ = O/H, cos θ = A/H, tan θ = O/A.
+    例2：In a right triangle, opposite = 3, hypotenuse = 5. Find sin θ.
+    解：sin θ = 3/5 = 0.6.
+    例3：State the value of tan θ if opposite = 4 and adjacent = 3.
+    解：tan θ = 4/3 ≈ 1.333.
+  国内对照：人教版 九下 锐角三角函数
+  考点：用 sin/cos/tan 表示比
+  可视化：GeoGebra「Trig Ratios」三角比
+  实验：无
+  易错点：识别对边/邻边（相对参考角 θ）
+  Spike提示词：参考角 θ，对边 3 斜边 5，sin θ = ?
+  趣味叙事：Spike 叼 SOH-CAH-TOA 口诀：「Sin 对斜 Cos 邻斜 Tan 对邻，别站错边！」
+
+== 6.2.1.2 求边与求角 ==
+  英文术语：inverse trig, sin⁻¹, cos⁻¹, tan⁻¹
+  国际定义：To find a missing side, rearrange the ratio (e.g. opposite = hypotenuse × sin θ). To find an angle, use the inverse function: θ = sin⁻¹, cos⁻¹ or tan⁻¹ of the ratio.
+  例题：
+    例1：Find x, the side opposite θ = 30°, if hypotenuse = 10.
+    解：x = 10 × sin 30° = 10 × 0.5 = 5.
+    例2：Given tan θ = 0.5, find θ.
+    解：θ = tan⁻¹(0.5) ≈ 26.6°.
+    例3：Find the adjacent side if hypotenuse = 13 and cos θ = 12/13.
+    解：adjacent = 13 × cos θ = 13 × (12/13) = 12.
+  国内对照：人教版 九下 锐角三角函数
+  考点：解直角三角形
+  可视化：GeoGebra「Trig Ratios」
+  实验：无
+  易错点：求角用 sin⁻¹/cos⁻¹/tan⁻¹，确保计算器在 DEG 模式
+  Spike提示词：已知 tan θ = 0.5，求 θ 大约多少度？
+  趣味叙事：Spike 按计算器：「tan⁻¹ 0.5 ≈ 26.6°，Tom 斜坡角度刚刚好！」
+
+== 6.3.1.1 定理与适用 ==
+  英文术语：sine rule, a/sin A = b/sin B = c/sin C
+  国际定义：For any triangle: a / sin A = b / sin B = c / sin C. Use it when you know two angles and one side (AAS/ASA) or two sides and a non-included angle (SSA).
+  例题：
+    例1：State the sine rule.
+    解：a / sin A = b / sin B = c / sin C.
+    例2：In triangle ABC, A = 40°, a = 8, B = 70°. Find b.
+    解：b = a sin B / sin A = 8 × sin 70° / sin 40° ≈ 8 × 0.9397 / 0.6428 ≈ 11.7.
+    例3：Given C = 50°, c = 10, A = 30°. Find a.
+    解：a = c sin A / sin C = 10 × sin 30° / sin 50° ≈ 10 × 0.5 / 0.7660 ≈ 6.53.
+  国内对照：人教版 高一 必修五（拓展）
+  考点：用正弦定理求未知边/角（Extended）
+  可视化：GeoGebra「Sine Rule」正弦定理
+  实验：无
+  易错点：分子是边，分母是它对角 sin
+  Spike提示词：三角形 A=40°, a=8, B=70°，求 b
+  趣味叙事：Spike 叼正弦定理：a/sinA = b/sinB → b = a sinB / sinA，配对别忘了！
+
+== 6.3.1.2 求角情形 ==
+  英文术语：ambiguous case, SSA
+  国际定义：When you know two sides and an angle opposite one of them (SSA), the sine rule may give two possible angles, because sin θ = sin (180° − θ). Always check for a second solution.
+  例题：
+    例1：In triangle ABC, a = 10, b = 6, A = 30°. Find angle B.
+    解：sin B = b sin A / a = 6 sin 30° / 10 = 3/10 = 0.3 → B ≈ 17.5°; also B' = 180° − 17.5° = 162.5° (here A + B' > 180°, so only B ≈ 17.5° is valid).
+    例2：State why SSA can have two solutions.
+    解：sin θ = sin(180° − θ), so the same sine value gives two possible angles.
+    例3：Given sin B = 0.5, list the two possible values of B.
+    解：B = 30° or B = 150°.
+  国内对照：人教版 高一 必修五（拓展）
+  考点：求角；识别歧义情形
+  可视化：GeoGebra「Sine Rule」歧义
+  实验：无
+  易错点：SSA 可能有两解（需验证两角和 < 180°）
+  Spike提示词：已知 a=10, b=6, A=30°，B 有几个可能？
+  趣味叙事：Spike 摆两三角：「同一条件可能两个 B，别漏掉另一个尖角！」
+
+== 6.4.1.1 求边 ==
+  英文术语：cosine rule, a² = b² + c² − 2bc cos A
+  国际定义：To find a side when two sides and the included angle are known: a² = b² + c² − 2bc cos A, where A is the angle between sides b and c.
+  例题：
+    例1：State the cosine rule for finding side a.
+    解：a² = b² + c² − 2bc cos A.
+    例2：Find a when b = 5, c = 7, A = 60°.
+    解：a² = 25 + 49 − 2×5×7×cos 60° = 74 − 70×0.5 = 74 − 35 = 39 → a = √39 ≈ 6.24.
+    例3：Find a when b = 8, c = 8, A = 90°.
+    解：a² = 64 + 64 − 2×8×8×0 = 128 → a = √128 ≈ 11.3.
+  国内对照：人教版 高一 必修五（拓展）
+  考点：求边（Extended）
+  可视化：GeoGebra「Cosine Rule」余弦定理
+  实验：无
+  易错点：cos 前的系数是 2bc（含两已知边）
+  Spike提示词：三角形 b=5, c=7, A=60°，求 a
+  趣味叙事：Spike 叼余弦定理：a² = 25 + 49 − 70×0.5 = 39 → a = √39，方方正正！
+
+== 6.4.1.2 求角 ==
+  英文术语：cos A = (b² + c² − a²) / (2bc)
+  国际定义：To find an angle when all three sides are known, rearrange the cosine rule: cos A = (b² + c² − a²) / (2bc), then A = cos⁻¹ of that value.
+  例题：
+    例1：State the formula for cos A given three sides.
+    解：cos A = (b² + c² − a²) / (2bc).
+    例2：Find the largest angle of a triangle with sides 5, 7, 8.
+    解：Let a = 8 (largest). cos A = (5² + 7² − 8²) / (2×5×7) = (25 + 49 − 64) / 70 = 10/70 ≈ 0.1429 → A = cos⁻¹(0.1429) ≈ 81.8°.
+    例3：A triangle has sides 3, 4, 5. Find the angle opposite the side 5.
+    解：cos A = (9 + 16 − 25) / (2×3×4) = 0/24 = 0 → A = cos⁻¹(0) = 90°.
+  国内对照：人教版 高一 必修五（拓展）
+  考点：由三边求角（Extended）
+  可视化：GeoGebra「Cosine Rule」求角
+  实验：无
+  易错点：分母 2bc；最后取 cos⁻¹
+  Spike提示词：三边 5,7,8，求最大角？
+  趣味叙事：Spike 算：「cos A = 10/70，A ≈ 81.8°，最大的角朝 Jerry 瞪！」
+
+== 6.5.1.1 公式与适用 ==
+  英文术语：area of triangle = ½ab sin C
+  国际定义：The area of a triangle is ½ × (two sides) × sin(included angle): Area = ½ab sin C, where C is the angle between sides a and b.
+  例题：
+    例1：State the formula for the area given two sides and included angle.
+    解：Area = ½ab sin C.
+    例2：Find the area of a triangle with a = 5, b = 7, C = 30°.
+    解：Area = ½ × 5 × 7 × sin 30° = 17.5 × 0.5 = 8.75 cm².
+    例3：Find the area with a = 6, b = 8, C = 60°.
+    解：Area = ½ × 6 × 8 × sin 60° = 24 × (√3/2) = 12√3 ≈ 20.8 cm².
+  国内对照：人教版 高一 必修五（拓展）
+  考点：用 ½ab sin C 求面积（Extended）
+  可视化：GeoGebra「Triangle Area」
+  实验：无
+  易错点：sin C 是两边 a、b 的夹角
+  Spike提示词：a=5, b=7, C=30°，求面积
+  趣味叙事：Spike 叼 ½×5×7×sin30° = 8.75，省去找高的麻烦！
+
+== 6.5.1.2 应用 ==
+  英文术语：area = ½bh, area = ½ab sin C
+  国际定义：When the height is known use Area = ½ × base × height. When two sides and the included angle are known (but not the height), use Area = ½ab sin C.
+  例题：
+    例1：Find the area of a triangle with base 10 and height 6.
+    解：Area = ½ × 10 × 6 = 30 cm².
+    例2：Compare: a triangle with sides 6, 8 and included angle 60°. Find its area.
+    解：Area = ½ × 6 × 8 × sin 60° = 24 × (√3/2) = 12√3 ≈ 20.8 cm².
+    例3：State when ½ab sin C is more useful than ½bh.
+    解：When the height is not given but two sides and their included angle are known.
+  国内对照：人教版 高一 必修五（拓展）
+  考点：对比 A=½bh 与 ½ab sin C
+  可视化：GeoGebra「Triangle Area」
+  实验：无
+  易错点：C 必须是 a、b 的夹角
+  Spike提示词：两边 6、8 夹角 60°，面积？与 ½bh 比？
+  趣味叙事：Spike 比公式：「有夹角直接 ½ab sin C，省去找高，Jerry 偷懒成功！」
+
+== 6.6.1.1 两次应用 ==
+  英文术语：3D right-angled triangle, apply trig twice
+  国际定义：In 3D problems, identify the right-angled triangles and apply Pythagoras and/or trig ratios twice: first within one face, then between that result and a third dimension.
+  例题：
+    例1：A cube has side 5. Find the face diagonal.
+    解：d² = 5² + 5² = 50 → d = 5√2 ≈ 7.07.
+    例2：Find the space (body) diagonal of the same cube.
+    解：D² = (5√2)² + 5² = 50 + 25 = 75 → D = √75 = 5√3 ≈ 8.66.
+    例3：A cuboid is 3 × 4 × 12. Find the space diagonal.
+    解：First base diagonal = √(3² + 4²) = 5; then D = √(5² + 12²) = 13.
+  国内对照：人教版 高一 必修二（拓展）
+  考点：立方体/棱锥中的距离和仰角
+  可视化：GeoGebra 3D「3D Trig」
+  实验：无
+  易错点：找对中间对角线，分两步做
+  Spike提示词：立方体边长 5，求面对角线、体对角线
+  趣味叙事：Spike 叼立方体：面对角线 5√2，体对角线 5√3，钻进去迷路啦！
+
+== 6.6.1.2 仰角与俯角 ==
+  英文术语：angle of elevation, angle of depression
+  国际定义：The angle of elevation is the angle measured upwards from the horizontal to a point above. The angle of depression is measured downwards from the horizontal to a point below. The two angles are equal (alternate angles).
+  例题：
+    例1：A tower is 30 m tall and the horizontal distance to it is 40 m. Find the angle of elevation.
+    解：tan θ = 30/40 = 0.75 → θ = tan⁻¹(0.75) ≈ 36.9°.
+    例2：From the top of a 20 m cliff, the angle of depression to a boat is 30°. Find the horizontal distance.
+    解：tan 30° = 20 / d → d = 20 / tan 30° = 20 / 0.5774 ≈ 34.6 m.
+    例3：State the relation between the angle of elevation and the angle of depression.
+    解：They are equal (alternate angles between parallel lines).
+  国内对照：人教版 高一 必修二（拓展）
+  考点：解含仰/俯角的问题
+  可视化：GeoGebra 3D「3D Trig」仰俯角
+  实验：无
+  易错点：仰角俯角都相对水平线，不是相对垂直
+  Spike提示词：塔高 30m，水平距 40m，仰角？
+  趣味叙事：Spike 抬头：「tan θ = 30/40 = 0.75，θ ≈ 36.9°，Tom 仰脖子瞧！」
+
+== 6.7.1.1 sin 与 cos 图像 ==
+  英文术语：y = sin x, y = cos x, period 360°, amplitude 1
+  国际定义：y = sin x and y = cos x are waves with period 360° and amplitude 1. y = sin x passes through (0, 0); y = cos x passes through (0, 1). y = cos x is y = sin x shifted left by 90°.
+  例题：
+    例1：State the period and amplitude of y = sin x.
+    解：Period = 360°, amplitude = 1.
+    例2：Find the value of sin 90° and cos 0°.
+    解：sin 90° = 1; cos 0° = 1.
+    例3：State one point where y = sin x crosses the x-axis between 0° and 360°.
+    解：At 180° (and at 0°, 360°).
+  国内对照：人教版 高一 必修四
+  考点：画 sin/cos 图像（Extended）
+  可视化：GeoGebra「Trig Graphs」三角函数图
+  实验：无
+  易错点：周期 360°；sin 过原点，cos 过 (0,1)
+  Spike提示词：画 y = sin x 在 0°–360°，标 90°/270°
+  趣味叙事：Spike 叼 sin 曲线：波浪形，从 0 起跳，Tom 跟着上下跳！
+
+== 6.7.1.2 tan 图像 ==
+  英文术语：y = tan x, asymptotes at 90°, 270°, period 180°
+  国际定义：y = tan x has period 180° and is undefined at 90° and 270°, where it has vertical asymptotes. It passes through (0, 0) and increases through each branch.
+  例题：
+    例1：State the period of y = tan x.
+    解：180°.
+    例2：Why is tan 90° undefined?
+    解：tan x = sin x / cos x; cos 90° = 0, so division by zero is undefined.
+    例3：Find tan 45°.
+    解：tan 45° = 1.
+  国内对照：人教版 高一 必修四
+  考点：画 tan 图像（Extended）
+  可视化：GeoGebra「Trig Graphs」tan
+  实验：无
+  易错点：tan 在 90° 无定义；周期 180°
+  Spike提示词：y = tan x 在 0°–180° 有何特征？
+  趣味叙事：Spike 指断点：「tan 在 90° 冲上云霄（渐近线），别跨那根杆！」
+
+== 6.8.1.1 数值表 ==
+  英文术语：sin 30° = ½, cos 60° = ½, tan 45° = 1
+  国际定义：Exact values for 30°, 45°, 60°: sin 30° = ½, sin 45° = √2/2, sin 60° = √3/2; cos 30° = √3/2, cos 45° = √2/2, cos 60° = ½; tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.
+  例题：
+    例1：Write the exact value of sin 30°.
+    解：sin 30° = ½.
+    例2：Write the exact value of tan 60°.
+    解：tan 60° = √3.
+    例3：Find cos 45° + sin 45°.
+    解：√2/2 + √2/2 = √2.
+  国内对照：人教版 九下 特殊角
+  考点：记忆特殊角三角比
+  可视化：无
+  实验：无
+  易错点：sin 30 = cos 60 = ½；tan 45 = 1
+  Spike提示词：sin 30°, cos 45°, tan 60° 各是多少？
+  趣味叙事：Spike 叼表：30/45/60 各对应 ½/√2/2/√3，Jerry 背得溜！
+
+== 6.8.1.2 记忆法 ==
+  英文术语：√0 √1 √2 √3 /4, finger method
+  国际定义：For sin of 0°, 30°, 45°, 60°, 90°, the values follow √0/2, √1/2, √2/2, √3/2, √4/2. Cos values are the same list reversed. Tan = sin ÷ cos.
+  例题：
+    例1：Use the pattern to write sin 0°, sin 30°, sin 45°, sin 60°, sin 90°.
+    解：√0/2 = 0, √1/2 = ½, √2/2, √3/2, √4/2 = 1.
+    例2：State cos 30° using the reversed pattern.
+    解：cos 30° = sin 60° = √3/2.
+    例3：Find tan 45° using tan = sin ÷ cos.
+    解：tan 45° = (√2/2) / (√2/2) = 1.
+  国内对照：人教版 九下 特殊角
+  考点：快速写出精确值
+  可视化：无
+  实验：无
+  易错点：sin 与 cos 在 30/60 互换；45° 两者相同
+  Spike提示词：用口诀写出 sin 0°/30°/45°/60°/90°
+  趣味叙事：Spike 伸手指：「0,1,2,3,4 开方除以 2，sin 值一排溜，Jerry 秒记！」
