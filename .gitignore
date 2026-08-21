@@ -33,3 +33,7 @@ web/vite.config.ts.timestamp-*.mjs
 .env
 .env.*
 !.env.example
+
+# Build / generated outputs
+output/
+dist/

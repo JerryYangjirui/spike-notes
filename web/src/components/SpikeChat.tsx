@@ -43,11 +43,28 @@ export default function SpikeChat() {
   /** Status of the /api/spike backend — drives header badge. null = unprobed. */
   const [backend, setBackend] = useState<
     | { mode: 'llm'; provider: string }
+    | { mode: 'dify'; provider: string }
     | { mode: 'mock'; provider: string }
     | { mode: 'unreachable'; provider: null }
     | null
   >(null);
+  /** Dify conversation id (multi-turn). Starts empty, filled after first reply. */
+  const [convId, setConvId] = useState('');
   const scrollRef = useRef<HTMLDivElement>(null);
+
+  // 浏览器本地匿名标识（不收集 PII，仅用于 Dify 多轮上下文）。
+  function getAnonymousUid(): string {
+    if (typeof window === 'undefined') return 'spike-anon';
+    const KEY = 'spike_anon_uid';
+    let v = window.localStorage.getItem(KEY);
+    if (!v) {
+      v = (crypto as Crypto & { randomUUID?: () => string }).randomUUID
+        ? (crypto as Crypto & { randomUUID: () => string }).randomUUID()
+        : 'uid-' + Math.random().toString(36).slice(2);
+      window.localStorage.setItem(KEY, v);
+    }
+    return v;
+  }
 
   useEffect(() => {
     if (scrollRef.current) {
@@ -96,11 +113,18 @@ export default function SpikeChat() {
       const res = await fetch('/api/spike', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: text, subject, history }),
+        body: JSON.stringify({
+          message: text,
+          subject,
+          history,
+          userId: getAnonymousUid(),
+          conversationId: convId,
+        }),
       });
       if (!res.ok) throw new Error(`status ${res.status}`);
       const data = await res.json();
       setDemoMode(data.mode === 'mock');
+      if (data.conversationId) setConvId(data.conversationId);
       setMessages((m) => [...m, { role: 'assistant', content: data.reply }]);
     } catch {
       // 本地预览无后端 / 网络失败 → 客户端离线 mock
@@ -164,6 +188,20 @@ export default function SpikeChat() {
                 IGCSE CAIE 2025–2026
               </Typography>
             </Box>
+            {backend?.mode === 'dify' && (
+              <Chip
+                size="small"
+                label="Dify · RAG"
+                sx={{
+                  bgcolor: '#8B5CF6',
+                  color: '#fff',
+                  fontSize: 10,
+                  fontWeight: 800,
+                  height: 20,
+                  '& .MuiChip-label': { px: 0.75 },
+                }}
+              />
+            )}
             {backend?.mode === 'llm' && (
               <Chip
                 size="small"
