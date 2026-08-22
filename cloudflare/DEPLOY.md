@@ -170,6 +170,7 @@ Spike AI 后端在 **Cloudflare Worker 端**强制执行三道闸，前端绕过
 | `SPIKE_LLM_MODEL` | 留空用默认 | `glm-4-flash` |
 | `SPIKE_DIFY_BASE_URL` | 默认 `https://api.dify.ai` | — |
 | `SPIKE_DIFY_API_KEY` | backend=dify 时必填 | `app-xxxx` |
+| `SPIKE_IMAGE_API_KEY` | 配了后 `POST /image` 用 CogView-3 生成助记漫画；未配则前端回退占位图 | `xxxx`（与 LLM Key 同值） |
 
 前端只需两个构建变量：
 - `VITE_SPIKE_API_URL`（Worker 公网地址，Spike 对话）
