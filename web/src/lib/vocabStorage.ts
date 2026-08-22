@@ -121,11 +121,6 @@ export class VocabStore {
     return { ...this.data.plan };
   }
 
-  /** Export the 错词本 as a downloadable JSON string. */
-  exportWrongJson(): string {
-    return JSON.stringify(this.wrongWords(), null, 2);
-  }
-
   /** Rough estimate of bytes used (UTF-16 length). */
   estimateBytes(): number {
     return JSON.stringify(this.data).length * 2;

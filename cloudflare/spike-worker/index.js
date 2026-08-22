@@ -18,6 +18,7 @@
  *   SPIKE_LLM_MODEL      可选，Provider 默认已填
  *   SPIKE_DIFY_BASE_URL  可选，默认 https://api.dify.ai
  *   SPIKE_DIFY_API_KEY   backend=dify 时必填
+ *   SPIKE_IMAGE_API_KEY 可选，配了后 POST /image 用 CogView-3 生成助记漫画；未配则 /image 返回 {error:'unavailable'}，前端回退占位图
  *   SPIKE_KV             可选，KV 命名空间绑定（用于每日配额计数）；未绑则配额不限
  *   SPIKE_D1             可选，D1 数据库绑定（用于匿名学习统计）；未绑则 /analytics 静默失败、/stats 显示空
  *   SPIKE_STATS_USERNAME 可选，配了后 /stats 与 GET /analytics 读端点需 HTTP Basic Auth；未配则读端点公开
@@ -326,6 +327,66 @@ async function handleSpike(body, env) {
   }
 }
 
+// —— 助记配图：POST /image 调 CogView-3 生成 Tom&Jerry 风格单词漫画 ——
+// 无 SPIKE_IMAGE_API_KEY 或任意失败 → 返回 { error: 'unavailable' }，前端自动回退占位图。
+// 成功时把图片内联为 data URL（避免 CogView CDN 的 URL 过期 / 防盗链导致 <img> 加载失败）。
+const COGVIEW_URL = 'https://open.bigmodel.cn/api/paas/v4/images/generations';
+
+function buildImagePrompt(word) {
+  const w = String(word || '').trim().slice(0, 40);
+  if (!w) return null;
+  return `Tom and Jerry 卡通风格插画，用幽默夸张的视觉双关表现英语单词「${w}」的含义，明快色彩，简洁构图，画面中不要出现任何文字。`;
+}
+
+// Uint8Array → base64（分块避免 apply 调用栈溢出）
+function bytesToBase64(bytes) {
+  let binary = '';
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) {
+    binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+  }
+  return btoa(binary);
+}
+
+async function handleImagePost(request, env, cors) {
+  let body = {};
+  try { body = await request.json(); } catch { body = {}; }
+  const prompt = buildImagePrompt(body.word);
+  const apiKey = env.SPIKE_IMAGE_API_KEY;
+  if (!prompt || !apiKey) {
+    return new Response(JSON.stringify({ error: 'unavailable' }), { status: 200, headers: cors });
+  }
+  try {
+    const r = await fetch(COGVIEW_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
+      body: JSON.stringify({ model: 'cogview-3-flash', prompt, size: '1024x1024' }),
+    });
+    if (!r.ok) {
+      const txt = await r.text();
+      console.error('[spike-worker] CogView 错误:', r.status, txt.slice(0, 200));
+      return new Response(JSON.stringify({ error: 'unavailable' }), { status: 200, headers: cors });
+    }
+    const data = await r.json();
+    const remoteUrl = data?.data?.[0]?.url;
+    if (!remoteUrl) {
+      return new Response(JSON.stringify({ error: 'unavailable' }), { status: 200, headers: cors });
+    }
+    // 拉取图片字节并内联为 data URL（自包含、不过期）
+    const imgResp = await fetch(remoteUrl);
+    if (!imgResp.ok) {
+      return new Response(JSON.stringify({ error: 'unavailable' }), { status: 200, headers: cors });
+    }
+    const buf = await imgResp.arrayBuffer();
+    const mime = (imgResp.headers.get('content-type') || 'image/png').split(';')[0];
+    const dataUrl = `data:${mime};base64,${bytesToBase64(new Uint8Array(buf))}`;
+    return new Response(JSON.stringify({ url: dataUrl }), { status: 200, headers: cors });
+  } catch (e) {
+    console.error('[spike-worker] CogView 请求失败:', e);
+    return new Response(JSON.stringify({ error: 'unavailable' }), { status: 200, headers: cors });
+  }
+}
+
 // —— 匿名学习统计（埋点）：POST /analytics 写入 D1，GET /analytics 与 /stats 读聚合 ——
 // 与 web/api/analytics.ts（Vercel 版）接口契约一致，合规底线相同：
 //   - 不记录 PII；来源仅取 referer 的 origin 再做 sha256 截断 16 位，不可逆
@@ -558,6 +619,15 @@ export default {
     try {
       path = new URL(request.url).pathname.replace(/\/+$/, '') || '/';
     } catch { /* 保持默认 */ }
+
+    // 助记配图：POST /image 生成 CogView-3 漫画
+    if (path === '/image') {
+      if (method !== 'POST') {
+        return new Response(JSON.stringify({ error: 'Method Not Allowed' }), { status: 405, headers: cors });
+      }
+      return handleImagePost(request, env, cors);
+    }
+
     if (path === '/analytics' || path === '/stats') {
       if (path === '/analytics' && method === 'POST') {
         // POST 写端点保持开放（让前端能正常埋点）

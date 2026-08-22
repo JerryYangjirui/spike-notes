@@ -4,13 +4,40 @@ import { Box } from '@mui/material';
 /**
  * Tom & Jerry-style mnemonic image for a word.
  *
- * Tries the backend proxy `POST /api/image { word }` (zhipu CogView-3 per
- * PLAN_stage5 §七补). On any failure, `error:'unavailable'`, or missing key,
- * it gracefully falls back to a hand-drawn Spike (bull terrier) SVG placeholder
- * so the dictionary page never shows a broken image.
+ * Tries the backend proxy `POST {IMAGE_API}/image { word }` (zhipu CogView-3).
+ * `IMAGE_API` 默认复用 Spike 后端（VITE_SPIKE_API_URL），回退到同源 /api/image
+ * （Vercel Functions）。生成结果按词缓存到 localStorage，避免重复调用。
+ * 任意失败、error:'unavailable'、缺 key、或无缓存时 → 回退手绘 Spike 占位图。
  */
 
+// 助记图后端地址：优先走 Spike 的 Worker（已配 CogView key），否则同源 /api/image
+const IMAGE_API = ((import.meta as any).env?.VITE_SPIKE_API_URL || '/api').replace(/\/$/, '');
+const CACHE_KEY = 'spike_mnemonic_cache_v1';
+
 type Status = 'loading' | 'ok' | 'fallback';
+
+function readCache(): Record<string, string> {
+  try {
+    return JSON.parse(localStorage.getItem(CACHE_KEY) || '{}');
+  } catch {
+    return {};
+  }
+}
+
+function writeCache(word: string, url: string) {
+  try {
+    const cache = readCache();
+    cache[word] = url;
+    // 控制体积：最多保留 200 词
+    const keys = Object.keys(cache);
+    if (keys.length > 200) {
+      for (const k of keys.slice(0, keys.length - 200)) delete cache[k];
+    }
+    localStorage.setItem(CACHE_KEY, JSON.stringify(cache));
+  } catch {
+    /* 忽略写入失败（隐私模式 / 配额） */
+  }
+}
 
 /** Original hand-drawn Spike placeholder — no external asset, no copyright risk. */
 function SpikePlaceholder({ word }: { word: string }) {
@@ -73,7 +100,17 @@ export default function SpikeMnemonic({ word, height = 220 }: SpikeMnemonicProps
     setStatus('loading');
     setImgUrl('');
 
-    fetch('/api/image', {
+    // 命中缓存 → 直接显示（不重复请求）
+    const cached = readCache()[word];
+    if (cached) {
+      setImgUrl(cached);
+      setStatus('ok');
+      return () => {
+        cancelled = true;
+      };
+    }
+
+    fetch(`${IMAGE_API}/image`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ word }),
@@ -84,6 +121,7 @@ export default function SpikeMnemonic({ word, height = 220 }: SpikeMnemonicProps
         if (data.error === 'unavailable' || !data.url) {
           setStatus('fallback');
         } else {
+          writeCache(word, data.url);
           setImgUrl(data.url);
           setStatus('ok');
         }
