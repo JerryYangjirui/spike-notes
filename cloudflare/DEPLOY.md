@@ -4,12 +4,18 @@
 
 ```
 浏览器 ──▶ Cloudflare Pages（托管 web/dist，*.pages.dev）
-              └─POST /api/spike─▶ Cloudflare Worker（spike-api，*.workers.dev）
-                                   ├─ 有 Key → 直连 GLM-4-Flash / Dify
-                                   └─ 无 Key → 内联演示模式（不报错）
+              ├─POST /api/spike─▶ Cloudflare Worker（spike-api，*.workers.dev）
+              │                    ├─ 有 Key → 直连 GLM-4-Flash / Dify
+              │                    ├─ 无 Key → 内联演示模式（不报错）
+              │                    └─ 三道闸：隐私同意 / 主题限制 / 每日 15 条配额（KV 计数）
+              └─POST /analytics─▶ 同一 Worker（埋点）
+                                   ├─ POST /analytics 写 D1（pageview / vocab_studied 等匿名事件）
+                                   └─ GET  /analytics 读聚合（/stats 页展示）
 ```
 
-前端通过构建变量 `VITE_SPIKE_API_URL` 指向 Worker URL；未配置自动回退 `/api/spike`（本地/Vercel 场景）。
+前端通过构建变量指向 Worker URL；未配置自动回退本地路径：
+- `VITE_SPIKE_API_URL` → `https://spike-api.<子域>.workers.dev`（Spike 对话，回退 `/api/spike`）
+- `VITE_ANALYTICS_API_URL` → `https://spike-api.<子域>.workers.dev/analytics`（匿名统计，回退 `/api/analytics`）
 
 ---
 
@@ -51,7 +57,13 @@
    - 变量名填 **`SPIKE_KV`**；下方选「**创建新的**」命名空间，名称随意（如 `spike-limits`）
    - 保存后 Worker 自动重新部署
    - 若不想用 KV：不绑 `SPIKE_KV` 也能跑，只是每日 15 条配额**不生效**（仅前端软提示），建议绑定以真正限制资源
-5. Worker 会拿到公网地址：**`https://spike-api.<你的子域>.workers.dev`** ← 复制这个，下一步用
+5. **（推荐）创建 D1 数据库用于「匿名学习统计」**（埋点 /analytics + /stats 看板需要）：
+   - 控制台左侧 **「Workers & Pages」→ `spike-api` → 「设置」→「绑定」→「添加」→ 选「D1 数据库」**
+   - 变量名填 **`SPIKE_D1`**；下方选「**创建新的**」数据库，名称 `spike-analytics`（或随意）
+   - 保存后 Worker 自动重新部署
+   - 首次写入会自动建表（`CREATE TABLE IF NOT EXISTS events ...`），无需手工 SQL
+   - 不绑 D1 也能跑，只是埋点静默失败、/stats 看板显示「暂无数据」（不报错）
+6. Worker 会拿到公网地址：**`https://spike-api.<你的子域>.workers.dev`** ← 复制这个，下一步用
 
 > 添加/修改环境变量或绑定后，Worker 会自动重新部署，无需手动。
 
@@ -59,15 +71,20 @@
 
 ## 四、把前端指到 Worker（重构建 + 重新上传）
 
-1. 告诉我你的 Worker 地址，我帮你带 `VITE_SPIKE_API_URL` 重新构建一份 `dist/`（或本地自己跑）：
+1. 本地构建，注入两个环境变量（Worker 地址）与 `VITE_ANALYTICS_API_URL`（Worker 的 /analytics 路径）：
 
    ```bash
    cd web
-   VITE_SPIKE_API_URL="https://spike-api.<你的子域>.workers.dev" npm run build
+   VITE_SPIKE_API_URL="https://spike-api.<你的子域>.workers.dev" \
+   VITE_ANALYTICS_API_URL="https://spike-api.<你的子域>.workers.dev/analytics" \
+   npm run build
    ```
 
 2. 回到 Pages `spike-notes` → **「直接上传」** 新 `dist/` 覆盖
 3. 打开网站 → Spike 聊天框头部徽章应显示 **`LLM · zhipu`**（没配 Key 则显示「演示模式」，不报错）
+4. 打开 **`/stats` 页** → 应看到「累计访问 / 总背词 / 学科分布 / 近 30 天趋势」（埋点数据由 D1 聚合，真实匿名）
+
+> 埋点默认只在用户同意 Cookie 且未开 DNT 时上报（前端 `analytics.ts` 双保险），后端再次校验 DNT 头并丢弃。
 
 ---
 
@@ -96,6 +113,18 @@ curl -X POST https://spike-api.<你的子域>.workers.dev \
   -H "Content-Type: application/json" \
   -d '{"message":"给我写一首诗","userId":"u","consent":true}'
 # 期望：{"reply":"...","mode":"blocked","reason":"topic"}
+
+# 5) 埋点写入（匿名事件 → D1）
+curl -X POST https://spike-api.<你的子域>.workers.dev/analytics \
+  -H "Content-Type: application/json" \
+  -d '{"type":"pageview","payload":{"path":"/subject/0580"}}'
+# 期望：{"ok":true}
+
+# 6) 聚合看板（/stats 页同源数据）
+curl https://spike-api.<你的子域>.workers.dev/stats
+# 期望：{"totalPageviews":N,"totalStudied":N,
+#        "bySubject":{"math":N,"physics":N,"chem":N},
+#        "last30d":[{"date":"2026-08-21","count":N},...],"d1Ready":true}
 ```
 
 ---
@@ -124,6 +153,7 @@ Spike AI 后端在 **Cloudflare Worker 端**强制执行三道闸，前端绕过
 |---|---|
 | Cloudflare Pages | 无限站点，每月 500 次构建，无流量限制 |
 | Cloudflare Workers | 每天 100,000 次请求 |
+| Cloudflare D1 | 5 GB 存储、每天 500 万行读、10 万行写（个人站用不完）|
 
 学习/申请展示站完全用不完。自定义域名（如 `spikenotes.dev`）后续可随时绑，**无需备案**（Cloudflare 服务器在海外）。
 
@@ -141,4 +171,6 @@ Spike AI 后端在 **Cloudflare Worker 端**强制执行三道闸，前端绕过
 | `SPIKE_DIFY_BASE_URL` | 默认 `https://api.dify.ai` | — |
 | `SPIKE_DIFY_API_KEY` | backend=dify 时必填 | `app-xxxx` |
 
-前端只需一个：`VITE_SPIKE_API_URL`（Worker 公网地址）。
+前端只需两个构建变量：
+- `VITE_SPIKE_API_URL`（Worker 公网地址，Spike 对话）
+- `VITE_ANALYTICS_API_URL`（Worker 公网地址 + `/analytics`，匿名统计）

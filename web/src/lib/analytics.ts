@@ -17,6 +17,25 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { shouldTrack } from '../components/CookieConsent';
 
+/**
+ * 埋点后端地址（可配置）：
+ *   - 构建时注入 VITE_ANALYTICS_API_URL（填 Cloudflare Worker 的**域名 base**，
+ *     例如 https://spike-api.xxx.workers.dev，不要带 /analytics 后缀）；
+ *   - 未配置 → 回退到 Vercel/本地 Functions（/api/analytics）。
+ *
+ * 写端点（POST 上报）走 /analytics；读端点（GET 聚合看板）走 /stats。
+ * 两者在 Cloudflare 场景分别指向 <base>/analytics 与 <base>/stats。
+ */
+const ANALYTICS_BASE =
+  ((import.meta.env.VITE_ANALYTICS_API_URL as string | undefined) || '').replace(/\/$/, '');
+
+/** 上报写入端点（POST）。 */
+export const ANALYTICS_WRITE_API = ANALYTICS_BASE ? `${ANALYTICS_BASE}/analytics` : '/api/analytics';
+/** 聚合看板读取端点（GET）。Cloudflare 走 /stats，Vercel/本地回退 /api/analytics（其 GET 即聚合）。 */
+export const ANALYTICS_READ_API = ANALYTICS_BASE ? `${ANALYTICS_BASE}/stats` : '/api/analytics';
+/** 兼容旧引用（SpikeChat/埋点默认走写端点）。 */
+export const ANALYTICS_API = ANALYTICS_WRITE_API;
+
 /** 浏览器是否声明 Do-Not-Track。 */
 function respectDNT(): boolean {
   if (typeof navigator === 'undefined') return false;
@@ -39,7 +58,7 @@ export function track(type: string, payload?: Record<string, unknown>): void {
   if (typeof window === 'undefined') return;
 
   try {
-    fetch('/api/analytics', {
+    fetch(ANALYTICS_WRITE_API, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ type, payload: payload ?? {} }),

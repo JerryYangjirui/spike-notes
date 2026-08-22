@@ -19,6 +19,9 @@
  *   SPIKE_DIFY_BASE_URL  可选，默认 https://api.dify.ai
  *   SPIKE_DIFY_API_KEY   backend=dify 时必填
  *   SPIKE_KV             可选，KV 命名空间绑定（用于每日配额计数）；未绑则配额不限
+ *   SPIKE_D1             可选，D1 数据库绑定（用于匿名学习统计）；未绑则 /analytics 静默失败、/stats 显示空
+ *   SPIKE_STATS_USERNAME 可选，配了后 /stats 与 GET /analytics 读端点需 HTTP Basic Auth；未配则读端点公开
+ *   SPIKE_STATS_PASSWORD 可选，配合 SPIKE_STATS_USERNAME（强烈建议作为「加密」secret 配置）
  *
  * 三道强制闸门（必须在后端执行，前端绕过无效）：
  *   1) 隐私同意：body.consent !== true → 直接拒绝，不调任何后端（合规，未成年人保护）
@@ -323,6 +326,197 @@ async function handleSpike(body, env) {
   }
 }
 
+// —— 匿名学习统计（埋点）：POST /analytics 写入 D1，GET /analytics 与 /stats 读聚合 ——
+// 与 web/api/analytics.ts（Vercel 版）接口契约一致，合规底线相同：
+//   - 不记录 PII；来源仅取 referer 的 origin 再做 sha256 截断 16 位，不可逆
+//   - 尊重 DNT 头与 body.consent==='denied'
+//   - D1 未绑定（env.SPIKE_D1 不存在）时静默降级，不阻塞主功能
+const ANALYTICS_TABLE = `CREATE TABLE IF NOT EXISTS events (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  ts INTEGER NOT NULL,
+  date TEXT NOT NULL,
+  type TEXT NOT NULL,
+  subject TEXT,
+  source TEXT
+)`;
+
+function normalizeSubject(raw) {
+  if (typeof raw !== 'string') return null;
+  const s = raw.toLowerCase();
+  if (s.includes('math') || s.includes('0580')) return 'math';
+  if (s.includes('phys') || s.includes('0625')) return 'physics';
+  if (s.includes('chem') || s.includes('0620')) return 'chem';
+  return null;
+}
+
+function requestDnt(request, body) {
+  const dnt = request.headers.get('dnt');
+  if (dnt === '1' || dnt === 'true') return true;
+  if (body && body.consent === 'denied') return true;
+  return false;
+}
+
+function coarseSource(request) {
+  const referer = request.headers.get('referer') || '';
+  if (!referer) return 'direct';
+  try {
+    return new URL(referer).origin; // 仅协议+主机，丢弃路径与查询参数
+  } catch {
+    return 'direct';
+  }
+}
+
+async function hash16(text) {
+  try {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    const arr = new Uint8Array(buf);
+    return Array.from(arr.slice(0, 8))
+      .map((b) => b.toString(16).padStart(2, '0'))
+      .join('');
+  } catch {
+    return 'anon';
+  }
+}
+
+// —— /stats 读端点的 HTTP Basic Auth ——
+// 环境变量（secret）：SPIKE_STATS_USERNAME / SPIKE_STATS_PASSWORD
+// 未配置 → 保持公开（向后兼容，老 deploy 不受影响）
+// 配置了 → 拒绝匿名访问，返回 401 + WWW-Authenticate，浏览器自动弹原生认证框
+function ctEqual(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string') return false;
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+
+function statsUnauthorized() {
+  return new Response('Authentication required to view Stats', {
+    status: 401,
+    headers: {
+      'WWW-Authenticate': 'Basic realm="SpikeNotes Stats", charset="UTF-8"',
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Methods': 'GET,POST,OPTIONS',
+      'Access-Control-Allow-Headers': 'Content-Type,Authorization',
+      'Content-Type': 'text/plain; charset=utf-8',
+    },
+  });
+}
+
+async function checkStatsAuth(request, env) {
+  const expectedUser = env.SPIKE_STATS_USERNAME;
+  const expectedPass = env.SPIKE_STATS_PASSWORD;
+  if (!expectedUser || !expectedPass) return true; // 未配置即公开
+  const header = request.headers.get('authorization') || '';
+  if (!header.toLowerCase().startsWith('basic ')) return false;
+  let decoded = '';
+  try {
+    decoded = atob(header.slice(6));
+  } catch {
+    return false;
+  }
+  const idx = decoded.indexOf(':');
+  if (idx < 0) return false;
+  const u = decoded.slice(0, idx);
+  const p = decoded.slice(idx + 1);
+  return ctEqual(u, expectedUser) && ctEqual(p, expectedPass);
+}
+
+function empty30d() {
+  const out = [];
+  const now = new Date();
+  for (let i = 29; i >= 0; i--) {
+    const d = new Date(now.getTime() - i * 86400000);
+    out.push({ date: d.toISOString().slice(0, 10), count: 0 });
+  }
+  return out;
+}
+
+function buildLast30d(rows) {
+  const counts = new Map();
+  for (const r of rows || []) counts.set(r.date, r.n || 0);
+  const now = new Date();
+  const out = [];
+  for (let i = 29; i >= 0; i--) {
+    const d = new Date(now.getTime() - i * 86400000);
+    const key = d.toISOString().slice(0, 10);
+    out.push({ date: key, count: counts.get(key) || 0 });
+  }
+  return out;
+}
+
+async function handleAnalyticsPost(request, env, cors) {
+  if (!env.SPIKE_D1) {
+    return new Response(JSON.stringify({ ok: false, error: 'd1_not_configured' }), { status: 200, headers: cors });
+  }
+  let body = {};
+  try {
+    body = await request.json();
+  } catch {
+    body = {};
+  }
+  const type = typeof body.type === 'string' ? body.type.slice(0, 60) : '';
+  if (!type) {
+    return new Response(JSON.stringify({ error: 'missing "type"' }), { status: 400, headers: cors });
+  }
+  if (requestDnt(request, body)) {
+    return new Response(JSON.stringify({ ok: true, discarded: true }), { status: 200, headers: cors });
+  }
+  const payload = body.payload && typeof body.payload === 'object' ? body.payload : {};
+  const now = new Date();
+  const subject = normalizeSubject(payload.subject);
+  const source = await hash16(coarseSource(request));
+  try {
+    await env.SPIKE_D1.prepare(ANALYTICS_TABLE).run();
+    await env.SPIKE_D1.prepare('INSERT INTO events (ts, date, type, subject, source) VALUES (?, ?, ?, ?, ?)')
+      .bind(now.getTime(), now.toISOString().slice(0, 10), type, subject, source)
+      .run();
+    return new Response(JSON.stringify({ ok: true }), { status: 200, headers: cors });
+  } catch (e) {
+    console.error('[spike-worker] analytics insert failed:', e);
+    return new Response(JSON.stringify({ ok: false, error: 'insert_failed' }), { status: 200, headers: cors });
+  }
+}
+
+async function handleStatsGet(env, cors) {
+  const empty = { totalPageviews: 0, totalStudied: 0, bySubject: { math: 0, physics: 0, chem: 0 }, last30d: empty30d(), d1Ready: false };
+  if (!env.SPIKE_D1) {
+    return new Response(JSON.stringify(empty), { status: 200, headers: cors });
+  }
+  try {
+    await env.SPIKE_D1.prepare(ANALYTICS_TABLE).run();
+    const pv = await env.SPIKE_D1.prepare("SELECT COUNT(*) AS n FROM events WHERE type = 'pageview'").first();
+    const studied = await env.SPIKE_D1.prepare(
+      "SELECT subject, COUNT(*) AS n FROM events WHERE type = 'vocab_studied' GROUP BY subject"
+    ).all();
+    const daily = await env.SPIKE_D1.prepare(
+      'SELECT date, COUNT(*) AS n FROM events GROUP BY date ORDER BY date DESC LIMIT 30'
+    ).all();
+
+    const bySubject = { math: 0, physics: 0, chem: 0 };
+    for (const row of studied.results || []) {
+      if (row.subject === 'math') bySubject.math = row.n;
+      else if (row.subject === 'physics') bySubject.physics = row.n;
+      else if (row.subject === 'chem') bySubject.chem = row.n;
+    }
+    const totalStudied = bySubject.math + bySubject.physics + bySubject.chem;
+
+    return new Response(
+      JSON.stringify({
+        totalPageviews: pv && pv.n ? pv.n : 0,
+        totalStudied,
+        bySubject,
+        last30d: buildLast30d(daily.results || []),
+        d1Ready: true,
+      }),
+      { status: 200, headers: cors }
+    );
+  } catch (e) {
+    console.error('[spike-worker] stats failed:', e);
+    return new Response(JSON.stringify({ ...empty, error: 'stats_failed' }), { status: 200, headers: cors });
+  }
+}
+
 // —— 状态探测（GET 返回当前模式 + 每日配额，供前端头部徽章显示）——
 async function statusPayload(env, uid) {
   const backend = resolveBackend(env);
@@ -357,6 +551,26 @@ export default {
     // CORS 预检
     if (method === 'OPTIONS') {
       return new Response(null, { status: 204, headers: cors });
+    }
+
+    // 路径路由：/analytics（POST 写入 / GET 聚合）与 /stats（聚合别名）走埋点统计
+    let path = '/';
+    try {
+      path = new URL(request.url).pathname.replace(/\/+$/, '') || '/';
+    } catch { /* 保持默认 */ }
+    if (path === '/analytics' || path === '/stats') {
+      if (path === '/analytics' && method === 'POST') {
+        // POST 写端点保持开放（让前端能正常埋点）
+        return handleAnalyticsPost(request, env, cors);
+      }
+      if (method === 'GET') {
+        // 读端点（GET /analytics 与 GET /stats）受 Basic Auth 保护
+        if (!(await checkStatsAuth(request, env))) {
+          return statsUnauthorized();
+        }
+        return handleStatsGet(env, cors);
+      }
+      return new Response(JSON.stringify({ error: 'Method Not Allowed' }), { status: 405, headers: cors });
     }
 
     // GET → 状态探测（uid 来自 query，用于查剩余配额）

@@ -19,7 +19,15 @@ workers_dev = true
 # 替换下面的 id 为 `wrangler kv namespace create SPIKE_KV` 返回的 id。
 [[kv_namespaces]]
 binding = "SPIKE_KV"
-id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+id = "323d3b5e0b9c417d864e620a32fc48f9"
+
+# 匿名学习统计（埋点）用的 D1 数据库。
+# database_id 为 `wrangler d1 create spike-analytics` 返回的 id。
+# 首次写入会自动建表（`CREATE TABLE IF NOT EXISTS events ...`），无需手工 SQL。
+[[d1_databases]]
+binding = "SPIKE_D1"
+database_name = "spike-analytics"
+database_id = "9f5b3d14-62bf-4476-a9bf-e201d785c330"
 
 # 非机密变量可写在这里（示例）：
 # [vars]

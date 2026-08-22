@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Box,
   Container,
@@ -7,6 +7,7 @@ import {
   Typography,
   CircularProgress,
 } from '@mui/material';
+import { ANALYTICS_READ_API } from '../lib/analytics';
 
 interface AnalyticsAgg {
   totalPageviews: number;
@@ -180,19 +181,45 @@ function StatCard({ label, value, sub }: { label: string; value: number | string
 
 /**
  * 公开数据看板 /stats：展示真实匿名学习聚合数据。
- * 数据由 GET /api/analytics 现算，绝不编造。
+ * 数据由 GET <base>/stats 现算，绝不编造。
+ *
+ * 访问保护（可选）：若 Worker 部署时配置了 SPIKE_STATS_USERNAME/PASSWORD，
+ * 则读端点需 HTTP Basic Auth。纯前端 fetch 无法自动弹系统密码框，因此这里
+ * 提供一个密码输入框（用户名固定 admin）。未开启 Auth 时无需密码即可直接看。
  */
+const STATS_USER = 'admin';
+const PWD_KEY = 'spike_stats_pwd';
+
 export default function StatsPage() {
   const [data, setData] = useState<AnalyticsAgg | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
+  const [needAuth, setNeedAuth] = useState(false);
+  const [pwdInput, setPwdInput] = useState('');
+  const [pwd, setPwd] = useState<string>(() => sessionStorage.getItem(PWD_KEY) || '');
 
-  useEffect(() => {
+  const load = useCallback((password: string) => {
+    setLoading(true);
+    setError(false);
+    const headers: Record<string, string> = {};
+    if (password) {
+      headers['Authorization'] = 'Basic ' + btoa(`${STATS_USER}:${password}`);
+    }
     let alive = true;
-    fetch('/api/analytics')
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error('bad status'))))
-      .then((d: AnalyticsAgg) => {
-        if (alive) setData(d);
+    fetch(ANALYTICS_READ_API, { headers })
+      .then((r) => {
+        if (r.status === 401) {
+          setNeedAuth(true);
+          return null;
+        }
+        if (!r.ok) return Promise.reject(new Error('bad status'));
+        return r.json();
+      })
+      .then((d: AnalyticsAgg | null) => {
+        if (alive && d) {
+          setData(d);
+          setNeedAuth(false);
+        }
       })
       .catch(() => {
         if (alive) setError(true);
@@ -204,6 +231,15 @@ export default function StatsPage() {
       alive = false;
     };
   }, []);
+
+  useEffect(() => {
+    load(pwd);
+  }, [load, pwd]);
+
+  const unlock = () => {
+    sessionStorage.setItem(PWD_KEY, pwdInput);
+    setPwd(pwdInput);
+  };
 
   const totalBySubject = useMemo(
     () => (data ? data.bySubject.math + data.bySubject.physics + data.bySubject.chem : 0),
@@ -217,7 +253,7 @@ export default function StatsPage() {
           学习数据看板 · Stats
         </Typography>
         <Typography variant="body2" sx={{ color: 'text.secondary', mt: 0.5 }}>
-          真实、匿名的 SpikeNotes 学习统计 —— 仅聚合，不含任何个人信息，可作为大学申请素材。
+          真实、匿名的 SpikeNotes 学习统计 —— 仅聚合，不含任何个人信息。
         </Typography>
       </Box>
 
@@ -227,7 +263,37 @@ export default function StatsPage() {
         </Box>
       )}
 
-      {error && !loading && (
+      {needAuth && !loading && (
+        <Paper
+          elevation={0}
+          sx={{ p: 4, textAlign: 'center', border: '1px solid', borderColor: 'divider', maxWidth: 420, mx: 'auto' }}
+        >
+          <Typography sx={{ fontWeight: 700, mb: 1 }}>需要访问密码</Typography>
+          <Typography variant="body2" sx={{ color: 'text.secondary', mb: 2 }}>
+            该看板已启用保护。用户名固定为 <code>admin</code>，请输入你部署时设置的统计密码。
+          </Typography>
+          <Stack direction="row" spacing={1} sx={{ justifyContent: 'center' }}>
+            <input
+              type="password"
+              value={pwdInput}
+              onChange={(e) => setPwdInput(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') unlock();
+              }}
+              placeholder="统计密码"
+              style={{ padding: '8px 12px', borderRadius: 8, border: '1px solid #ccc', fontSize: 14 }}
+            />
+            <button
+              onClick={unlock}
+              style={{ padding: '8px 16px', borderRadius: 8, border: 'none', background: BRAND, color: '#fff', fontWeight: 700, cursor: 'pointer' }}
+            >
+              查看
+            </button>
+          </Stack>
+        </Paper>
+      )}
+
+      {error && !loading && !needAuth && (
         <Paper
           elevation={0}
           sx={{ p: 4, textAlign: 'center', border: '1px dashed', borderColor: 'divider' }}
@@ -263,7 +329,7 @@ export default function StatsPage() {
           </Stack>
 
           <Typography variant="caption" sx={{ color: 'text.disabled' }}>
-            * 数据为真实匿名聚合；MVP 阶段使用 Serverless 临时存储，冷启动可能使计数归零，生产将迁移至持久数据库。
+            * 真实匿名聚合：页面访问 pageview 等事件去标识化后写入 Cloudflare D1，仅用于产品统计。
           </Typography>
         </>
       )}
