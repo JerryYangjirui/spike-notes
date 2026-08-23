@@ -131,3 +131,21 @@ export class VocabStore {
 export function getStore(): VocabStore {
   return new VocabStore(loadData());
 }
+
+/**
+ * 清除本机全部学习数据（单词记录、生词本、错题本、复习计划等）。
+ *
+ * 注意：仅删除浏览器 localStorage 里的 `spike_notes_vocab`，
+ * 网站的访问统计（/stats 看板，存储于 Cloudflare Worker 后端）完全不受影响——
+ * 那些数据不在本机，清不掉也无需清。隐私合规上这是「用户自主清空个人学习痕迹」。
+ *
+ * 调用后建议 window.location.reload()，让所有已挂载的 vocab 视图从空 store 重建。
+ */
+export function clearAllVocabData(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.removeItem(STORAGE_KEY);
+  } catch {
+    /* 隐私模式 / 配额异常时静默失败 */
+  }
+}

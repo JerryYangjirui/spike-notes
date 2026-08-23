@@ -171,6 +171,9 @@ Spike AI 后端在 **Cloudflare Worker 端**强制执行三道闸，前端绕过
 | `SPIKE_DIFY_BASE_URL` | 默认 `https://api.dify.ai` | — |
 | `SPIKE_DIFY_API_KEY` | backend=dify 时必填 | `app-xxxx` |
 | `SPIKE_IMAGE_API_KEY` | 配了后 `POST /image` 用 CogView-3 生成助记漫画；未配则前端回退占位图 | `xxxx`（与 LLM Key 同值） |
+| `SPIKE_WECHAT_WEBHOOK` | 配了后 `POST /feedback` 把新留言推送到企业微信群机器人（存加密 secret） | `https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=xxxx` |
+
+留言接口说明：`POST /feedback`（body: `{name, contact, message}`）→ 校验 + 限流（同 IP 5 分钟 1 条、全局每小时 50 条）→ 存 KV（key `fb:msg:*`，保留 90 天）→ 推送企业微信。webhook 未配/失败不阻塞（数据已存档）。
 
 前端只需两个构建变量：
 - `VITE_SPIKE_API_URL`（Worker 公网地址，Spike 对话）

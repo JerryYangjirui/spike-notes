@@ -40,3 +40,8 @@ dist/
 
 # Cloudflare Wrangler local cache (may contain account id / auth cache)
 .wrangler/
+
+# Temp / process artefacts (etymology ETL scratch files, old build backups)
+scripts/_*.txt
+scripts/_*.mjs
+web/dist_old_*/

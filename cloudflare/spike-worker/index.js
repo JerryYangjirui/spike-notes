@@ -23,6 +23,7 @@
  *   SPIKE_D1             可选，D1 数据库绑定（用于匿名学习统计）；未绑则 /analytics 静默失败、/stats 显示空
  *   SPIKE_STATS_USERNAME 可选，配了后 /stats 与 GET /analytics 读端点需 HTTP Basic Auth；未配则读端点公开
  *   SPIKE_STATS_PASSWORD 可选，配合 SPIKE_STATS_USERNAME（强烈建议作为「加密」secret 配置）
+ *   SPIKE_WECHAT_WEBHOOK 可选，配了后 POST /feedback 把新留言推送到企业微信群机器人；未配则只存 KV 不推送
  *
  * 三道强制闸门（必须在后端执行，前端绕过无效）：
  *   1) 隐私同意：body.consent !== true → 直接拒绝，不调任何后端（合规，未成年人保护）
@@ -578,6 +579,80 @@ async function handleStatsGet(env, cors) {
   }
 }
 
+// —— 留言板：POST /feedback（存 KV + 推送企业微信群机器人）——
+const FEEDBACK_RATE_IP_MS = 5 * 60 * 1000; // 同 IP 5 分钟内 1 条
+const FEEDBACK_RATE_GLOBAL_PER_HOUR = 50;  // 全局每小时最多 50 条
+const FEEDBACK_TTL_S = 60 * 60 * 24 * 90;  // 留言保留 90 天
+
+async function handleFeedbackPost(request, env, cors) {
+  // 1) 解析并校验 body
+  let body = {};
+  try { body = await request.json(); } catch { body = {}; }
+  const name = String(body.name || '').trim().slice(0, 40);
+  const contact = String(body.contact || '').trim().slice(0, 120);
+  const message = String(body.message || '').trim().slice(0, 2000);
+  if (!name || !message) {
+    return new Response(JSON.stringify({ error: 'name_message_required' }), { status: 400, headers: cors });
+  }
+  const kv = env.SPIKE_KV;
+  if (!kv) {
+    // KV 未绑定 → 留言无处存档，拒绝而不是假成功
+    return new Response(JSON.stringify({ error: 'storage_unavailable' }), { status: 503, headers: cors });
+  }
+
+  const ip = (request.headers.get('CF-Connecting-IP') || 'unknown').slice(0, 64);
+  const now = Date.now();
+
+  // 2) 限流：同 IP 5 分钟 1 条
+  const ipKey = `fb:rl:${ip}`;
+  const last = await kv.get(ipKey).catch(() => null);
+  if (last && now - Number(last) < FEEDBACK_RATE_IP_MS) {
+    return new Response(JSON.stringify({ error: 'rate_limited' }), { status: 429, headers: cors });
+  }
+
+  // 3) 限流：全局每小时 50 条
+  const hourKey = `fb:hr:${new Date().toISOString().slice(0, 13)}`;
+  const hourCount = Number((await kv.get(hourKey).catch(() => '0')) || '0');
+  if (hourCount >= FEEDBACK_RATE_GLOBAL_PER_HOUR) {
+    return new Response(JSON.stringify({ error: 'rate_limited_global' }), { status: 429, headers: cors });
+  }
+  await kv.put(hourKey, String(hourCount + 1), { expirationTtl: 3600 }).catch(() => {});
+  await kv.put(ipKey, String(now), { expirationTtl: 300 }).catch(() => {});
+
+  // 4) 存留言（key 带时间戳，便于按序浏览）
+  const record = {
+    name,
+    contact,
+    message,
+    ip,
+    ts: now,
+    iso: new Date(now).toISOString(),
+    ua: (request.headers.get('User-Agent') || '').slice(0, 200),
+  };
+  const msgKey = `fb:msg:${now}:${Math.random().toString(36).slice(2, 8)}`;
+  await kv.put(msgKey, JSON.stringify(record), { expirationTtl: FEEDBACK_TTL_S }).catch(() => {});
+
+  // 5) 推送企业微信群机器人（未配置或失败不阻塞，数据已存档）
+  let wecomSent = false;
+  const webhook = env.SPIKE_WECHAT_WEBHOOK;
+  if (webhook) {
+    try {
+      const text = `【SpikeNotes 新留言】\n称呼：${name}\n联系方式：${contact || '未填写'}\n留言：${message.slice(0, 500)}\n时间：${record.iso}`;
+      const r = await fetch(webhook, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ msgtype: 'text', text: { content: text } }),
+      });
+      const j = await r.json().catch(() => ({}));
+      wecomSent = j.errcode === 0;
+    } catch {
+      wecomSent = false;
+    }
+  }
+
+  return new Response(JSON.stringify({ ok: true, wecomSent, receivedAt: record.iso }), { status: 200, headers: cors });
+}
+
 // —— 状态探测（GET 返回当前模式 + 每日配额，供前端头部徽章显示）——
 async function statusPayload(env, uid) {
   const backend = resolveBackend(env);
@@ -626,6 +701,14 @@ export default {
         return new Response(JSON.stringify({ error: 'Method Not Allowed' }), { status: 405, headers: cors });
       }
       return handleImagePost(request, env, cors);
+    }
+
+    // 留言板：POST /feedback（存 KV + 推送企业微信）
+    if (path === '/feedback') {
+      if (method !== 'POST') {
+        return new Response(JSON.stringify({ error: 'Method Not Allowed' }), { status: 405, headers: cors });
+      }
+      return handleFeedbackPost(request, env, cors);
     }
 
     if (path === '/analytics' || path === '/stats') {

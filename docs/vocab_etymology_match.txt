@@ -1,0 +1,2102 @@
+# 尖峰词汇 · 词根词缀记忆法对应表
+# 生成日期: 2026-08-22
+# 数据来源: 《前缀后缀（含例词详解）》+ 《词根（含例词详解）》
+# 网站现有单词: 2090  |  命中词根词缀解析: 186 (8.9%)
+# 格式: <学科> | <单词> | <类型> | <词素名=含义> | <拆解> | <词性> | <词义>
+# 未命中行: 类型/词素/拆解 标 '-'，词义列写 '暂无词根词缀解析'
+
+## math (数学) — 共 601 词, 命中 96
+math | accuracy | - | - | - | - | 暂无词根词缀解析
+math | acute | - | - | - | - | 暂无词根词缀解析
+math | add | - | - | - | - | 暂无词根词缀解析
+math | addition | - | - | - | - | 暂无词根词缀解析
+math | additive inverse | - | - | - | - | 暂无词根词缀解析
+math | adjacent angles | - | - | - | - | 暂无词根词缀解析
+math | adjacent side | - | - | - | - | 暂无词根词缀解析
+math | algebraic expression | - | - | - | - | 暂无词根词缀解析
+math | algebraic fraction | - | - | - | - | 暂无词根词缀解析
+math | algebraic notation | - | - | - | - | 暂无词根词缀解析
+math | all possible outcomes | - | - | - | - | 暂无词根词缀解析
+math | alternate angles | - | - | - | - | 暂无词根词缀解析
+math | alternate segment | - | - | - | - | 暂无词根词缀解析
+math | ambiguous case | - | - | - | - | 暂无词根词缀解析
+math | amplitude | - | - | - | - | 暂无词根词缀解析
+math | angle | - | - | - | - | 暂无词根词缀解析
+math | angle at centre | - | - | - | - | 暂无词根词缀解析
+math | angle bisector | - | - | - | - | 暂无词根词缀解析
+math | angle in semicircle | - | - | - | - | 暂无词根词缀解析
+math | angle of depression | - | - | - | - | 暂无词根词缀解析
+math | angle of elevation | - | - | - | - | 暂无词根词缀解析
+math | anticlockwise | - | - | - | - | 暂无词根词缀解析
+math | apex | - | - | - | - | 暂无词根词缀解析
+math | approximation | - | - | - | - | 暂无词根词缀解析
+math | arc | - | - | - | - | 暂无词根词缀解析
+math | arc length | - | - | - | - | 暂无词根词缀解析
+math | area | - | - | - | - | 暂无词根词缀解析
+math | area ratio | - | - | - | - | 暂无词根词缀解析
+math | arithmetic sequence | - | - | - | - | 暂无词根词缀解析
+math | ascending order | - | - | - | - | 暂无词根词缀解析
+math | asymptote | - | - | - | - | 暂无词根词缀解析
+math | average | - | - | - | - | 暂无词根词缀解析
+math | axes | - | - | - | - | 暂无词根词缀解析
+math | axis of symmetry | - | - | - | - | 暂无词根词缀解析
+math | bar chart | - | - | - | - | 暂无词根词缀解析
+math | base | - | - | - | - | 暂无词根词缀解析
+math | base angles | - | - | - | - | 暂无词根词缀解析
+math | base area | - | - | - | - | 暂无词根词缀解析
+math | bearing | - | - | - | - | 暂无词根词缀解析
+math | biased | - | - | - | - | 暂无词根词缀解析
+math | bimodal | - | - | - | - | 暂无词根词缀解析
+math | binomial product | - | - | - | - | 暂无词根词缀解析
+math | bisector | - | - | - | - | 暂无词根词缀解析
+math | box plot | - | - | - | - | 暂无词根词缀解析
+math | box-and-whisker plot | - | - | - | - | 暂无词根词缀解析
+math | brackets | - | - | - | - | 暂无词根词缀解析
+math | branches | - | - | - | - | 暂无词根词缀解析
+math | capacity | 词根 | 词根 cap=拿、取、抓 | cap（拿）+ -ac-（形容词连接）+ -ity（名词后缀）→ "容纳能力" | n. | 容量；能力 / the maximum amount that can be held
+math | categorical data | - | - | - | - | 暂无词根词缀解析
+math | centre | - | - | - | - | 暂无词根词缀解析
+math | centre of enlargement | - | - | - | - | 暂无词根词缀解析
+math | centre of rotation | - | - | - | - | 暂无词根词缀解析
+math | certain | 词根 | 词根 cert=确定、确信 | cert（确定）+ -ain（形容词后缀） | adj. | 确定的；某个 / known for sure; some
+math | centimetre | - | - | - | - | 暂无词根词缀解析
+math | change the subject | - | - | - | - | 暂无词根词缀解析
+math | chord | - | - | - | - | 暂无词根词缀解析
+math | circle | 词根 | 词根 circ=圆、环 | circ（圆）+ -le（名词后缀） | n. | 圆；圈子 / a round plane figure; a group
+math | circle theorem | - | - | - | - | 暂无词根词缀解析
+math | circumference | 前缀 | 前缀 circum-=环绕，在…周围 | circum-（环绕）+ fer（带，carry）+ -ence（状态）→ "环绕一周" | n. | 圆周 / distance around
+math | circumcircle | - | - | - | - | 暂无词根词缀解析
+math | class interval | - | - | - | - | 暂无词根词缀解析
+math | class width | - | - | - | - | 暂无词根词缀解析
+math | clockwise | 后缀 | 后缀 -wise=以…方式，在…方面 | clock（钟）+ -wise（以…方式） | adv. | 顺时针 / in the direction of clock hands
+math | co-interior angles | - | - | - | - | 暂无词根词缀解析
+math | coefficient | - | - | - | - | 暂无词根词缀解析
+math | collinear | - | - | - | - | 暂无词根词缀解析
+math | column vector | - | - | - | - | 暂无词根词缀解析
+math | combined events | - | - | - | - | 暂无词根词缀解析
+math | combined transformations | - | - | - | - | 暂无词根词缀解析
+math | common denominator | - | - | - | - | 暂无词根词缀解析
+math | common difference | - | - | - | - | 暂无词根词缀解析
+math | common factor | - | - | - | - | 暂无词根词缀解析
+math | common multiple | - | - | - | - | 暂无词根词缀解析
+math | common ratio | - | - | - | - | 暂无词根词缀解析
+math | compass | - | - | - | - | 暂无词根词缀解析
+math | complement | - | - | - | - | 暂无词根词缀解析
+math | complementary angles | - | - | - | - | 暂无词根词缀解析
+math | complementary events | - | - | - | - | 暂无词根词缀解析
+math | completing the square | - | - | - | - | 暂无词根词缀解析
+math | component | 词根 | 词根 pon=放置、安放 | com-（共同）+ pon（放置）+ -ent（名词后缀，表物）→ "共同放置之物" | n. | 成分；部件 / a part of a larger whole
+math | composite function | - | - | - | - | 暂无词根词缀解析
+math | composite number | - | - | - | - | 暂无词根词缀解析
+math | compound interest | - | - | - | - | 暂无词根词缀解析
+math | compound shape | - | - | - | - | 暂无词根词缀解析
+math | concentric circles | - | - | - | - | 暂无词根词缀解析
+math | conditional probability | - | - | - | - | 暂无词根词缀解析
+math | cone | - | - | - | - | 暂无词根词缀解析
+math | congruent | - | - | - | - | 暂无词根词缀解析
+math | congruent triangles | - | - | - | - | 暂无词根词缀解析
+math | constant | 词根 | 词根 stat=站、站立 | con-（一起）+ st（站）+ -ant（形容词后缀）→ 一直站着的、恒定的 | adj. | 持续的；恒定的 / occurring continuously
+math | constant of proportionality | - | - | - | - | 暂无词根词缀解析
+math | construction | 词根 | 词根 struct=建造、堆积 | construct（建造）+ -ion（名词后缀） | n. | 建造；建设 / the building of something
+math | continuous | - | - | - | - | 暂无词根词缀解析
+math | converse of Pythagoras | - | - | - | - | 暂无词根词缀解析
+math | convex | - | - | - | - | 暂无词根词缀解析
+math | coordinate | 词根 | 词根 ordin=次序、命令 | co-（共同）+ ordin（次序）+ -ate（动词后缀）→ "使同序" | v./adj. | 协调；同等的 / bring into proper relation
+math | coordinate plane | - | - | - | - | 暂无词根词缀解析
+math | correlation | - | - | - | - | 暂无词根词缀解析
+math | corresponding angles | - | - | - | - | 暂无词根词缀解析
+math | corresponding sides | - | - | - | - | 暂无词根词缀解析
+math | cosine | - | - | - | - | 暂无词根词缀解析
+math | cosine graph | - | - | - | - | 暂无词根词缀解析
+math | cosine rule | - | - | - | - | 暂无词根词缀解析
+math | counting numbers | - | - | - | - | 暂无词根词缀解析
+math | cross multiply | - | - | - | - | 暂无词根词缀解析
+math | cross-section | - | - | - | - | 暂无词根词缀解析
+math | cube | - | - | - | - | 暂无词根词缀解析
+math | cube root | - | - | - | - | 暂无词根词缀解析
+math | cubic | - | - | - | - | 暂无词根词缀解析
+math | cubic centimetre | - | - | - | - | 暂无词根词缀解析
+math | cubic graph | - | - | - | - | 暂无词根词缀解析
+math | cubic metre | - | - | - | - | 暂无词根词缀解析
+math | cuboid | - | - | - | - | 暂无词根词缀解析
+math | cumulative frequency | - | - | - | - | 暂无词根词缀解析
+math | cumulative frequency curve | - | - | - | - | 暂无词根词缀解析
+math | cumulative total | - | - | - | - | 暂无词根词缀解析
+math | currency conversion | - | - | - | - | 暂无词根词缀解析
+math | curved surface area | - | - | - | - | 暂无词根词缀解析
+math | cyclic quadrilateral | - | - | - | - | 暂无词根词缀解析
+math | cylinder | - | - | - | - | 暂无词根词缀解析
+math | data | - | - | - | - | 暂无词根词缀解析
+math | decay | 词根 | 词根 cad=落下 | de-（下）+ cay（=cad 落）→ "落下、衰败" | v./n. | 衰败；腐烂 / decline in quality or strength
+math | decimal | 前缀 | 前缀 deci-=十分之一 | deci-（十分之一）+ -al（…的）→ "十进位的" | adj. | 小数的 / based on ten
+math | decimal places | - | - | - | - | 暂无词根词缀解析
+math | decrease | - | - | - | - | 暂无词根词缀解析
+math | degrees | - | - | - | - | 暂无词根词缀解析
+math | denominator | 词根 | 词根 nomin=名 | de-（下）+ nomin（名）+ -ator（名词后缀）→ 分数中"命名者" | n. | 分母 / the bottom term of a fraction
+math | dependent events | - | - | - | - | 暂无词根词缀解析
+math | descending order | - | - | - | - | 暂无词根词缀解析
+math | diagonal | 前缀 | 前缀 dia-=穿过，透过，在…之间 | dia-（穿过）+ gon（角，angle）+ -al（…的）→ "对角的" | adj. | 对角线的 / a slanting line
+math | diameter | 前缀 | 前缀 dia-=穿过，透过，在…之间 | dia-（穿过）+ meter（测量，measure）→ "穿过测量的（直径）" | n. | 直径 / width through the center
+math | difference | 后缀 | 后缀 -age=状态，行为，集合，场所 | differ（不同）+ -ence（状态）→ "不同的状态" | n. | 差异 / a point of unlikeness
+math | difference of two squares | - | - | - | - | 暂无词根词缀解析
+math | direct proportion | - | - | - | - | 暂无词根词缀解析
+math | directed numbers | - | - | - | - | 暂无词根词缀解析
+math | discriminant | - | - | - | - | 暂无词根词缀解析
+math | discrete | - | - | - | - | 暂无词根词缀解析
+math | disjoint sets | - | - | - | - | 暂无词根词缀解析
+math | distance | 后缀 | 后缀 -age=状态，行为，集合，场所 | dist(ant, 远的)+ -ance（状态）→ "远的状态" | n. | 距离 / the extent of space between
+math | distribute | - | - | - | - | 暂无词根词缀解析
+math | distribution | - | - | - | - | 暂无词根词缀解析
+math | divide | 词根 | 词根 vid=看 | di-（分开，dis-）+ vid（看）+ -e（动词后缀）→ 分开来看、划分 | v. | 分；划分 / separate into parts
+math | division | - | - | - | - | 暂无词根词缀解析
+math | divisor | - | - | - | - | 暂无词根词缀解析
+math | domain | - | - | - | - | 暂无词根词缀解析
+math | dot notation | - | - | - | - | 暂无词根词缀解析
+math | edge | - | - | - | - | 暂无词根词缀解析
+math | element | - | - | - | - | 暂无词根词缀解析
+math | empty set | - | - | - | - | 暂无词根词缀解析
+math | enlargement | - | - | - | - | 暂无词根词缀解析
+math | equation | 前缀 | 前缀 equi-=相等，同等 | equ-（相等）+ -ation（过程）→ "等式" | n. | 等式 / a mathematical statement
+math | equation of a line | - | - | - | - | 暂无词根词缀解析
+math | equilateral | 前缀 | 前缀 equi-=相等，同等 | equi-（相等）+ later（边，side）+ -al（…的）→ "等边的" | adj. | 等边的 / having equal sides
+math | equilateral triangle | - | - | - | - | 暂无词根词缀解析
+math | equally likely | - | - | - | - | 暂无词根词缀解析
+math | equivalent fraction | - | - | - | - | 暂无词根词缀解析
+math | error interval | - | - | - | - | 暂无词根词缀解析
+math | estimate | - | - | - | - | 暂无词根词缀解析
+math | estimated mean | - | - | - | - | 暂无词根词缀解析
+math | estimation | - | - | - | - | 暂无词根词缀解析
+math | evaluate | 词根 | 词根 val=强、有力 | e-（出）+ valu（价值）+ -ate（动词后缀）→ 算出价值、评估 | v. | 评估；评价 / form a judgment
+math | even chance | - | - | - | - | 暂无词根词缀解析
+math | even number | - | - | - | - | 暂无词根词缀解析
+math | event | 词根 | 词根 vent=来 | e-（出）+ vent（来）→ 出来的事、事件 | n. | 事件；大事 / a thing that happens
+math | exchange rate | - | - | - | - | 暂无词根词缀解析
+math | exhaustive | - | - | - | - | 暂无词根词缀解析
+math | expand | - | - | - | - | 暂无词根词缀解析
+math | expansion | - | - | - | - | 暂无词根词缀解析
+math | expectation | - | - | - | - | 暂无词根词缀解析
+math | experimental probability | - | - | - | - | 暂无词根词缀解析
+math | exponent | 词根 | 词根 pon=放置、安放 | ex-（出）+ pon（放置）+ -ent（名词后缀，表人）→ "阐释者" | n. | 倡导者；指数 / a person who champions an idea
+math | exponential | - | - | - | - | 暂无词根词缀解析
+math | exponential growth | - | - | - | - | 暂无词根词缀解析
+math | expression | 后缀 | 后缀 -sion, -ssion=行为，状态，结果 | ex-（出）+ press（压）+ -ssion（结果） | n. | 表达 / a look or statement
+math | exterior angle | - | - | - | - | 暂无词根词缀解析
+math | extraneous solution | - | - | - | - | 暂无词根词缀解析
+math | extrapolation | 前缀 | 前缀 extra-=超出，在…之外 | extra-（超出）+ pol（放，place）+ -ation（过程）→ "外推" | n. | 推断 / an estimate beyond data
+math | face | - | - | - | - | 暂无词根词缀解析
+math | factor | 词根 | 词根 fact=做、事实 | fact（做）+ -or（名词后缀，表"起作用者"） | n. | 因素；要素 / a circumstance contributing to a result
+math | factor pairs | - | - | - | - | 暂无词根词缀解析
+math | factor tree | - | - | - | - | 暂无词根词缀解析
+math | factorise | - | - | - | - | 暂无词根词缀解析
+math | factorisation | - | - | - | - | 暂无词根词缀解析
+math | favourable outcome | - | - | - | - | 暂无词根词缀解析
+math | five-number summary | - | - | - | - | 暂无词根词缀解析
+math | formula | 词根 | 词根 form=形状、形式 | form（形式）+ -ula（名词后缀，表"小"）→ "小形式（定式）" | n. | 公式；配方 / a mathematical or chemical expression
+math | fraction | 词根 | 词根 fract=破、折断 | fract（破）+ -ion（名词后缀，表"部分"）→ "打破分出的一份" | n. | 分数；小部分 / a numerical part of a whole; a small part
+math | fractional index | - | - | - | - | 暂无词根词缀解析
+math | frequency | 后缀 | 后缀 -age=状态，行为，集合，场所 | frequ(ent, 频繁的)+ -ency（性质）→ "频繁的性质" | n. | 频率 / the rate of occurrence
+math | frequency density | - | - | - | - | 暂无词根词缀解析
+math | frequency polygon | - | - | - | - | 暂无词根词缀解析
+math | frequency table | - | - | - | - | 暂无词根词缀解析
+math | full turn | - | - | - | - | 暂无词根词缀解析
+math | function | - | - | - | - | 暂无词根词缀解析
+math | geometric sequence | - | - | - | - | 暂无词根词缀解析
+math | gradient | - | - | - | - | 暂无词根词缀解析
+math | gram | - | - | - | - | 暂无词根词缀解析
+math | graph | 词根 | 词根 graph=写、画、记录 | graph（写，画） | n. | 图表；图形 / a diagram showing relations
+math | greatest common divisor | - | - | - | - | 暂无词根词缀解析
+math | grouped data | - | - | - | - | 暂无词根词缀解析
+math | growth | 后缀 | 后缀 -th=状态，性质 | grow（生长）+ -th（状态） | n. | 生长 / the process of growing
+math | height | - | - | - | - | 暂无词根词缀解析
+math | hemisphere | 前缀 | 前缀 hemi-=半 | hemi-（半）+ sphere（球） | n. | 半球 / half of a sphere, such as half the earth
+math | heptagon | - | - | - | - | 暂无词根词缀解析
+math | hexagon | - | - | - | - | 暂无词根词缀解析
+math | highest common factor | - | - | - | - | 暂无词根词缀解析
+math | histogram | - | - | - | - | 暂无词根词缀解析
+math | horizontal | - | - | - | - | 暂无词根词缀解析
+math | horizontal line | - | - | - | - | 暂无词根词缀解析
+math | hour | - | - | - | - | 暂无词根词缀解析
+math | hyperbola | - | - | - | - | 暂无词根词缀解析
+math | hypotenuse | 前缀 | 前缀 hypo-=低于，在…下，不足 | hypo-（在…下，对）+ tenuse（伸，拉） | n. | 斜边 / the side opposite the right angle in a triangle
+math | identity | - | - | - | - | 暂无词根词缀解析
+math | identity matrix | - | - | - | - | 暂无词根词缀解析
+math | impossible | 前缀 | 前缀 il-, im-, in-, ir-=无，非，不 | im-（不，用于 p 前）+ possible（可能的） | adj. | 不可能的 / not able to happen or be done
+math | improper fraction | - | - | - | - | 暂无词根词缀解析
+math | increase | - | - | - | - | 暂无词根词缀解析
+math | independent | 词根 | 词根 pend=悬挂、称量、支付 | in-（不，否定）+ de-（下）+ pend（悬挂）+ -ent（形容词后缀）→ "不依附的" | adj. | 独立的；自主的 / free from outside control
+math | independent events | - | - | - | - | 暂无词根词缀解析
+math | index | - | - | - | - | 暂无词根词缀解析
+math | index form | - | - | - | - | 暂无词根词缀解析
+math | index laws | - | - | - | - | 暂无词根词缀解析
+math | indices | - | - | - | - | 暂无词根词缀解析
+math | inequality | - | - | - | - | 暂无词根词缀解析
+math | inequality sign | - | - | - | - | 暂无词根词缀解析
+math | infinite set | - | - | - | - | 暂无词根词缀解析
+math | input | - | - | - | - | 暂无词根词缀解析
+math | integers | - | - | - | - | 暂无词根词缀解析
+math | intercept | - | - | - | - | 暂无词根词缀解析
+math | interior angle | - | - | - | - | 暂无词根词缀解析
+math | interpolation | - | - | - | - | 暂无词根词缀解析
+math | interquartile range | - | - | - | - | 暂无词根词缀解析
+math | intersection | - | - | - | - | 暂无词根词缀解析
+math | inverse | - | - | - | - | 暂无词根词缀解析
+math | inverse function | - | - | - | - | 暂无词根词缀解析
+math | inverse proportion | - | - | - | - | 暂无词根词缀解析
+math | inverse transformation | - | - | - | - | 暂无词根词缀解析
+math | inverse trig functions | - | - | - | - | 暂无词根词缀解析
+math | irrational numbers | - | - | - | - | 暂无词根词缀解析
+math | isosceles triangle | - | - | - | - | 暂无词根词缀解析
+math | key | - | - | - | - | 暂无词根词缀解析
+math | kilogram | 前缀 | 前缀 kilo-=千 | kilo-（千）+ gram（克） | n. | 千克 / a metric unit of mass equal to 1000 grams
+math | kilometre | - | - | - | - | 暂无词根词缀解析
+math | kite | - | - | - | - | 暂无词根词缀解析
+math | lateral surface area | - | - | - | - | 暂无词根词缀解析
+math | leaf | - | - | - | - | 暂无词根词缀解析
+math | least common multiple | - | - | - | - | 暂无词根词缀解析
+math | length | 后缀 | 后缀 -th=状态，性质 | leng(e)（长）+ -th（状态） | n. | 长度 / the measure of long
+math | like terms | - | - | - | - | 暂无词根词缀解析
+math | likely | - | - | - | - | 暂无词根词缀解析
+math | line of best fit | - | - | - | - | 暂无词根词缀解析
+math | line segment | - | - | - | - | 暂无词根词缀解析
+math | line symmetry | - | - | - | - | 暂无词根词缀解析
+math | linear equation | - | - | - | - | 暂无词根词缀解析
+math | linear graph | - | - | - | - | 暂无词根词缀解析
+math | linear inequality | - | - | - | - | 暂无词根词缀解析
+math | linear scale | - | - | - | - | 暂无词根词缀解析
+math | lines of symmetry | - | - | - | - | 暂无词根词缀解析
+math | litre | - | - | - | - | 暂无词根词缀解析
+math | locus | - | - | - | - | 暂无词根词缀解析
+math | lower bound | - | - | - | - | 暂无词根词缀解析
+math | lower quartile | - | - | - | - | 暂无词根词缀解析
+math | magnitude | 词根 | 词根 magn=大 | magn（大）+ -itude（名词后缀，表性质/程度） | n. | 大小；量级 / great size or importance
+math | mapping | - | - | - | - | 暂无词根词缀解析
+math | matrix | - | - | - | - | 暂无词根词缀解析
+math | matrix addition | - | - | - | - | 暂无词根词缀解析
+math | matrix multiplication | - | - | - | - | 暂无词根词缀解析
+math | maximum | - | - | - | - | 暂无词根词缀解析
+math | mean | - | - | - | - | 暂无词根词缀解析
+math | median | 后缀 | 后缀 -age=状态，行为，集合，场所 | medi(us, middle 中间)+ -an（…的）→ "中间的" | adj. | 中间的 / in the middle
+math | median class | - | - | - | - | 暂无词根词缀解析
+math | metre | - | - | - | - | 暂无词根词缀解析
+math | midpoint | 前缀 | 前缀 mid-=中间 | mid-（中间）+ point（点） | n. | 中点 / a point at the middle of something
+math | millilitre | - | - | - | - | 暂无词根词缀解析
+math | millimetre | - | - | - | - | 暂无词根词缀解析
+math | minimum | 词根 | 词根 min=小 | minim（最小）+ -um（名词后缀，表量） | n./adj. | 最小值；最小的 / the lowest amount
+math | minute | 词根 | 词根 min=小 | min（小）+ -ute（形容词后缀） | adj. | 微小的 / extremely small
+math | mirror line | - | - | - | - | 暂无词根词缀解析
+math | mixed number | - | - | - | - | 暂无词根词缀解析
+math | modal class | - | - | - | - | 暂无词根词缀解析
+math | modal value | - | - | - | - | 暂无词根词缀解析
+math | mode | - | - | - | - | 暂无词根词缀解析
+math | multiple | 前缀 | 前缀 multi-=多 | multi-（多）+ ple（倍） | adj./n. | 多个的 / many in number; a number that contains another
+math | multiply | 前缀 | 前缀 multi-=多 | multi-（多）+ ply（倍） | v. | 乘 / to increase or find the product of numbers
+math | mutually exclusive | - | - | - | - | 暂无词根词缀解析
+math | natural numbers | - | - | - | - | 暂无词根词缀解析
+math | nearest integer | - | - | - | - | 暂无词根词缀解析
+math | negative | 词根 | 词根 neg=不、否、拒绝 | neg（不）+ -ative（形容词后缀，表"…的"） | adj./n. | 否定的；负面的 / expressing denial; lacking
+math | negative correlation | - | - | - | - | 暂无词根词缀解析
+math | negative integers | - | - | - | - | 暂无词根词缀解析
+math | negative number | - | - | - | - | 暂无词根词缀解析
+math | negative scale factor | - | - | - | - | 暂无词根词缀解析
+math | negative vector | - | - | - | - | 暂无词根词缀解析
+math | net | - | - | - | - | 暂无词根词缀解析
+math | nonagon | - | - | - | - | 暂无词根词缀解析
+math | nonlinear | - | - | - | - | 暂无词根词缀解析
+math | not an element of | - | - | - | - | 暂无词根词缀解析
+math | nth term | - | - | - | - | 暂无词根词缀解析
+math | number line | - | - | - | - | 暂无词根词缀解析
+math | number system | - | - | - | - | 暂无词根词缀解析
+math | numerator | 词根 | 词根 numer=数 | numer（数）+ -ator（名词后缀）→ 分数中"计数者" | n. | 分子 / the top term of a fraction
+math | obtuse | - | - | - | - | 暂无词根词缀解析
+math | obtuse-angled triangle | - | - | - | - | 暂无词根词缀解析
+math | octagon | 前缀 | 前缀 octa-, octo-=八 | octa-（八）+ gon（角） | n. | 八边形 / a shape with eight sides
+math | odd number | - | - | - | - | 暂无词根词缀解析
+math | ogive | - | - | - | - | 暂无词根词缀解析
+math | opposite side | - | - | - | - | 暂无词根词缀解析
+math | order | 词根 | 词根 ordin=次序、命令 | ordin（次序，命令）变体 + -er（名词后缀） | n./v. | 命令；顺序 / a state of arrangement; command
+math | order of a matrix | - | - | - | - | 暂无词根词缀解析
+math | order of operations | - | - | - | - | 暂无词根词缀解析
+math | ordered data | - | - | - | - | 暂无词根词缀解析
+math | origin | 词根 | 词根 orig=起源、升起、开始 | orig（升起，开始）+ -in（名词后缀，表"事物"）→ "起始点" | n. | 起源；来源 / the point or place where something begins
+math | outcome | 前缀 | 前缀 out-=超过，在外，过度 | out-（出）+ come（来） | n. | 结果 / the result of an action
+math | outlier | - | - | - | - | 暂无词根词缀解析
+math | output | 前缀 | 前缀 out-=超过，在外，过度 | out-（超出，出）+ put（放） | n. | 输出 / the amount produced or delivered
+math | parabola | - | - | - | - | 暂无词根词缀解析
+math | parallel | 前缀 | 前缀 para-=旁边，类似，辅助 | para-（旁边，并列）+ allel（彼此，来自希腊语 allēlos）→ "彼此并列的" | adj./n. | 平行的 / 平行线 / being side by side and having the same distance continuously
+math | parallel lines | - | - | - | - | 暂无词根词缀解析
+math | parallel vectors | - | - | - | - | 暂无词根词缀解析
+math | parallelogram | - | - | - | - | 暂无词根词缀解析
+math | percentage | 后缀 | 后缀 -age=状态，行为，集合，场所 | percent（百分比）+ -age（量） | n. | 百分比 / a proportion per hundred
+math | percentage change | - | - | - | - | 暂无词根词缀解析
+math | percentage decrease | - | - | - | - | 暂无词根词缀解析
+math | percentage increase | - | - | - | - | 暂无词根词缀解析
+math | pentagon | 前缀 | 前缀 penta-=五 | penta-（五）+ gon（角，来自希腊语 gōnia）→ "有五个角的图形" | n. | 五边形 / a plane figure with five sides and angles
+math | perfect square | - | - | - | - | 暂无词根词缀解析
+math | perimeter | 前缀 | 前缀 peri-=周围，靠近 | peri-（周围）+ meter（测量，来自希腊语 metron）→ "围绕四周的测量线" | n. | 周长 / the continuous line forming the boundary of a closed figure
+math | period | 前缀 | 前缀 peri-=周围，靠近 | peri-（周围）+ hodos（路，来自希腊语 hodos）→ "绕一圈所经的路程（周期）" | n. | 周期 / a length of time in which a process is completed
+math | perpendicular | - | - | - | - | 暂无词根词缀解析
+math | perpendicular bisector | - | - | - | - | 暂无词根词缀解析
+math | perpendicular lines | - | - | - | - | 暂无词根词缀解析
+math | pictogram | 词根 | 词根 pict=描绘、绘画 | pict（描绘）+ gram（写，图形）→ "图形符号" | n. | 图形符号；象形图 / a diagram representing data with pictures
+math | pie chart | - | - | - | - | 暂无词根词缀解析
+math | place value | - | - | - | - | 暂无词根词缀解析
+math | plane | - | - | - | - | 暂无词根词缀解析
+math | plot | - | - | - | - | 暂无词根词缀解析
+math | point | - | - | - | - | 暂无词根词缀解析
+math | point-slope form | - | - | - | - | 暂无词根词缀解析
+math | polygon | 前缀 | 前缀 poly-=多 | poly-（多）+ gon（角，来自希腊语 gōnia）→ "有多角的图形" | n. | 多边形 / a plane figure with many sides
+math | population | - | - | - | - | 暂无词根词缀解析
+math | position vector | - | - | - | - | 暂无词根词缀解析
+math | positive | 词根 | 词根 pos=放置、安放 | pos（放置）+ -itive（形容词后缀）→ "被放置确定的" | adj. | 肯定的；积极的 / expressing or consisting of affirmation
+math | positive correlation | - | - | - | - | 暂无词根词缀解析
+math | positive integers | - | - | - | - | 暂无词根词缀解析
+math | positive number | - | - | - | - | 暂无词根词缀解析
+math | power | - | - | - | - | 暂无词根词缀解析
+math | power of ten | - | - | - | - | 暂无词根词缀解析
+math | predecessor | - | - | - | - | 暂无词根词缀解析
+math | prime factorisation | - | - | - | - | 暂无词根词缀解析
+math | prime factors | - | - | - | - | 暂无词根词缀解析
+math | prime number | - | - | - | - | 暂无词根词缀解析
+math | prism | - | - | - | - | 暂无词根词缀解析
+math | probability | 词根 | 词根 prob=检验、证明 | prob（证明）+ -ability（名词后缀，表性质）→ "可能性" | n. | 概率；可能性 / the extent to which something is likely
+math | probability scale | - | - | - | - | 暂无词根词缀解析
+math | product | 词根 | 词根 duct=引导、管道 | pro-（向前）+ duct（引导）→ "向前引出之物" | n. | 产品；产物 / an article or substance manufactured or refined
+math | proper fraction | - | - | - | - | 暂无词根词缀解析
+math | proper subset | - | - | - | - | 暂无词根词缀解析
+math | proportion | - | - | - | - | 暂无词根词缀解析
+math | proportional | - | - | - | - | 暂无词根词缀解析
+math | protractor | - | - | - | - | 暂无词根词缀解析
+math | pyramid | - | - | - | - | 暂无词根词缀解析
+math | Pythagoras' theorem | - | - | - | - | 暂无词根词缀解析
+math | quadrant | 前缀 | 前缀 quadri-, quadru-=四 | quadr-（四，来自 quadri 的缩形）+ -ant（名词后缀）→ "四分之一的圆" | n. | 象限 / a quarter of a circle or its coordinate area
+math | quadrants | - | - | - | - | 暂无词根词缀解析
+math | quadratic | - | - | - | - | 暂无词根词缀解析
+math | quadratic equation | - | - | - | - | 暂无词根词缀解析
+math | quadratic formula | - | - | - | - | 暂无词根词缀解析
+math | quadratic graph | - | - | - | - | 暂无词根词缀解析
+math | quadrilateral | 前缀 | 前缀 quadri-, quadru-=四 | quadri-（四）+ later（边，来自拉丁语 latus）+ -al（…的）→ "有四条边的" | n./adj. | 四边形（的） / a four-sided figure
+math | quantity | - | - | - | - | 暂无词根词缀解析
+math | quartile | - | - | - | - | 暂无词根词缀解析
+math | quotient | - | - | - | - | 暂无词根词缀解析
+math | radius | 词根 | 词根 rad=根、擦 | rad（根，辐）+ -ius（名词后缀，拉丁借形）→ 原义"辐条如根" | n. | 半径；辐条 / a straight line from the center to the circumference
+math | random | - | - | - | - | 暂无词根词缀解析
+math | random sample | - | - | - | - | 暂无词根词缀解析
+math | range | - | - | - | - | 暂无词根词缀解析
+math | rate | - | - | - | - | 暂无词根词缀解析
+math | ratio | - | - | - | - | 暂无词根词缀解析
+math | rational numbers | - | - | - | - | 暂无词根词缀解析
+math | rationalising the denominator | - | - | - | - | 暂无词根词缀解析
+math | ray | - | - | - | - | 暂无词根词缀解析
+math | real numbers | - | - | - | - | 暂无词根词缀解析
+math | rearrange a formula | - | - | - | - | 暂无词根词缀解析
+math | reciprocal | - | - | - | - | 暂无词根词缀解析
+math | reciprocal graph | - | - | - | - | 暂无词根词缀解析
+math | rectangle | 词根 | 词根 rect=直、正 | rect（直）+ -angle（角，源自 angulus）→ "直角形" | n. | 矩形；长方形 / a plane figure with four right angles
+math | recurring decimal | - | - | - | - | 暂无词根词缀解析
+math | reflection | 词根 | 词根 flect=弯曲 | re-（回）+ flect（弯曲）+ -ion（名词后缀，表"结果"） | n. | 反射；倒影 / the throwing back of light; an image
+math | reflex angle | - | - | - | - | 暂无词根词缀解析
+math | region | 词根 | 词根 reg=统治、引导、直 | reg（统治，引导）+ -ion（名词后缀，表"区域"）→ 原义"统治的疆域" | n. | 地区；区域 / an area or division of a country or space
+math | regular polygon | - | - | - | - | 暂无词根词缀解析
+math | relative frequency | - | - | - | - | 暂无词根词缀解析
+math | remainder | - | - | - | - | 暂无词根词缀解析
+math | resultant | - | - | - | - | 暂无词根词缀解析
+math | reverse percentage | - | - | - | - | 暂无词根词缀解析
+math | rhombus | - | - | - | - | 暂无词根词缀解析
+math | right angle | - | - | - | - | 暂无词根词缀解析
+math | right-angled triangle | - | - | - | - | 暂无词根词缀解析
+math | rise | - | - | - | - | 暂无词根词缀解析
+math | root of an equation | - | - | - | - | 暂无词根词缀解析
+math | rotation | - | - | - | - | 暂无词根词缀解析
+math | rotational symmetry | - | - | - | - | 暂无词根词缀解析
+math | order of rotational symmetry | - | - | - | - | 暂无词根词缀解析
+math | rounding | - | - | - | - | 暂无词根词缀解析
+math | run | - | - | - | - | 暂无词根词缀解析
+math | sample | - | - | - | - | 暂无词根词缀解析
+math | sample space | - | - | - | - | 暂无词根词缀解析
+math | scalar | - | - | - | - | 暂无词根词缀解析
+math | scalar multiplication | - | - | - | - | 暂无词根词缀解析
+math | scale | - | - | - | - | 暂无词根词缀解析
+math | scale drawing | - | - | - | - | 暂无词根词缀解析
+math | scale factor | - | - | - | - | 暂无词根词缀解析
+math | scalene | - | - | - | - | 暂无词根词缀解析
+math | scatter diagram | - | - | - | - | 暂无词根词缀解析
+math | scatter graph | - | - | - | - | 暂无词根词缀解析
+math | scientific notation | - | - | - | - | 暂无词根词缀解析
+math | second | - | - | - | - | 暂无词根词缀解析
+math | secondary data | - | - | - | - | 暂无词根词缀解析
+math | sector | 词根 | 词根 sect=切、割 | sect（切）+ -or（名词后缀，表"事物"）→ "切出的扇形/部分" | n. | 部门；扇形 / a distinct part of an economy or area
+math | segment | 词根 | 词根 sect=切、割 | seg（sect 变体，切）+ -ment（名词后缀）→ "切下的一段" | n. | 段；节 / a part of something divided off
+math | semicircle | 前缀 | 前缀 semi-=半 | semi-（半）+ circle（圆）→ "半个圆" | n. | 半圆 / half of a circle
+math | sequence | 词根 | 词根 sequ=跟随 | sequ（跟随）+ -ence（名词后缀，表"行为/系列"）→ "先后跟随" | n. | 顺序；序列 / a particular order in which things follow
+math | set | - | - | - | - | 暂无词根词缀解析
+math | set notation | - | - | - | - | 暂无词根词缀解析
+math | significant figures | - | - | - | - | 暂无词根词缀解析
+math | similar | 词根 | 词根 simil=相似 | simil（相似）+ -ar（形容词后缀，表"…的"） | adj. | 相似的；类似的 / having a likeness or resemblance
+math | similar shapes | - | - | - | - | 暂无词根词缀解析
+math | similarity | - | - | - | - | 暂无词根词缀解析
+math | simple interest | - | - | - | - | 暂无词根词缀解析
+math | simplest form | - | - | - | - | 暂无词根词缀解析
+math | simplify | 后缀 | 后缀 -age=状态，行为，集合，场所 | simpl(e, 简单)+ -ify（使…）→ "使简化" | v. | 简化 / to make simple
+math | simultaneous equations | - | - | - | - | 暂无词根词缀解析
+math | sine | - | - | - | - | 暂无词根词缀解析
+math | sine graph | - | - | - | - | 暂无词根词缀解析
+math | sine rule | - | - | - | - | 暂无词根词缀解析
+math | slope | - | - | - | - | 暂无词根词缀解析
+math | slope-intercept form | - | - | - | - | 暂无词根词缀解析
+math | SOHCAHTOA | - | - | - | - | 暂无词根词缀解析
+math | solid | 后缀 | 后缀 -id=有…性质的 | sol（整）+ -id（有…性质的） | adj. | 固体的 / firm and stable
+math | solve | - | - | - | - | 暂无词根词缀解析
+math | speed | - | - | - | - | 暂无词根词缀解析
+math | sphere | - | - | - | - | 暂无词根词缀解析
+math | square | - | - | - | - | 暂无词根词缀解析
+math | square number | - | - | - | - | 暂无词根词缀解析
+math | square root | - | - | - | - | 暂无词根词缀解析
+math | standard deviation | - | - | - | - | 暂无词根词缀解析
+math | standard form | - | - | - | - | 暂无词根词缀解析
+math | statistics | 后缀 | 后缀 -ics=学科，学术 | stat（站立，状态）+ -ist（…家）+ -ics（学科）→ "统计学" | n. | 统计学 / the science of collecting data
+math | stem | - | - | - | - | 暂无词根词缀解析
+math | stem-and-leaf diagram | - | - | - | - | 暂无词根词缀解析
+math | straight angle | - | - | - | - | 暂无词根词缀解析
+math | straight line | - | - | - | - | 暂无词根词缀解析
+math | stratified sampling | - | - | - | - | 暂无词根词缀解析
+math | subject of a formula | - | - | - | - | 暂无词根词缀解析
+math | substitute | 词根 | 词根 stit=建立、放置 | sub-（下，代替）+ stit（放置）+ -ute（动词后缀）→ 放在下面代替的 | n./v. | 代替者；替代 / a person or thing acting in place of another
+math | substitution | - | - | - | - | 暂无词根词缀解析
+math | subset | - | - | - | - | 暂无词根词缀解析
+math | subtract | 词根 | 词根 tract=拉、拖、引 | sub-（下，去）+ tract（拉）→ 拉下去、减去 | v. | 减去 / take away
+math | subtraction | - | - | - | - | 暂无词根词缀解析
+math | successive percentage change | - | - | - | - | 暂无词根词缀解析
+math | successor | - | - | - | - | 暂无词根词缀解析
+math | sum | - | - | - | - | 暂无词根词缀解析
+math | supplementary angles | - | - | - | - | 暂无词根词缀解析
+math | surface area | - | - | - | - | 暂无词根词缀解析
+math | surds | - | - | - | - | 暂无词根词缀解析
+math | symmetry | 前缀 | 前缀 sym-, syn-=共同，一起 | sym-（共同，一起）+ metry（测量，来自希腊语 metron）→ "各部分共同测量的和谐" | n. | 对称 / balanced and proportionate arrangement
+math | systematic listing | - | - | - | - | 暂无词根词缀解析
+math | table of values | - | - | - | - | 暂无词根词缀解析
+math | tally chart | - | - | - | - | 暂无词根词缀解析
+math | tally marks | - | - | - | - | 暂无词根词缀解析
+math | tangent | 词根 | 词根 tang=接触、触摸 | tang（接触）+ -ent（名词/形容词后缀）→ 接触的、切线 | n./adj. | 切线；相切的 / a straight line touching a curve
+math | tangent graph | - | - | - | - | 暂无词根词缀解析
+math | tangent to a circle | - | - | - | - | 暂无词根词缀解析
+math | term | 词根 | 词根 term=界限、终结 | term（界限，期限）→ 期限、术语 | n. | 学期；术语；期限 / a word or phrase; a fixed period
+math | terminating decimal | - | - | - | - | 暂无词根词缀解析
+math | tessellation | - | - | - | - | 暂无词根词缀解析
+math | theoretical probability | - | - | - | - | 暂无词根词缀解析
+math | time | - | - | - | - | 暂无词根词缀解析
+math | time zone | - | - | - | - | 暂无词根词缀解析
+math | tonne | - | - | - | - | 暂无词根词缀解析
+math | total surface area | - | - | - | - | 暂无词根词缀解析
+math | transformation | - | - | - | - | 暂无词根词缀解析
+math | translation | 词根 | 词根 lat=带、拿、承载 | trans-（越过）+ lat（带）+ -ion（名词后缀，表"结果"） | n. | 翻译；译文 / the process of translating
+math | transpose | - | - | - | - | 暂无词根词缀解析
+math | trapezium | - | - | - | - | 暂无词根词缀解析
+math | tree diagram | - | - | - | - | 暂无词根词缀解析
+math | trend | - | - | - | - | 暂无词根词缀解析
+math | trial | - | - | - | - | 暂无词根词缀解析
+math | triangle | 前缀 | 前缀 tri-=三 | tri-（三）+ angle（角）→ "有三个角的图形" | n. | 三角形 / a figure with three sides and angles
+math | triangular number | - | - | - | - | 暂无词根词缀解析
+math | trigonometric function | - | - | - | - | 暂无词根词缀解析
+math | trigonometric ratio | - | - | - | - | 暂无词根词缀解析
+math | trigonometry | - | - | - | - | 暂无词根词缀解析
+math | trinomial | - | - | - | - | 暂无词根词缀解析
+math | truncation | - | - | - | - | 暂无词根词缀解析
+math | turning point | - | - | - | - | 暂无词根词缀解析
+math | two-point form | - | - | - | - | 暂无词根词缀解析
+math | two-way table | - | - | - | - | 暂无词根词缀解析
+math | uniform | 前缀 | 前缀 uni-=单一，一 | uni-（一）+ form（形式，来自拉丁语 forma）→ "同一形式的" | adj./n. | 统一的（制服） / always the same; a standard set of clothes
+math | uniform cross-section | - | - | - | - | 暂无词根词缀解析
+math | union | 前缀 | 前缀 uni-=单一，一 | uni-（一）+ -on（名词后缀）→ "合为一体的状态" | n. | 联合，工会 / the act of joining together
+math | unit fraction | - | - | - | - | 暂无词根词缀解析
+math | units | - | - | - | - | 暂无词根词缀解析
+math | universal set | - | - | - | - | 暂无词根词缀解析
+math | unlike terms | - | - | - | - | 暂无词根词缀解析
+math | unlikely | - | - | - | - | 暂无词根词缀解析
+math | upper bound | - | - | - | - | 暂无词根词缀解析
+math | upper quartile | - | - | - | - | 暂无词根词缀解析
+math | variable | - | - | - | - | 暂无词根词缀解析
+math | variance | - | - | - | - | 暂无词根词缀解析
+math | vector | - | - | - | - | 暂无词根词缀解析
+math | vector addition | - | - | - | - | 暂无词根词缀解析
+math | vector subtraction | - | - | - | - | 暂无词根词缀解析
+math | Venn diagram | - | - | - | - | 暂无词根词缀解析
+math | vertex | 词根 | 词根 vert=转 | vert（转，顶点）+ -ex（名词后缀）→ 旋转的顶点、顶点 | n. | 顶点；最高点 / the highest point
+math | vertices | - | - | - | - | 暂无词根词缀解析
+math | vertical | 词根 | 词根 vert=转 | vert（转）+ -ical（形容词后缀）→ 旋转的、垂直的（如立线旋转） | adj. | 垂直的；直立的 / at right angles to horizontal
+math | vertical line | - | - | - | - | 暂无词根词缀解析
+math | vertically opposite angles | - | - | - | - | 暂无词根词缀解析
+math | volume | - | - | - | - | 暂无词根词缀解析
+math | whole number | - | - | - | - | 暂无词根词缀解析
+math | width | 后缀 | 后缀 -th=状态，性质 | wid(e)（宽）+ -th（状态） | n. | 宽度 / the measure of wide
+math | with replacement | - | - | - | - | 暂无词根词缀解析
+math | without replacement | - | - | - | - | 暂无词根词缀解析
+math | x-axis | - | - | - | - | 暂无词根词缀解析
+math | x-coordinate | - | - | - | - | 暂无词根词缀解析
+math | x-intercept | - | - | - | - | 暂无词根词缀解析
+math | y-axis | - | - | - | - | 暂无词根词缀解析
+math | y-coordinate | - | - | - | - | 暂无词根词缀解析
+math | y-intercept | - | - | - | - | 暂无词根词缀解析
+math | zero | - | - | - | - | 暂无词根词缀解析
+math | zero gradient | - | - | - | - | 暂无词根词缀解析
+math | zero index | - | - | - | - | 暂无词根词缀解析
+math | 3D trigonometry | - | - | - | - | 暂无词根词缀解析
+math | absolute value | - | - | - | - | 暂无词根词缀解析
+math | algebraic manipulation | - | - | - | - | 暂无词根词缀解析
+math | approximate | - | - | - | - | 暂无词根词缀解析
+math | axis | - | - | - | - | 暂无词根词缀解析
+math | back-to-back stem-and-leaf | - | - | - | - | 暂无词根词缀解析
+math | bias | - | - | - | - | 暂无词根词缀解析
+math | binary | 前缀 | 前缀 bi-=二，双 | bi-（二）+ -ary（…的）→ "二元的" | adj. | 二进制的 / composed of two parts
+math | boundary | - | - | - | - | 暂无词根词缀解析
+math | Cartesian coordinates | - | - | - | - | 暂无词根词缀解析
+math | convert | 词根 | 词根 vert=转 | con-（一起，完全）+ vert（转）→ 转变、皈依 | v. | 转变；使皈依 / change form
+math | cubic equation | - | - | - | - | 暂无词根词缀解析
+math | cumulative frequency table | - | - | - | - | 暂无词根词缀解析
+math | curve | - | - | - | - | 暂无词根词缀解析
+math | density | - | - | - | - | 暂无词根词缀解析
+math | depth | 后缀 | 后缀 -th=状态，性质 | dep(e)（深）+ -th（状态） | n. | 深度 / the distance down
+math | dice | - | - | - | - | 暂无词根词缀解析
+math | digit | - | - | - | - | 暂无词根词缀解析
+math | equal vectors | - | - | - | - | 暂无词根词缀解析
+math | exact trig values | - | - | - | - | 暂无词根词缀解析
+math | fair | - | - | - | - | 暂无词根词缀解析
+math | finite set | - | - | - | - | 暂无词根词缀解析
+math | front elevation | - | - | - | - | 暂无词根词缀解析
+math | general term | - | - | - | - | 暂无词根词缀解析
+math | grid | - | - | - | - | 暂无词根词缀解析
+math | inscribed circle | - | - | - | - | 暂无词根词缀解析
+math | integer | 词根 | 词根 tang=接触、触摸 | in-（不）+ teg（接触，tang 变体）+ -er（名词后缀）→ 未被分割的、完整的 | n. | 整数；完整物 / a whole number
+math | interval | - | - | - | - | 暂无词根词缀解析
+math | inverse operations | - | - | - | - | 暂无词根词缀解析
+math | leading zero | - | - | - | - | 暂无词根词缀解析
+math | linear function | - | - | - | - | 暂无词根词缀解析
+math | linear sequence | - | - | - | - | 暂无词根词缀解析
+math | lowest terms | - | - | - | - | 暂无词根词缀解析
+math | mass | - | - | - | - | 暂无词根词缀解析
+math | measure | 后缀 | 后缀 -ure=行为，结果，状态 | meas（测量）+ -ure（行为） | n. | 测量 / the size or amount
+math | metric | - | - | - | - | 暂无词根词缀解析
+math | negative gradient | - | - | - | - | 暂无词根词缀解析
+math | no correlation | - | - | - | - | 暂无词根词缀解析
+math | number | 词根 | 词根 numer=数 | numer（数）+ -er（名词后缀） | n. | 数字；数目 / an arithmetical value
+math | pattern | - | - | - | - | 暂无词根词缀解析
+math | plan view | - | - | - | - | 暂无词根词缀解析
+math | point of intersection | - | - | - | - | 暂无词根词缀解析
+math | primary data | - | - | - | - | 暂无词根词缀解析
+math | qualitative data | - | - | - | - | 暂无词根词缀解析
+math | quantitative data | - | - | - | - | 暂无词根词缀解析
+math | relationship | - | - | - | - | 暂无词根词缀解析
+math | repeating decimal | - | - | - | - | 暂无词根词缀解析
+math | result | - | - | - | - | 暂无词根词缀解析
+math | Sieve of Eratosthenes | - | - | - | - | 暂无词根词缀解析
+math | side elevation | - | - | - | - | 暂无词根词缀解析
+math | square centimetre | - | - | - | - | 暂无词根词缀解析
+math | square metre | - | - | - | - | 暂无词根词缀解析
+math | table | - | - | - | - | 暂无词根词缀解析
+math | tangent perpendicular to radius | - | - | - | - | 暂无词根词缀解析
+math | tangent-chord angle | - | - | - | - | 暂无词根词缀解析
+math | trailing zero | - | - | - | - | 暂无词根词缀解析
+math | value | 词根 | 词根 val=强、有力 | val（强，价值）+ -ue（名词后缀）→ 价值 | n. | 价值 / worth
+math | weight | - | - | - | - | 暂无词根词缀解析
+math | weighted mean | - | - | - | - | 暂无词根词缀解析
+math | additive identity | - | - | - | - | 暂无词根词缀解析
+math | angle sum of a triangle | - | - | - | - | 暂无词根词缀解析
+math | bisect | 前缀 | 前缀 bi-=二，双 | bi-（二）+ sect（切，cut）→ "切成二" | v. | 平分 / divide into two
+math | consecutive | - | - | - | - | 暂无词根词缀解析
+math | decimal point | - | - | - | - | 暂无词根词缀解析
+math | interest | - | - | - | - | 暂无词根词缀解析
+math | intersect | 词根 | 词根 sect=切、割 | inter-（之间）+ sect（切）→ "彼此切割相交" | v. | 相交；交叉 / pass across or through each other
+math | percent | 词根 | 词根 cent=百 | per-（每）+ cent（百）→ "每一百" | n. | 百分比 / one part in every hundred
+math | unit | - | - | - | - | 暂无词根词缀解析
+
+## physics (物理) — 共 737 词, 命中 51
+physics | distance | 后缀 | 后缀 -age=状态，行为，集合，场所 | dist(ant, 远的)+ -ance（状态）→ "远的状态" | n. | 距离 / the extent of space between
+physics | displacement | - | - | - | - | 暂无词根词缀解析
+physics | scalar | - | - | - | - | 暂无词根词缀解析
+physics | vector | - | - | - | - | 暂无词根词缀解析
+physics | magnitude | 词根 | 词根 magn=大 | magn（大）+ -itude（名词后缀，表性质/程度） | n. | 大小；量级 / great size or importance
+physics | direction | 后缀 | 后缀 -ion=行为，状态，结果 | direct（指导）+ -ion（结果） | n. | 方向 / the course something moves
+physics | position | 词根 | 词根 pos=放置、安放 | pos（放置，posit 词干）+ -ition（名词后缀）→ "放置的位置" | n. | 位置；职位 / a place where someone or something is
+physics | reference point | - | - | - | - | 暂无词根词缀解析
+physics | speed | - | - | - | - | 暂无词根词缀解析
+physics | velocity | - | - | - | - | 暂无词根词缀解析
+physics | average speed | - | - | - | - | 暂无词根词缀解析
+physics | average velocity | - | - | - | - | 暂无词根词缀解析
+physics | instantaneous speed | - | - | - | - | 暂无词根词缀解析
+physics | uniform speed | - | - | - | - | 暂无词根词缀解析
+physics | non-uniform motion | - | - | - | - | 暂无词根词缀解析
+physics | constant velocity | - | - | - | - | 暂无词根词缀解析
+physics | acceleration | 词根 | 词根 celer=快 | ac-（朝向）+ celer（快）+ -ation（名词后缀） | n. | 加速（度） / the rate of increase of speed
+physics | deceleration | 词根 | 词根 celer=快 | de-（相反）+ celer（快）+ -ation（名词后缀）→ "减速" | n. | 减速 / a decrease in speed
+physics | retardation | - | - | - | - | 暂无词根词缀解析
+physics | uniform acceleration | - | - | - | - | 暂无词根词缀解析
+physics | variable acceleration | - | - | - | - | 暂无词根词缀解析
+physics | gradient | - | - | - | - | 暂无词根词缀解析
+physics | slope | - | - | - | - | 暂无词根词缀解析
+physics | tangent | 词根 | 词根 tang=接触、触摸 | tang（接触）+ -ent（名词/形容词后缀）→ 接触的、切线 | n./adj. | 切线；相切的 / a straight line touching a curve
+physics | distance-time graph | - | - | - | - | 暂无词根词缀解析
+physics | speed-time graph | - | - | - | - | 暂无词根词缀解析
+physics | velocity-time graph | - | - | - | - | 暂无词根词缀解析
+physics | area under graph | - | - | - | - | 暂无词根词缀解析
+physics | free fall | - | - | - | - | 暂无词根词缀解析
+physics | acceleration of free fall | - | - | - | - | 暂无词根词缀解析
+physics | gravitational acceleration | - | - | - | - | 暂无词根词缀解析
+physics | g | - | - | - | - | 暂无词根词缀解析
+physics | terminal velocity | - | - | - | - | 暂无词根词缀解析
+physics | air resistance | - | - | - | - | 暂无词根词缀解析
+physics | drag | - | - | - | - | 暂无词根词缀解析
+physics | streamline | - | - | - | - | 暂无词根词缀解析
+physics | projectile | - | - | - | - | 暂无词根词缀解析
+physics | projectile motion | - | - | - | - | 暂无词根词缀解析
+physics | trajectory | 词根 | 词根 ject=投掷、扔 | tra-（越过）+ ject（扔）+ -ory（名词后缀，表"路径"） | n. | 轨迹；弹道 / the path of a moving object
+physics | range | - | - | - | - | 暂无词根词缀解析
+physics | momentum | - | - | - | - | 暂无词根词缀解析
+physics | linear momentum | - | - | - | - | 暂无词根词缀解析
+physics | conservation of momentum | - | - | - | - | 暂无词根词缀解析
+physics | impulse | - | - | - | - | 暂无词根词缀解析
+physics | force | - | - | - | - | 暂无词根词缀解析
+physics | resultant force | - | - | - | - | 暂无词根词缀解析
+physics | balanced forces | - | - | - | - | 暂无词根词缀解析
+physics | unbalanced force | - | - | - | - | 暂无词根词缀解析
+physics | equilibrium | 前缀 | 前缀 equi-=相等，同等 | equi-（相等）+ libr（平衡，balance）+ -ium（状态）→ "平衡" | n. | 平衡 / a state of balance
+physics | contact force | - | - | - | - | 暂无词根词缀解析
+physics | non-contact force | - | - | - | - | 暂无词根词缀解析
+physics | newton | - | - | - | - | 暂无词根词缀解析
+physics | Newton's first law | - | - | - | - | 暂无词根词缀解析
+physics | Newton's second law | - | - | - | - | 暂无词根词缀解析
+physics | Newton's third law | - | - | - | - | 暂无词根词缀解析
+physics | inertia | - | - | - | - | 暂无词根词缀解析
+physics | mass | - | - | - | - | 暂无词根词缀解析
+physics | weight | - | - | - | - | 暂无词根词缀解析
+physics | gravitational field strength | - | - | - | - | 暂无词根词缀解析
+physics | gravitational field | - | - | - | - | 暂无词根词缀解析
+physics | kilogram | 前缀 | 前缀 kilo-=千 | kilo-（千）+ gram（克） | n. | 千克 / a metric unit of mass equal to 1000 grams
+physics | linear motion | - | - | - | - | 暂无词根词缀解析
+physics | circular motion | - | - | - | - | 暂无词根词缀解析
+physics | centripetal force | - | - | - | - | 暂无词根词缀解析
+physics | centripetal acceleration | - | - | - | - | 暂无词根词缀解析
+physics | orbital motion | - | - | - | - | 暂无词根词缀解析
+physics | orbital speed | - | - | - | - | 暂无词根词缀解析
+physics | satellite | - | - | - | - | 暂无词根词缀解析
+physics | geostationary satellite | - | - | - | - | 暂无词根词缀解析
+physics | relative motion | - | - | - | - | 暂无词根词缀解析
+physics | relative velocity | - | - | - | - | 暂无词根词缀解析
+physics | metre | - | - | - | - | 暂无词根词缀解析
+physics | kilometre | - | - | - | - | 暂无词根词缀解析
+physics | centimetre | - | - | - | - | 暂无词根词缀解析
+physics | millimetre | - | - | - | - | 暂无词根词缀解析
+physics | second | - | - | - | - | 暂无词根词缀解析
+physics | m/s | - | - | - | - | 暂无词根词缀解析
+physics | km/h | - | - | - | - | 暂无词根词缀解析
+physics | stopwatch | - | - | - | - | 暂无词根词缀解析
+physics | ticker-timer | - | - | - | - | 暂无词根词缀解析
+physics | ticker tape | - | - | - | - | 暂无词根词缀解析
+physics | light gate | - | - | - | - | 暂无词根词缀解析
+physics | metre rule | - | - | - | - | 暂无词根词缀解析
+physics | axis | - | - | - | - | 暂无词根词缀解析
+physics | origin | 词根 | 词根 orig=起源、升起、开始 | orig（升起，开始）+ -in（名词后缀，表"事物"）→ "起始点" | n. | 起源；来源 / the point or place where something begins
+physics | scale | - | - | - | - | 暂无词根词缀解析
+physics | data point | - | - | - | - | 暂无词根词缀解析
+physics | best-fit line | - | - | - | - | 暂无词根词缀解析
+physics | interpolate | - | - | - | - | 暂无词根词缀解析
+physics | extrapolate | - | - | - | - | 暂无词根词缀解析
+physics | frame of reference | - | - | - | - | 暂无词根词缀解析
+physics | speed limit | - | - | - | - | 暂无词根词缀解析
+physics | uniform velocity | - | - | - | - | 暂无词根词缀解析
+physics | change in velocity | - | - | - | - | 暂无词根词缀解析
+physics | initial velocity | - | - | - | - | 暂无词根词缀解析
+physics | final velocity | - | - | - | - | 暂无词根词缀解析
+physics | u | - | - | - | - | 暂无词根词缀解析
+physics | v | - | - | - | - | 暂无词根词缀解析
+physics | a | - | - | - | - | 暂无词根词缀解析
+physics | s | - | - | - | - | 暂无词根词缀解析
+physics | t | - | - | - | - | 暂无词根词缀解析
+physics | suvat | - | - | - | - | 暂无词根词缀解析
+physics | measure | 后缀 | 后缀 -ure=行为，结果，状态 | meas（测量）+ -ure（行为） | n. | 测量 / the size or amount
+physics | estimate | - | - | - | - | 暂无词根词缀解析
+physics | precision | - | - | - | - | 暂无词根词缀解析
+physics | accuracy | - | - | - | - | 暂无词根词缀解析
+physics | parallax error | - | - | - | - | 暂无词根词缀解析
+physics | rest | - | - | - | - | 暂无词根词缀解析
+physics | stationary | - | - | - | - | 暂无词根词缀解析
+physics | gravity | 词根 | 词根 grav=重、沉重 | grav（重）+ -ity（名词后缀，表"性质"） | n. | 重力；严重 / the force of attraction; seriousness
+physics | gravitational force | - | - | - | - | 暂无词根词缀解析
+physics | density | - | - | - | - | 暂无词根词缀解析
+physics | volume | - | - | - | - | 暂无词根词缀解析
+physics | density formula | - | - | - | - | 暂无词根词缀解析
+physics | floating | - | - | - | - | 暂无词根词缀解析
+physics | sinking | - | - | - | - | 暂无词根词缀解析
+physics | pressure | 词根 | 词根 press=压、挤 | press（压）+ -ure（名词后缀，表状态）→ "压力" | n. | 压力 / continuous physical force
+physics | pressure in liquid | - | - | - | - | 暂无词根词缀解析
+physics | atmospheric pressure | - | - | - | - | 暂无词根词缀解析
+physics | barometer | - | - | - | - | 暂无词根词缀解析
+physics | manometer | - | - | - | - | 暂无词根词缀解析
+physics | hydraulic pressure | - | - | - | - | 暂无词根词缀解析
+physics | moment | - | - | - | - | 暂无词根词缀解析
+physics | moment of a force | - | - | - | - | 暂无词根词缀解析
+physics | pivot | - | - | - | - | 暂无词根词缀解析
+physics | fulcrum | - | - | - | - | 暂无词根词缀解析
+physics | lever | 词根 | 词根 lev=举、升、轻 | lev（举）+ -er（名词后缀，表工具）→ 原义"举起重物的工具" | n. | 杠杆 / a bar used to exert force
+physics | principle of moments | - | - | - | - | 暂无词根词缀解析
+physics | clockwise moment | - | - | - | - | 暂无词根词缀解析
+physics | anticlockwise moment | - | - | - | - | 暂无词根词缀解析
+physics | centre of mass | - | - | - | - | 暂无词根词缀解析
+physics | centre of gravity | - | - | - | - | 暂无词根词缀解析
+physics | stability | 后缀 | 后缀 -ability, -ibility=能力，性质，状态 | st(able)（稳定的）+ -ility（-ibility 变体，性质） | n. | 稳定性 / the state of being steady
+physics | stable equilibrium | - | - | - | - | 暂无词根词缀解析
+physics | unstable equilibrium | - | - | - | - | 暂无词根词缀解析
+physics | neutral equilibrium | - | - | - | - | 暂无词根词缀解析
+physics | toppling | - | - | - | - | 暂无词根词缀解析
+physics | base area | - | - | - | - | 暂无词根词缀解析
+physics | line of action | - | - | - | - | 暂无词根词缀解析
+physics | friction | - | - | - | - | 暂无词根词缀解析
+physics | frictional force | - | - | - | - | 暂无词根词缀解析
+physics | limiting friction | - | - | - | - | 暂无词根词缀解析
+physics | static friction | - | - | - | - | 暂无词根词缀解析
+physics | kinetic friction | - | - | - | - | 暂无词根词缀解析
+physics | viscous force | - | - | - | - | 暂无词根词缀解析
+physics | buoyancy | 后缀 | 后缀 -age=状态，行为，集合，场所 | buoyant（浮起的）+ -ancy（性质）→ "浮力" | n. | 浮力 / the ability to float
+physics | upthrust | - | - | - | - | 暂无词根词缀解析
+physics | Archimedes' principle | - | - | - | - | 暂无词根词缀解析
+physics | flotation | - | - | - | - | 暂无词根词缀解析
+physics | float | - | - | - | - | 暂无词根词缀解析
+physics | sink | - | - | - | - | 暂无词根词缀解析
+physics | Hooke's law | - | - | - | - | 暂无词根词缀解析
+physics | spring constant | - | - | - | - | 暂无词根词缀解析
+physics | elastic | - | - | - | - | 暂无词根词缀解析
+physics | elastic limit | - | - | - | - | 暂无词根词缀解析
+physics | extension | - | - | - | - | 暂无词根词缀解析
+physics | compression | - | - | - | - | 暂无词根词缀解析
+physics | deformation | - | - | - | - | 暂无词根词缀解析
+physics | elastic deformation | - | - | - | - | 暂无词根词缀解析
+physics | plastic deformation | - | - | - | - | 暂无词根词缀解析
+physics | load | - | - | - | - | 暂无词根词缀解析
+physics | elastic potential energy | - | - | - | - | 暂无词根词缀解析
+physics | strain energy | - | - | - | - | 暂无词根词缀解析
+physics | work | - | - | - | - | 暂无词根词缀解析
+physics | work done | - | - | - | - | 暂无词根词缀解析
+physics | energy | - | - | - | - | 暂无词根词缀解析
+physics | kinetic energy | - | - | - | - | 暂无词根词缀解析
+physics | gravitational potential energy | - | - | - | - | 暂无词根词缀解析
+physics | chemical energy | - | - | - | - | 暂无词根词缀解析
+physics | chemical potential energy | - | - | - | - | 暂无词根词缀解析
+physics | thermal energy | - | - | - | - | 暂无词根词缀解析
+physics | internal energy | - | - | - | - | 暂无词根词缀解析
+physics | nuclear energy | - | - | - | - | 暂无词根词缀解析
+physics | electrical energy | - | - | - | - | 暂无词根词缀解析
+physics | power | - | - | - | - | 暂无词根词缀解析
+physics | efficiency | - | - | - | - | 暂无词根词缀解析
+physics | machine | - | - | - | - | 暂无词根词缀解析
+physics | effort | - | - | - | - | 暂无词根词缀解析
+physics | mechanical advantage | - | - | - | - | 暂无词根词缀解析
+physics | velocity ratio | - | - | - | - | 暂无词根词缀解析
+physics | pulley | - | - | - | - | 暂无词根词缀解析
+physics | inclined plane | - | - | - | - | 暂无词根词缀解析
+physics | gear | - | - | - | - | 暂无词根词缀解析
+physics | hydraulic system | - | - | - | - | 暂无词根词缀解析
+physics | Pascal's principle | - | - | - | - | 暂无词根词缀解析
+physics | pressure transmission | - | - | - | - | 暂无词根词缀解析
+physics | thrust | - | - | - | - | 暂无词根词缀解析
+physics | lubrication | - | - | - | - | 暂无词根词缀解析
+physics | rolling friction | - | - | - | - | 暂无词根词缀解析
+physics | normal reaction | - | - | - | - | 暂无词根词缀解析
+physics | tension | 词根 | 词根 tens=伸展、拉紧 | tens（拉紧）+ -ion（名词后缀）→ 拉紧的状态 | n. | 紧张；张力 / mental or physical strain
+physics | compression force | - | - | - | - | 暂无词根词缀解析
+physics | newton-metre | - | - | - | - | 暂无词根词缀解析
+physics | joule | - | - | - | - | 暂无词根词缀解析
+physics | watt | - | - | - | - | 暂无词根词缀解析
+physics | spring | - | - | - | - | 暂无词根词缀解析
+physics | balance | - | - | - | - | 暂无词根词缀解析
+physics | spring balance | - | - | - | - | 暂无词根词缀解析
+physics | newton meter | - | - | - | - | 暂无词根词缀解析
+physics | Crumple zone | - | - | - | - | 暂无词根词缀解析
+physics | seat belt | - | - | - | - | 暂无词根词缀解析
+physics | air bag | - | - | - | - | 暂无词根词缀解析
+physics | energy transfer | - | - | - | - | 暂无词根词缀解析
+physics | energy resource | - | - | - | - | 暂无词根词缀解析
+physics | renewable | - | - | - | - | 暂无词根词缀解析
+physics | non-renewable | - | - | - | - | 暂无词根词缀解析
+physics | conservation of energy | - | - | - | - | 暂无词根词缀解析
+physics | Sankey diagram | - | - | - | - | 暂无词根词缀解析
+physics | energy flow | - | - | - | - | 暂无词根词缀解析
+physics | heat | - | - | - | - | 暂无词根词缀解析
+physics | temperature | - | - | - | - | 暂无词根词缀解析
+physics | conduction | - | - | - | - | 暂无词根词缀解析
+physics | convection | - | - | - | - | 暂无词根词缀解析
+physics | radiation | - | - | - | - | 暂无词根词缀解析
+physics | thermal conductor | - | - | - | - | 暂无词根词缀解析
+physics | thermal insulator | - | - | - | - | 暂无词根词缀解析
+physics | specific heat capacity | - | - | - | - | 暂无词根词缀解析
+physics | specific latent heat | - | - | - | - | 暂无词根词缀解析
+physics | latent heat | - | - | - | - | 暂无词根词缀解析
+physics | melting | - | - | - | - | 暂无词根词缀解析
+physics | boiling | - | - | - | - | 暂无词根词缀解析
+physics | evaporation | - | - | - | - | 暂无词根词缀解析
+physics | condensation | - | - | - | - | 暂无词根词缀解析
+physics | freezing | - | - | - | - | 暂无词根词缀解析
+physics | sublimation | - | - | - | - | 暂无词根词缀解析
+physics | fusion melting | - | - | - | - | 暂无词根词缀解析
+physics | vapourisation | - | - | - | - | 暂无词根词缀解析
+physics | specific latent heat of fusion | - | - | - | - | 暂无词根词缀解析
+physics | specific latent heat of vapourisation | - | - | - | - | 暂无词根词缀解析
+physics | U-value | - | - | - | - | 暂无词根词缀解析
+physics | payback time | - | - | - | - | 暂无词根词缀解析
+physics | cost effectiveness | - | - | - | - | 暂无词根词缀解析
+physics | fossil fuel | - | - | - | - | 暂无词根词缀解析
+physics | coal | - | - | - | - | 暂无词根词缀解析
+physics | oil | - | - | - | - | 暂无词根词缀解析
+physics | natural gas | - | - | - | - | 暂无词根词缀解析
+physics | solar energy | - | - | - | - | 暂无词根词缀解析
+physics | wind energy | - | - | - | - | 暂无词根词缀解析
+physics | hydroelectric | 词根 | 词根 hydr=水 | hydr（水）+ electric（电的）→ "水力发电的" | adj. | 水力发电的 / using flowing water to generate electricity
+physics | geothermal | 词根 | 词根 geo=地球、土地 | geo（地球）+ therm（热）+ -al（形容词后缀） | adj. | 地热的 / relating to heat from the earth's interior
+physics | tidal energy | - | - | - | - | 暂无词根词缀解析
+physics | wave energy | - | - | - | - | 暂无词根词缀解析
+physics | biomass | - | - | - | - | 暂无词根词缀解析
+physics | power station | - | - | - | - | 暂无词根词缀解析
+physics | fuel | - | - | - | - | 暂无词根词缀解析
+physics | infrared radiation | - | - | - | - | 暂无词根词缀解析
+physics | greenhouse effect | - | - | - | - | 暂无词根词缀解析
+physics | global warming | - | - | - | - | 暂无词根词缀解析
+physics | climate change | - | - | - | - | 暂无词根词缀解析
+physics | carbon footprint | - | - | - | - | 暂无词根词缀解析
+physics | calorimeter | - | - | - | - | 暂无词根词缀解析
+physics | heat capacity | - | - | - | - | 暂无词根词缀解析
+physics | transition temperature | - | - | - | - | 暂无词根词缀解析
+physics | non-renewable resource | - | - | - | - | 暂无词根词缀解析
+physics | renewable resource | - | - | - | - | 暂无词根词缀解析
+physics | primary energy | - | - | - | - | 暂无词根词缀解析
+physics | secondary energy | - | - | - | - | 暂无词根词缀解析
+physics | energy saving | - | - | - | - | 暂无词根词缀解析
+physics | insulation | - | - | - | - | 暂无词根词缀解析
+physics | double glazing | - | - | - | - | 暂无词根词缀解析
+physics | cavity wall | - | - | - | - | 暂无词根词缀解析
+physics | thermal conductivity | - | - | - | - | 暂无词根词缀解析
+physics | heat loss | - | - | - | - | 暂无词根词缀解析
+physics | useful energy | - | - | - | - | 暂无词根词缀解析
+physics | wasted energy | - | - | - | - | 暂无词根词缀解析
+physics | energy equation | - | - | - | - | 暂无词根词缀解析
+physics | wave | - | - | - | - | 暂无词根词缀解析
+physics | wave motion | - | - | - | - | 暂无词根词缀解析
+physics | transverse wave | - | - | - | - | 暂无词根词缀解析
+physics | longitudinal wave | - | - | - | - | 暂无词根词缀解析
+physics | wavefront | - | - | - | - | 暂无词根词缀解析
+physics | ripple tank | - | - | - | - | 暂无词根词缀解析
+physics | amplitude | - | - | - | - | 暂无词根词缀解析
+physics | wavelength | - | - | - | - | 暂无词根词缀解析
+physics | frequency | 后缀 | 后缀 -age=状态，行为，集合，场所 | frequ(ent, 频繁的)+ -ency（性质）→ "频繁的性质" | n. | 频率 / the rate of occurrence
+physics | period | 前缀 | 前缀 peri-=周围，靠近 | peri-（周围）+ hodos（路，来自希腊语 hodos）→ "绕一圈所经的路程（周期）" | n. | 周期 / a length of time in which a process is completed
+physics | wave speed | - | - | - | - | 暂无词根词缀解析
+physics | speed of wave | - | - | - | - | 暂无词根词缀解析
+physics | hertz | - | - | - | - | 暂无词根词缀解析
+physics | oscillation | - | - | - | - | 暂无词根词缀解析
+physics | vibration | - | - | - | - | 暂无词根词缀解析
+physics | crest | - | - | - | - | 暂无词根词缀解析
+physics | trough | - | - | - | - | 暂无词根词缀解析
+physics | compression | - | - | - | - | 暂无词根词缀解析
+physics | rarefaction | 后缀 | 后缀 -age=状态，行为，集合，场所 | raref(y, 使稀薄)+ -faction（形成）→ "稀薄化" | n. | 稀薄 / the act of making thin
+physics | reflection | 词根 | 词根 flect=弯曲 | re-（回）+ flect（弯曲）+ -ion（名词后缀，表"结果"） | n. | 反射；倒影 / the throwing back of light; an image
+physics | refraction | 词根 | 词根 fract=破、折断 | re-（回）+ fract（破，弯折）+ -ion（名词后缀） | n. | 折射 / the bending of light in passing from one medium to another
+physics | diffraction | 词根 | 词根 fract=破、折断 | dif-（分开，dis- 变体）+ fract（破）+ -ion（名词后缀）→ "波被打破分散" | n. | 衍射 / the bending of waves around obstacles
+physics | law of reflection | - | - | - | - | 暂无词根词缀解析
+physics | normal | - | - | - | - | 暂无词根词缀解析
+physics | angle of incidence | - | - | - | - | 暂无词根词缀解析
+physics | angle of reflection | - | - | - | - | 暂无词根词缀解析
+physics | angle of refraction | - | - | - | - | 暂无词根词缀解析
+physics | refractive index | - | - | - | - | 暂无词根词缀解析
+physics | total internal reflection | - | - | - | - | 暂无词根词缀解析
+physics | critical angle | - | - | - | - | 暂无词根词缀解析
+physics | prism | - | - | - | - | 暂无词根词缀解析
+physics | dispersion | - | - | - | - | 暂无词根词缀解析
+physics | spectrum | - | - | - | - | 暂无词根词缀解析
+physics | lens | - | - | - | - | 暂无词根词缀解析
+physics | convex lens | - | - | - | - | 暂无词根词缀解析
+physics | concave lens | - | - | - | - | 暂无词根词缀解析
+physics | focal length | - | - | - | - | 暂无词根词缀解析
+physics | focal point | - | - | - | - | 暂无词根词缀解析
+physics | principal axis | - | - | - | - | 暂无词根词缀解析
+physics | real image | - | - | - | - | 暂无词根词缀解析
+physics | virtual image | - | - | - | - | 暂无词根词缀解析
+physics | magnification | 后缀 | 后缀 -age=状态，行为，集合，场所 | magnif(y, 放大)+ -ication（-fication 变体）→ "放大" | n. | 放大 / the act of enlarging
+physics | electromagnetic spectrum | - | - | - | - | 暂无词根词缀解析
+physics | electromagnetic wave | - | - | - | - | 暂无词根词缀解析
+physics | radio wave | - | - | - | - | 暂无词根词缀解析
+physics | microwave | 前缀 | 前缀 micro-=微小，微观 | micro-（微小）+ wave（波） | n. | 微波 / an electromagnetic wave of short wavelength
+physics | infrared | 前缀 | 前缀 infra-=低于，在…下方 | infra-（在…下方）+ red（红） | adj. | 红外线的 / relating to invisible heat radiation
+physics | visible light | - | - | - | - | 暂无词根词缀解析
+physics | ultraviolet | 前缀 | 前缀 ultra-=超出，极端 | ultra-（超出）+ violet（紫）→ "超出紫色可见光的" | adj. | 紫外线的 / of electromagnetic radiation beyond violet light
+physics | X-ray | - | - | - | - | 暂无词根词缀解析
+physics | gamma ray | - | - | - | - | 暂无词根词缀解析
+physics | speed of light | - | - | - | - | 暂无词根词缀解析
+physics | sound wave | - | - | - | - | 暂无词根词缀解析
+physics | pitch | - | - | - | - | 暂无词根词缀解析
+physics | loudness | - | - | - | - | 暂无词根词缀解析
+physics | echo | - | - | - | - | 暂无词根词缀解析
+physics | ultrasound | 前缀 | 前缀 ultra-=超出，极端 | ultra-（超出）+ sound（声）→ "超出可听范围的声波" | n. | 超声波 / sound waves above human hearing
+physics | infrasound | 前缀 | 前缀 infra-=低于，在…下方 | infra-（低于）+ sound（声） | n. | 次声 / sound waves below audible frequency
+physics | sonar | - | - | - | - | 暂无词根词缀解析
+physics | noise | - | - | - | - | 暂无词根词缀解析
+physics | decibel | 前缀 | 前缀 deci-=十分之一 | deci-（十分之一）+ bel（贝尔，unit）→ "分贝" | n. | 分贝 / a unit of sound
+physics | Doppler effect | - | - | - | - | 暂无词根词缀解析
+physics | polarisation | - | - | - | - | 暂无词根词缀解析
+physics | coherence | - | - | - | - | 暂无词根词缀解析
+physics | superposition | - | - | - | - | 暂无词根词缀解析
+physics | interference | - | - | - | - | 暂无词根词缀解析
+physics | constructive interference | - | - | - | - | 暂无词根词缀解析
+physics | destructive interference | - | - | - | - | 暂无词根词缀解析
+physics | node | - | - | - | - | 暂无词根词缀解析
+physics | antinode | - | - | - | - | 暂无词根词缀解析
+physics | medium | 词根 | 词根 medi=中间 | medi（中间）+ -um（名词后缀，表物） | n./adj. | 媒介；中等的 / an intervening substance; average
+physics | vacuum | 词根 | 词根 vac=空 | vacu（空）+ -um（名词后缀）→ 真空 | n. | 真空 / a space empty of matter
+physics | ray | - | - | - | - | 暂无词根词缀解析
+physics | incident ray | - | - | - | - | 暂无词根词缀解析
+physics | reflected ray | - | - | - | - | 暂无词根词缀解析
+physics | refracted ray | - | - | - | - | 暂无词根词缀解析
+physics | optical fibre | - | - | - | - | 暂无词根词缀解析
+physics | endoscope | 前缀 | 前缀 endo-=内部，在内 | endo-（内部）+ scop（看，look）+ -e → "内窥镜" | n. | 内窥镜 / an instrument to view inside
+physics | seismic wave | - | - | - | - | 暂无词根词缀解析
+physics | path difference | - | - | - | - | 暂无词根词缀解析
+physics | phase | - | - | - | - | 暂无词根词缀解析
+physics | in phase | - | - | - | - | 暂无词根词缀解析
+physics | out of phase | - | - | - | - | 暂无词根词缀解析
+physics | monochromatic | - | - | - | - | 暂无词根词缀解析
+physics | refractive index of air | - | - | - | - | 暂无词根词缀解析
+physics | converging | - | - | - | - | 暂无词根词缀解析
+physics | diverging | - | - | - | - | 暂无词根词缀解析
+physics | image | - | - | - | - | 暂无词根词缀解析
+physics | object distance | - | - | - | - | 暂无词根词缀解析
+physics | image distance | - | - | - | - | 暂无词根词缀解析
+physics | lens equation | - | - | - | - | 暂无词根词缀解析
+physics | sound range | - | - | - | - | 暂无词根词缀解析
+physics | electric current | - | - | - | - | 暂无词根词缀解析
+physics | conventional current | - | - | - | - | 暂无词根词缀解析
+physics | electron flow | - | - | - | - | 暂无词根词缀解析
+physics | circuit | 词根 | 词根 circ=圆、环 | circ（环）+ -uit（名词后缀）→ "环行之路" | n. | 电路；巡回 / a closed path; a journey round
+physics | series circuit | - | - | - | - | 暂无词根词缀解析
+physics | parallel circuit | - | - | - | - | 暂无词根词缀解析
+physics | cell | - | - | - | - | 暂无词根词缀解析
+physics | battery | - | - | - | - | 暂无词根词缀解析
+physics | power supply | - | - | - | - | 暂无词根词缀解析
+physics | lamp | - | - | - | - | 暂无词根词缀解析
+physics | bulb | - | - | - | - | 暂无词根词缀解析
+physics | resistor | - | - | - | - | 暂无词根词缀解析
+physics | variable resistor | - | - | - | - | 暂无词根词缀解析
+physics | rheostat | - | - | - | - | 暂无词根词缀解析
+physics | ammeter | - | - | - | - | 暂无词根词缀解析
+physics | voltmeter | - | - | - | - | 暂无词根词缀解析
+physics | potential difference | - | - | - | - | 暂无词根词缀解析
+physics | voltage | - | - | - | - | 暂无词根词缀解析
+physics | electromotive force | - | - | - | - | 暂无词根词缀解析
+physics | resistance | - | - | - | - | 暂无词根词缀解析
+physics | ohm | - | - | - | - | 暂无词根词缀解析
+physics | Ohm's law | - | - | - | - | 暂无词根词缀解析
+physics | fixed resistor | - | - | - | - | 暂无词根词缀解析
+physics | light-dependent resistor | - | - | - | - | 暂无词根词缀解析
+physics | thermistor | - | - | - | - | 暂无词根词缀解析
+physics | diode | - | - | - | - | 暂无词根词缀解析
+physics | light-emitting diode | - | - | - | - | 暂无词根词缀解析
+physics | LED | - | - | - | - | 暂无词根词缀解析
+physics | fuse | - | - | - | - | 暂无词根词缀解析
+physics | circuit breaker | - | - | - | - | 暂无词根词缀解析
+physics | earthing | - | - | - | - | 暂无词根词缀解析
+physics | live wire | - | - | - | - | 暂无词根词缀解析
+physics | neutral wire | - | - | - | - | 暂无词根词缀解析
+physics | earth wire | - | - | - | - | 暂无词根词缀解析
+physics | double insulation | - | - | - | - | 暂无词根词缀解析
+physics | alternating current | - | - | - | - | 暂无词根词缀解析
+physics | direct current | - | - | - | - | 暂无词根词缀解析
+physics | mains frequency | - | - | - | - | 暂无词根词缀解析
+physics | mains electricity | - | - | - | - | 暂无词根词缀解析
+physics | plug | - | - | - | - | 暂无词根词缀解析
+physics | kilowatt-hour | - | - | - | - | 暂无词根词缀解析
+physics | electrical power | - | - | - | - | 暂无词根词缀解析
+physics | electrical energy use | - | - | - | - | 暂无词根词缀解析
+physics | domestic electricity | - | - | - | - | 暂无词根词缀解析
+physics | magnet | - | - | - | - | 暂无词根词缀解析
+physics | magnetic field | - | - | - | - | 暂无词根词缀解析
+physics | magnetic field line | - | - | - | - | 暂无词根词缀解析
+physics | north pole | - | - | - | - | 暂无词根词缀解析
+physics | south pole | - | - | - | - | 暂无词根词缀解析
+physics | magnetic pole | - | - | - | - | 暂无词根词缀解析
+physics | ferromagnetic | - | - | - | - | 暂无词根词缀解析
+physics | magnetic material | - | - | - | - | 暂无词根词缀解析
+physics | electromagnet | - | - | - | - | 暂无词根词缀解析
+physics | solenoid | - | - | - | - | 暂无词根词缀解析
+physics | coil | - | - | - | - | 暂无词根词缀解析
+physics | magnetic flux | - | - | - | - | 暂无词根词缀解析
+physics | motor effect | - | - | - | - | 暂无词根词缀解析
+physics | Fleming's left-hand rule | - | - | - | - | 暂无词根词缀解析
+physics | electric motor | - | - | - | - | 暂无词根词缀解析
+physics | force on a current | - | - | - | - | 暂无词根词缀解析
+physics | loudspeaker | - | - | - | - | 暂无词根词缀解析
+physics | generator | 后缀 | 后缀 -age=状态，行为，集合，场所 | generat(e, 产生)+ -ator（做…的人/物）→ "产生者" | n. | 发电机，产生者 / a device that produces
+physics | dynamo | - | - | - | - | 暂无词根词缀解析
+physics | electromagnetic induction | - | - | - | - | 暂无词根词缀解析
+physics | Fleming's right-hand rule | - | - | - | - | 暂无词根词缀解析
+physics | alternator | - | - | - | - | 暂无词根词缀解析
+physics | transformer | - | - | - | - | 暂无词根词缀解析
+physics | step-up transformer | - | - | - | - | 暂无词根词缀解析
+physics | step-down transformer | - | - | - | - | 暂无词根词缀解析
+physics | primary coil | - | - | - | - | 暂无词根词缀解析
+physics | secondary coil | - | - | - | - | 暂无词根词缀解析
+physics | turns ratio | - | - | - | - | 暂无词根词缀解析
+physics | National Grid | - | - | - | - | 暂无词根词缀解析
+physics | power transmission | - | - | - | - | 暂无词根词缀解析
+physics | cathode ray | - | - | - | - | 暂无词根词缀解析
+physics | cathode-ray oscilloscope | - | - | - | - | 暂无词根词缀解析
+physics | oscilloscope | - | - | - | - | 暂无词根词缀解析
+physics | time base | - | - | - | - | 暂无词根词缀解析
+physics | Y-plate | - | - | - | - | 暂无词根词缀解析
+physics | capacitor | - | - | - | - | 暂无词根词缀解析
+physics | charge | - | - | - | - | 暂无词根词缀解析
+physics | coulomb | - | - | - | - | 暂无词根词缀解析
+physics | electric field | - | - | - | - | 暂无词根词缀解析
+physics | potential | - | - | - | - | 暂无词根词缀解析
+physics | short circuit | - | - | - | - | 暂无词根词缀解析
+physics | open circuit | - | - | - | - | 暂无词根词缀解析
+physics | closed circuit | - | - | - | - | 暂无词根词缀解析
+physics | component | 词根 | 词根 pon=放置、安放 | com-（共同）+ pon（放置）+ -ent（名词后缀，表物）→ "共同放置之物" | n. | 成分；部件 / a part of a larger whole
+physics | switch | - | - | - | - | 暂无词根词缀解析
+physics | terminal | 词根 | 词根 term=界限、终结 | termin（界限，末端）+ -al（形容词/名词后缀） | adj./n. | 末端的；终点站 / forming an end
+physics | current-potential difference graph | - | - | - | - | 暂无词根词缀解析
+physics | ohmic conductor | - | - | - | - | 暂无词根词缀解析
+physics | non-ohmic | - | - | - | - | 暂无词根词缀解析
+physics | resistivity | - | - | - | - | 暂无词根词缀解析
+physics | length effect on resistance | - | - | - | - | 暂无词根词缀解析
+physics | area effect on resistance | - | - | - | - | 暂无词根词缀解析
+physics | temperature effect on resistance | - | - | - | - | 暂无词根词缀解析
+physics | filament lamp | - | - | - | - | 暂无词根词缀解析
+physics | relay | - | - | - | - | 暂无词根词缀解析
+physics | bell | - | - | - | - | 暂无词根词缀解析
+physics | magnetic compass | - | - | - | - | 暂无词根词缀解析
+physics | induced magnet | - | - | - | - | 暂无词根词缀解析
+physics | permanent magnet | - | - | - | - | 暂无词根词缀解析
+physics | demagnetise | - | - | - | - | 暂无词根词缀解析
+physics | magnetise | - | - | - | - | 暂无词根词缀解析
+physics | induced current | - | - | - | - | 暂无词根词缀解析
+physics | induced voltage | - | - | - | - | 暂无词根词缀解析
+physics | Lenz's law | - | - | - | - | 暂无词根词缀解析
+physics | transformer equation | - | - | - | - | 暂无词根词缀解析
+physics | high voltage | - | - | - | - | 暂无词根词缀解析
+physics | low voltage | - | - | - | - | 暂无词根词缀解析
+physics | earthing wire colour | - | - | - | - | 暂无词根词缀解析
+physics | live wire colour | - | - | - | - | 暂无词根词缀解析
+physics | neutral wire colour | - | - | - | - | 暂无词根词缀解析
+physics | ring main | - | - | - | - | 暂无词根词缀解析
+physics | fused plug | - | - | - | - | 暂无词根词缀解析
+physics | electrical safety | - | - | - | - | 暂无词根词缀解析
+physics | atom | 词根 | 词根 tom=切割、分开 | a-（不，希腊语 a-）+ tom（切割）→ 不可再分割的、原子 | n. | 原子 / the basic unit of a chemical element
+physics | atomic structure | - | - | - | - | 暂无词根词缀解析
+physics | nucleus | - | - | - | - | 暂无词根词缀解析
+physics | proton | 前缀 | 前缀 proto-=原始，第一 | proto-（第一）+ -on（粒子后缀）→ "原子核中排第一（带正电）的粒子" | n. | 质子 / a positively charged particle in an atomic nucleus
+physics | neutron | - | - | - | - | 暂无词根词缀解析
+physics | electron | - | - | - | - | 暂无词根词缀解析
+physics | nucleon | - | - | - | - | 暂无词根词缀解析
+physics | isotope | 前缀 | 前缀 iso-=相等，相同 | iso-（相等）+ top（位置） | n. | 同位素 / atoms of the same element with equal position but different mass
+physics | proton number | - | - | - | - | 暂无词根词缀解析
+physics | atomic number | - | - | - | - | 暂无词根词缀解析
+physics | nucleon number | - | - | - | - | 暂无词根词缀解析
+physics | mass number | - | - | - | - | 暂无词根词缀解析
+physics | nuclide | - | - | - | - | 暂无词根词缀解析
+physics | radioactive | - | - | - | - | 暂无词根词缀解析
+physics | radioactivity | - | - | - | - | 暂无词根词缀解析
+physics | alpha particle | - | - | - | - | 暂无词根词缀解析
+physics | alpha decay | - | - | - | - | 暂无词根词缀解析
+physics | beta particle | - | - | - | - | 暂无词根词缀解析
+physics | beta decay | - | - | - | - | 暂无词根词缀解析
+physics | gamma radiation | - | - | - | - | 暂无词根词缀解析
+physics | background radiation | - | - | - | - | 暂无词根词缀解析
+physics | ionising radiation | - | - | - | - | 暂无词根词缀解析
+physics | ionisation | - | - | - | - | 暂无词根词缀解析
+physics | half-life | - | - | - | - | 暂无词根词缀解析
+physics | decay curve | - | - | - | - | 暂无词根词缀解析
+physics | radioactive decay | - | - | - | - | 暂无词根词缀解析
+physics | fission | - | - | - | - | 暂无词根词缀解析
+physics | nuclear fission | - | - | - | - | 暂无词根词缀解析
+physics | fusion | - | - | - | - | 暂无词根词缀解析
+physics | nuclear fusion | - | - | - | - | 暂无词根词缀解析
+physics | chain reaction | - | - | - | - | 暂无词根词缀解析
+physics | moderator | - | - | - | - | 暂无词根词缀解析
+physics | control rod | - | - | - | - | 暂无词根词缀解析
+physics | nuclear reactor | - | - | - | - | 暂无词根词缀解析
+physics | Geiger-Muller tube | - | - | - | - | 暂无词根词缀解析
+physics | Geiger counter | - | - | - | - | 暂无词根词缀解析
+physics | radiation detector | - | - | - | - | 暂无词根词缀解析
+physics | uses of radioactivity | - | - | - | - | 暂无词根词缀解析
+physics | medical imaging | - | - | - | - | 暂无词根词缀解析
+physics | radiotherapy | - | - | - | - | 暂无词根词缀解析
+physics | radiocarbon dating | - | - | - | - | 暂无词根词缀解析
+physics | irradiation | - | - | - | - | 暂无词根词缀解析
+physics | contamination | - | - | - | - | 暂无词根词缀解析
+physics | radiation safety | - | - | - | - | 暂无词根词缀解析
+physics | absorbed dose | - | - | - | - | 暂无词根词缀解析
+physics | activity | 后缀 | 后缀 -ity, -ty=性质，状态 | activ(e)（活跃）+ -ity（性质） | n. | 活动 / something done
+physics | becquerel | - | - | - | - | 暂无词根词缀解析
+physics | random decay | - | - | - | - | 暂无词根词缀解析
+physics | spontaneous | - | - | - | - | 暂无词根词缀解析
+physics | penetrating power | - | - | - | - | 暂无词根词缀解析
+physics | ionising power | - | - | - | - | 暂无词根词缀解析
+physics | range in air | - | - | - | - | 暂无词根词缀解析
+physics | smoke detector | - | - | - | - | 暂无词根词缀解析
+physics | tracer | - | - | - | - | 暂无词根词缀解析
+physics | sterilisation | - | - | - | - | 暂无词根词缀解析
+physics | nuclear weapon | - | - | - | - | 暂无词根词缀解析
+physics | plum pudding model | - | - | - | - | 暂无词根词缀解析
+physics | nuclear model | - | - | - | - | 暂无词根词缀解析
+physics | alpha scattering | - | - | - | - | 暂无词根词缀解析
+physics | electron shell | - | - | - | - | 暂无词根词缀解析
+physics | atomic model | - | - | - | - | 暂无词根词缀解析
+physics | radiation type | - | - | - | - | 暂无词根词缀解析
+physics | decay equation | - | - | - | - | 暂无词根词缀解析
+physics | daughter nucleus | - | - | - | - | 暂无词根词缀解析
+physics | radioisotope | - | - | - | - | 暂无词根词缀解析
+physics | smoke alarm | - | - | - | - | 暂无词根词缀解析
+physics | shielding | - | - | - | - | 暂无词根词缀解析
+physics | lead shield | - | - | - | - | 暂无词根词缀解析
+physics | distance rule | - | - | - | - | 暂无词根词缀解析
+physics | time rule | - | - | - | - | 暂无词根词缀解析
+physics | displacement-time graph | - | - | - | - | 暂无词根词缀解析
+physics | resultant velocity | - | - | - | - | 暂无词根词缀解析
+physics | vector addition | - | - | - | - | 暂无词根词缀解析
+physics | parallelogram rule | - | - | - | - | 暂无词根词缀解析
+physics | free body diagram | - | - | - | - | 暂无词根词缀解析
+physics | force diagram | - | - | - | - | 暂无词根词缀解析
+physics | apparent weight | - | - | - | - | 暂无词根词缀解析
+physics | weightlessness | - | - | - | - | 暂无词根词缀解析
+physics | escape velocity | - | - | - | - | 暂无词根词缀解析
+physics | orbital period | - | - | - | - | 暂无词根词缀解析
+physics | couple | - | - | - | - | 暂无词根词缀解析
+physics | torque | - | - | - | - | 暂无词根词缀解析
+physics | gear ratio | - | - | - | - | 暂无词根词缀解析
+physics | hydraulic press | - | - | - | - | 暂无词根词缀解析
+physics | hydraulic brake | - | - | - | - | 暂无词根词缀解析
+physics | hydraulic jack | - | - | - | - | 暂无词根词缀解析
+physics | work done against friction | - | - | - | - | 暂无词根词缀解析
+physics | upthrust formula | - | - | - | - | 暂无词根词缀解析
+physics | floating condition | - | - | - | - | 暂无词根词缀解析
+physics | sinking condition | - | - | - | - | 暂无词根词缀解析
+physics | atmospheric pressure measure | - | - | - | - | 暂无词根词缀解析
+physics | Magdeburg hemispheres | - | - | - | - | 暂无词根词缀解析
+physics | Bourdon gauge | - | - | - | - | 暂无词根词缀解析
+physics | pressure gauge | - | - | - | - | 暂无词根词缀解析
+physics | hydrostatic pressure | - | - | - | - | 暂无词根词缀解析
+physics | centre of mass by suspension | - | - | - | - | 暂无词根词缀解析
+physics | toppling condition | - | - | - | - | 暂无词根词缀解析
+physics | tensile | 词根 | 词根 tens=伸展、拉紧 | tens（拉）+ -ile（形容词后缀，表"可…的"）→ 可拉伸的 | adj. | 可拉长的；张力的 / capable of being stretched
+physics | compressive | - | - | - | - | 暂无词根词缀解析
+physics | brittle | - | - | - | - | 暂无词根词缀解析
+physics | ductile | - | - | - | - | 暂无词根词缀解析
+physics | stress | - | - | - | - | 暂无词根词缀解析
+physics | strain | - | - | - | - | 暂无词根词缀解析
+physics | limit of proportionality | - | - | - | - | 暂无词根词缀解析
+physics | energy density | - | - | - | - | 暂无词根词缀解析
+physics | calorific value | - | - | - | - | 暂无词根词缀解析
+physics | energy rating | - | - | - | - | 暂无词根词缀解析
+physics | standby power | - | - | - | - | 暂无词根词缀解析
+physics | loft insulation | - | - | - | - | 暂无词根词缀解析
+physics | draught | - | - | - | - | 暂无词根词缀解析
+physics | energy efficient appliance | - | - | - | - | 暂无词根词缀解析
+physics | photovoltaic | - | - | - | - | 暂无词根词缀解析
+physics | solar cell | - | - | - | - | 暂无词根词缀解析
+physics | solar panel | - | - | - | - | 暂无词根词缀解析
+physics | wind turbine | - | - | - | - | 暂无词根词缀解析
+physics | pumped storage | - | - | - | - | 暂无词根词缀解析
+physics | uranium | - | - | - | - | 暂无词根词缀解析
+physics | Chernobyl | - | - | - | - | 暂无词根词缀解析
+physics | fossil formation | - | - | - | - | 暂无词根词缀解析
+physics | peat | - | - | - | - | 暂无词根词缀解析
+physics | greenhouse gas | - | - | - | - | 暂无词根词缀解析
+physics | carbon dioxide | - | - | - | - | 暂无词根词缀解析
+physics | methane | - | - | - | - | 暂无词根词缀解析
+physics | sea level rise | - | - | - | - | 暂无词根词缀解析
+physics | thermal equilibrium | - | - | - | - | 暂无词根词缀解析
+physics | thermometer | 词根 | 词根 therm=热 | therm（热）+ -o- + meter（测量，希腊语 metron）→ 热量计 | n. | 温度计 / an instrument for measuring temperature
+physics | mercury thermometer | - | - | - | - | 暂无词根词缀解析
+physics | alcohol thermometer | - | - | - | - | 暂无词根词缀解析
+physics | digital thermometer | - | - | - | - | 暂无词根词缀解析
+physics | Celsius | - | - | - | - | 暂无词根词缀解析
+physics | Kelvin | - | - | - | - | 暂无词根词缀解析
+physics | absolute zero | - | - | - | - | 暂无词根词缀解析
+physics | temperature scale | - | - | - | - | 暂无词根词缀解析
+physics | specific heat capacity experiment | - | - | - | - | 暂无词根词缀解析
+physics | latent heat experiment | - | - | - | - | 暂无词根词缀解析
+physics | continuous flow | - | - | - | - | 暂无词根词缀解析
+physics | evaporative cooling | - | - | - | - | 暂无词根词缀解析
+physics | thermal imaging | - | - | - | - | 暂无词根词缀解析
+physics | colour filter | - | - | - | - | 暂无词根词缀解析
+physics | primary colour | - | - | - | - | 暂无词根词缀解析
+physics | secondary colour | - | - | - | - | 暂无词根词缀解析
+physics | additive colour | - | - | - | - | 暂无词根词缀解析
+physics | subtractive colour | - | - | - | - | 暂无词根词缀解析
+physics | plane mirror | - | - | - | - | 暂无词根词缀解析
+physics | concave mirror | - | - | - | - | 暂无词根词缀解析
+physics | convex mirror | - | - | - | - | 暂无词根词缀解析
+physics | mirror equation | - | - | - | - | 暂无词根词缀解析
+physics | myopia | - | - | - | - | 暂无词根词缀解析
+physics | hypermetropia | - | - | - | - | 暂无词根词缀解析
+physics | accommodation | - | - | - | - | 暂无词根词缀解析
+physics | range of vision | - | - | - | - | 暂无词根词缀解析
+physics | blind spot | - | - | - | - | 暂无词根词缀解析
+physics | persistence of vision | - | - | - | - | 暂无词根词缀解析
+physics | lens power | - | - | - | - | 暂无词根词缀解析
+physics | dioptre | - | - | - | - | 暂无词根词缀解析
+physics | two-source interference | - | - | - | - | 暂无词根词缀解析
+physics | standing wave | - | - | - | - | 暂无词根词缀解析
+physics | stationary wave | - | - | - | - | 暂无词根词缀解析
+physics | resonance | - | - | - | - | 暂无词根词缀解析
+physics | natural frequency | - | - | - | - | 暂无词根词缀解析
+physics | forced vibration | - | - | - | - | 暂无词根词缀解析
+physics | damping | - | - | - | - | 暂无词根词缀解析
+physics | critical damping | - | - | - | - | 暂无词根词缀解析
+physics | musical note | - | - | - | - | 暂无词根词缀解析
+physics | octave | 前缀 | 前缀 octa-, octo-=八 | oct-（八）+ -ave（名词后缀） | n. | 八度 / the interval of eight notes
+physics | reflection of water waves | - | - | - | - | 暂无词根词缀解析
+physics | refraction of water waves | - | - | - | - | 暂无词根词缀解析
+physics | diffraction of water waves | - | - | - | - | 暂无词根词缀解析
+physics | electromagnetic wave property | - | - | - | - | 暂无词根词缀解析
+physics | speed in medium | - | - | - | - | 暂无词根词缀解析
+physics | refractive index relation | - | - | - | - | 暂无词根词缀解析
+physics | spectrum colours | - | - | - | - | 暂无词根词缀解析
+physics | colour | - | - | - | - | 暂无词根词缀解析
+physics | polaroid | - | - | - | - | 暂无词根词缀解析
+physics | Malus | - | - | - | - | 暂无词根词缀解析
+physics | optical instrument | - | - | - | - | 暂无词根词缀解析
+physics | microscope | 前缀 | 前缀 micro-=微小，微观 | micro-（微小）+ scop（看）+ -e（名词后缀） | n. | 显微镜 / an instrument to view tiny objects
+physics | telescope | 词根 | 词根 tele=远 | tele（远）+ scop（看，希腊语 skopein）+ -e（名词后缀）→ 看远处的镜 | n. | 望远镜 / an optical instrument for viewing distant objects
+physics | camera | - | - | - | - | 暂无词根词缀解析
+physics | eye | - | - | - | - | 暂无词根词缀解析
+physics | communication | - | - | - | - | 暂无词根词缀解析
+physics | dangers of radiation | - | - | - | - | 暂无词根词缀解析
+physics | ozone | - | - | - | - | 暂无词根词缀解析
+physics | cataracts | - | - | - | - | 暂无词根词缀解析
+physics | circuit symbol | - | - | - | - | 暂无词根词缀解析
+physics | Kirchhoff's first law | - | - | - | - | 暂无词根词缀解析
+physics | Kirchhoff's second law | - | - | - | - | 暂无词根词缀解析
+physics | resistors in series | - | - | - | - | 暂无词根词缀解析
+physics | resistors in parallel | - | - | - | - | 暂无词根词缀解析
+physics | total resistance | - | - | - | - | 暂无词根词缀解析
+physics | potential divider | - | - | - | - | 暂无词根词缀解析
+physics | internal resistance | - | - | - | - | 暂无词根词缀解析
+physics | lost volts | - | - | - | - | 暂无词根词缀解析
+physics | terminal p.d. | - | - | - | - | 暂无词根词缀解析
+physics | power in circuit | - | - | - | - | 暂无词根词缀解析
+physics | cost of electricity | - | - | - | - | 暂无词根词缀解析
+physics | plug wiring | - | - | - | - | 暂无词根词缀解析
+physics | fuse rating | - | - | - | - | 暂无词根词缀解析
+physics | RCCB | - | - | - | - | 暂无词根词缀解析
+physics | residual current device | - | - | - | - | 暂无词根词缀解析
+physics | peak value | - | - | - | - | 暂无词根词缀解析
+physics | rms value | - | - | - | - | 暂无词根词缀解析
+physics | thermionic emission | - | - | - | - | 暂无词根词缀解析
+physics | cathode ray deflection | - | - | - | - | 暂无词根词缀解析
+physics | magnetic field of wire | - | - | - | - | 暂无词根词缀解析
+physics | right-hand grip rule | - | - | - | - | 暂无词根词缀解析
+physics | commutator | - | - | - | - | 暂无词根词缀解析
+physics | split-ring | - | - | - | - | 暂无词根词缀解析
+physics | brush | - | - | - | - | 暂无词根词缀解析
+physics | armature | - | - | - | - | 暂无词根词缀解析
+physics | slip ring | - | - | - | - | 暂无词根词缀解析
+physics | Faraday's law | - | - | - | - | 暂无词根词缀解析
+physics | capacitor charge | - | - | - | - | 暂无词根词缀解析
+physics | capacitor discharge | - | - | - | - | 暂无词根词缀解析
+physics | time constant | - | - | - | - | 暂无词根词缀解析
+physics | capacitor use | - | - | - | - | 暂无词根词缀解析
+physics | resistivity equation | - | - | - | - | 暂无词根词缀解析
+physics | superconducting | - | - | - | - | 暂无词根词缀解析
+physics | superconductor | - | - | - | - | 暂无词根词缀解析
+physics | semiconductor | 前缀 | 前缀 semi-=半 | semi-（半）+ conduct（传导，来自拉丁语 conducere）+ -or → "导电性介于导体与绝缘体之间" | n. | 半导体 / a material with conductivity between conductor and insulator
+physics | conductor | 后缀 | 后缀 -or=人，物，…者 | conduct（引导）+ -or（人） | n. | 指挥 / one who directs
+physics | electrical insulator | - | - | - | - | 暂无词根词缀解析
+physics | electroscope | - | - | - | - | 暂无词根词缀解析
+physics | charging by friction | - | - | - | - | 暂无词根词缀解析
+physics | charging by contact | - | - | - | - | 暂无词根词缀解析
+physics | charging by induction | - | - | - | - | 暂无词根词缀解析
+physics | electric field line | - | - | - | - | 暂无词根词缀解析
+physics | electron volt | - | - | - | - | 暂无词根词缀解析
+physics | Dalton | - | - | - | - | 暂无词根词缀解析
+physics | Thomson | - | - | - | - | 暂无词根词缀解析
+physics | Rutherford | - | - | - | - | 暂无词根词缀解析
+physics | Bohr | - | - | - | - | 暂无词根词缀解析
+physics | Chadwick | - | - | - | - | 暂无词根词缀解析
+physics | nuclear notation | - | - | - | - | 暂无词根词缀解析
+physics | isotope example | - | - | - | - | 暂无词根词缀解析
+physics | iodine-131 | - | - | - | - | 暂无词根词缀解析
+physics | cobalt-60 | - | - | - | - | 暂无词根词缀解析
+physics | technetium | - | - | - | - | 暂无词根词缀解析
+physics | uranium-235 | - | - | - | - | 暂无词根词缀解析
+physics | uranium-238 | - | - | - | - | 暂无词根词缀解析
+physics | half-life calculation | - | - | - | - | 暂无词根词缀解析
+physics | count rate | - | - | - | - | 暂无词根词缀解析
+physics | cloud chamber | - | - | - | - | 暂无词根词缀解析
+physics | scintillation | - | - | - | - | 暂无词根词缀解析
+physics | radiation properties table | - | - | - | - | 暂无词根词缀解析
+physics | alpha penetration | - | - | - | - | 暂无词根词缀解析
+physics | beta penetration | - | - | - | - | 暂无词根词缀解析
+physics | gamma penetration | - | - | - | - | 暂无词根词缀解析
+physics | thickness gauge | - | - | - | - | 暂无词根词缀解析
+physics | nuclear waste | - | - | - | - | 暂无词根词缀解析
+physics | coolant | - | - | - | - | 暂无词根词缀解析
+physics | nuclear pros | - | - | - | - | 暂无词根词缀解析
+physics | nuclear cons | - | - | - | - | 暂无词根词缀解析
+physics | background source | - | - | - | - | 暂无词根词缀解析
+physics | radon | - | - | - | - | 暂无词根词缀解析
+physics | radiation dose | - | - | - | - | 暂无词根词缀解析
+physics | sievert | - | - | - | - | 暂无词根词缀解析
+physics | nuclear model building | - | - | - | - | 暂无词根词缀解析
+physics | binding energy | - | - | - | - | 暂无词根词缀解析
+physics | nuclear energy release | - | - | - | - | 暂无词根词缀解析
+physics | stars fusion | - | - | - | - | 暂无词根词缀解析
+physics | hydrogen fusion | - | - | - | - | 暂无词根词缀解析
+
+## chem (化学) — 共 752 词, 命中 39
+chem | particle | - | - | - | - | 暂无词根词缀解析
+chem | solid | 后缀 | 后缀 -id=有…性质的 | sol（整）+ -id（有…性质的） | adj. | 固体的 / firm and stable
+chem | liquid | 词根 | 词根 liqu=液体、流动 | liqu（液体）+ -id（形容词后缀，表"…的"） | adj./n. | 液体的；液体 / a substance that flows freely
+chem | gas | - | - | - | - | 暂无词根词缀解析
+chem | kinetic theory | - | - | - | - | 暂无词根词缀解析
+chem | particle model | - | - | - | - | 暂无词根词缀解析
+chem | particle arrangement | - | - | - | - | 暂无词根词缀解析
+chem | particle spacing | - | - | - | - | 暂无词根词缀解析
+chem | continuous motion | - | - | - | - | 暂无词根词缀解析
+chem | random motion | - | - | - | - | 暂无词根词缀解析
+chem | random path | - | - | - | - | 暂无词根词缀解析
+chem | Brownian motion | - | - | - | - | 暂无词根词缀解析
+chem | diffusion | - | - | - | - | 暂无词根词缀解析
+chem | solid diffusion | - | - | - | - | 暂无词根词缀解析
+chem | liquid diffusion | - | - | - | - | 暂无词根词缀解析
+chem | concentration gradient | - | - | - | - | 暂无词根词缀解析
+chem | melting | - | - | - | - | 暂无词根词缀解析
+chem | melting point | - | - | - | - | 暂无词根词缀解析
+chem | boiling | - | - | - | - | 暂无词根词缀解析
+chem | boiling point | - | - | - | - | 暂无词根词缀解析
+chem | evaporation | - | - | - | - | 暂无词根词缀解析
+chem | evaporate | - | - | - | - | 暂无词根词缀解析
+chem | condensation | - | - | - | - | 暂无词根词缀解析
+chem | condense | - | - | - | - | 暂无词根词缀解析
+chem | sublimation | - | - | - | - | 暂无词根词缀解析
+chem | deposition | - | - | - | - | 暂无词根词缀解析
+chem | freezing | - | - | - | - | 暂无词根词缀解析
+chem | cooling | - | - | - | - | 暂无词根词缀解析
+chem | vaporise | - | - | - | - | 暂无词根词缀解析
+chem | steam | - | - | - | - | 暂无词根词缀解析
+chem | dry ice | - | - | - | - | 暂无词根词缀解析
+chem | dense | - | - | - | - | 暂无词根词缀解析
+chem | compressible | - | - | - | - | 暂无词根词缀解析
+chem | low density | - | - | - | - | 暂无词根词缀解析
+chem | fixed shape | - | - | - | - | 暂无词根词缀解析
+chem | fixed volume | - | - | - | - | 暂无词根词缀解析
+chem | state symbol | - | - | - | - | 暂无词根词缀解析
+chem | gas escape | - | - | - | - | 暂无词根词缀解析
+chem | gas generator | - | - | - | - | 暂无词根词缀解析
+chem | Kipp's apparatus | - | - | - | - | 暂无词根词缀解析
+chem | upward delivery | - | - | - | - | 暂无词根词缀解析
+chem | over water | - | - | - | - | 暂无词根词缀解析
+chem | temperature | - | - | - | - | 暂无词根词缀解析
+chem | kinetic energy | - | - | - | - | 暂无词根词缀解析
+chem | latent heat | - | - | - | - | 暂无词根词缀解析
+chem | thermal energy | - | - | - | - | 暂无词根词缀解析
+chem | atom | 词根 | 词根 tom=切割、分开 | a-（不，希腊语 a-）+ tom（切割）→ 不可再分割的、原子 | n. | 原子 / the basic unit of a chemical element
+chem | element | - | - | - | - | 暂无词根词缀解析
+chem | element symbol | - | - | - | - | 暂无词根词缀解析
+chem | symbol | 前缀 | 前缀 sym-, syn-=共同，一起 | sym-（共同）+ bol（抛，放，来自希腊语 ballein）→ "被放在一起代表他物的标记" | n. | 符号 / a mark representing something else
+chem | compound | 词根 | 词根 pon=放置、安放 | com-（共同）+ pound（放置，pon 变体）→ "放在一起" | n./adj./v. | 化合物；复合的 / a mixture; made of multiple parts
+chem | mixture | - | - | - | - | 暂无词根词缀解析
+chem | molecule | - | - | - | - | 暂无词根词缀解析
+chem | proton | 前缀 | 前缀 proto-=原始，第一 | proto-（第一）+ -on（粒子后缀）→ "原子核中排第一（带正电）的粒子" | n. | 质子 / a positively charged particle in an atomic nucleus
+chem | neutron | - | - | - | - | 暂无词根词缀解析
+chem | electron | - | - | - | - | 暂无词根词缀解析
+chem | nucleus | - | - | - | - | 暂无词根词缀解析
+chem | atomic number | - | - | - | - | 暂无词根词缀解析
+chem | mass number | - | - | - | - | 暂无词根词缀解析
+chem | proton number | - | - | - | - | 暂无词根词缀解析
+chem | nucleon number | - | - | - | - | 暂无词根词缀解析
+chem | neutron number | - | - | - | - | 暂无词根词缀解析
+chem | isotope | 前缀 | 前缀 iso-=相等，相同 | iso-（相等）+ top（位置） | n. | 同位素 / atoms of the same element with equal position but different mass
+chem | radioisotope | - | - | - | - | 暂无词根词缀解析
+chem | nuclide notation | - | - | - | - | 暂无词根词缀解析
+chem | electron shell | - | - | - | - | 暂无词根词缀解析
+chem | valence electron | - | - | - | - | 暂无词根词缀解析
+chem | outer electron | - | - | - | - | 暂无词根词缀解析
+chem | full shell | - | - | - | - | 暂无词根词缀解析
+chem | full outer shell | - | - | - | - | 暂无词根词缀解析
+chem | ion | - | - | - | - | 暂无词根词缀解析
+chem | cation | - | - | - | - | 暂无词根词缀解析
+chem | anion | - | - | - | - | 暂无词根词缀解析
+chem | polyatomic ion | - | - | - | - | 暂无词根词缀解析
+chem | diatomic | - | - | - | - | 暂无词根词缀解析
+chem | charge | - | - | - | - | 暂无词根词缀解析
+chem | neutral atom | - | - | - | - | 暂无词根词缀解析
+chem | atomic radius | - | - | - | - | 暂无词根词缀解析
+chem | shielding | - | - | - | - | 暂无词根词缀解析
+chem | effective nuclear charge | - | - | - | - | 暂无词根词缀解析
+chem | d-electron | - | - | - | - | 暂无词根词缀解析
+chem | electron configuration | - | - | - | - | 暂无词根词缀解析
+chem | group | - | - | - | - | 暂无词根词缀解析
+chem | period | 前缀 | 前缀 peri-=周围，靠近 | peri-（周围）+ hodos（路，来自希腊语 hodos）→ "绕一圈所经的路程（周期）" | n. | 周期 / a length of time in which a process is completed
+chem | periodic table | - | - | - | - | 暂无词根词缀解析
+chem | periodic table position | - | - | - | - | 暂无词根词缀解析
+chem | metal | - | - | - | - | 暂无词根词缀解析
+chem | non-metal | - | - | - | - | 暂无词根词缀解析
+chem | metalloid | - | - | - | - | 暂无词根词缀解析
+chem | group 0 | - | - | - | - | 暂无词根词缀解析
+chem | group 1 | - | - | - | - | 暂无词根词缀解析
+chem | group 7 | - | - | - | - | 暂无词根词缀解析
+chem | noble gas | - | - | - | - | 暂无词根词缀解析
+chem | noble gases | - | - | - | - | 暂无词根词缀解析
+chem | alkali metals | - | - | - | - | 暂无词根词缀解析
+chem | halogens | - | - | - | - | 暂无词根词缀解析
+chem | transition element | - | - | - | - | 暂无词根词缀解析
+chem | staircase | - | - | - | - | 暂无词根词缀解析
+chem | energy level | - | - | - | - | 暂无词根词缀解析
+chem | chemical bond | - | - | - | - | 暂无词根词缀解析
+chem | ionic bond | - | - | - | - | 暂无词根词缀解析
+chem | covalent bond | - | - | - | - | 暂无词根词缀解析
+chem | metallic bond | - | - | - | - | 暂无词根词缀解析
+chem | giant ionic lattice | - | - | - | - | 暂无词根词缀解析
+chem | simple molecule | - | - | - | - | 暂无词根词缀解析
+chem | macromolecule | 前缀 | 前缀 macro-=大，宏观 | macro-（大）+ molecule（分子） | n. | 大分子 / a very large molecule
+chem | giant covalent structure | - | - | - | - | 暂无词根词缀解析
+chem | intermolecular force | - | - | - | - | 暂无词根词缀解析
+chem | shared pair | - | - | - | - | 暂无词根词缀解析
+chem | double bond | - | - | - | - | 暂无词根词缀解析
+chem | single bond | - | - | - | - | 暂无词根词缀解析
+chem | dot-and-cross | - | - | - | - | 暂无词根词缀解析
+chem | electrostatic | - | - | - | - | 暂无词根词缀解析
+chem | electron transfer | - | - | - | - | 暂无词根词缀解析
+chem | electron acceptor | - | - | - | - | 暂无词根词缀解析
+chem | donor | - | - | - | - | 暂无词根词缀解析
+chem | delocalised electron | - | - | - | - | 暂无词根词缀解析
+chem | tetrahedral | - | - | - | - | 暂无词根词缀解析
+chem | alloy | - | - | - | - | 暂无词根词缀解析
+chem | malleable | - | - | - | - | 暂无词根词缀解析
+chem | ductile | - | - | - | - | 暂无词根词缀解析
+chem | hard | - | - | - | - | 暂无词根词缀解析
+chem | soft | - | - | - | - | 暂无词根词缀解析
+chem | low melting point | - | - | - | - | 暂无词根词缀解析
+chem | high melting point | - | - | - | - | 暂无词根词缀解析
+chem | electrical conductor | - | - | - | - | 暂无词根词缀解析
+chem | conduct | 词根 | 词根 duc=引导、带领 | con-（共同）+ duc（引导）+ -t（动词后缀） | v./n. | 引导；行为 / organize and carry out; a person's behavior
+chem | diamond | - | - | - | - | 暂无词根词缀解析
+chem | graphite | - | - | - | - | 暂无词根词缀解析
+chem | fullerene | - | - | - | - | 暂无词根词缀解析
+chem | allotropes | - | - | - | - | 暂无词根词缀解析
+chem | relative atomic mass | - | - | - | - | 暂无词根词缀解析
+chem | relative formula mass | - | - | - | - | 暂无词根词缀解析
+chem | mole | - | - | - | - | 暂无词根词缀解析
+chem | Avogadro constant | - | - | - | - | 暂无词根词缀解析
+chem | molar mass | - | - | - | - | 暂无词根词缀解析
+chem | molar gas volume | - | - | - | - | 暂无词根词缀解析
+chem | empirical formula | - | - | - | - | 暂无词根词缀解析
+chem | molecular formula | - | - | - | - | 暂无词根词缀解析
+chem | general formula | - | - | - | - | 暂无词根词缀解析
+chem | formula | 词根 | 词根 form=形状、形式 | form（形式）+ -ula（名词后缀，表"小"）→ "小形式（定式）" | n. | 公式；配方 / a mathematical or chemical expression
+chem | chemical equation | - | - | - | - | 暂无词根词缀解析
+chem | word equation | - | - | - | - | 暂无词根词缀解析
+chem | balanced equation | - | - | - | - | 暂无词根词缀解析
+chem | coefficient | - | - | - | - | 暂无词根词缀解析
+chem | subscript | - | - | - | - | 暂无词根词缀解析
+chem | conservation of mass | - | - | - | - | 暂无词根词缀解析
+chem | amount of substance | - | - | - | - | 暂无词根词缀解析
+chem | amount | - | - | - | - | 暂无词根词缀解析
+chem | percentage yield | - | - | - | - | 暂无词根词缀解析
+chem | theoretical yield | - | - | - | - | 暂无词根词缀解析
+chem | percentage composition | - | - | - | - | 暂无词根词缀解析
+chem | limiting reactant | - | - | - | - | 暂无词根词缀解析
+chem | excess | 词根 | 词根 cess=走、退让 | ex-（超出）+ cess（走）→ "走过头、过量" | n. | 过量；过度 / an amount beyond what is necessary
+chem | concentration | - | - | - | - | 暂无词根词缀解析
+chem | molar concentration | - | - | - | - | 暂无词根词缀解析
+chem | dilute | - | - | - | - | 暂无词根词缀解析
+chem | dilution | - | - | - | - | 暂无词根词缀解析
+chem | stoichiometry | - | - | - | - | 暂无词根词缀解析
+chem | stoichiometric ratio | - | - | - | - | 暂无词根词缀解析
+chem | mole ratio | - | - | - | - | 暂无词根词缀解析
+chem | volume ratio | - | - | - | - | 暂无词根词缀解析
+chem | weighted average | - | - | - | - | 暂无词根词缀解析
+chem | simplest ratio | - | - | - | - | 暂无词根词缀解析
+chem | product | 词根 | 词根 duct=引导、管道 | pro-（向前）+ duct（引导）→ "向前引出之物" | n. | 产品；产物 / an article or substance manufactured or refined
+chem | reactant | - | - | - | - | 暂无词根词缀解析
+chem | arrow | - | - | - | - | 暂无词根词缀解析
+chem | double arrow | - | - | - | - | 暂无词根词缀解析
+chem | ratio | - | - | - | - | 暂无词根词缀解析
+chem | unit | - | - | - | - | 暂无词根词缀解析
+chem | acid | - | - | - | - | 暂无词根词缀解析
+chem | base | - | - | - | - | 暂无词根词缀解析
+chem | alkali | - | - | - | - | 暂无词根词缀解析
+chem | neutralisation | - | - | - | - | 暂无词根词缀解析
+chem | neutralise | - | - | - | - | 暂无词根词缀解析
+chem | pH scale | - | - | - | - | 暂无词根词缀解析
+chem | indicator | - | - | - | - | 暂无词根词缀解析
+chem | universal indicator | - | - | - | - | 暂无词根词缀解析
+chem | litmus | - | - | - | - | 暂无词根词缀解析
+chem | phenolphthalein | - | - | - | - | 暂无词根词缀解析
+chem | acid rain | - | - | - | - | 暂无词根词缀解析
+chem | strong acid | - | - | - | - | 暂无词根词缀解析
+chem | weak acid | - | - | - | - | 暂无词根词缀解析
+chem | strong base | - | - | - | - | 暂无词根词缀解析
+chem | salt | - | - | - | - | 暂无词根词缀解析
+chem | insoluble salt | - | - | - | - | 暂无词根词缀解析
+chem | soluble salt | - | - | - | - | 暂无词根词缀解析
+chem | soluble base | - | - | - | - | 暂无词根词缀解析
+chem | insoluble base | - | - | - | - | 暂无词根词缀解析
+chem | precipitate | - | - | - | - | 暂无词根词缀解析
+chem | precipitation | - | - | - | - | 暂无词根词缀解析
+chem | filtration | - | - | - | - | 暂无词根词缀解析
+chem | filtrate | - | - | - | - | 暂无词根词缀解析
+chem | residue | - | - | - | - | 暂无词根词缀解析
+chem | crystallisation | - | - | - | - | 暂无词根词缀解析
+chem | recrystallisation | - | - | - | - | 暂无词根词缀解析
+chem | solubility | - | - | - | - | 暂无词根词缀解析
+chem | solubility curve | - | - | - | - | 暂无词根词缀解析
+chem | saturated solution | - | - | - | - | 暂无词根词缀解析
+chem | saturated | - | - | - | - | 暂无词根词缀解析
+chem | supersaturated | - | - | - | - | 暂无词根词缀解析
+chem | hydrated salt | - | - | - | - | 暂无词根词缀解析
+chem | anhydrous | - | - | - | - | 暂无词根词缀解析
+chem | water of crystallisation | - | - | - | - | 暂无词根词缀解析
+chem | end point | - | - | - | - | 暂无词根词缀解析
+chem | titration | - | - | - | - | 暂无词根词缀解析
+chem | burette | - | - | - | - | 暂无词根词缀解析
+chem | pipette | - | - | - | - | 暂无词根词缀解析
+chem | volumetric flask | - | - | - | - | 暂无词根词缀解析
+chem | flask | - | - | - | - | 暂无词根词缀解析
+chem | beaker | - | - | - | - | 暂无词根词缀解析
+chem | measuring cylinder | - | - | - | - | 暂无词根词缀解析
+chem | ammonium salt | - | - | - | - | 暂无词根词缀解析
+chem | chloride | - | - | - | - | 暂无词根词缀解析
+chem | nitrate | 后缀 | 后缀 -age=状态，行为，集合，场所 | nitr(ogen, 氮)+ -ate（酸盐）→ "硝酸盐" | n. | 硝酸盐 / a salt of nitric acid
+chem | sulfate | 后缀 | 后缀 -age=状态，行为，集合，场所 | sulf(ur, 硫)+ -ate（酸盐）→ "硫酸盐" | n. | 硫酸盐 / a salt of sulfuric acid
+chem | carbonate | 后缀 | 后缀 -age=状态，行为，集合，场所 | carbon（碳）+ -ate（酸盐）→ "碳酸盐" | n. | 碳酸盐 / a salt of carbonic acid
+chem | neutral | - | - | - | - | 暂无词根词缀解析
+chem | indigestion | - | - | - | - | 暂无词根词缀解析
+chem | amphoteric | - | - | - | - | 暂无词根词缀解析
+chem | salt naming | - | - | - | - | 暂无词根词缀解析
+chem | effervescence | - | - | - | - | 暂无词根词缀解析
+chem | oxidation | - | - | - | - | 暂无词根词缀解析
+chem | reduction | - | - | - | - | 暂无词根词缀解析
+chem | redox | - | - | - | - | 暂无词根词缀解析
+chem | oxidising agent | - | - | - | - | 暂无词根词缀解析
+chem | reducing agent | - | - | - | - | 暂无词根词缀解析
+chem | reactivity series | - | - | - | - | 暂无词根词缀解析
+chem | displacement | - | - | - | - | 暂无词根词缀解析
+chem | displacement reaction | - | - | - | - | 暂无词根词缀解析
+chem | displacement prediction | - | - | - | - | 暂无词根词缀解析
+chem | gain electron | - | - | - | - | 暂无词根词缀解析
+chem | lose electron | - | - | - | - | 暂无词根词缀解析
+chem | gain oxygen | - | - | - | - | 暂无词根词缀解析
+chem | lose oxygen | - | - | - | - | 暂无词根词缀解析
+chem | half-equation | - | - | - | - | 暂无词根词缀解析
+chem | oxidation number | - | - | - | - | 暂无词根词缀解析
+chem | variable oxidation state | - | - | - | - | 暂无词根词缀解析
+chem | redox old view | - | - | - | - | 暂无词根词缀解析
+chem | electrolysis | - | - | - | - | 暂无词根词缀解析
+chem | electrolyte | - | - | - | - | 暂无词根词缀解析
+chem | electrode | - | - | - | - | 暂无词根词缀解析
+chem | anode | - | - | - | - | 暂无词根词缀解析
+chem | cathode | - | - | - | - | 暂无词根词缀解析
+chem | molten | - | - | - | - | 暂无词根词缀解析
+chem | aqueous | - | - | - | - | 暂无词根词缀解析
+chem | electroplating | - | - | - | - | 暂无词根词缀解析
+chem | inert electrode | - | - | - | - | 暂无词根词缀解析
+chem | mobile ions | - | - | - | - | 暂无词根词缀解析
+chem | current carrier | - | - | - | - | 暂无词根词缀解析
+chem | discharge | - | - | - | - | 暂无词根词缀解析
+chem | electrolysis of water | - | - | - | - | 暂无词根词缀解析
+chem | aqueous electrolysis | - | - | - | - | 暂无词根词缀解析
+chem | electrolysis of molten ore | - | - | - | - | 暂无词根词缀解析
+chem | molten lead(II) bromide | - | - | - | - | 暂无词根词缀解析
+chem | molten NaCl | - | - | - | - | 暂无词根词缀解析
+chem | electrolysis of brine | - | - | - | - | 暂无词根词缀解析
+chem | Hofmann voltameter | - | - | - | - | 暂无词根词缀解析
+chem | anode slime | - | - | - | - | 暂无词根词缀解析
+chem | impure anode | - | - | - | - | 暂无词根词缀解析
+chem | pure cathode | - | - | - | - | 暂无词根词缀解析
+chem | purification of copper | - | - | - | - | 暂无词根词缀解析
+chem | cryolite | - | - | - | - | 暂无词根词缀解析
+chem | Hall-Héroult process | - | - | - | - | 暂无词根词缀解析
+chem | passivation | - | - | - | - | 暂无词根词缀解析
+chem | ion flow | - | - | - | - | 暂无词根词缀解析
+chem | electron flow | - | - | - | - | 暂无词根词缀解析
+chem | external circuit | - | - | - | - | 暂无词根词缀解析
+chem | oxidation at anode | - | - | - | - | 暂无词根词缀解析
+chem | reduction at cathode | - | - | - | - | 暂无词根词缀解析
+chem | ion migration | - | - | - | - | 暂无词根词缀解析
+chem | rate of reaction | - | - | - | - | 暂无词根词缀解析
+chem | rate-time graph | - | - | - | - | 暂无词根词缀解析
+chem | collision theory | - | - | - | - | 暂无词根词缀解析
+chem | collision | - | - | - | - | 暂无词根词缀解析
+chem | successful collision | - | - | - | - | 暂无词根词缀解析
+chem | catalyst | 前缀 | 前缀 cata-=向下，相反，完全 | cata-（分解）+ lyst（松开，loosen）+ -ist（物）→ "催化剂" | n. | 催化剂 / a substance speeding a reaction
+chem | catalytic | - | - | - | - | 暂无词根词缀解析
+chem | surface area | - | - | - | - | 暂无词根词缀解析
+chem | pressure | 词根 | 词根 press=压、挤 | press（压）+ -ure（名词后缀，表状态）→ "压力" | n. | 压力 / continuous physical force
+chem | reversible reaction | - | - | - | - | 暂无词根词缀解析
+chem | dynamic equilibrium | - | - | - | - | 暂无词根词缀解析
+chem | equilibrium | 前缀 | 前缀 equi-=相等，同等 | equi-（相等）+ libr（平衡，balance）+ -ium（状态）→ "平衡" | n. | 平衡 / a state of balance
+chem | Le Chatelier's principle | - | - | - | - | 暂无词根词缀解析
+chem | activation energy | - | - | - | - | 暂无词根词缀解析
+chem | energy barrier | - | - | - | - | 暂无词根词缀解析
+chem | closed system | - | - | - | - | 暂无词根词缀解析
+chem | open system | - | - | - | - | 暂无词根词缀解析
+chem | exothermic | 词根 | 词根 therm=热 | exo-（外，希腊语 exo）+ therm（热）+ -ic（形容词后缀）→ 放热的 | adj. | 放热的 / accompanied by release of heat
+chem | endothermic | 前缀 | 前缀 endo-=内部，在内 | endo-（内）+ therm（热，heat）+ -ic（…的）→ "吸热的" | adj. | 吸热的 / absorbing heat
+chem | shift position | - | - | - | - | 暂无词根词缀解析
+chem | pressure shift | - | - | - | - | 暂无词根词缀解析
+chem | temperature shift | - | - | - | - | 暂无词根词缀解析
+chem | concentration shift | - | - | - | - | 暂无词根词缀解析
+chem | equal rates | - | - | - | - | 暂无词根词缀解析
+chem | both directions | - | - | - | - | 暂无词根词缀解析
+chem | forward | 后缀 | 后缀 -ward, -wards=向…方向 | fore（前）+ -ward（向…方向） | adv. | 向前 / toward the front
+chem | reverse | 词根 | 词根 vers=转 | re-（回）+ vers（转）+ -e → 转回、相反的 | v./adj./n. | 反转；相反的 / move backward; opposite
+chem | equilibrium reached | - | - | - | - | 暂无词根词缀解析
+chem | yield unchanged | - | - | - | - | 暂无词根词缀解析
+chem | enthalpy change | - | - | - | - | 暂无词根词缀解析
+chem | bond energy | - | - | - | - | 暂无词根词缀解析
+chem | bond breaking | - | - | - | - | 暂无词根词缀解析
+chem | bond forming | - | - | - | - | 暂无词根词缀解析
+chem | fuel | - | - | - | - | 暂无词根词缀解析
+chem | fuel cell | - | - | - | - | 暂无词根词缀解析
+chem | hydrogen fuel cell | - | - | - | - | 暂无词根词缀解析
+chem | combustion | - | - | - | - | 暂无词根词缀解析
+chem | complete combustion | - | - | - | - | 暂无词根词缀解析
+chem | incomplete combustion | - | - | - | - | 暂无词根词缀解析
+chem | energy level diagram | - | - | - | - | 暂无词根词缀解析
+chem | energy changes | - | - | - | - | 暂无词根词缀解析
+chem | exothermic reaction | - | - | - | - | 暂无词根词缀解析
+chem | endothermic reaction | - | - | - | - | 暂无词根词缀解析
+chem | releases heat | - | - | - | - | 暂无词根词缀解析
+chem | absorbs heat | - | - | - | - | 暂无词根词缀解析
+chem | renewable energy | - | - | - | - | 暂无词根词缀解析
+chem | non-renewable energy | - | - | - | - | 暂无词根词缀解析
+chem | solar energy | - | - | - | - | 暂无词根词缀解析
+chem | wind energy | - | - | - | - | 暂无词根词缀解析
+chem | carbon neutral | - | - | - | - | 暂无词根词缀解析
+chem | carbon footprint | - | - | - | - | 暂无词根词缀解析
+chem | green chemistry | - | - | - | - | 暂无词根词缀解析
+chem | energy diagram exothermic | - | - | - | - | 暂无词根词缀解析
+chem | energy diagram endothermic | - | - | - | - | 暂无词根词缀解析
+chem | products higher | - | - | - | - | 暂无词根词缀解析
+chem | products lower | - | - | - | - | 暂无词根词缀解析
+chem | organic compound | - | - | - | - | 暂无词根词缀解析
+chem | organic chemistry | - | - | - | - | 暂无词根词缀解析
+chem | hydrocarbon | - | - | - | - | 暂无词根词缀解析
+chem | alkane | - | - | - | - | 暂无词根词缀解析
+chem | alkene | - | - | - | - | 暂无词根词缀解析
+chem | alcohol | - | - | - | - | 暂无词根词缀解析
+chem | carboxylic acid | - | - | - | - | 暂无词根词缀解析
+chem | ester | - | - | - | - | 暂无词根词缀解析
+chem | polymer | - | - | - | - | 暂无词根词缀解析
+chem | monomer | - | - | - | - | 暂无词根词缀解析
+chem | addition polymerisation | - | - | - | - | 暂无词根词缀解析
+chem | condensation polymerisation | - | - | - | - | 暂无词根词缀解析
+chem | cracking | - | - | - | - | 暂无词根词缀解析
+chem | fermentation | - | - | - | - | 暂无词根词缀解析
+chem | homologous series | - | - | - | - | 暂无词根词缀解析
+chem | isomer | - | - | - | - | 暂无词根词缀解析
+chem | structural isomerism | - | - | - | - | 暂无词根词缀解析
+chem | functional group | - | - | - | - | 暂无词根词缀解析
+chem | natural gas | - | - | - | - | 暂无词根词缀解析
+chem | petroleum | - | - | - | - | 暂无词根词缀解析
+chem | crude oil | - | - | - | - | 暂无词根词缀解析
+chem | fractional distillation | - | - | - | - | 暂无词根词缀解析
+chem | fractionating column | - | - | - | - | 暂无词根词缀解析
+chem | fraction | 词根 | 词根 fract=破、折断 | fract（破）+ -ion（名词后缀，表"部分"）→ "打破分出的一份" | n. | 分数；小部分 / a numerical part of a whole; a small part
+chem | fractions | - | - | - | - | 暂无词根词缀解析
+chem | distillate | - | - | - | - | 暂无词根词缀解析
+chem | refinery gas | - | - | - | - | 暂无词根词缀解析
+chem | gasoline | - | - | - | - | 暂无词根词缀解析
+chem | naphtha | - | - | - | - | 暂无词根词缀解析
+chem | kerosene | - | - | - | - | 暂无词根词缀解析
+chem | diesel | - | - | - | - | 暂无词根词缀解析
+chem | fuel oil | - | - | - | - | 暂无词根词缀解析
+chem | bitumen | - | - | - | - | 暂无词根词缀解析
+chem | feedstock | - | - | - | - | 暂无词根词缀解析
+chem | oil | - | - | - | - | 暂无词根词缀解析
+chem | plastics | - | - | - | - | 暂无词根词缀解析
+chem | polymer recycling | - | - | - | - | 暂无词根词缀解析
+chem | microplastic | - | - | - | - | 暂无词根词缀解析
+chem | non-biodegradable | - | - | - | - | 暂无词根词缀解析
+chem | methane | - | - | - | - | 暂无词根词缀解析
+chem | ethane | - | - | - | - | 暂无词根词缀解析
+chem | propane | - | - | - | - | 暂无词根词缀解析
+chem | butane | - | - | - | - | 暂无词根词缀解析
+chem | pentane | 前缀 | 前缀 penta-=五 | penta-（五）+ -ane（烷，烃后缀）→ "含五个碳原子的烷烃" | n. | 戊烷 / a hydrocarbon with five carbon atoms
+chem | hexane | - | - | - | - | 暂无词根词缀解析
+chem | octane | 前缀 | 前缀 octa-, octo-=八 | oct-（八）+ -ane（烷） | n. | 辛烷 / a hydrocarbon with eight carbon atoms
+chem | ethene | - | - | - | - | 暂无词根词缀解析
+chem | propene | - | - | - | - | 暂无词根词缀解析
+chem | ethanol | - | - | - | - | 暂无词根词缀解析
+chem | ethanoic acid | - | - | - | - | 暂无词根词缀解析
+chem | methanol | - | - | - | - | 暂无词根词缀解析
+chem | glucose | - | - | - | - | 暂无词根词缀解析
+chem | starch | - | - | - | - | 暂无词根词缀解析
+chem | protein | - | - | - | - | 暂无词根词缀解析
+chem | yeast | - | - | - | - | 暂无词根词缀解析
+chem | natural polymer | - | - | - | - | 暂无词根词缀解析
+chem | synthetic polymer | - | - | - | - | 暂无词根词缀解析
+chem | addition polymer | - | - | - | - | 暂无词根词缀解析
+chem | condensation polymer | - | - | - | - | 暂无词根词缀解析
+chem | repeat unit | - | - | - | - | 暂无词根词缀解析
+chem | saturated hydrocarbon | - | - | - | - | 暂无词根词缀解析
+chem | unsaturated hydrocarbon | - | - | - | - | 暂无词根词缀解析
+chem | addition reaction | - | - | - | - | 暂无词根词缀解析
+chem | substitution reaction | - | - | - | - | 暂无词根词缀解析
+chem | hydration | - | - | - | - | 暂无词根词缀解析
+chem | dehydration | - | - | - | - | 暂无词根词缀解析
+chem | esterification | - | - | - | - | 暂无词根词缀解析
+chem | hydrolysis | - | - | - | - | 暂无词根词缀解析
+chem | oxidation of ethanol | - | - | - | - | 暂无词根词缀解析
+chem | combustion of ethanol | - | - | - | - | 暂无词根词缀解析
+chem | biogas | - | - | - | - | 暂无词根词缀解析
+chem | bioethanol | - | - | - | - | 暂无词根词缀解析
+chem | biodiesel | - | - | - | - | 暂无词根词缀解析
+chem | fossil fuels | - | - | - | - | 暂无词根词缀解析
+chem | carbon cycle | - | - | - | - | 暂无词根词缀解析
+chem | photosynthesis | 词根 | 词根 photo=光 | photo（光）+ synthesis（合成）→ "光合成" | n. | 光合作用 / the process by which plants convert light to chemical energy
+chem | respiration | - | - | - | - | 暂无词根词缀解析
+chem | soap | - | - | - | - | 暂无词根词缀解析
+chem | detergent | - | - | - | - | 暂无词根词缀解析
+chem | structural formula | - | - | - | - | 暂无词根词缀解析
+chem | displayed formula | - | - | - | - | 暂无词根词缀解析
+chem | position isomerism | - | - | - | - | 暂无词根词缀解析
+chem | chain isomerism | - | - | - | - | 暂无词根词缀解析
+chem | isomerism | - | - | - | - | 暂无词根词缀解析
+chem | organic acid | - | - | - | - | 暂无词根词缀解析
+chem | hydrocarbon chain | - | - | - | - | 暂无词根词缀解析
+chem | carbon chain | - | - | - | - | 暂无词根词缀解析
+chem | long-chain hydrocarbon | - | - | - | - | 暂无词根词缀解析
+chem | plastic waste | - | - | - | - | 暂无词根词缀解析
+chem | LPG | - | - | - | - | 暂无词根词缀解析
+chem | thermal decomposition | - | - | - | - | 暂无词根词缀解析
+chem | ethene from cracking | - | - | - | - | 暂无词根词缀解析
+chem | bromine water test | - | - | - | - | 暂无词根词缀解析
+chem | decolourise | - | - | - | - | 暂无词根词缀解析
+chem | soot | - | - | - | - | 暂无词根词缀解析
+chem | aqueous ethanol | - | - | - | - | 暂无词根词缀解析
+chem | ethanol as fuel | - | - | - | - | 暂无词根词缀解析
+chem | natural rubber | - | - | - | - | 暂无词根词缀解析
+chem | nylon | - | - | - | - | 暂无词根词缀解析
+chem | polyester | 前缀 | 前缀 poly-=多 | poly-（多）+ ester（酯，来自德语 Ester）→ "由多种酯聚合而成的高分子" | n. | 聚酯 / a synthetic polymer made of ester units
+chem | PVC | - | - | - | - | 暂无词根词缀解析
+chem | polythene | - | - | - | - | 暂无词根词缀解析
+chem | thermosoftening plastic | - | - | - | - | 暂无词根词缀解析
+chem | thermosetting plastic | - | - | - | - | 暂无词根词缀解析
+chem | polymerisation | - | - | - | - | 暂无词根词缀解析
+chem | terylene | - | - | - | - | 暂无词根词缀解析
+chem | amino acids | - | - | - | - | 暂无词根词缀解析
+chem | sugars | - | - | - | - | 暂无词根词缀解析
+chem | glycerol | - | - | - | - | 暂无词根词缀解析
+chem | fatty acid | - | - | - | - | 暂无词根词缀解析
+chem | metal ore | - | - | - | - | 暂无词根词缀解析
+chem | extraction | - | - | - | - | 暂无词根词缀解析
+chem | blast furnace | - | - | - | - | 暂无词根词缀解析
+chem | coke | - | - | - | - | 暂无词根词缀解析
+chem | haematite | - | - | - | - | 暂无词根词缀解析
+chem | bauxite | - | - | - | - | 暂无词根词缀解析
+chem | limestone | - | - | - | - | 暂无词根词缀解析
+chem | slag | - | - | - | - | 暂无词根词缀解析
+chem | molten iron | - | - | - | - | 暂无词根词缀解析
+chem | pig iron | - | - | - | - | 暂无词根词缀解析
+chem | reduction by carbon monoxide | - | - | - | - | 暂无词根词缀解析
+chem | extract by reduction | - | - | - | - | 暂无词根词缀解析
+chem | native metal | - | - | - | - | 暂无词根词缀解析
+chem | reactive metal | - | - | - | - | 暂无词根词缀解析
+chem | unreactive metal | - | - | - | - | 暂无词根词缀解析
+chem | metal + water | - | - | - | - | 暂无词根词缀解析
+chem | metal + acid | - | - | - | - | 暂无词根词缀解析
+chem | potassium to gold | - | - | - | - | 暂无词根词缀解析
+chem | reactivity trend | - | - | - | - | 暂无词根词缀解析
+chem | more reactive down | - | - | - | - | 暂无词根词缀解析
+chem | reactive increases down | - | - | - | - | 暂无词根词缀解析
+chem | corrosion | - | - | - | - | 暂无词根词缀解析
+chem | rusting | - | - | - | - | 暂无词根词缀解析
+chem | flaky rust | - | - | - | - | 暂无词根词缀解析
+chem | hydrated iron(III) oxide | - | - | - | - | 暂无词根词缀解析
+chem | tarnish in air | - | - | - | - | 暂无词根词缀解析
+chem | tarnishing | - | - | - | - | 暂无词根词缀解析
+chem | protective layer | - | - | - | - | 暂无词根词缀解析
+chem | oxide layer | - | - | - | - | 暂无词根词缀解析
+chem | aluminium oxide layer | - | - | - | - | 暂无词根词缀解析
+chem | chromium oxide layer | - | - | - | - | 暂无词根词缀解析
+chem | painting | 后缀 | 后缀 -ing=行为，过程，材料 | paint（画）+ -ing（物） | n. | 绘画 / a painted picture
+chem | greasing | - | - | - | - | 暂无词根词缀解析
+chem | galvanising | - | - | - | - | 暂无词根词缀解析
+chem | sacrificial protection | - | - | - | - | 暂无词根词缀解析
+chem | coat object | - | - | - | - | 暂无词根词缀解析
+chem | even coat | - | - | - | - | 暂无词根词缀解析
+chem | store under oil | - | - | - | - | 暂无词根词缀解析
+chem | cost of corrosion | - | - | - | - | 暂无词根词缀解析
+chem | prevention pays | - | - | - | - | 暂无词根词缀解析
+chem | conserve ore | - | - | - | - | 暂无词根词缀解析
+chem | recycle metals | - | - | - | - | 暂无词根词缀解析
+chem | reuse | - | - | - | - | 暂无词根词缀解析
+chem | reduce waste | - | - | - | - | 暂无词根词缀解析
+chem | alloying | - | - | - | - | 暂无词根词缀解析
+chem | bronze | - | - | - | - | 暂无词根词缀解析
+chem | brass | - | - | - | - | 暂无词根词缀解析
+chem | steel | - | - | - | - | 暂无词根词缀解析
+chem | stainless steel | - | - | - | - | 暂无词根词缀解析
+chem | iron-carbon alloy | - | - | - | - | 暂无词根词缀解析
+chem | aluminium alloy | - | - | - | - | 暂无词根词缀解析
+chem | combined metal | - | - | - | - | 暂无词根词缀解析
+chem | mixture of metals | - | - | - | - | 暂无词根词缀解析
+chem | air pollutant | - | - | - | - | 暂无词根词缀解析
+chem | air pollution | - | - | - | - | 暂无词根词缀解析
+chem | greenhouse effect | - | - | - | - | 暂无词根词缀解析
+chem | greenhouse gases | - | - | - | - | 暂无词根词缀解析
+chem | global warming | - | - | - | - | 暂无词根词缀解析
+chem | climate change | - | - | - | - | 暂无词根词缀解析
+chem | carbon capture and storage | - | - | - | - | 暂无词根词缀解析
+chem | nitrogen oxides | - | - | - | - | 暂无词根词缀解析
+chem | sulfur dioxide | - | - | - | - | 暂无词根词缀解析
+chem | carbon monoxide | - | - | - | - | 暂无词根词缀解析
+chem | particulate matter | - | - | - | - | 暂无词根词缀解析
+chem | photochemical smog | - | - | - | - | 暂无词根词缀解析
+chem | catalytic converter | - | - | - | - | 暂无词根词缀解析
+chem | ozone | - | - | - | - | 暂无词根词缀解析
+chem | ozone layer | - | - | - | - | 暂无词根词缀解析
+chem | ozone depletion | - | - | - | - | 暂无词根词缀解析
+chem | fertiliser | - | - | - | - | 暂无词根词缀解析
+chem | artificial fertiliser | - | - | - | - | 暂无词根词缀解析
+chem | water treatment | - | - | - | - | 暂无词根词缀解析
+chem | sewage treatment | - | - | - | - | 暂无词根词缀解析
+chem | sedimentation | - | - | - | - | 暂无词根词缀解析
+chem | chlorination | - | - | - | - | 暂无词根词缀解析
+chem | biological treatment | - | - | - | - | 暂无词根词缀解析
+chem | deionised water | - | - | - | - | 暂无词根词缀解析
+chem | water pollution | - | - | - | - | 暂无词根词缀解析
+chem | soil pollution | - | - | - | - | 暂无词根词缀解析
+chem | deforestation | - | - | - | - | 暂无词根词缀解析
+chem | sustainable development | - | - | - | - | 暂无词根词缀解析
+chem | biodegradable | - | - | - | - | 暂无词根词缀解析
+chem | waste management | - | - | - | - | 暂无词根词缀解析
+chem | reduce, reuse, recycle | - | - | - | - | 暂无词根词缀解析
+chem | recycling | - | - | - | - | 暂无词根词缀解析
+chem | biofuel | 前缀 | 前缀 bio-=生命，生物 | bio-（生物）+ fuel（燃料）→ "生物燃料" | n. | 生物燃料 / fuel from living matter
+chem | biomass | - | - | - | - | 暂无词根词缀解析
+chem | renewable fuel | - | - | - | - | 暂无词根词缀解析
+chem | lead compounds | - | - | - | - | 暂无词根词缀解析
+chem | environmental impact | - | - | - | - | 暂无词根词缀解析
+chem | pollution | - | - | - | - | 暂无词根词缀解析
+chem | sustainability | - | - | - | - | 暂无词根词缀解析
+chem | crop yield | - | - | - | - | 暂无词根词缀解析
+chem | flame test | - | - | - | - | 暂无词根词缀解析
+chem | test for hydrogen | - | - | - | - | 暂无词根词缀解析
+chem | test for oxygen | - | - | - | - | 暂无词根词缀解析
+chem | test for carbon dioxide | - | - | - | - | 暂无词根词缀解析
+chem | test for ammonia | - | - | - | - | 暂无词根词缀解析
+chem | test for water | - | - | - | - | 暂无词根词缀解析
+chem | test for cations | - | - | - | - | 暂无词根词缀解析
+chem | test for anions | - | - | - | - | 暂无词根词缀解析
+chem | ion test | - | - | - | - | 暂无词根词缀解析
+chem | limewater | - | - | - | - | 暂无词根词缀解析
+chem | limewater turns milky | - | - | - | - | 暂无词根词缀解析
+chem | damp red litmus | - | - | - | - | 暂无词根词缀解析
+chem | ammonium test | - | - | - | - | 暂无词根词缀解析
+chem | carbonate test | - | - | - | - | 暂无词根词缀解析
+chem | sulfate test | - | - | - | - | 暂无词根词缀解析
+chem | chloride test | - | - | - | - | 暂无词根词缀解析
+chem | nitrate test | - | - | - | - | 暂无词根词缀解析
+chem | halide test | - | - | - | - | 暂无词根词缀解析
+chem | sodium hydroxide test | - | - | - | - | 暂无词根词缀解析
+chem | silver nitrate test | - | - | - | - | 暂无词根词缀解析
+chem | barium chloride test | - | - | - | - | 暂无词根词缀解析
+chem | cobalt chloride paper | - | - | - | - | 暂无词根词缀解析
+chem | anhydrous copper(II) sulfate | - | - | - | - | 暂无词根词缀解析
+chem | anhydrous calcium chloride | - | - | - | - | 暂无词根词缀解析
+chem | NaOH precipitate | - | - | - | - | 暂无词根词缀解析
+chem | coloured ion | - | - | - | - | 暂无词根词缀解析
+chem | metal ion colour | - | - | - | - | 暂无词根词缀解析
+chem | identification scheme | - | - | - | - | 暂无词根词缀解析
+chem | systematic test | - | - | - | - | 暂无词根词缀解析
+chem | chromatography | - | - | - | - | 暂无词根词缀解析
+chem | paper chromatography | - | - | - | - | 暂无词根词缀解析
+chem | thin-layer chromatography | - | - | - | - | 暂无词根词缀解析
+chem | Rf value | - | - | - | - | 暂无词根词缀解析
+chem | mobile phase | - | - | - | - | 暂无词根词缀解析
+chem | stationary phase | - | - | - | - | 暂无词根词缀解析
+chem | solvent front | - | - | - | - | 暂无词根词缀解析
+chem | solubility rules | - | - | - | - | 暂无词根词缀解析
+chem | predict precipitate | - | - | - | - | 暂无词根词缀解析
+chem | salt solution pH | - | - | - | - | 暂无词根词缀解析
+chem | composition of air | - | - | - | - | 暂无词根词缀解析
+chem | pop sound | - | - | - | - | 暂无词根词缀解析
+chem | relights glowing splint | - | - | - | - | 暂无词根词缀解析
+chem | milky | - | - | - | - | 暂无词根词缀解析
+chem | hard water | - | - | - | - | 暂无词根词缀解析
+chem | soft water | - | - | - | - | 暂无词根词缀解析
+chem | temporary hard water | - | - | - | - | 暂无词根词缀解析
+chem | permanent hard water | - | - | - | - | 暂无词根词缀解析
+chem | soap scum | - | - | - | - | 暂无词根词缀解析
+chem | pure substance | - | - | - | - | 暂无词根词缀解析
+chem | purification | - | - | - | - | 暂无词根词缀解析
+chem | purify solid | - | - | - | - | 暂无词根词缀解析
+chem | drying agent | - | - | - | - | 暂无词根词缀解析
+chem | indicator colour change | - | - | - | - | 暂无词根词缀解析
+chem | colour change | - | - | - | - | 暂无词根词缀解析
+chem | crystal | - | - | - | - | 暂无词根词缀解析
+chem | crystals | - | - | - | - | 暂无词根词缀解析
+chem | iodine | - | - | - | - | 暂无词根词缀解析
+chem | impurity | - | - | - | - | 暂无词根词缀解析
+chem | insoluble solid | - | - | - | - | 暂无词根词缀解析
+chem | excess solid | - | - | - | - | 暂无词根词缀解析
+chem | filter paper | - | - | - | - | 暂无词根词缀解析
+chem | filter | - | - | - | - | 暂无词根词缀解析
+chem | filter off | - | - | - | - | 暂无词根词缀解析
+chem | wash precipitate | - | - | - | - | 暂无词根词缀解析
+chem | mix two solutions | - | - | - | - | 暂无词根词缀解析
+chem | separating funnel | - | - | - | - | 暂无词根词缀解析
+chem | simple distillation | - | - | - | - | 暂无词根词缀解析
+chem | distillation | - | - | - | - | 暂无词根词缀解析
+chem | downward delivery | - | - | - | - | 暂无词根词缀解析
+chem | gas syringe | - | - | - | - | 暂无词根词缀解析
+chem | evaporating basin | - | - | - | - | 暂无词根词缀解析
+chem | crucible | - | - | - | - | 暂无词根词缀解析
+chem | test tube | - | - | - | - | 暂无词根词缀解析
+chem | boiling tube | - | - | - | - | 暂无词根词缀解析
+chem | electronic balance | - | - | - | - | 暂无词根词缀解析
+chem | tripod | - | - | - | - | 暂无词根词缀解析
+chem | gauze | - | - | - | - | 暂无词根词缀解析
+chem | Bunsen burner | - | - | - | - | 暂无词根词缀解析
+chem | spatula | - | - | - | - | 暂无词根词缀解析
+chem | stirring rod | - | - | - | - | 暂无词根词缀解析
+chem | clamp stand | - | - | - | - | 暂无词根词缀解析
+chem | thermometer | 词根 | 词根 therm=热 | therm（热）+ -o- + meter（测量，希腊语 metron）→ 热量计 | n. | 温度计 / an instrument for measuring temperature
+chem | accurate | 后缀 | 后缀 -age=状态，行为，集合，场所 | ac-（to）+ cur(are, care 注意)+ -ate（…的）→ "经仔细注意的" | adj. | 准确的 / exact; correct
+chem | exact | 词根 | 词根 act=做、行动、驱使 | ex-（出，外）+ act（驱使）→ 原义"逼出、强求"，引申为"精确" | adj. | 精确的；准确的 / not approximated in any way; precise
+chem | practical | - | - | - | - | 暂无词根词缀解析
+chem | experiment | - | - | - | - | 暂无词根词缀解析
+chem | variable | - | - | - | - | 暂无词根词缀解析
+chem | control variable | - | - | - | - | 暂无词根词缀解析
+chem | fair test | - | - | - | - | 暂无词根词缀解析
+chem | repeat readings | - | - | - | - | 暂无词根词缀解析
+chem | mean | - | - | - | - | 暂无词根词缀解析
+chem | anomalous result | - | - | - | - | 暂无词根词缀解析
+chem | precision | - | - | - | - | 暂无词根词缀解析
+chem | reliable | - | - | - | - | 暂无词根词缀解析
+chem | valid | 词根 | 词根 val=强、有力 | val（强，有效）+ -id（形容词后缀）→ 强有力的、有效的 | adj. | 有效的；合理的 / logically sound; legally acceptable
+chem | observation | - | - | - | - | 暂无词根词缀解析
+chem | conclusion | 后缀 | 后缀 -sion, -ssion=行为，状态，结果 | con-（共同）+ clus（关闭）+ -sion（结果） | n. | 结论 / the end or result
+chem | evaluate | 词根 | 词根 val=强、有力 | e-（出）+ valu（价值）+ -ate（动词后缀）→ 算出价值、评估 | v. | 评估；评价 / form a judgment
+chem | hazard | - | - | - | - | 暂无词根词缀解析
+chem | risk | - | - | - | - | 暂无词根词缀解析
+chem | safety goggles | - | - | - | - | 暂无词根词缀解析
+chem | fume cupboard | - | - | - | - | 暂无词根词缀解析
+chem | laboratory | 词根 | 词根 labor=劳动、工作 | labor（劳动，工作）+ -atory（名词后缀，表"场所"）→ "劳作（实验）之处" | n. | 实验室 / a place for scientific research
+chem | method | - | - | - | - | 暂无词根词缀解析
+chem | apparatus | - | - | - | - | 暂无词根词缀解析
+chem | chemical property | - | - | - | - | 暂无词根词缀解析
+chem | physical property | - | - | - | - | 暂无词根词缀解析
+chem | chemical change | - | - | - | - | 暂无词根词缀解析
+chem | physical change | - | - | - | - | 暂无词根词缀解析
+chem | physical method | - | - | - | - | 暂无词根词缀解析
+chem | one type of atom | - | - | - | - | 暂无词根词缀解析
+chem | chemically joined | - | - | - | - | 暂无词根词缀解析
+chem | not chemically joined | - | - | - | - | 暂无词根词缀解析
+chem | fixed composition | - | - | - | - | 暂无词根词缀解析
+chem | fixed ratio | - | - | - | - | 暂无词根词缀解析
+chem | compound vs mixture | - | - | - | - | 暂无词根词缀解析
+chem | element identification | - | - | - | - | 暂无词根词缀解析
+chem | confirm formula | - | - | - | - | 暂无词根词缀解析
+chem | brackets in formula | - | - | - | - | 暂无词根词缀解析
+chem | formula from ions | - | - | - | - | 暂无词根词缀解析
+chem | criss-cross | - | - | - | - | 暂无词根词缀解析
+chem | charge balance | - | - | - | - | 暂无词根词缀解析
+chem | cancel electrons | - | - | - | - | 暂无词根词缀解析
+chem | combine half-equations | - | - | - | - | 暂无词根词缀解析
+chem | multiply through | - | - | - | - | 暂无词根词缀解析
+chem | divide by smallest | - | - | - | - | 暂无词根词缀解析
+chem | n integer check | - | - | - | - | 暂无词根词缀解析
+chem | same formula | - | - | - | - | 暂无词根词缀解析
+chem | same proton | - | - | - | - | 暂无词根词缀解析
+chem | different neutron | - | - | - | - | 暂无词根词缀解析
+chem | equal protons electrons | - | - | - | - | 暂无词根词缀解析
+chem | atom count | - | - | - | - | 暂无词根词缀解析
+chem | atomic identity | - | - | - | - | 暂无词根词缀解析
+chem | arrangement | - | - | - | - | 暂无词根词缀解析
+chem | acidity | - | - | - | - | 暂无词根词缀解析
+chem | alkalinity | - | - | - | - | 暂无词根词缀解析
+chem | hydrogen ion | - | - | - | - | 暂无词根词缀解析
+chem | hydroxide ion | - | - | - | - | 暂无词根词缀解析
+chem | density | - | - | - | - | 暂无词根词缀解析
+chem | orientation | 词根 | 词根 orig=起源、升起、开始 | ori（升起，东方）+ -ent（名词后缀）+ -ation（名词后缀，表行为/状态）→ "朝向东方；定位" | n. | 方向；定位；Orientation / the determination of one's position or attitude
+chem | contact time | - | - | - | - | 暂无词根词缀解析
+chem | quicklime | - | - | - | - | 暂无词根词缀解析
+chem | slaked lime | - | - | - | - | 暂无词根词缀解析
+chem | solubility trend | - | - | - | - | 暂无词根词缀解析
+chem | lattice | - | - | - | - | 暂无词根词缀解析
+chem | crystal lattice | - | - | - | - | 暂无词根词缀解析
+chem | dissociation | - | - | - | - | 暂无词根词缀解析
+chem | ionise | - | - | - | - | 暂无词根词缀解析
+chem | ionisation | - | - | - | - | 暂无词根词缀解析
+chem | ionic dot-and-cross | - | - | - | - | 暂无词根词缀解析
+chem | oxidation half | - | - | - | - | 暂无词根词缀解析
+chem | reduction half | - | - | - | - | 暂无词根词缀解析
+chem | O₂ at anode | - | - | - | - | 暂无词根词缀解析
+chem | H₂ at cathode | - | - | - | - | 暂无词根词缀解析
+chem | H⁺ discharge | - | - | - | - | 暂无词根词缀解析
+chem | OH⁻ discharge | - | - | - | - | 暂无词根词缀解析
+chem | OH⁻ compete | - | - | - | - | 暂无词根词缀解析
+chem | discharge order | - | - | - | - | 暂无词根词缀解析
+chem | preferential discharge | - | - | - | - | 暂无词根词缀解析
+chem | brine | - | - | - | - | 暂无词根词缀解析
+chem | concentrated solution | - | - | - | - | 暂无词根词缀解析
+chem | contact process | - | - | - | - | 暂无词根词缀解析
+chem | Haber process | - | - | - | - | 暂无词根词缀解析
+chem | iron catalyst | - | - | - | - | 暂无词根词缀解析
+chem | acid + metal | - | - | - | - | 暂无词根词缀解析
+chem | acid + carbonate | - | - | - | - | 暂无词根词缀解析
+chem | acid + alkali | - | - | - | - | 暂无词根词缀解析
+chem | ammonia + acid | - | - | - | - | 暂无词根词缀解析
+chem | salt + water | - | - | - | - | 暂无词根词缀解析
+chem | salt + CO₂ | - | - | - | - | 暂无词根词缀解析
+chem | alkaline solution | - | - | - | - | 暂无词根词缀解析
+chem | acidic solution | - | - | - | - | 暂无词根词缀解析
+chem | neutral solution | - | - | - | - | 暂无词根词缀解析
+chem | based on limiting | - | - | - | - | 暂无词根词缀解析
+chem | max product | - | - | - | - | 暂无词根词缀解析
+chem | more particles | - | - | - | - | 暂无词根词缀解析
+chem | more collisions | - | - | - | - | 暂无词根词缀解析
+chem | more energetic collisions | - | - | - | - | 暂无词根词缀解析
+chem | more exposed | - | - | - | - | 暂无词根词缀解析
+chem | surface area vs concentration | - | - | - | - | 暂无词根词缀解析
+chem | same as concentration | - | - | - | - | 暂无词根词缀解析
+chem | speed only | - | - | - | - | 暂无词根词缀解析
+chem | energy + orientation | - | - | - | - | 暂无词根词缀解析
+chem | lowers Ea | - | - | - | - | 暂无词根词缀解析
+chem | lower Ea only | - | - | - | - | 暂无词根词缀解析
+chem | lower melting | - | - | - | - | 暂无词根词缀解析
+chem | jump on heating | - | - | - | - | 暂无词根词缀解析
+chem | break needs | - | - | - | - | 暂无词根词缀解析
+chem | bonds broken − formed | - | - | - | - | 暂无词根词缀解析
+chem | make releases | - | - | - | - | 暂无词根词缀解析
+chem | enthalpy | - | - | - | - | 暂无词根词缀解析
+chem | temperature change | - | - | - | - | 暂无词根词缀解析
+chem | temperature rise | - | - | - | - | 暂无词根词缀解析
+chem | temperature fall | - | - | - | - | 暂无词根词缀解析
+chem | both water and oxygen | - | - | - | - | 暂无词根词缀解析
+chem | gas collection | - | - | - | - | 暂无词根词缀解析
+chem | composition use | - | - | - | - | 暂无词根词缀解析
+chem | food | - | - | - | - | 暂无词根词缀解析
+chem | soil | - | - | - | - | 暂无词根词缀解析
+chem | lighting | - | - | - | - | 暂无词根词缀解析
+chem | heating | - | - | - | - | 暂无词根词缀解析
+chem | constant concentration | - | - | - | - | 暂无词根词缀解析
+chem | equilibrium position | - | - | - | - | 暂无词根词缀解析
+chem | side reaction | - | - | - | - | 暂无词根词缀解析
+chem | evaporation vs cooling | - | - | - | - | 暂无词根词缀解析
+chem | solvent | - | - | - | - | 暂无词根词缀解析
+chem | solute | - | - | - | - | 暂无词根词缀解析
+chem | solution | 后缀 | 后缀 -ion=…的 | solut（松开）+ -ion | n. | 解决 / an answer to a problem
+chem | suspension | - | - | - | - | 暂无词根词缀解析
+chem | emulsion | - | - | - | - | 暂无词根词缀解析
+chem | effluent | - | - | - | - | 暂无词根词缀解析
+chem | recycled water | - | - | - | - | 暂无词根词缀解析
+chem | water cycle | - | - | - | - | 暂无词根词缀解析
+chem | fuel efficiency | - | - | - | - | 暂无词根词缀解析
+chem | energy efficiency | - | - | - | - | 暂无词根词缀解析
+chem | thermal conductor | - | - | - | - | 暂无词根词缀解析
+chem | insulator | - | - | - | - | 暂无词根词缀解析
+chem | heat loss | - | - | - | - | 暂无词根词缀解析
+chem | energy transfer | - | - | - | - | 暂无词根词缀解析
+chem | energy released | - | - | - | - | 暂无词根词缀解析
+chem | heat energy | - | - | - | - | 暂无词根词缀解析
+chem | electron pair | - | - | - | - | 暂无词根词缀解析

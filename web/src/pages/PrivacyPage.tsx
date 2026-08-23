@@ -46,10 +46,11 @@ export default function PrivacyPage() {
         <p>我们<strong>绝不收集任何个人身份信息（PII）</strong>，包括但不限于：</p>
         <ul>
           <li>姓名、邮箱、手机号、学校等可直接识别个人的信息；</li>
-          <li>精确的 IP 地址或设备 ID（后端<strong>不读取、不存储</strong>请求 IP）；</li>
+          <li>精确的 IP 地址或设备 ID（统计链路<strong>不读取、不存储</strong>请求 IP；留言接口读取 IP 仅用于防刷限流，随留言 90 天后自动删除，<strong>不用于识别或追踪个人</strong>）；</li>
           <li>可定位到个人的浏览轨迹、跨站追踪 Cookie。</li>
         </ul>
         <p>本站主要面向未成年学生，因此采取<strong>纯匿名聚合</strong>策略，最大限度保护未成年人隐私。</p>
+        <p><strong>唯一例外：</strong>你在「客服帮助」页<strong>主动提交</strong>的留言（称呼 / 联系方式 / 内容），详见下方第 5 节。</p>
       </Section>
 
       <Section title="3. 如何退出 / 拒绝统计">
@@ -77,7 +78,20 @@ export default function PrivacyPage() {
         </p>
       </Section>
 
-      <Section title="5. 联系我们">
+      <Section title="5. 留言功能（唯一例外）">
+        <p>
+          当你在「客服帮助」页主动提交留言时，我们会收集你<strong>自愿填写</strong>的信息：称呼、联系方式（邮箱或微信号）、留言正文。
+          这属于你主动提供的内容，<strong>仅用于回复你的留言</strong>，不用于任何其他目的。
+        </p>
+        <ul>
+          <li>留言存储于 Serverless 键值存储，保留 90 天后自动删除；</li>
+          <li>新留言会通过第三方通知服务（企业微信 / 腾讯）实时提醒站长，以便及时回复你；</li>
+          <li>站长不会将你的联系方式分享给任何第三方，也不会用于营销；</li>
+          <li>你随时可通过「客服帮助」页留言，要求删除你的历史留言。</li>
+        </ul>
+      </Section>
+
+      <Section title="6. 联系我们">
         <p>如果你对隐私有任何疑问，可通过网站「客服帮助」页联系我们。我们会尽快回应。</p>
       </Section>
     </Container>

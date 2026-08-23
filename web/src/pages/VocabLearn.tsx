@@ -22,6 +22,7 @@ import CancelIcon from '@mui/icons-material/Cancel';
 import VolumeUpIcon from '@mui/icons-material/VolumeUp';
 import StarIcon from '@mui/icons-material/Star';
 import StarBorderIcon from '@mui/icons-material/StarBorder';
+import MenuBookIcon from '@mui/icons-material/MenuBook';
 
 import { vocabData, type SubjectKey, type VocabEntry } from '../data/vocab';
 import { buildOptions, type QuizMode, type QuizOption } from '../lib/vocabDistractor';
@@ -32,7 +33,7 @@ import {
 } from '../lib/vocabScheduler';
 import { VocabStore } from '../lib/vocabStorage';
 import { fetchDict, speak, type DictResult } from '../lib/vocabDict';
-import SpikeMnemonic from '../components/SpikeMnemonic';
+import EtymologyCard from '../components/EtymologyCard';
 import { SessionReportModal, type SessionResult } from './VocabReport';
 import { track } from '../lib/analytics';
 
@@ -58,6 +59,8 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
   const [options, setOptions] = useState<QuizOption[]>([]);
   const [wrongPicks, setWrongPicks] = useState<Set<number>>(new Set());
   const [answeredCorrect, setAnsweredCorrect] = useState(false);
+  // 答错同样视为「已揭示答案」：标红错误项、高亮正确项、直接弹出解析
+  const [answeredWrong, setAnsweredWrong] = useState(false);
   const [anyWrong, setAnyWrong] = useState(false);
 
   // Dictionary modal state
@@ -94,6 +97,7 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
       setOptions(buildOptions(entry, pool, m));
       setWrongPicks(new Set());
       setAnsweredCorrect(false);
+      setAnsweredWrong(false);
       setAnyWrong(false);
     },
     [pool]
@@ -107,18 +111,18 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
   const current = queue.length > 0 ? queue[Math.min(pos, queue.length - 1)] : undefined;
 
   const handleModeChange = (_e: ReactMouseEvent<HTMLElement>, next: QuizMode | null) => {
-    if (next == null || !current || answeredCorrect) return;
+    if (next == null || !current || answeredCorrect || answeredWrong) return;
     setMode(next);
     rebuildOptions(current, next);
   };
 
   const handlePick = (index: number) => {
-    if (!current || answeredCorrect) return;
+    if (!current || answeredCorrect || answeredWrong) return;
     const opt = options[index];
     if (!opt) return;
 
     if (opt.isCorrect) {
-      // Correct → green, then open dictionary after a short beat.
+      // Correct → green, 但不自动弹出讲解；页面下方显示「查看知识点」按钮，用户点击后再看。
       setAnsweredCorrect(true);
       const st = store.ensure(current);
       const updated = applyResult(st, !anyWrong);
@@ -136,14 +140,15 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
             }
           : s
       );
-      setTimeout(() => openDict(current, updated), 600);
     } else {
-      // Wrong → lock this option red, bump error frequency, keep trying.
+      // Wrong → 锁定错误选项红色 + 高亮正确项 + 直接弹出解析讲解。
       setWrongPicks((prev) => new Set(prev).add(index));
+      setAnsweredWrong(true);
       setAnyWrong(true);
       const st = store.ensure(current);
       store.upsert(applyWrongClick(st));
       if (!mistakesRef.current.includes(current.en)) mistakesRef.current.push(current.en);
+      openDict(current, st);
     }
   };
 
@@ -190,7 +195,8 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
     );
   }
 
-  const progressValue = queue.length === 0 ? 0 : ((pos + (answeredCorrect ? 1 : 0)) / queue.length) * 100;
+  const revealed = answeredCorrect || answeredWrong;
+  const progressValue = queue.length === 0 ? 0 : ((pos + (revealed ? 1 : 0)) / queue.length) * 100;
   const prompt = mode === 'cn2en' ? current?.cn : current?.en;
 
   return (
@@ -250,7 +256,8 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
       <Stack spacing={1.5}>
         {options.map((opt, i) => {
           const isWrongPick = wrongPicks.has(i);
-          const isCorrectReveal = answeredCorrect && opt.isCorrect;
+          // 答对或答错都会揭示正确答案（绿色高亮）
+          const isCorrectReveal = revealed && opt.isCorrect;
           let sx: object = {
             justifyContent: 'flex-start',
             textAlign: 'left',
@@ -275,7 +282,7 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
               fullWidth
               variant={variant}
               color={color}
-              disabled={answeredCorrect || isWrongPick}
+              disabled={revealed || isWrongPick}
               onClick={() => handlePick(i)}
               sx={sx}
               startIcon={
@@ -311,10 +318,40 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
         })}
       </Stack>
 
-      {answeredCorrect && (
-        <Typography variant="caption" sx={{ color: GREEN, display: 'block', textAlign: 'center', mt: 2 }}>
-          答对了！正在翻开词典…
+      {revealed && (
+        <Typography
+          variant="caption"
+          sx={{
+            display: 'block',
+            textAlign: 'center',
+            mt: 2,
+            color: answeredCorrect ? GREEN : PINK_FG,
+            fontWeight: 700,
+          }}
+        >
+          {answeredCorrect ? '答对了！' : '答错了，已为你展示正确答案与解析'}
         </Typography>
+      )}
+
+      {/* 答对：不自动弹讲解，页面下方提供「查看知识点」，用户点按后再显示 */}
+      {answeredCorrect && (
+        <Stack direction="row" spacing={1.5} sx={{ mt: 1.5 }}>
+          <Button
+            fullWidth
+            variant="outlined"
+            color="primary"
+            startIcon={<MenuBookIcon />}
+            onClick={() => {
+              if (!current) return;
+              openDict(current, store.ensure(current));
+            }}
+          >
+            查看知识点
+          </Button>
+          <Button fullWidth variant="contained" color="primary" onClick={goNext}>
+            下一个 →
+          </Button>
+        </Stack>
       )}
 
       {/* Dictionary modal */}
@@ -386,17 +423,11 @@ export default function VocabLearn({ subject, mode: initialMode, batch, store, o
                 </Typography>
               )}
 
-              {/* Mnemonic */}
+              {/* Etymology */}
               <Typography variant="overline" sx={{ color: 'text.disabled', fontWeight: 700, display: 'block', mt: 2 }}>
-                Tom & Jerry 助记
+                词根词缀
               </Typography>
-              {dictLoading ? (
-                <Box sx={{ display: 'flex', justifyContent: 'center', py: 4 }}>
-                  <CircularProgress size={28} />
-                </Box>
-              ) : (
-                <SpikeMnemonic word={current.en} height={200} />
-              )}
+              <EtymologyCard word={current.en} />
 
               <Button fullWidth variant="contained" color="primary" sx={{ mt: 2 }} onClick={goNext}>
                 {pos + 1 >= queue.length ? '完成本轮' : '下一个 →'}

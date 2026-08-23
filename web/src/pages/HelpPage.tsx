@@ -9,10 +9,13 @@ import {
   TextField,
   Paper,
   Snackbar,
+  Alert,
 } from '@mui/material';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import SectionHeading from '../components/common/SectionHeading';
 import PillButton from '../components/common/PillButton';
+
+const SPIKE_API = ((import.meta as any).env?.VITE_SPIKE_API_URL || '/api/spike').replace(/\/$/, '');
 
 const FAQS = [
   { q: 'SpikeNotes 是免费使用的吗？', a: '本期为静态官网 Demo，所有知识点与对照内容均可免费浏览。' },
@@ -21,15 +24,40 @@ const FAQS = [
   { q: '后续会支持 A-level / IBDP / AP 吗？', a: '已在课程体系页预留入口，更多体系正在筹备中，敬请期待。' },
 ];
 
-/** Help / contact page: FAQ accordion + static contact form. */
+/** Help / contact page: FAQ accordion + real contact form (Worker /feedback → KV + 企业微信推送). */
 export default function HelpPage() {
-  const [form, setForm] = useState({ name: '', email: '', message: '' });
-  const [open, setOpen] = useState(false);
+  const [form, setForm] = useState({ name: '', contact: '', message: '' });
+  const [submitting, setSubmitting] = useState(false);
+  const [snack, setSnack] = useState<{
+    open: boolean;
+    kind: 'success' | 'error';
+    text: string;
+  }>({ open: false, kind: 'success', text: '' });
 
-  const submit = (e: FormEvent) => {
+  const submit = async (e: FormEvent) => {
     e.preventDefault();
-    setOpen(true);
-    setForm({ name: '', email: '', message: '' });
+    if (submitting) return;
+    setSubmitting(true);
+    try {
+      const res = await fetch(`${SPIKE_API}/feedback`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) {
+        setSnack({ open: true, kind: 'success', text: '已收到你的留言，Spike 会尽快回复！' });
+        setForm({ name: '', contact: '', message: '' });
+      } else if (res.status === 429) {
+        setSnack({ open: true, kind: 'error', text: '留言太频繁啦，请 5 分钟后再试。' });
+      } else {
+        setSnack({ open: true, kind: 'error', text: '提交失败，请稍后再试。' });
+      }
+    } catch {
+      setSnack({ open: true, kind: 'error', text: '网络开小差了，请稍后再试。' });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -68,6 +96,9 @@ export default function HelpPage() {
         <Typography variant="h6" sx={{ fontWeight: 800, mb: 2 }}>
           给我们留言
         </Typography>
+        <Typography variant="body2" sx={{ color: 'text.secondary', mb: 2 }}>
+          留下你的问题或建议，站长会通过你留下的联系方式回复你。
+        </Typography>
         <Box
           component="form"
           onSubmit={submit}
@@ -78,13 +109,14 @@ export default function HelpPage() {
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
             required
+            inputProps={{ maxLength: 40 }}
           />
           <TextField
-            label="邮箱"
-            type="email"
-            value={form.email}
-            onChange={(e) => setForm({ ...form, email: e.target.value })}
-            required
+            label="联系方式（邮箱或微信号）"
+            value={form.contact}
+            onChange={(e) => setForm({ ...form, contact: e.target.value })}
+            placeholder="邮箱或微信号，方便站长回复你"
+            inputProps={{ maxLength: 120 }}
           />
           <TextField
             label="想说的话"
@@ -93,19 +125,26 @@ export default function HelpPage() {
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
             required
+            inputProps={{ maxLength: 2000 }}
           />
           <Box>
-            <PillButton type="submit">提交</PillButton>
+            <PillButton type="submit" disabled={submitting}>
+              {submitting ? '提交中…' : '提交'}
+            </PillButton>
           </Box>
         </Box>
       </Paper>
 
       <Snackbar
-        open={open}
+        open={snack.open}
         autoHideDuration={3000}
-        onClose={() => setOpen(false)}
-        message="已收到你的留言，Spike 会尽快回复！"
-      />
+        onClose={() => setSnack((s) => ({ ...s, open: false }))}
+        anchorOrigin={{ vertical: 'bottom', horizontal: 'center' }}
+      >
+        <Alert severity={snack.kind} variant="filled" sx={{ width: '100%' }}>
+          {snack.text}
+        </Alert>
+      </Snackbar>
     </Container>
   );
 }

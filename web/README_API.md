@@ -1,4 +1,7 @@
-# SpikeNotes · Stage 4：Spike AI 助教联调指南
+# SpikeNotes · Spike AI 助教联调指南
+
+> ⚠️ **架构迁移说明（2026-08）**：本项目后端已迁移到 **Cloudflare Pages + Workers（D1/KV）**，线上部署、留言板（企业微信推送）与匿名统计等新接口见 [cloudflare/DEPLOY.md](../cloudflare/DEPLOY.md)。
+> 本文档保留 Vercel 时代的联调细节（LLM Provider 配置表仍适用于 Cloudflare Worker 的环境变量），Vercel 相关步骤仅作历史参考。
 
 本指南说明 **本机联调** 与 **Vercel 部署** 两套流程，让你把 AI 助教从「演示模式」升级为「真·AI 对话」。
 
@@ -153,7 +156,9 @@ vercel --prod
 
 ---
 
-## 8. CogView-3 助记图 + 匿名统计（Stage 5.7）
+## 8. ~~CogView-3 助记图 + 匿名统计~~（已废弃 / 已迁移）
+
+> ⚠️ **本节内容已废弃（2026-08）**：Tom & Jerry 助记图功能已下线（前端 `SpikeMnemonic` 组件已删除）；匿名统计已迁移至 Cloudflare Worker + D1（`POST /analytics` 写入、`GET /stats` 看板，公开无鉴权）。以下内容仅作历史留档，线上不再使用。
 
 新增两个 Serverless Function 与配套前端页面，用于「斩词」功能的 Tom & Jerry 助记图生成，以及合规的匿名学习数据统计。
 
